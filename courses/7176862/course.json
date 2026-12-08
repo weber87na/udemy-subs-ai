@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7176862:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7176862",
+    "slug": "building-a-rag-application-in-python",
+    "title": "Building a RAG application in Python",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 75,
+    "articles": 0,
+    "cues": 6970
+  },
+  "lectures": [
+    {
+      "lectureId": "56190418",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56190418.json",
+      "sha256": "1d94dd2f318be5085d4898ffc33a25c2c8c4fc2b5f0bd615a6810ead8ee1d108",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "56190426",
+      "title": "Installing Python",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56190426.json",
+      "sha256": "041dfb93889abcebbbe2e7e42a79fb0c30f6c6795a904e7db695abc82754bf4b",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56244417",
+      "title": "Installing an IDE",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56244417.json",
+      "sha256": "c27ebe9e310300c35039d0769e9903fbf495349eb71dcccf9c1a918420946813",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "56332081",
+      "title": "Mistakes - we all make them",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56332081.json",
+      "sha256": "247a27df6e9c1cf49d918a41b44b81e68d82d7e43d73b5ff5947b08b83b7952a",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "56244431",
+      "title": "Setting up a basic Python application",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56244431.json",
+      "sha256": "85d09fe5e8fd68b3d022094bdc70071bf4591fe2304b65cb2b027118c24c9afe",
+      "cueCount": 178
+    },
+    {
+      "lectureId": "56279151",
+      "title": "Setting up the LLM code",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56279151.json",
+      "sha256": "8280a819318cdcfea79764cc07ec975e08e198e086205b50b40333094a61925d",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "56279429",
+      "title": "Setting up the CLI",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56279429.json",
+      "sha256": "20c52fb52587e7a0c0641220bd217583a666b717a6ae5299117ed7c83e0efadd",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "56280327",
+      "title": "Pulling a model from Ollama and trying things out",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56280327.json",
+      "sha256": "52881c875d032f8cd19fc34aca266b094e75d8c840260e846b98101b1c995ce6",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "56281523",
+      "title": "Getting started with the Vector Store",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56281523.json",
+      "sha256": "e3f634394c9faa33bf264d0bf452957c993c0fcd953eb97b6cb78d0fddb67c3d",
+      "cueCount": 140
+    },
+    {
+      "lectureId": "56282161",
+      "title": "Setting up Postgres",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56282161.json",
+      "sha256": "2a5d1dfb98c786e2d757e13f9ce7d7996f8ca3fcfdd8cb4f5074e7f988353fc6",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "56292225",
+      "title": "Define the vector store contract",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56292225.json",
+      "sha256": "38dd30abbaa8aea1fc275e20e190e3cfaf06fc39e2f71b552adf015826fdf327",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "56292949",
+      "title": "Implementing the Postgres store I",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56292949.json",
+      "sha256": "7206943e319c8c5fc50e19b466b1828d16146df03156cde94df99ebec5f7288d",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "56293789",
+      "title": "Implementing the Postgres store II",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56293789.json",
+      "sha256": "cb86e84799a4115dc8253643b7a18d766a91c721f33024fb80f2c178479e06a2",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "56294001",
+      "title": "Wiring things up",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56294001.json",
+      "sha256": "fd073840c75c31b6abf46ced22d59d4a569532a73c7ab515752629a4b087e4b4",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56294507",
+      "title": "Trying things out",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56294507.json",
+      "sha256": "483cbe1aa4b46a4588eae4a530ec74f4e36fd3f0e8bce7f21c588f44cf1cb668",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "56294849",
+      "title": "Getting started",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56294849.json",
+      "sha256": "56fe4af53e78ac725a20322af5267a910aa04b1ef063c5cf5375c6e80a88cd6a",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "56297125",
+      "title": "Setting up our chunking logic",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56297125.json",
+      "sha256": "037475a243aa9cbabfa609f07c896872237bf6ae1e725aedbc5ad1eee1ab1b05",
+      "cueCount": 164
+    },
+    {
+      "lectureId": "56329789",
+      "title": "Creating embeddings from chunks",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56329789.json",
+      "sha256": "fd8cc2e130f40fece55d1687985d9923741b5e05ac36011e1af66c613ff6de12",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "56330849",
+      "title": "Trying out our embedder",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56330849.json",
+      "sha256": "3c99ae1c5a1bd6431cbc18d469bf23207b8f830df31c7490c1e0f9835e37eef3",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "56330967",
+      "title": "Setting up the ingestor",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56330967.json",
+      "sha256": "64d5b7f6b958c163a7e215cf0cc694dd02a5c806511687154b287b91b81fb60f",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "56331633",
+      "title": "Wire up the CLI for the ingestor",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56331633.json",
+      "sha256": "dc4b265bc8304bc35b7c6d57eae95d91186a3cd4cd9ed7733406783af483809e",
+      "cueCount": 162
+    },
+    {
+      "lectureId": "56332065",
+      "title": "Trying out the ingestion pipeline",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56332065.json",
+      "sha256": "ae61f0e9e42a6fe86e743387a28a6ab99eaedc76d9e5b30ede7d998d56ae88eb",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56332827",
+      "title": "Getting started with retrieval",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56332827.json",
+      "sha256": "599609c4a23b56867ac86ca4841f8386e10550b8184975849e678c3f093c6292",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "56333259",
+      "title": "Implementing search in the postgres vector store",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56333259.json",
+      "sha256": "e475782fd52ca69af69ddb32c5ff3110f907bcbdd8c4eba878095249e9c5c1bd",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "56343301",
+      "title": "Setting up the query",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56343301.json",
+      "sha256": "e3aff12e5a94ee8605237d821aa2431beeb828e6adf8072b084541652fa259be",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "56343595",
+      "title": "Trying out retrieval",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56343595.json",
+      "sha256": "57c4fe582a3e0e9fae68943d438ecddc9ebea71cbec2770ef1aacf9fd664212c",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "56343953",
+      "title": "Getting started: the system prompt",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56343953.json",
+      "sha256": "a5820a6022543547650b2622b5cb50adfcbc1c8847a9338a26e2f573caa79a05",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "56345803",
+      "title": "Wrapping retrieval into a user message",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56345803.json",
+      "sha256": "9ac2b215695277378c3ac243fc1570124d333d1ce0c38aaf669705cc2f549c94",
+      "cueCount": 160
+    },
+    {
+      "lectureId": "56346565",
+      "title": "Implement an ask command — RAG end-to-end in one function",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56346565.json",
+      "sha256": "e07e6afb284cd19b671b26134d3b567cda33f013e70b7080208d82faeb294ffb",
+      "cueCount": 223
+    },
+    {
+      "lectureId": "56347873",
+      "title": "Using an external system prompt",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56347873.json",
+      "sha256": "ccadbf7abfc4d2e9c11fe7cc9f693f4aabe7e1843d9ad6e6ec585d08a8967c4b",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56347933",
+      "title": "Modifying the chat command to use RAG",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56347933.json",
+      "sha256": "467c0e1574fe3769f9d96958c7cf2ab738ed5b571284c8bd7c6573ca884c11c5",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "56357849",
+      "title": "Adding a spinner",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56357849.json",
+      "sha256": "9db3f1fab92d2c333fcfc787a680cb4901582ae73e9054b0358dc6cceb4728de",
+      "cueCount": 181
+    },
+    {
+      "lectureId": "56360641",
+      "title": "Improving the spinner",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56360641.json",
+      "sha256": "83fc04cfbdbeee4bc1650d8bb28929d8548f0871787254a377d6cf723218380f",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "56358737",
+      "title": "Getting started: moving processed files",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56358737.json",
+      "sha256": "6a2516a46cb5844abd5f013e85bde91ea69bcb89faf90cb53edf98958cc044d1",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "56373387",
+      "title": "Safety check: prevent re-triggering ingest of files",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56373387.json",
+      "sha256": "6f2cecc9e3704554549fecc5a8718fa81f81e39f26187d7a08269431a4346351",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56373513",
+      "title": "Scanning the documents directory on app startup",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56373513.json",
+      "sha256": "be79c371688e0e0fd66a4d5361f6a6012f15c3233a327152a1724df3b0c9b46a",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56373947",
+      "title": "Setting up a debouncing handler",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56373947.json",
+      "sha256": "337802e3af112c9cf9cd314d58dd67c677ed7c57643c9b0a324d667574e84927",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "56374231",
+      "title": "Starting our watcher to look for files to process",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56374231.json",
+      "sha256": "cb336c3b1d0137f641d58368b4e918cde07c033cd92efd38ca174dacc6989de7",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "56374387",
+      "title": "Adding the watch command",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56374387.json",
+      "sha256": "3a6461a8f7f34882429315c816631f53a62fc4e98f3ebf4707f8479ac0221b9a",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "56374469",
+      "title": "Trying things out",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56374469.json",
+      "sha256": "0f07888a8615e33a6a26b891bb21f90383f7973775b87e07b9aed695939807ff",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "56375161",
+      "title": "Getting started: making the Postgres search method hybrid",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56375161.json",
+      "sha256": "e1c1680efbf9d07ef48dff6f8058710a13cabfcf8687cdad11ba161222cb66bd",
+      "cueCount": 260
+    },
+    {
+      "lectureId": "56376435",
+      "title": "Reviewing the code and trying hybrid retrieval",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56376435.json",
+      "sha256": "807d5ddd29bf259805f13d4b0c1f5053a9d1f325d98a38de2a1676c4c32d47e5",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "56376437",
+      "title": "Getting started: Modifying the abstract interface for metadata",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56376437.json",
+      "sha256": "c073dd9b0808d5133c1db667c9b58ecd11194ee0cf1bb86a08b828a1ae96e43b",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "56376767",
+      "title": "Updating the Postgres vector store for metadata",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56376767.json",
+      "sha256": "4e17b6a0001cf46ec4a5283dce2e54823983ecef697b7f059f29ed46c3955680",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "56387103",
+      "title": "Updating the search method for metadata",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56387103.json",
+      "sha256": "f6200d1f97d9fd957618f40d07695745f09283debdb6e49570cf31a030117dd7",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "56387133",
+      "title": "Populating metadata",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56387133.json",
+      "sha256": "589e2f8a6510df64e2718f755834bece398e6dd1dc86ab2006779d00164f11f2",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "56387515",
+      "title": "Getting started: starting weaviate and adding the dependency",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56387515.json",
+      "sha256": "801b63be7900f90fcf05cc85f12f7264cd2f974930906c31292d02a675d48899",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56389247",
+      "title": "Getting started with the weaviate store with config entries",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56389247.json",
+      "sha256": "1254658989a2295be05394724dacb0bc8de6f7fa3b6576b0c9f148b0ab3ff3d0",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "56390055",
+      "title": "Setting up the Weaviate Store: Part I",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56390055.json",
+      "sha256": "64f158ee48a3ae9f769bae7856e03bfe705122bbfabd1832932c01e8e3d5d5e2",
+      "cueCount": 266
+    },
+    {
+      "lectureId": "56390497",
+      "title": "Setting up has_document",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56390497.json",
+      "sha256": "0579316a2e996028c4ea67a7e79fb8c4f85cbfbfb853d99706ef920d9de3060b",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "56390509",
+      "title": "Setting up upsert_document",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56390509.json",
+      "sha256": "f1c0ad33c5273e47fc5aa3571962577c1721bf14e6c38d572ab402eeb974f46a",
+      "cueCount": 156
+    },
+    {
+      "lectureId": "56390515",
+      "title": "Setting up delete_document",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56390515.json",
+      "sha256": "e559f8004d51a2523765df40f43b8c5c3355114c252cbec43a1f10209b64924b",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "56390521",
+      "title": "Setting up search",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56390521.json",
+      "sha256": "35cb986b2e72b8d0b5e62717cbf2f2255479a451a4c013c6eecfa3edba82817b",
+      "cueCount": 212
+    },
+    {
+      "lectureId": "56433265",
+      "title": "Trying things out",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56433265.json",
+      "sha256": "c1fa60b6d9f01fe4d93d5b450cd7ae3d2aef9968fa0b6f85c93900a8942ebde6",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "56434145",
+      "title": "Adding project dependencies",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56434145.json",
+      "sha256": "258c43587cf82621d2ddc41084db3ac3b4546078f461b7a98346bddaaeaf45f8",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "56434425",
+      "title": "Getting started with our web application",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56434425.json",
+      "sha256": "2ebb9441afa9bfd16bc080829b71222ed9a29bee56cbdffb3f8838f4f1dd8242",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "56435379",
+      "title": "Setting up the FastAPI application and one route",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56435379.json",
+      "sha256": "1576ef92db4fc88b8bf5e45c71c1a8ed0a4e5cb7fda5ceaff53c30c84a995214",
+      "cueCount": 208
+    },
+    {
+      "lectureId": "56449479",
+      "title": "Going through index.html",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56449479.json",
+      "sha256": "6ab4a1dccc4f4cd57d58a2ff2a82d8da6d06f0b20519d96ced585cafb3106fde",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "56450569",
+      "title": "Setting up the chat endpoint",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56450569.json",
+      "sha256": "c603ae2d9e70b7ddc0bff65438314ae66c89fe3504d9cf354211954dab9216b0",
+      "cueCount": 191
+    },
+    {
+      "lectureId": "56450589",
+      "title": "Setting up the endpoint to upload to the vector store",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56450589.json",
+      "sha256": "b309f7e16c340ee7963473268be421b90d50a3efa347a5a942fa7385c4c9a95a",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "56451773",
+      "title": "The problem we want to address",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56451773.json",
+      "sha256": "14529822b9977abf356e47608553038562bc6abaaa38d760ec46ce6704781fef",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "56452403",
+      "title": "Getting started with rewriting the query",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56452403.json",
+      "sha256": "c3cf044092f02b22d97bc3fa09cee6600bb996bff6583da0330332422c06f23c",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56452697",
+      "title": "Using our rewriter in the CLI chat",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56452697.json",
+      "sha256": "77b700356c9add2953c0e2af95a936e3acb2317a25d142138cf47863ce6238ce",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "56452911",
+      "title": "Using our rewriter in the Web chat",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56452911.json",
+      "sha256": "4e8156766f339ce60a9a932991ed5abf1c772745dfa80f6b07b96ef54b64185e",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "56453449",
+      "title": "Getting started",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56453449.json",
+      "sha256": "0c7353fdca9cb7f5b70b3a2a745aea138cd6e9c70280b6ffd67e039403dfe3c2",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56464269",
+      "title": "Updating config for images",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56464269.json",
+      "sha256": "9747ea77dad462bcabfa3da93f89fae8b489788d8a86f1da7c7ed1d1111d339c",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56464421",
+      "title": "Implementing the vision call and the format-conversion",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56464421.json",
+      "sha256": "349c9c2cda4003ef6816f53a1db1dde4042e2711064729e1247b2f1b8499b7ef",
+      "cueCount": 192
+    },
+    {
+      "lectureId": "56465257",
+      "title": "Getting a vision model and trying things out",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56465257.json",
+      "sha256": "479fa4f8322c6b57d19460123ac830fab8b17388b4c92f113d227b3b17c2912b",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "56465801",
+      "title": "Updating the ingestor for images",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56465801.json",
+      "sha256": "ab8a80915312f9dba9aa43600236531cb339fffdb351569e03e15eaf4567079f",
+      "cueCount": 271
+    },
+    {
+      "lectureId": "56466585",
+      "title": "Modifying the query for images: Part I",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56466585.json",
+      "sha256": "53a6fed32370e0b24f499064dea14c6aafc30df124cc35f557f456f8afbd6565",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "56476423",
+      "title": "Modifying the query for images: Part II",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56476423.json",
+      "sha256": "1b8d8a5b8b5f5786b97ebff7b87c3da5ecc08593b4e4360f1c7e80c5afab34fd",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56476925",
+      "title": "Updating the web app for images: Part I",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56476925.json",
+      "sha256": "a62307e9643933bc1e1cf63362ba30ef71e982376d112b497e9d48fbb0f7cfbc",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "56477523",
+      "title": "Updating the web app for images: Part II",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56477523.json",
+      "sha256": "ffd63347dffc36c1a95c46afa47afb99ac8018f4fc17e061dbd4f20c1c2c6401",
+      "cueCount": 178
+    },
+    {
+      "lectureId": "56478613",
+      "title": "Trying things out",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56478613.json",
+      "sha256": "42192c9a40052e43072ae8db29d10d31972a29e400098e9d8d2e621bfddcfcc7",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "56480703",
+      "title": "Final changes",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56480703.json",
+      "sha256": "b6bacbf0c82086b6581c9d264d0c8db48a0eab452a5e5f8af3a47e6d26407619",
+      "cueCount": 62
+    }
+  ]
+}

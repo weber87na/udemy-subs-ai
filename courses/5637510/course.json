@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:5637510:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "5637510",
+    "slug": "llm-fine-tuning-on-openai",
+    "title": "LLM Fine Tuning on OpenAI",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 10,
+    "articles": 1,
+    "cues": 1513
+  },
+  "lectures": [
+    {
+      "lectureId": "40967158",
+      "title": "COURSE FAQs and DOWNLOADS HERE",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "40967168",
+      "title": "Course Welcome",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/40967168.json",
+      "sha256": "a7e0ef4327e8291c044a336822bbce1dc1efc3b84f73067ef21ec14acfa72315",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "40967214",
+      "title": "How LLM Fine-Tuning Works",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/40967214.json",
+      "sha256": "d5a4b5217791e778ab20965ad8becc1ea19010593c0dcd7c83e6d3b190673ebb",
+      "cueCount": 165
+    },
+    {
+      "lectureId": "40967172",
+      "title": "OpenAI Account and API Key",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/40967172.json",
+      "sha256": "fcd3bdefe3e21600f55c41f08ba232cdada41080a8d31ef7d37bc52a658305e4",
+      "cueCount": 189
+    },
+    {
+      "lectureId": "40967180",
+      "title": "Dataset Processing",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40967180.json",
+      "sha256": "848d128292dbf5b7d3af783b5870cdca37bb107c4a6348e193bc345ffb8de141",
+      "cueCount": 232
+    },
+    {
+      "lectureId": "40967186",
+      "title": "Dataset Statistics",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40967186.json",
+      "sha256": "0a30e5baf92b8a5844467b5d7e7b8bdf759e38193d32973f42d9d937c01b5f5c",
+      "cueCount": 147
+    },
+    {
+      "lectureId": "40967188",
+      "title": "Data Formatting",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40967188.json",
+      "sha256": "c51a5ce70e4c9da38c6f57af94989a17e19adc2a38dfe7db6d20d9fe761b5e84",
+      "cueCount": 219
+    },
+    {
+      "lectureId": "40967192",
+      "title": "Training",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40967192.json",
+      "sha256": "4755b93ebaced2604e0df8606fb4541ce8825eadf3034b169f46b82a48917ca0",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "40967204",
+      "title": "Visualizing Losses",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40967204.json",
+      "sha256": "1f6eb9121b4350b1f9953c37df43f1f5cf990b480d75c12ce3afb7e75177e9e2",
+      "cueCount": 131
+    },
+    {
+      "lectureId": "40967206",
+      "title": "Application of Fine Tuned Model",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/40967206.json",
+      "sha256": "67c14cd436648fb37f26a26cbd6f1b607605084b4d385d3addd682de3d9f0100",
+      "cueCount": 207
+    },
+    {
+      "lectureId": "40967198",
+      "title": "OpenAI Platform Fine-Tuning GUI",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/40967198.json",
+      "sha256": "58fefb7894c9a67ebce6ecfdfd2b47404f23a1ba850c8057adb1eb78064b5de2",
+      "cueCount": 21
+    }
+  ]
+}

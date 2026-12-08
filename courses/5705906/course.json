@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:5705906:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "5705906",
+    "slug": "ai-influencer-make-money-online-with-social-media-fakes",
+    "title": "AI Influencer: Build a Social Media Brand",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 40,
+    "articles": 3,
+    "cues": 2977
+  },
+  "lectures": [
+    {
+      "lectureId": "41315456",
+      "title": "Course overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/41315456.json",
+      "sha256": "c04f909e6f6e8dbbd00d9d5df3e01e48a8a1ac82c6b16efb83781e92fcd5b156",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "41312250",
+      "title": "My Goal a Tip and what you can expect from the course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/41312250.json",
+      "sha256": "5a45296ee54f07a4ecae7a2eedb7199c2826c7334ac4d4a2d384aa8890b787cd",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "41301698",
+      "title": "Do successful AI Influencers exist?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/41301698.json",
+      "sha256": "e170e5cf4ef663af7d5d6a6cfd0186b10d77cfb18b75bea82427081f971f83cc",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "41301562",
+      "title": "Important Links",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "49406989",
+      "title": "Instructor Introduction: Arnold Oberleiter (Arnie)",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/49406989.json",
+      "sha256": "116b4ec938df49d9ce85d52ea9a5b5c79878cde815d84134d40528e25f2911dc",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "41300244",
+      "title": "What we do in the next Lectures?",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300244.json",
+      "sha256": "e2a60949930743c903e3173b13021a57a3b4bd1dc1777026e7356ca85b1f9db5",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "41300248",
+      "title": "The Diffusion Model explained",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300248.json",
+      "sha256": "0e2ed02ca0aa3cfbd3dcf204dc1ebf93d91e2c2186a04aff2e88764ab5fbef84",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "41300254",
+      "title": "Stable Diffusion Models, Checkpoints and Loras",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300254.json",
+      "sha256": "16092439f93ae706f776b75783bab90d44c7031a04309d0a9cd5a6f74c42faab",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "41837192",
+      "title": "Seaart Info",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "41300658",
+      "title": "Seeds, the magic Number for consistent character in Stable Diffusion",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300658.json",
+      "sha256": "1ace50e2d2aa26f20cf197d84c0bc2fcd35f7697a00f3a902ba01da70bf9563a",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "41300674",
+      "title": "Introducing Seaart: A free Interface to make Pictures in Stable Diffusion",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300674.json",
+      "sha256": "b6ed51b86615e771a833e6864aae296fe5e9c40981d6b2d8307eb05396d2aa5a",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "41300684",
+      "title": "Prompt Engineering for Stable Diffusion",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300684.json",
+      "sha256": "f6d1c8031c4606b00056f846e1ef471bdb22efa3d716785c31540ca36ff127d0",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "41300720",
+      "title": "AI Influencer in different environment, clothes, lighting and perspectives",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300720.json",
+      "sha256": "1348de712fc1af3b00911c1fc3565efd086733e4df44f6d0a86dbb92ae7835e5",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "41300774",
+      "title": "Editing the AI Influencer with Inpainting in Stable Diffusion",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300774.json",
+      "sha256": "c86b19c1ff46a42a4514d80cdc0b9d6bdbc4da055937e12a9507bde10de3c755",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "41300780",
+      "title": "Upscaling, better Resolution, Downloading, and funky Animations",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300780.json",
+      "sha256": "df047587ae2f1994cf627e6630e0951b4b30e45d7ba4596034bc1e87e936ec83",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "41300786",
+      "title": "Making a Midjourney and Discord AAC and add the Insightface bot",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300786.json",
+      "sha256": "9d410088f802b91c9bbfa432e91128af570c964db83b30be022a9bd3b07037d6",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "41300794",
+      "title": "Face Swap in Midjourney for even more consistent Character",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300794.json",
+      "sha256": "030b64087a6620894caaf5c42edbc963c8b925036edeee64b570a7752d0f8aa7",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "56906891",
+      "title": "One Plattform for Everything: Higgsfield",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56906891.json",
+      "sha256": "b7d6023b70a11adc1abc97eb76341d68d81b463745967b7571a0532fa0d81a03",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "41300798",
+      "title": "Your Homework: Create Pics for instagram.",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41300798.json",
+      "sha256": "f73d81b8659badea6089574549b31da3b68e3e1cb6fefdb2ec84dacebbf28da1",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "41337816",
+      "title": "The easiest way to make a AI Influencer in Google colab & SDXL for free",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/41337816.json",
+      "sha256": "7131f0d34df779720bea7854c39afa5ff5c9b862b9b39510ff6eadc96275022b",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "41927512",
+      "title": "More Tips on Focus: Use the Seed, and Connect to Runtime If It Isn't Working.",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/41927512.json",
+      "sha256": "957eac1843c1a505f5b39e3ecbf694011d5d027aabf864a4a7df08536863542f",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "41928458",
+      "title": "Changing the clothes of your Ai-Influencer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/41928458.json",
+      "sha256": "52bbecc941a6b9f41038aafa583a0353aa52e43b61aa5ced0b8419d60921dc77",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "42589546",
+      "title": "Change the pose of your AI-influencer and use your own LoRa.",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/42589546.json",
+      "sha256": "8871efd442295913006aa7825ecc53f5ccdad578b79887ebe93c649294eda68e",
+      "cueCount": 177
+    },
+    {
+      "lectureId": "41301402",
+      "title": "What the Future brings with AI-Video creation",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301402.json",
+      "sha256": "715e44d976489768ffc36815184606595044eaaa6c850f1243c47b8e68623cfd",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "49858237",
+      "title": "FramePack: Create 2-Minute Uncensored AI Videos Locally",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49858237.json",
+      "sha256": "45b3191b601182c7d889cb81eecf71c67b307d01a984f1e1fd1775a739cf108f",
+      "cueCount": 185
+    },
+    {
+      "lectureId": "41301408",
+      "title": "Finding target Videos on TikTok, Fiverr and other sources",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301408.json",
+      "sha256": "59263f296e890d606653f482acb078fb65cc9b3b069bd6dfd41ff745a056088c",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "41301412",
+      "title": "Faceswap Videos with Google Colab",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301412.json",
+      "sha256": "20819ecbec7cbb08717b71b8f6ec1b482aea5e5430fdd9e012ebf037c2fb4dd1",
+      "cueCount": 205
+    },
+    {
+      "lectureId": "41301416",
+      "title": "Generating a Voice for the AI Influencer in Elevenlabs",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301416.json",
+      "sha256": "ada829c2451b6f97596e9044bedebb120f4e8d73c6f0bf9ec48487edf7517de2",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "41301420",
+      "title": "Generating a talking AI Avatar with D-ID and Elevenlabs",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301420.json",
+      "sha256": "9cc93e0b9f68bbcd032790debd50c89ee13ce7924c55747075f23b5d29449ea7",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "41301430",
+      "title": "Video Tools to play: Runway Gen2, PikaLabs, Stable Video Diffusion & Leia Pix",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301430.json",
+      "sha256": "99ce3b8c87fa6f32f268900fd72f66b08909e5115c3829e521b4a09072b28a58",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "41301432",
+      "title": "Your Homework!",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/41301432.json",
+      "sha256": "39bc73d23f40634a5f5f061c42f43b2e5df8137c44b203ffd5fe590dab6c3f73",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "41837138",
+      "title": "Seaart questions: Try = Reemix and tipps for Charakter consistency with LoRas",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/41837138.json",
+      "sha256": "567490dd6734973905302fa57cbbed29a6f95ef44f10ddfb05dfd4c1552c60e0",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "41837140",
+      "title": "Faceswap in Seaart is faster as Google Colab and Midjourney",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/41837140.json",
+      "sha256": "305abf454740b5e55034bddf2887139b576e0ce0d1a9c742cdc6e9e326613056",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "41301496",
+      "title": "Where to post: Instagram, Tiktok and X later you can try Youtube / Shorts",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/41301496.json",
+      "sha256": "5c5570eba375f7cd03453bd33c2fe7b83d84c238de197b8bab20bb4422fd1d19",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "41301498",
+      "title": "When to post, how much to post & make a caption with ChatGpt",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/41301498.json",
+      "sha256": "fa4a06f860442b49ff9a02c6bc0e8d8845b994f491399e4c354c754d70c58de4",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "41301644",
+      "title": "What comes in this Section",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/41301644.json",
+      "sha256": "b141d2674b1801eab7bb009bdf1e7eff5c240e63903066bc02c65fd53d91fafe",
+      "cueCount": 8
+    },
+    {
+      "lectureId": "41301652",
+      "title": "Overview: How they make money",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/41301652.json",
+      "sha256": "09c84eacf0acd56d50d211170d719b346e8b19c73e1817f84541a52c5a84a569",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "41301656",
+      "title": "The easiest way to start: Patreon",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/41301656.json",
+      "sha256": "b6a9cbc85901adbd55cc32a4ca6b6d18c9ee380d19ce00817696240cb513d06c",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "41301662",
+      "title": "Affiliate Marketing: Maybe even easier",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/41301662.json",
+      "sha256": "59593568ab3a22721ede8fce9f5c515e64a2703d7e4f0a71157be5bf84f8e888",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "41301672",
+      "title": "Selling your own Products, Courses, Mugs, Shirts on Etsy, Shopify and more",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/41301672.json",
+      "sha256": "de00bbc4c39b82521c75da7276b35245ca905d42bb14fb8445f372e80b925a4c",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "41301692",
+      "title": "What can happen if you get really big and some Homework!",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/41301692.json",
+      "sha256": "cafbcdfe4601f52993b02ffa31a62fe84582ccc4cf0ef386b3f3677ea1aa5bb6",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "41312218",
+      "title": "Thank you and what comes next",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/41312218.json",
+      "sha256": "44f886cdc03faa5ae6e8bb4605fdacfaaa05176012aac4e86171a35921352ea9",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "41300904",
+      "title": "Bonus",
+      "section": 8,
+      "status": "article"
+    }
+  ]
+}

@@ -1,0 +1,2953 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:6757979:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "6757979",
+    "slug": "dullms_x",
+    "title": "A deep understanding of AI large language model mechanisms",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 320,
+    "articles": 9,
+    "cues": 63429
+  },
+  "lectures": [
+    {
+      "lectureId": "51822279",
+      "title": "[IMPORTANT] Prerequisites and how to succeed in this course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51822279.json",
+      "sha256": "78dfccdf87d6c477af1b93e2a85ecc28609c85d942a5bb06ea03ee61c53f5658",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "51822285",
+      "title": "Using the Udemy platform",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51822285.json",
+      "sha256": "98492f109d6d386ad220eb77b4782b574a0859280a9b114c0da9763d4f46afb4",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "51822289",
+      "title": "Getting the course code, and the detailed overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51822289.json",
+      "sha256": "c010f2e48251d56a4db9e8229f1cb36f87c2faaad28f6316cefd60205773dab4",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "51822295",
+      "title": "Do you need a Colab Pro subscription?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51822295.json",
+      "sha256": "b1aa263195c436d66194c1114c5bad5ac19a3ff502239157934708e9c2bf0b8d",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "51822297",
+      "title": "About the \"CodeChallenge\" videos",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/51822297.json",
+      "sha256": "68fff207bdcfe2643f353c40d434e015962dcc28942ef596da247ebaef61f5ae",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "51835347",
+      "title": "Tokenizations and embeddings",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "51823391",
+      "title": "Why text needs to be numbered",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823391.json",
+      "sha256": "634d9c6537a457e0aac9bbddf43d3e231f5ff4edd42524c0339375c50274bb64",
+      "cueCount": 258
+    },
+    {
+      "lectureId": "51823395",
+      "title": "Parsing text to numbered tokens",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823395.json",
+      "sha256": "114f6a10d90b18aef6a148f4112859cb3f77c0b18b724a546a7cc6bd9188309d",
+      "cueCount": 179
+    },
+    {
+      "lectureId": "51823397",
+      "title": "CodeChallenge: Create and visualize tokens (part 1)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823397.json",
+      "sha256": "a458f4a2a3476191340c62737f2c2b06660d305826cd62e215d7455da6ae2f2e",
+      "cueCount": 202
+    },
+    {
+      "lectureId": "51823403",
+      "title": "CodeChallenge: Create and visualize tokens (part 2)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823403.json",
+      "sha256": "7a99905f81d850ec9f7a76ce4c1b0ab5c7787a0c17a83819e21fd66dfc4eee94",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "51823409",
+      "title": "Preparing text for tokenization",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823409.json",
+      "sha256": "e81ec5dc688413f1a810e1f729c52fde28ff8890240f6123d0239d88a8ac8d19",
+      "cueCount": 214
+    },
+    {
+      "lectureId": "51823415",
+      "title": "CodeChallenge: Tokenizing The Time Machine",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823415.json",
+      "sha256": "292d4ba4a0ed02ce73b0a76f4f38c175771617069896770f3f9d721d7c7ac892",
+      "cueCount": 279
+    },
+    {
+      "lectureId": "51823419",
+      "title": "Tokenizing characters vs. subwords vs. words",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823419.json",
+      "sha256": "74d930a8c3cece7a0568980ec1d2480a1c9d8c99bbdaa59d9766a937796e162d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "51823427",
+      "title": "Byte-pair encoding algorithm",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823427.json",
+      "sha256": "b65db9f0b539596c5f17b9e7401697d7afcdddea335482c5266cfbb2a7a3f764",
+      "cueCount": 326
+    },
+    {
+      "lectureId": "51823431",
+      "title": "CodeChallenge: Byte-pair encoding to a desired vocab size",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823431.json",
+      "sha256": "ea3e884c94995b27b32f8a6c41f652014d0af66bc48e5ad9f09770ad729d3dc9",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "51823437",
+      "title": "Exploring ChatGPT4's tokenizer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823437.json",
+      "sha256": "23b6f255fd3b4f966bda7dac90a2c299f081f0fd90f2e7aedc4e0d837c2badf6",
+      "cueCount": 326
+    },
+    {
+      "lectureId": "51823445",
+      "title": "CodeChallenge: Token count by subword length (part 1)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823445.json",
+      "sha256": "63d229b14563a1ce4440efefc3f370b6598660c9b22766f0c686410fd5ca7dcc",
+      "cueCount": 230
+    },
+    {
+      "lectureId": "51823449",
+      "title": "CodeChallenge: Token count by subword length (part 2)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823449.json",
+      "sha256": "3aa52f8a46625a3f5427a328977eccd0870c803b52a782c4c2022b1b5305047f",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "51823459",
+      "title": "How many \"r\"s in strawberry?",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823459.json",
+      "sha256": "b99c06fd5701a2c2ba7e403270d693d69bcc286f80ccacca76baf750341a6225",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "51823467",
+      "title": "CodeChallenge: Create your algorithmic rapper name :)",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823467.json",
+      "sha256": "7cdc90115f42c948c1d040c571283278491201267ae9ef82cb6e09ba85fa9e80",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "51823475",
+      "title": "Tokenization in BERT",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823475.json",
+      "sha256": "dbfc115a1851280ac66181702cc44799dce4f749de50f12388fe475ffefd11a3",
+      "cueCount": 210
+    },
+    {
+      "lectureId": "51823479",
+      "title": "CodeChallenge: Character counts in BERT tokens",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823479.json",
+      "sha256": "7417d15ed6662fa28c2648c2809e30e01e2c821bef93172ca207a7ea0f027d2e",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "51823489",
+      "title": "Translating between tokenizers",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823489.json",
+      "sha256": "5a0848757eb99e21ffbb52d97e38a089102ebca3ce2f032e8c7fde1c2b73c738",
+      "cueCount": 178
+    },
+    {
+      "lectureId": "51823497",
+      "title": "CodeChallenge: More on token translation",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823497.json",
+      "sha256": "befce60ce29aeee33a9cefbc03168dcdb556ad06c573e7136c367b0588ad0bd8",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "51823501",
+      "title": "CodeChallenge: Tokenization compression ratios",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823501.json",
+      "sha256": "a274d0cf2a64a169413a5be98a9fed329e6f09ba88ea90ec9079fdbb63e92fdc",
+      "cueCount": 166
+    },
+    {
+      "lectureId": "51823509",
+      "title": "Tokenization in different languages",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823509.json",
+      "sha256": "e58439022429318ed7d66dcc3a891413b6caa667248cf877c14f6dbe25ce95aa",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "51823517",
+      "title": "CodeChallenge: Zipf's law in characters and tokens",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823517.json",
+      "sha256": "606c4c26e805e946afd3a47501fbe4f7cf1bf9523d017da5fb35d54efe1c7a6a",
+      "cueCount": 148
+    },
+    {
+      "lectureId": "51823521",
+      "title": "Word variations in Claude tokenizer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/51823521.json",
+      "sha256": "3e5057587e7a9734200651f03d4fd895b360b5b8c496c213c4fa32c9e1b0281a",
+      "cueCount": 183
+    },
+    {
+      "lectureId": "51835293",
+      "title": "Word2Vec vs. GloVe vs. GPT vs. BERT... oh my!",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835293.json",
+      "sha256": "1a0f07cdb932aac2d4ad92746ec4579c8e1eaecc9259fd548816231dbef22302",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "51835295",
+      "title": "Exploring GloVe pretrained embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835295.json",
+      "sha256": "f840ff2f368f61d41e7d9c0a674fdcf76236b4676f3e7defe76774d4bea6ed73",
+      "cueCount": 311
+    },
+    {
+      "lectureId": "51835297",
+      "title": "CodeChallenge: Wikipedia vs. Twitter embeddings (part 1)",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835297.json",
+      "sha256": "595bcf9fbbda4fccdc21a0b3391c430a6cda249ad2a7899e973a574d07af0f02",
+      "cueCount": 214
+    },
+    {
+      "lectureId": "51835299",
+      "title": "CodeChallenge: Wikipedia vs. Twitter embeddings (part 2)",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835299.json",
+      "sha256": "bb424aeb721b2764cef63feb14e6d57f1c6f6790347ec9a9b7f5fb3a8463c1e4",
+      "cueCount": 165
+    },
+    {
+      "lectureId": "51835301",
+      "title": "Exploring GPT2 and BERT embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835301.json",
+      "sha256": "98439a9c2d92cb06aa7558ef491156030bfdd7bd185cece67a3d082a1d3afc90",
+      "cueCount": 246
+    },
+    {
+      "lectureId": "51835303",
+      "title": "CodeChallenge: Math with tokens and embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835303.json",
+      "sha256": "8d8211ebe2f805ea892ce5e5bb3c907db335d0ac738a5f136b0d3777baab5e27",
+      "cueCount": 315
+    },
+    {
+      "lectureId": "51835305",
+      "title": "Cosine similarity (and relation to correlation)",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835305.json",
+      "sha256": "29ec3ef04fc5dba280999e10c93c6fddb3d1ae6e797fd8a250defdc59be64ee2",
+      "cueCount": 288
+    },
+    {
+      "lectureId": "51835307",
+      "title": "CodeChallenge: GPT2 cosine similarities",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835307.json",
+      "sha256": "2736f73b06e8ad3013510c4ecf3a3dd845c16b03dd1858bc350772bf5ea60af0",
+      "cueCount": 233
+    },
+    {
+      "lectureId": "51835311",
+      "title": "CodeChallenge: Unembeddings (vectors to tokens)",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835311.json",
+      "sha256": "978c0e025229903e37e88502cc28d0d6751b01fe864b49e63090bc76c119c8d5",
+      "cueCount": 385
+    },
+    {
+      "lectureId": "51835313",
+      "title": "Position embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835313.json",
+      "sha256": "a61acab2eeb5e158d0124297a0e4b5d4b7286b054d6b40f4ca5e011b0e488e79",
+      "cueCount": 282
+    },
+    {
+      "lectureId": "51835317",
+      "title": "CodeChallenge: Exploring position embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835317.json",
+      "sha256": "a7820deec157d686733cbd868c1104b20e50ae9a56c7b808f8fd0f3bba88113a",
+      "cueCount": 263
+    },
+    {
+      "lectureId": "51835323",
+      "title": "Training embeddings from scratch",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835323.json",
+      "sha256": "c442931b2344b28caf822d13fe1923aaf5f0315c324b598eb2ef42af49f34c51",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "51835325",
+      "title": "Create a data loader to train a model",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835325.json",
+      "sha256": "ecf28f8988fe718185a85836a12e3f52dc053fd4d4ed861f2a1407a45f69f634",
+      "cueCount": 313
+    },
+    {
+      "lectureId": "51835327",
+      "title": "Build a model to learn the embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835327.json",
+      "sha256": "7438ad50796dcbae2e2a469e4e792d2805cdb0437c7cf238c63a505422822f64",
+      "cueCount": 351
+    },
+    {
+      "lectureId": "51835329",
+      "title": "Loss function to train the embeddings",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835329.json",
+      "sha256": "e5790628d125f6532ef785ece744f259c8c07ef46f8048a1a5d63b94a1db4af3",
+      "cueCount": 336
+    },
+    {
+      "lectureId": "51835333",
+      "title": "Train and evaluate the model",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835333.json",
+      "sha256": "fa4a4d80d418e12c420cef0287b197190a77bb110a396619349031d7ed912c69",
+      "cueCount": 194
+    },
+    {
+      "lectureId": "51835335",
+      "title": "CodeChallenge: How the embeddings change",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835335.json",
+      "sha256": "52316d3d574210b9bbf3ff496f8ad3b321e26d18da71da923b01be2c3a0b9f12",
+      "cueCount": 187
+    },
+    {
+      "lectureId": "51835337",
+      "title": "CodeChallenge: How stable are embeddings?",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51835337.json",
+      "sha256": "dd113e7a8e6d41f4cc682042341bc29918481f70859577c356139902725abb02",
+      "cueCount": 184
+    },
+    {
+      "lectureId": "51840061",
+      "title": "Large language models",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "51840065",
+      "title": "Why build when you can download?",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840065.json",
+      "sha256": "f194fb322a5425fec3e09d5b75afad6dbe510d5be79671dae81a8532f519f9d2",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "51840067",
+      "title": "Model 1: Embedding (input) and unembedding (output)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840067.json",
+      "sha256": "6de2842ccd8af3ed471a9a413d1a39bbf9843417daeb62dba19ac58d28690e48",
+      "cueCount": 371
+    },
+    {
+      "lectureId": "51840069",
+      "title": "Understanding nn.Embedding and nn.Linear",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840069.json",
+      "sha256": "3d8fe2873ff9e5b47e2021096e790e55174d266874c74a67c262b29743e424ff",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "51840071",
+      "title": "CodeChallenge: GELU vs. ReLU",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840071.json",
+      "sha256": "d265207f45e392f953d41b767e8aa23f80727e8749af2258b972b5d87b8efd60",
+      "cueCount": 299
+    },
+    {
+      "lectureId": "51840075",
+      "title": "Softmax (and temperature): math, numpy, and pytorch",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840075.json",
+      "sha256": "25271126df5dba32eee5dae28dd20d8492ea9ec10fb12d98778014e764642e63",
+      "cueCount": 237
+    },
+    {
+      "lectureId": "51840077",
+      "title": "Randomly sampling words with torch.multinomial",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840077.json",
+      "sha256": "34c04037ddecbb6d32043fab12e1ff5a2d3d6cf18e025baed1e232d19f33925e",
+      "cueCount": 254
+    },
+    {
+      "lectureId": "51840079",
+      "title": "Other token sampling methods: greedy, top-k, and top-p",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840079.json",
+      "sha256": "a3e3c28d4fa7b966c9ec98b08bcdd426362b631f0a3407960a0c4b2298b9f179",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "51840083",
+      "title": "CodeChallenge: More softmax explorations",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840083.json",
+      "sha256": "bfdff4feeb783505fafa2b6cb1648a5bf6557ce3d9912921c8931f7ae5271f09",
+      "cueCount": 309
+    },
+    {
+      "lectureId": "51840085",
+      "title": "What, why, when, and how to layernorm",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840085.json",
+      "sha256": "65fd6ede1489ec93fe56101e9599c4cb45a264c6ad5dcd7cac0941bae3ccc9ba",
+      "cueCount": 238
+    },
+    {
+      "lectureId": "51840087",
+      "title": "Model 2: Position embedding, layernorm, tied output, temperature",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840087.json",
+      "sha256": "7a3184184ae9086011d16e802dc97a1009bc5c73ae8c490500b8a47fbb763951",
+      "cueCount": 341
+    },
+    {
+      "lectureId": "51840089",
+      "title": "Temporal causality via linear algebra (theory)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840089.json",
+      "sha256": "3e26a79945ad4cb0fe1adedb33f264d017517bf487af8846c60287f6ea56b296",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "51840091",
+      "title": "Averaging the past while ignoring the future (code)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840091.json",
+      "sha256": "9b0a5248d8d2d91501892e2bfc5caf6aadeae7e669f21c9280dbf3c4efad03a8",
+      "cueCount": 220
+    },
+    {
+      "lectureId": "51840095",
+      "title": "The \"attention\" algorithm (theory)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840095.json",
+      "sha256": "70a4ebb593460d8e916cd33162f5923aac026db187b5f69074ca11fe0ee87236",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "51840097",
+      "title": "CodeChallenge: Code Attention manually and in Pytorch",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840097.json",
+      "sha256": "b2c38187ab30f3dfd66e17b392ad10ed014a834fbe2cdc91a1de8eb42e322c29",
+      "cueCount": 263
+    },
+    {
+      "lectureId": "51840099",
+      "title": "Model 3: One attention head",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840099.json",
+      "sha256": "8f9fb2015ab3aa217a903b322ad04b9a3cc05ea0ded2332ce90b27a28406db98",
+      "cueCount": 297
+    },
+    {
+      "lectureId": "51840101",
+      "title": "The Transformer block (theory)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840101.json",
+      "sha256": "774aa9ef70c7e7e584fe900937695a1fbb76a3ea73228a82a7431d6f711ed5b4",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "51840103",
+      "title": "The Transformer block (code)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840103.json",
+      "sha256": "85929433b369ef8915c5a6e5000d3816b48154c3da2b886f8858f5bd937f4740",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "51840105",
+      "title": "Model 4: Multiple Transformer blocks",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840105.json",
+      "sha256": "42775879050d92f2e6a14676abc7bf515c14a83d80537b326bb0ded9480ac1d1",
+      "cueCount": 237
+    },
+    {
+      "lectureId": "51840107",
+      "title": "Multihead attention: theory and implementation",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840107.json",
+      "sha256": "e241e16320656049bc2a71240c4402c90bf9a3b7c4ecf9432f055621a1b56e89",
+      "cueCount": 276
+    },
+    {
+      "lectureId": "51840109",
+      "title": "Working on the GPU",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840109.json",
+      "sha256": "10c0c1e7280dcd6910ee824504cbeeb4febb4af1a12f8b3647aae2e83ab74f6a",
+      "cueCount": 265
+    },
+    {
+      "lectureId": "51840113",
+      "title": "Model 5: Complete GPT2 on the GPU",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840113.json",
+      "sha256": "d257ff6808d542d2ad9d78b65556662763840f2d8c02aa81e4ef04b22217cf17",
+      "cueCount": 236
+    },
+    {
+      "lectureId": "51840115",
+      "title": "CodeChallenge: Time model5 on CPU and GPU",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840115.json",
+      "sha256": "bc86be8f705dd8c34c61a8a70414dfd5d81532a9277a95e35bc379ac37eed2a1",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51840117",
+      "title": "Inspecting OpenAI's GPT2",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840117.json",
+      "sha256": "88c788d314ad714110167e1ad6e0ba68a3589550f9f9a3fcbac3d97d7f0c773d",
+      "cueCount": 196
+    },
+    {
+      "lectureId": "51840119",
+      "title": "Summarizing GPT using equations",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840119.json",
+      "sha256": "317ea4cbba1d6b520603818240e02902354bfa8d31f10e5cb293c7a698aa9bfa",
+      "cueCount": 200
+    },
+    {
+      "lectureId": "51840125",
+      "title": "Visualizing nano-GPT",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840125.json",
+      "sha256": "1354939504963db20dfb6146f10894397afcc55e28d76b756491b77ddaba95ff",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "51840127",
+      "title": "CodeChallenge: How many parameters? (part 1)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840127.json",
+      "sha256": "5bf39de5fdb73f63202007d59d6a4a1d465604d534e6959ea58604b0f54ece70",
+      "cueCount": 226
+    },
+    {
+      "lectureId": "51840129",
+      "title": "CodeChallenge: How many parameters? (part 2)",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840129.json",
+      "sha256": "354cd65abfe02a7089407ca2e30a7c457321a7b8aa69de53d1cbafe37f081929",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "51840133",
+      "title": "CodeChallenge: GPT2 trained weights distributions",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840133.json",
+      "sha256": "5d58c8f7f61f88be34a5368d5aa680f68c0c48c3d5b62a28aad7f17ab54258a9",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "51840135",
+      "title": "CodeChallenge: Do we really need Q?",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/51840135.json",
+      "sha256": "3d13317db10564a5704024cee8958f78b7802a681cfa3f696ad88c8711436548",
+      "cueCount": 270
+    },
+    {
+      "lectureId": "51861853",
+      "title": "What is \"pretraining\" and is it necessary?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861853.json",
+      "sha256": "8da8071a743ec50681bc4c1ceb2d59af8ca234becff634ecb1ca7e23a4356671",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "51861869",
+      "title": "Introducing huggingface.co",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861869.json",
+      "sha256": "92b8ddbf419fbb8b696da153ff13287b31fad20b09dec9dfe2591d75a5c45169",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "51861875",
+      "title": "The AdamW optimizer",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861875.json",
+      "sha256": "64f5cda477365a6b483b5d5fccddeed9f8eea564cbe09b1447abc78f512851b1",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "51861879",
+      "title": "CodeChallenge: SGD vs. Adam vs. AdamW",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861879.json",
+      "sha256": "1b2ad7a3e3fbdbcaf0c9126c35c900b22a719582989b83eef1501fa6e34428ab",
+      "cueCount": 339
+    },
+    {
+      "lectureId": "51861881",
+      "title": "Train model 1",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861881.json",
+      "sha256": "a296b1fa2ec29ddae26c43133b30c28e25033071f8b6d05d029970c977d5c92e",
+      "cueCount": 327
+    },
+    {
+      "lectureId": "51861889",
+      "title": "CodeChallenge: Add a test set",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861889.json",
+      "sha256": "fb157b5f56c4f4004c92ade690a7931e7a9d24efb952a9fe2ded20693dfda109",
+      "cueCount": 244
+    },
+    {
+      "lectureId": "51861895",
+      "title": "CodeChallenge: Train model 1 with GPT2's embeddings",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861895.json",
+      "sha256": "4739826eb9e3b3ca3353b83f32da8b3a47149912ef1be3e5849dbf81bde09cce",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "51861903",
+      "title": "CodeChallenge: Train model 5 with modifications",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861903.json",
+      "sha256": "bfcd7ed8f4d0bd86e8c2e9f54fd30cf60ddc00cc3d5af12a7eba82cce8184492",
+      "cueCount": 177
+    },
+    {
+      "lectureId": "51861909",
+      "title": "Create a custom loss function",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861909.json",
+      "sha256": "25fa2d787ad2c1b95b2ac86ca4b6ddf00dad854c0decd930875276e1683548fb",
+      "cueCount": 182
+    },
+    {
+      "lectureId": "51861913",
+      "title": "CodeChallenge: Train a model to like \"X\"",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861913.json",
+      "sha256": "50fdb2d1198a46ff7f035c7f85347d9f40e15b4ea3baf868a419842358efe32e",
+      "cueCount": 281
+    },
+    {
+      "lectureId": "51861919",
+      "title": "CodeChallenge: Numerical scaling issues in DL models",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861919.json",
+      "sha256": "6669df856eecc328feed4557bb741d11dc1d55cf71fe9b27fdbffe230f74e279",
+      "cueCount": 245
+    },
+    {
+      "lectureId": "51861927",
+      "title": "Weight initializations",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861927.json",
+      "sha256": "3f14acb897d635437465413dce40e99ca2b797a0417c4686368ef51982e9484c",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "51861933",
+      "title": "CodeChallenge: Train model 5 with weight inits",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861933.json",
+      "sha256": "273e85ad9d830afcd31fa00085f25729c72c8f0b8a3c4be5430d6409ca815f74",
+      "cueCount": 273
+    },
+    {
+      "lectureId": "51861935",
+      "title": "Dropout in theory and in Pytorch",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861935.json",
+      "sha256": "10fdb66e9ee86176e2a4ebf41fc2846069c6d84c5edda2c01352c33e51392a3f",
+      "cueCount": 256
+    },
+    {
+      "lectureId": "51861937",
+      "title": "Should you output logits or log-softmax(logits)?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861937.json",
+      "sha256": "6367aa346c244b2065e496bcd07f49ee95474b24a474bdddc2e68c68e8a82bff",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "51861939",
+      "title": "The FineWeb dataset",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861939.json",
+      "sha256": "f5a360d3e4c5a814f4e42ad8ed14df5b2bfd36c5b26f1410c80d078e69db2aa7",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "51861945",
+      "title": "CodeChallenge: Fine dropout in model 5 (part 1)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861945.json",
+      "sha256": "d38743e2eb1cbc97e2fa1ecb19a7bfd4981572c8226bdbcfe26b54283db8973e",
+      "cueCount": 209
+    },
+    {
+      "lectureId": "51861951",
+      "title": "CodeChallenge: Fine dropout in model 5 (part 2)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861951.json",
+      "sha256": "67e7d9c0fca78e450ee19eff44cfd810c6b743aaed2223750a8d2ff8d36e9fcc",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "51861957",
+      "title": "CodeChallenge: What happens to unused tokens?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861957.json",
+      "sha256": "d39ec9b704b4c442da0f716ba5f791d588a7c132e474ac568cb2e8d8ddf4e040",
+      "cueCount": 312
+    },
+    {
+      "lectureId": "51861963",
+      "title": "Optimization options",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/51861963.json",
+      "sha256": "d700e3d6b6f6eb2a4ca93c762f634617241a324c7ff2ec5b9c563ee86cdb5db7",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "51861975",
+      "title": "What does \"fine-tuning\" mean?",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51861975.json",
+      "sha256": "a33a96c146b9c474d11140c78155bc84366158f3cdaa456a33dd2fbe916d550f",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "51861977",
+      "title": "Fine-tune a pretrained GPT2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51861977.json",
+      "sha256": "ba90ce1579c2753e200e51c364391fb20b36057e328a828c1cfb7149bb7dc279",
+      "cueCount": 292
+    },
+    {
+      "lectureId": "51861979",
+      "title": "CodeChallenge: Gulliver's learning rates",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51861979.json",
+      "sha256": "c4fb560a889a0bb3a37e3ff4ad3c9e5f13d7336a14f98d3397d098565d342027",
+      "cueCount": 171
+    },
+    {
+      "lectureId": "51861987",
+      "title": "On generating text from pretrained models",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51861987.json",
+      "sha256": "5f62b26ac29e9de5894da87e2c84e1599a5910fc3a2c04c5732b281ff8fe2dfb",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "51861993",
+      "title": "CodeChallenge: Maximize the \"X\" factor",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51861993.json",
+      "sha256": "6119a11d5edeba560e972c8188596eebc3740d024953136c9d7aa156700e564a",
+      "cueCount": 297
+    },
+    {
+      "lectureId": "51861999",
+      "title": "Alice in Wonderland and Edgar Allen Poe (with GPT-neo)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51861999.json",
+      "sha256": "1cbaa256c3b982ab041b607d23b11e83c9c373c3d92965cd0f7e591ef5f57ce9",
+      "cueCount": 251
+    },
+    {
+      "lectureId": "51862005",
+      "title": "CodeChallenge: Quantify the Alice/Edgar fine-tuning",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862005.json",
+      "sha256": "5c6f18b8fac9439cf6664f42fc2adf4257451d9b8f1114f5410b3ea589c4a850",
+      "cueCount": 251
+    },
+    {
+      "lectureId": "51862011",
+      "title": "CodeChallenge: A chat between Alice and Edgar",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862011.json",
+      "sha256": "293e2368c5323880767f7fd50b067e58f06b67b079537db46017c0413590f901",
+      "cueCount": 117
+    },
+    {
+      "lectureId": "51862015",
+      "title": "Partial fine-tuning by freezing attention weights",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862015.json",
+      "sha256": "f736590146e90149d2c5bcc69ed49c42f742c1fd0ba99dec3a311356e1b5d920",
+      "cueCount": 168
+    },
+    {
+      "lectureId": "51862019",
+      "title": "CodeChallenge: Fine-tuning and targeted freezing (part 1)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862019.json",
+      "sha256": "1fddb27097cac0ca94b97944fd3bd83f4814743d54b6bc3f5f6d0f8dcaab14b2",
+      "cueCount": 232
+    },
+    {
+      "lectureId": "51862025",
+      "title": "CodeChallenge: Fine-tuning and targeted freezing (part 2)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862025.json",
+      "sha256": "f25d3f2fb88e8932048e1595085c83af1f8bd127397a42badf9fd48bb6ed07ba",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "51862035",
+      "title": "Parameter-efficient fine-tuning (PEFT)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862035.json",
+      "sha256": "18abe7096fdcf44f2e24c9c9dbc12d0210650070c99d8066c4875f0c98ecedc7",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "51862041",
+      "title": "CodeGen for code completion",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862041.json",
+      "sha256": "7c8c6e0aa475face6ebbb2df4189743ce89c9ecac2fc16e76efa0884aa6ac64c",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "51862045",
+      "title": "CodeChallenge: Fine-tune codeGen for calculus",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862045.json",
+      "sha256": "a48d48e49bd76990629514fdebe9927e59dba5dc67af60b5fbe23e0ae4b72b1e",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "51862051",
+      "title": "Fine-tuning BERT for classification",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862051.json",
+      "sha256": "a12443cf30b001d329d0c7486f446ae2a1bdbc5f9033b11e873e6567ab67f365",
+      "cueCount": 402
+    },
+    {
+      "lectureId": "51862057",
+      "title": "CodeChallenge: IMDB sentiment analysis using BERT",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862057.json",
+      "sha256": "857fec516c8d69de6c461b0f6f70835d44805fee8868e4495113a7ca7481f73a",
+      "cueCount": 177
+    },
+    {
+      "lectureId": "51862065",
+      "title": "Gradient clipping and learning rate scheduler (part 1)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862065.json",
+      "sha256": "ef1e910070a08fd51d887b472ec2f55aa031791c45f1ed74aabcafa080507757",
+      "cueCount": 220
+    },
+    {
+      "lectureId": "51862069",
+      "title": "Gradient clipping and learning rate scheduler (part 2)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862069.json",
+      "sha256": "baef5ae34e88e0aafe10864270e8d4d3d29f4627accb2231fbb74b3cf21c79fb",
+      "cueCount": 155
+    },
+    {
+      "lectureId": "51862073",
+      "title": "CodeChallenge: Clip, freeze, and schedule BERT",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862073.json",
+      "sha256": "e61dca412593ee0eb862e5c4766e678b9b1b70af5a231fcb03d743c3f9016664",
+      "cueCount": 197
+    },
+    {
+      "lectureId": "51862075",
+      "title": "Saving and loading trained models",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862075.json",
+      "sha256": "a4cca50961a69ebbfe2344e74834b5ad1e30e236b8e9e4f2915616485cefb923",
+      "cueCount": 165
+    },
+    {
+      "lectureId": "51862081",
+      "title": "BERT decides: Alice or Edgar?",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862081.json",
+      "sha256": "1b25b70023a20d9ffc79c4ba7891bff3b2bd937152390681f610f7bb29d1fdcc",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "51862089",
+      "title": "CodeChallenge: Evolution of Alice and Edgar (part 1)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862089.json",
+      "sha256": "08458211e230f5fd0acff21976a32ae1c21c54e1b7d7bb1cef13aee57d100e45",
+      "cueCount": 207
+    },
+    {
+      "lectureId": "51862093",
+      "title": "CodeChallenge: Evolution of Alice and Edgar (part 2)",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862093.json",
+      "sha256": "aa3d1db2d2361ca58f7f43ba46f39cd193c70b67297d2f6cba6544b6a4b0bac8",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "51862095",
+      "title": "Why fine-tune when you can use AGI?",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/51862095.json",
+      "sha256": "7509dcd7c7ff4417c7db98c3110490fc2038a138d4585ec7532bd9e0eceee447",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "51872851",
+      "title": "What is instruction tuning?",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872851.json",
+      "sha256": "c608ce0222e3c8dde3507c31bc47cae5abc225a0dc8d4cc176172127fb5c2c2d",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "51872857",
+      "title": "Some datasets for instruction tuning",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872857.json",
+      "sha256": "264692a7848d984016991269099de0599f56966accd64551fde9f724cfce77a3",
+      "cueCount": 177
+    },
+    {
+      "lectureId": "51872859",
+      "title": "Training a chatbot with system-user-assistant",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872859.json",
+      "sha256": "78ebeb63ec3552f22460f08e8657bc6731d222eb22db7550b0d634eb65031865",
+      "cueCount": 155
+    },
+    {
+      "lectureId": "51872863",
+      "title": "Instruction tuning with GPT2",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872863.json",
+      "sha256": "6c08961c5e0c648bac2e6c2c2049834923094f2427f5ef85baad84964e6b9098",
+      "cueCount": 216
+    },
+    {
+      "lectureId": "51872867",
+      "title": "CodeChallenge: Instruction tuning GPT2-large (part 1)",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872867.json",
+      "sha256": "6b84ae3d1254c8a17ab7a70fe424389de8e3c2b8a16e2304bde0570674734275",
+      "cueCount": 269
+    },
+    {
+      "lectureId": "51872869",
+      "title": "CodeChallenge: Instruction tuning GPT2-large (part 2)",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872869.json",
+      "sha256": "3e9f4c37c5e3038010792e8c615250e5979195d1d862ff101da9e1480a935191",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "51872873",
+      "title": "Reinforcement learning from human feedback (RLHF)",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/51872873.json",
+      "sha256": "4168b76ed11fccd1396e35694d8582cc676e62113bcc57034928115e29081fdc",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "51877065",
+      "title": "Evaluating LLMs",
+      "section": 10,
+      "status": "article"
+    },
+    {
+      "lectureId": "51877071",
+      "title": "Promises and challenges of quantitative evaluations",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877071.json",
+      "sha256": "1a9a5a2f013a00d10ee3bbc0eeaab789ef0efb3cd06f4f4246a9c64b3d5ef207",
+      "cueCount": 131
+    },
+    {
+      "lectureId": "51877073",
+      "title": "Numerical issues in logits and softmax",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877073.json",
+      "sha256": "015075d2458d4c61864fc16ae0ff74d487b184e283b8c79a8c872d2d19048859",
+      "cueCount": 190
+    },
+    {
+      "lectureId": "51877077",
+      "title": "Perplexity",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877077.json",
+      "sha256": "4da01a8b55b46059bdb0a8d8c0fe9e85fa5c0353641c6c28fed7702a3eb4d8e2",
+      "cueCount": 221
+    },
+    {
+      "lectureId": "51877079",
+      "title": "CodeChallenge: Perplexing perplexities",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877079.json",
+      "sha256": "f0bf9554a81eb2a89a660413bfa5b9245fcea92d0d30c5307e03a23aabd5d9d2",
+      "cueCount": 263
+    },
+    {
+      "lectureId": "51877083",
+      "title": "Masked word prediction accuracy",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877083.json",
+      "sha256": "2922b9b1cb6cddd1f249c4e78d8a3f8a6666f9e0d2c3281090a2c649a92b3c00",
+      "cueCount": 129
+    },
+    {
+      "lectureId": "51877085",
+      "title": "HellaSwag",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877085.json",
+      "sha256": "dbee05e6c145af3f0ec9715ce362a18474bc3a88836ef0688c9f678682a0267f",
+      "cueCount": 199
+    },
+    {
+      "lectureId": "51877087",
+      "title": "Import large models using bitsandbytes",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877087.json",
+      "sha256": "ca5755acaffadfc45cf92ac721511194a5dcf10020b5da45a39d800f61c5533a",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "51877089",
+      "title": "CodeChallenge: HellaSwag evals in two models (part 1)",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877089.json",
+      "sha256": "52aa52fd199e256d878a44ef6f646e527389e1fe6f73a89de0eec164cac884d2",
+      "cueCount": 210
+    },
+    {
+      "lectureId": "51877091",
+      "title": "CodeChallenge: HellaSwag evals in two models (part 2)",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877091.json",
+      "sha256": "d933e8a29cf18a2f8b20fdeb48faead08c30e8933a5c3e8dd40b2146ee05fdcf",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "51877095",
+      "title": "KL (Kullback-Leibler) divergence",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877095.json",
+      "sha256": "9703858689e39daac893976d2c64b0a143c150a34a97af8a89fe5571a809bcb8",
+      "cueCount": 176
+    },
+    {
+      "lectureId": "51877097",
+      "title": "MAUVE",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877097.json",
+      "sha256": "fc4120b7fbc5061ff7dfa5a23a8492e538d645e4e9c40b2a736ffd4f21eb288e",
+      "cueCount": 216
+    },
+    {
+      "lectureId": "51877101",
+      "title": "CodeChallenge: Large and small MAUVE explorations",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877101.json",
+      "sha256": "ffad2fe687714741c9fe7cf977e377eb26aab73b8b658911bab24f28a4100688",
+      "cueCount": 213
+    },
+    {
+      "lectureId": "51877103",
+      "title": "SuperGLUE and other amalgamations",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877103.json",
+      "sha256": "0fe8968f6a744888d01cdfa80c33454b95772264fc3368f7c155013f60db20b8",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "51877105",
+      "title": "Assessing bias and fairness",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877105.json",
+      "sha256": "58f467e786247f6a8d917f7fc918793863b1e07df2406c3785067253c807aad9",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "51877107",
+      "title": "Non-technical benchmarks",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/51877107.json",
+      "sha256": "97a6f11058369674194495a4e59c4a5c2c2cf6dda41f485a670f2d525687932f",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "51877113",
+      "title": "Black box evals",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51877113.json",
+      "sha256": "d710e9d150af9efe56667ed352bc0232bb3b1c6f91c27c2bf44bacf052d54bbc",
+      "cueCount": 120
+    },
+    {
+      "lectureId": "51877115",
+      "title": "Red-teaming",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51877115.json",
+      "sha256": "af96dad04c2391c8b4823394479b937987c3f4d0198542e16e1b0b92ce7ded2c",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "51877117",
+      "title": "Accuracy, coherence, and relevance",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51877117.json",
+      "sha256": "4603606b32080069183c9198f90f1dfc4758f1bf1af827418bcd447c72246ddb",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "51877119",
+      "title": "Distributions of hidden-state activations",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51877119.json",
+      "sha256": "5c8bdaebe40036376d0ebb68cc5efd03407a6290aad4a2ca44779c892d1e748e",
+      "cueCount": 328
+    },
+    {
+      "lectureId": "51877123",
+      "title": "Heatmaps of tokens for qualitative inspection",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51877123.json",
+      "sha256": "c42d4a029390fe4984aeb91f4667a61f3353dbbd369e0eea6c1d0808dde28329",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "51877125",
+      "title": "CodeChallenge: Visualize single-token predictions",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/51877125.json",
+      "sha256": "e28b232a510579470d3cd10d543090e99efc9f71f357a90f16479dfe2085dd25",
+      "cueCount": 289
+    },
+    {
+      "lectureId": "51875715",
+      "title": "Overview of AI safety and mechanistic interpretability",
+      "section": 13,
+      "status": "article"
+    },
+    {
+      "lectureId": "51876991",
+      "title": "AI safety and alignment",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51876991.json",
+      "sha256": "1d089f857dbda53c73c700822f96ae7cee8d5d382a5089bba3c90a103217e1d1",
+      "cueCount": 120
+    },
+    {
+      "lectureId": "51876993",
+      "title": "Why can't AI just be safe and moral?",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51876993.json",
+      "sha256": "9b7ca6e77e46eee178c3e956ba18c6330d410bfd8f48e3b3d86d1dc6914edb65",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "51876995",
+      "title": "In-context and few-shot learning",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51876995.json",
+      "sha256": "ec4af90e70488fa302400881e7a028dd438fcf29c3f2f4777f7ca23d4018707e",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "51877001",
+      "title": "Scaling and AI safety",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51877001.json",
+      "sha256": "7521efc15c2f99fed93ddb77d20fee325db8ae426626d04232e5ffccb6eff167",
+      "cueCount": 158
+    },
+    {
+      "lectureId": "51877005",
+      "title": "Hands-on: Hack an AI to steal a password!",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51877005.json",
+      "sha256": "6f58cc076ea48b6579fa2eca9aa7ed8f1f60e37d7961d29c36aad0a3b7020296",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "51877009",
+      "title": "How to get involved in AI safety",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/51877009.json",
+      "sha256": "5df64de94133c13dcb77e9c0d9eae1b858b837d6b8ad4ee31002eae116fcf619",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "51877013",
+      "title": "What is \"mech interp\" (mechanistic interpretability)?",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51877013.json",
+      "sha256": "9f84233a41af4e7cca895d69d509b4c7057d31b1306267e8181da2050297ca2d",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "51877015",
+      "title": "How does mech interp relate to AI safety?",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51877015.json",
+      "sha256": "45bc8f949e69fb32c66c99e1da1440926b3667453faa16e6d88c21dc7fd0992c",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "51877021",
+      "title": "Concepts and terms in mech interp",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51877021.json",
+      "sha256": "95c6a1036c56bc3b4b3ca797e18f889bde25532964f90b9e6c8e3de5ef2e650f",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "51877023",
+      "title": "Theoretical and empirical approaches in research and teaching",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51877023.json",
+      "sha256": "5734b4e022b615d0c43418655a5fd522bfc606e1e6fe40ba0c7324a757d13f66",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "51877027",
+      "title": "General criticisms of mechanistic interpretability",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/51877027.json",
+      "sha256": "79e189c77679bf78b58b3da4e1d7891c21f776be15965512acf40a1d13e96f3a",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "51888135",
+      "title": "Observation (non-causal) mechanistic interpretability",
+      "section": 16,
+      "status": "article"
+    },
+    {
+      "lectureId": "51888143",
+      "title": "CodeChallenge: Cosine similarity (advanced) (part 1)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888143.json",
+      "sha256": "f2404f36ecb480caf3bb784a616251a5cb4cba0b178dbb861f3e2a3ae5156c52",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51888145",
+      "title": "CodeChallenge: Cosine similarity (advanced) (part 2)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888145.json",
+      "sha256": "ed4b5a584dc5478e9c9603d7e461a139870b6c54ab2cafc76a986935e039184a",
+      "cueCount": 180
+    },
+    {
+      "lectureId": "51888147",
+      "title": "CodeChallenge: Cosine similarity in word sequences",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888147.json",
+      "sha256": "68bd1f27244c9eeeefe8533033024736208aee526139066bdf474ec2f88032bf",
+      "cueCount": 153
+    },
+    {
+      "lectureId": "51888149",
+      "title": "CodeChallenge: Coloring cosine similarity",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888149.json",
+      "sha256": "6af31dd8619df8807eae498451ef56a8a53b2066df6a75051017dfe0f0e22f0b",
+      "cueCount": 298
+    },
+    {
+      "lectureId": "51888151",
+      "title": "CodeChallenge: Can random embeddings be interpreted?",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888151.json",
+      "sha256": "1705c23547aa6e533618d0d640d68610b4b128a0818e700b073681d18cc7e675",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "51888155",
+      "title": "T-SNE projection and DBSCAN clustering (theory)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888155.json",
+      "sha256": "ced5c32fffb4930333b8c34a28b93b0fa0b7edd0d22e33e6bfb7227ad06cef80",
+      "cueCount": 193
+    },
+    {
+      "lectureId": "51888157",
+      "title": "T-SNE projection and DBSCAN clustering (Python)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888157.json",
+      "sha256": "6b3def0d142c65350068e46aef744e388b4a6e755d7c567b83e801343fac26dd",
+      "cueCount": 205
+    },
+    {
+      "lectureId": "51888163",
+      "title": "CodeChallenge: cluster the \"x\" terms",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888163.json",
+      "sha256": "5493d4f9a4184143e668baf17434f4ebb8581c64839db38e9050fa54938de2f3",
+      "cueCount": 288
+    },
+    {
+      "lectureId": "51888165",
+      "title": "CodeChallenge: Tokenize, embed, and cluster happy emojis",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888165.json",
+      "sha256": "07e62254a6f0ec6b34aa267e1c76f3900893110904a19494e883e057d66f034e",
+      "cueCount": 286
+    },
+    {
+      "lectureId": "51888167",
+      "title": "RSA (representational similarity analysis)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888167.json",
+      "sha256": "4edfe670ce3c238b1d724aeb269ff40fc79697ccd828403e3d010008d7e6b9a0",
+      "cueCount": 202
+    },
+    {
+      "lectureId": "51888169",
+      "title": "CodeChallenge: Compare embeddings with RSA (part 1)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888169.json",
+      "sha256": "c267b6467e62d08b3be3a4ce3c46beeda4e8f51a21132ccdd7c18a723b9b7919",
+      "cueCount": 209
+    },
+    {
+      "lectureId": "51888173",
+      "title": "CodeChallenge: Compare embeddings with RSA (part 2)",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888173.json",
+      "sha256": "100b4cd5a49220827e90276cf5e7b14fb85bae7bc5d1ba1cad6cd75492508d53",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "51888175",
+      "title": "CodeChallenge: Word2vec vs. GPT2",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888175.json",
+      "sha256": "5a9fecada06a9caa28f98e7c6d4b03393ed697ff97cca0773d0631353a139020",
+      "cueCount": 225
+    },
+    {
+      "lectureId": "51888179",
+      "title": "CodeChallenge: Graph representation of cosine similarities",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888179.json",
+      "sha256": "31b2a46a2ff3751ab00689898556021b76aaa471b0401326f94279c9c93f0f71",
+      "cueCount": 269
+    },
+    {
+      "lectureId": "51888183",
+      "title": "Embeddings arithmetic and analogies",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888183.json",
+      "sha256": "c2c76c0381955ecd698932119f66848319b01e76f608de2e177cecea4cb5738a",
+      "cueCount": 169
+    },
+    {
+      "lectureId": "51888185",
+      "title": "CodeChallenge: soft-coded analogies in word2vec",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888185.json",
+      "sha256": "098f7be54407209e96ca87a876c71e2719616a21f7e236d3c7aa776f66366812",
+      "cueCount": 153
+    },
+    {
+      "lectureId": "51888187",
+      "title": "Creating and interpreting linear \"semantic axes\"",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888187.json",
+      "sha256": "a74d44836e4f9481d84f167650f3fe1293d6d4b085be12a555490d8e215eb245",
+      "cueCount": 167
+    },
+    {
+      "lectureId": "51888189",
+      "title": "kNN for synonym-searching in BERT",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888189.json",
+      "sha256": "1fbf3318a38cf108104cc5a1accce87229a213bf60cb7aa2882a81ecdc37c66b",
+      "cueCount": 290
+    },
+    {
+      "lectureId": "51888191",
+      "title": "CodeChallenge: BERT v GPT kNN kompetition",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888191.json",
+      "sha256": "77db6eb024afed0ad15e30057f650a48c62d856a75853223502d35b0c2e752bd",
+      "cueCount": 224
+    },
+    {
+      "lectureId": "51888195",
+      "title": "Research on translating embeddings spaces",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888195.json",
+      "sha256": "3e06e0f01f56f5b2d118b39898878cb04faedf8516dde17b29c90de01b0eecd0",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "51888197",
+      "title": "Singular value spectrum of embeddings submatrices",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888197.json",
+      "sha256": "b97e3240a53f499d89c49bca1e04ae593e5090b1050f184083796a78dabf9e1c",
+      "cueCount": 335
+    },
+    {
+      "lectureId": "51888199",
+      "title": "CodeChallenge: SVD projections of related embeddings",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/51888199.json",
+      "sha256": "ef6773e832a0ae8a66a4e4c6fafc12b89bb7b124ea82ed313dc2ec5e8f528cdc",
+      "cueCount": 289
+    },
+    {
+      "lectureId": "51892679",
+      "title": "Activation maximization via gradient ascent (theory)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892679.json",
+      "sha256": "e0f995ade7aa684f215448bdee20cb12acfec3e0b50139b9485fc752e0acb2dd",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "51892683",
+      "title": "Activation maximization (code)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892683.json",
+      "sha256": "ee2fc95e60407a26582d61848ac6c89f14c5c44afd07377ce7c75284cf1299cf",
+      "cueCount": 320
+    },
+    {
+      "lectureId": "51892685",
+      "title": "Activation maximization via data sampling",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892685.json",
+      "sha256": "ec027a06ea823587cf5b6d9b426f4bfef3e1b8f88b6518fdd627ebc7f2c7431a",
+      "cueCount": 208
+    },
+    {
+      "lectureId": "51892687",
+      "title": "CodeChallenge: Reproducibility of activation maximization",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892687.json",
+      "sha256": "0b5b75e834d67f80b467c47c3f80d0d66754e3cbc784ef2c62efa69489e34f7d",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51892689",
+      "title": "Extracting activations using \"hooks\"",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892689.json",
+      "sha256": "368e1d4de813bd245800f3e8b6fcf7996ac3c825f0c737cca5ba98f8ee500094",
+      "cueCount": 315
+    },
+    {
+      "lectureId": "51892693",
+      "title": "Relation between hooks and output.hidden_states",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892693.json",
+      "sha256": "df341d3697b935a2da97ab13379d47c4514bfad7b9e1a320069c8f52645bf85e",
+      "cueCount": 179
+    },
+    {
+      "lectureId": "51892699",
+      "title": "Clarification of final hidden_states output",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892699.json",
+      "sha256": "5d83e33ea917d55e0a61c963f26726236ddf40bba525c7a5478100689cfd17fe",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "51892701",
+      "title": "CodeChallenge: Grammar tuning in MLP neurons? (part 1)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892701.json",
+      "sha256": "db76ef721528ff8e4b49d4688577580c9fd91bd8ab95435b84e436405b8d43b4",
+      "cueCount": 216
+    },
+    {
+      "lectureId": "51892703",
+      "title": "CodeChallenge: Grammar tuning in MLP neurons? (part 2)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892703.json",
+      "sha256": "93b4942cf9651e658bf45bc9a00506c651c26b1cd5901e1cc45d7c67f644c46e",
+      "cueCount": 154
+    },
+    {
+      "lectureId": "51892707",
+      "title": "CodeChallenge: Context-modulated activation in MLP",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892707.json",
+      "sha256": "dcb72947ca00b2f64943bbdf5de3961c5cb929ca5fc38ae602cb4e89c302f0f2",
+      "cueCount": 213
+    },
+    {
+      "lectureId": "51892709",
+      "title": "CodeChallenge: Activation histograms by token length (part 1)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892709.json",
+      "sha256": "fd3c72f3322d989e9df8a00752ac5a41a53269739c9d3f7c436a224fc055f93d",
+      "cueCount": 242
+    },
+    {
+      "lectureId": "51892711",
+      "title": "CodeChallenge: Activation histograms by token length (part 2)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892711.json",
+      "sha256": "6d5e085752ed24f47a565e27520a81bf80e2ef01e99a1e0c05347c0a838acdf1",
+      "cueCount": 206
+    },
+    {
+      "lectureId": "51892715",
+      "title": "CodeChallenge: Activation histograms by token length (part 3)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892715.json",
+      "sha256": "56b285894c5dbfab40581a3854b94486ec4b0cf5a3d858511cdd8390d081630d",
+      "cueCount": 194
+    },
+    {
+      "lectureId": "51892717",
+      "title": "Dealing with multitoken word embeddings",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892717.json",
+      "sha256": "07ba206077a9c4060e40e1bfbc81908f4944e17d9db224ea4e7dc551bbf45327",
+      "cueCount": 142
+    },
+    {
+      "lectureId": "51892719",
+      "title": "CodeChallenge: Category-tuned MLP projections (part 1)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892719.json",
+      "sha256": "6dc35395c774ee92af196a1a2764b97066e0a1b2c267c7f1a26e0181bc6c011c",
+      "cueCount": 319
+    },
+    {
+      "lectureId": "51892723",
+      "title": "CodeChallenge: Category-tuned MLP projections (part 2)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892723.json",
+      "sha256": "be6d132b32f28abe7b57b2447e2369f50dfc5a6ecf2469b6b311111ce5aea7fd",
+      "cueCount": 302
+    },
+    {
+      "lectureId": "51892727",
+      "title": "Classification via logistic regression: theory and code",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892727.json",
+      "sha256": "219bc9bc8fff3becb97f0acd654f6d6287e1f3508b5732db1db2e6de8ae131b9",
+      "cueCount": 249
+    },
+    {
+      "lectureId": "51892729",
+      "title": "Logistic regression vs. t-test: assumptions and applications",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892729.json",
+      "sha256": "78576c943cc625233248fde25125dc19074d0d6184d0f21da03c656929a356bf",
+      "cueCount": 224
+    },
+    {
+      "lectureId": "51892731",
+      "title": "Proper noun tuning in GPT2-medium",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892731.json",
+      "sha256": "5d49413a5e33d8e1f9621826a210a12d351af3389da85064107e52c41625b35a",
+      "cueCount": 330
+    },
+    {
+      "lectureId": "51892733",
+      "title": "CodeChallenge: Negation tuning in MLP neurons (part 1)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892733.json",
+      "sha256": "d8eb50b7da19151754df512dd65add45aaec2933219026b3b4529fe67a1f8d82",
+      "cueCount": 171
+    },
+    {
+      "lectureId": "51892735",
+      "title": "CodeChallenge: Negation tuning in MLP neurons (part 2)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892735.json",
+      "sha256": "bdc5398ff0667e8ee5048d30d911adc528c99c5e59ad3d2bcc3132f1a372d2ad",
+      "cueCount": 203
+    },
+    {
+      "lectureId": "51892737",
+      "title": "CodeChallenge: Negation tuning in MLP neurons (part 3)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892737.json",
+      "sha256": "c72e7a6ec147235f7ef7160d739d5a26171a92f9b544688d64c7b4157fe462d1",
+      "cueCount": 183
+    },
+    {
+      "lectureId": "51892739",
+      "title": "CodeChallenge: Negation tuning in QVK neurons",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/51892739.json",
+      "sha256": "2bbc4ac2488155dd283746ee833c522cb5da7d61aae500848a3fe79fe58d54df",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "51892823",
+      "title": "Token-related similarities within and across Q, K, V matrices (part 1)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892823.json",
+      "sha256": "2b6adbfc71126121b44f73496dff281834a026175346dbeeb946436d4f026c78",
+      "cueCount": 198
+    },
+    {
+      "lectureId": "51892825",
+      "title": "Token-related similarities within and across Q, K, V matrices (part 2)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892825.json",
+      "sha256": "1d7491f29f2d7bdb0d183199d4237273266eeedc44c7b67a61d7fae285ba8df3",
+      "cueCount": 222
+    },
+    {
+      "lectureId": "51892829",
+      "title": "CodeChallenge: Token-related similarities across layers",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892829.json",
+      "sha256": "f7bdad57701dda4f783a91364896c9e06957a53145a2af8c849ae1338873aad2",
+      "cueCount": 321
+    },
+    {
+      "lectureId": "51892833",
+      "title": "Grouping and RSA in Q and K matrices",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892833.json",
+      "sha256": "9a2916d81c1922be1082a0cb21d9168ca025b0c50d70ee81853101ca961cf97e",
+      "cueCount": 223
+    },
+    {
+      "lectureId": "51892835",
+      "title": "CodeChallenge: Laminar profile of RSA and category selectivity",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892835.json",
+      "sha256": "a969c3130bab256cb34022b7b155a662df5b7d6354ba9b92b3888efadf6df2be",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "51892839",
+      "title": "\"Effective dimensionality\" analysis with PCA",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892839.json",
+      "sha256": "9a6ea29fc9fbbc7c59ae2bc80b2bdb21885a16bc8c1a6fc5ca5bf840daef898b",
+      "cueCount": 324
+    },
+    {
+      "lectureId": "51892841",
+      "title": "CodeChallenge: Dimensionalities in Pythia 2.3B",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892841.json",
+      "sha256": "84901b4ae9f689aa4c5ba5f43aeb022f8266521022c530dde26f7048bd2136d7",
+      "cueCount": 207
+    },
+    {
+      "lectureId": "51892843",
+      "title": "Mutual information: theory and code",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892843.json",
+      "sha256": "3e9ea78f030127d4d56b0ddbf16e0947923617fd1e7634308de04cde8343b405",
+      "cueCount": 305
+    },
+    {
+      "lectureId": "51892845",
+      "title": "Pairwise mutual information through the LLM",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892845.json",
+      "sha256": "dbf696e919f72ddee2b979833e4a069155774fe0fb3066fe7317af6afb01c014",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "51892847",
+      "title": "Mutual information vs. covariance",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892847.json",
+      "sha256": "4781116d27ebc403a781ad0e87c963a7d857466580ddae87ecfc3728cd5b645f",
+      "cueCount": 226
+    },
+    {
+      "lectureId": "51892849",
+      "title": "CodeChallenge: Attention to coffee: MI and token distances (part 1)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892849.json",
+      "sha256": "9e1752a09cabdb2525dc3fb74196eefdd124eb0247c4ca359a33a6c2468dba7d",
+      "cueCount": 349
+    },
+    {
+      "lectureId": "51892853",
+      "title": "CodeChallenge: Attention to coffee: MI and token distances (part 2)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892853.json",
+      "sha256": "1daffe702360d811d412b87a42b43d32130af24c60764bafe7a30772d5e29e6c",
+      "cueCount": 274
+    },
+    {
+      "lectureId": "51892855",
+      "title": "CodeChallenge: Clusters in internal vs. terminal punctuation (part 1)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892855.json",
+      "sha256": "2825314196cbcba319d43433a0c7f0bc38edf92a7aa32be325b046a4e75a871f",
+      "cueCount": 361
+    },
+    {
+      "lectureId": "51892857",
+      "title": "CodeChallenge: Clusters in internal vs. terminal punctuation (part 2)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892857.json",
+      "sha256": "9e3053d001fe51e2b983a57cf14675e70c4f866f1a0295b07c677d2f0b9ca663",
+      "cueCount": 196
+    },
+    {
+      "lectureId": "51892859",
+      "title": "The Logit Lens",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892859.json",
+      "sha256": "0077e2416b444d66dcb780032252ecdb6f04b135c964fac7d3c663f4faaa681b",
+      "cueCount": 235
+    },
+    {
+      "lectureId": "51892861",
+      "title": "CodeChallenge: Logit Lens in BERT (part 1)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892861.json",
+      "sha256": "4512c4d1ec496e407476301d11b63232bcbdd6b779e9d5d59a069e295756d288",
+      "cueCount": 245
+    },
+    {
+      "lectureId": "51892863",
+      "title": "CodeChallenge: Logit Lens in BERT (part 2)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/51892863.json",
+      "sha256": "2029f88ea5cf8207c9f5dc443fae110f54c5e4ee6df8a767da6fa8e4ebc8a770",
+      "cueCount": 253
+    },
+    {
+      "lectureId": "51893519",
+      "title": "Calculating rotations of embeddings vectors",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893519.json",
+      "sha256": "c4e95b0e54928a8431ba124cc3cb9c45b93bd5030704170bd6dd4e9c06babac4",
+      "cueCount": 306
+    },
+    {
+      "lectureId": "51893521",
+      "title": "CodeChallenge: Laminar evolution of sequential angular adjustments",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893521.json",
+      "sha256": "704e37f83a277782e5d3a38c31ccf18511715b4daba0f7e5eb730db3821e6f1a",
+      "cueCount": 198
+    },
+    {
+      "lectureId": "51893523",
+      "title": "Path length and logit token prediction",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893523.json",
+      "sha256": "be3f1484b77ed3a8b64be10566dac48e7ba60defbda8cc21901014ae90e5ce4e",
+      "cueCount": 229
+    },
+    {
+      "lectureId": "51893525",
+      "title": "CodeChallenge: Residual stream path length decomposition (part 1)",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893525.json",
+      "sha256": "4a6d4cc26e7a0b4a0a7e1bce8e6376ea1c67665639702bb1ed761c20bd3c9635",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "51893527",
+      "title": "CodeChallenge: Residual stream path length decomposition (part 2)",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893527.json",
+      "sha256": "5cb251ca0780aa05bd309a5af4a58c8267829700e81f872eea1d86277f7560e3",
+      "cueCount": 257
+    },
+    {
+      "lectureId": "51893529",
+      "title": "State-space trajectories through embedding space",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893529.json",
+      "sha256": "4dd38167e699b50dffb45dc20d83a7318f39e27e0a9d2133834ca7668539d8b1",
+      "cueCount": 357
+    },
+    {
+      "lectureId": "51893533",
+      "title": "Parts of speech with SpaCy library",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893533.json",
+      "sha256": "df964ce533bb1d764812010792e1374b66822e743ebdbaa1cfc54a0499e996da",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "51893535",
+      "title": "CodeChallenge: Do nouns or adjectives have longer trajectories? (part 1)",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893535.json",
+      "sha256": "bca2599ee17e71abad0cd4ffa4f145397090ea561e514d40c091f1e8339256eb",
+      "cueCount": 276
+    },
+    {
+      "lectureId": "51893537",
+      "title": "CodeChallenge: Do nouns or adjectives have longer trajectories? (part 2)",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/51893537.json",
+      "sha256": "461dbaa7d6d8e7a2bfd72ded033b8b94f4a6bca7a6a2016f8e4b68edbf1a1844",
+      "cueCount": 242
+    },
+    {
+      "lectureId": "51893595",
+      "title": "What is a \"circuit\" in a DL model?",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893595.json",
+      "sha256": "e1e77e21419e9d91af209c58afb5d5c7bf38d95caef7671e53ddbcdffd948010",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "51893597",
+      "title": "Isolating and investigating attention heads",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893597.json",
+      "sha256": "eafda8f3b99bde8d97ca2ed92235211a37776ddc434a52dd9ab397c5ac57c3a8",
+      "cueCount": 514
+    },
+    {
+      "lectureId": "51893601",
+      "title": "CodeChallenge: Laminar profile of attention head weights",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893601.json",
+      "sha256": "8a802226d756ea699f7f4641922dd8e2ee9033401c4554f91e0550b0b9a9a873",
+      "cueCount": 290
+    },
+    {
+      "lectureId": "51893603",
+      "title": "Are circuits clustered in low-dimensional space?",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893603.json",
+      "sha256": "4bf08d683b7a3a384591b6e520dc221a95ff48b48b49aa840c7fd2d57955eb0d",
+      "cueCount": 370
+    },
+    {
+      "lectureId": "51893605",
+      "title": "Sparse probing: theory and code",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893605.json",
+      "sha256": "debab80f2c868557287fef5eace1f37bca4e4173bdab95539f8388eecf825619",
+      "cueCount": 385
+    },
+    {
+      "lectureId": "51893611",
+      "title": "Challenges with sparse logistic regression in large datasets",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893611.json",
+      "sha256": "591465c8ae9174d9f059e806a3a70a4d4b4bf7c055064bfb48228e53d41e8afa",
+      "cueCount": 257
+    },
+    {
+      "lectureId": "51893619",
+      "title": "\"Latent\" vs. \"manifest\" variables",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893619.json",
+      "sha256": "d821baa6ccd581d10f4a89a5e6167b9a1227e51f5dadca469d99cb947758368a",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "51893625",
+      "title": "Sparse autoencoders: theory and code",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893625.json",
+      "sha256": "8b21a8f494243862c49b4516a761a633d43bfa4780ff0cf3f48efbcc78a4a68c",
+      "cueCount": 380
+    },
+    {
+      "lectureId": "51893631",
+      "title": "SAE in GPT2 learns about Hungarian Palinka",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893631.json",
+      "sha256": "9d6b4e6a4ed3af911d34b0725bab0ee03594934c73ecbdcf0862ab4173e7e11b",
+      "cueCount": 404
+    },
+    {
+      "lectureId": "51893635",
+      "title": "CodeChallenge: Laminar profile of autoencoder sparsity",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893635.json",
+      "sha256": "05965fb3105ba3c077714ca445d7eaf9d92f24a77ffbd2445051cc788cc64a0e",
+      "cueCount": 378
+    },
+    {
+      "lectureId": "51893639",
+      "title": "Non-orthogonal latent components via eigendecomposition (theory and demo)",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893639.json",
+      "sha256": "c7b4ea5d9550001355deacdb40d6ab36189629da9104fd86269504f68641f9bd",
+      "cueCount": 389
+    },
+    {
+      "lectureId": "51893643",
+      "title": "Generalized eigendecomposition separates \"him\" from \"her\" in MLP",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893643.json",
+      "sha256": "ee246446071a93dc0326e3596d9fa5d90251dca30199c2c189c440c948cc85e8",
+      "cueCount": 413
+    },
+    {
+      "lectureId": "51893649",
+      "title": "CodeChallenge: GED for category isolation across layers (part 1)",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893649.json",
+      "sha256": "846ec0beedf2165f9325cba77b413b943a287499f54006777896e1c23eb0a618",
+      "cueCount": 304
+    },
+    {
+      "lectureId": "51893653",
+      "title": "CodeChallenge: GED for category isolation across layers (part 2)",
+      "section": 21,
+      "status": "complete",
+      "path": "lectures/51893653.json",
+      "sha256": "a415ee09272b77c0dd07993c6dd02b4e8665ddced70bd6450a9fcfc65787cc94",
+      "cueCount": 309
+    },
+    {
+      "lectureId": "51894019",
+      "title": "Intervention (causal) mech interp",
+      "section": 22,
+      "status": "article"
+    },
+    {
+      "lectureId": "51893837",
+      "title": "Introduction to causal mech interp",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/51893837.json",
+      "sha256": "66f2fa8b204d34a48fa3d6a9848abcada67735da89a8541988eda0ecd1c5e39f",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "51893839",
+      "title": "Activation editing: Code implementations",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/51893839.json",
+      "sha256": "41563d47a260013def37e2bbf5322660629a320467186656eb6f464cc99964c9",
+      "cueCount": 266
+    },
+    {
+      "lectureId": "51893841",
+      "title": "CodeChallenge: replacing attention, MLP, and hidden states",
+      "section": 23,
+      "status": "complete",
+      "path": "lectures/51893841.json",
+      "sha256": "7ca0fc4646f4fa98ed6e8e53651a1190afebaec80a533af1687fa3dc9924e7ff",
+      "cueCount": 340
+    },
+    {
+      "lectureId": "51893843",
+      "title": "Downstream impact of early layer scaling",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/51893843.json",
+      "sha256": "14f9d11eeda144d3e7811e11ea347cc77f9cb0c994e0f2f71bc5ee1eee8140b3",
+      "cueCount": 220
+    },
+    {
+      "lectureId": "51893845",
+      "title": "CodeChallenge: Hidden-state scaling and token loss",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/51893845.json",
+      "sha256": "8c07dbf62b0932c0d891c1f1ae39df7295ca52d71f49191f045b29eea0d8c8d8",
+      "cueCount": 254
+    },
+    {
+      "lectureId": "51893847",
+      "title": "CodeChallenge: Noisy and shuffled BERT predictions",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/51893847.json",
+      "sha256": "11f8998f7e40f36c8610ddc552975514d01c56a8804fa6ed946cfd27c08047d5",
+      "cueCount": 377
+    },
+    {
+      "lectureId": "51893849",
+      "title": "CodeChallenge: Measure and correct BERT's bias",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/51893849.json",
+      "sha256": "e3d13c93e379531fb99d638c7ce443e66db09da1422519769865edf275cc464d",
+      "cueCount": 357
+    },
+    {
+      "lectureId": "51893851",
+      "title": "Activation patching with indirect object identification",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/51893851.json",
+      "sha256": "f86f0bf033805eb642f19881068488b9617286249dcf31177a5da78f599ed419",
+      "cueCount": 276
+    },
+    {
+      "lectureId": "51893853",
+      "title": "Skip a layer",
+      "section": 24,
+      "status": "complete",
+      "path": "lectures/51893853.json",
+      "sha256": "bb8d577cd57989677262647181de3add1fa83abb78b532a4488d6ed0370593cc",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "51893857",
+      "title": "Head ablation and token prediction",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893857.json",
+      "sha256": "1a4e455299f207634ef9e90061cb04892cd7ff588239bd3214d391df8b0ba1b0",
+      "cueCount": 207
+    },
+    {
+      "lectureId": "51893861",
+      "title": "CodeChallenge: Token prediction after head ablations (part 1)",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893861.json",
+      "sha256": "f471936ff549aa8531045d3d5399410e572d148053540ad4efc9c2f95a49789e",
+      "cueCount": 331
+    },
+    {
+      "lectureId": "51893865",
+      "title": "CodeChallenge: Token prediction after head ablations (part 2)",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893865.json",
+      "sha256": "54a4dd1f6d29e62e1a9fb1487dd0a6540e7c34fa3421be408d3aa6b4cbdcc2da",
+      "cueCount": 198
+    },
+    {
+      "lectureId": "51893867",
+      "title": "Impact of head-silencing on cosine similarity",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893867.json",
+      "sha256": "1b477b339aecc3e3bc927aa05f6ba039c61862a143d9f90c6ed8b7848ebd3af1",
+      "cueCount": 277
+    },
+    {
+      "lectureId": "51893869",
+      "title": "CodeChallenge: Does GPT2 like pineapple pizza?",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893869.json",
+      "sha256": "855e5bfa52b8d12f542a1f338afd92adf0bb389e7bb44a42f749fe97aea7bb05",
+      "cueCount": 331
+    },
+    {
+      "lectureId": "51893871",
+      "title": "Attention head patching in IOI",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893871.json",
+      "sha256": "23bce73d1de42254587df538a822186c28dc69285a37fee5068ae1a8e626e409",
+      "cueCount": 252
+    },
+    {
+      "lectureId": "51893873",
+      "title": "CodeChallenge: Head and token patching in IOI",
+      "section": 25,
+      "status": "complete",
+      "path": "lectures/51893873.json",
+      "sha256": "bb9839c47388988ecc115d1c4e244ac478220cd2c924ed6e32d37e91d787221f",
+      "cueCount": 157
+    },
+    {
+      "lectureId": "51893877",
+      "title": "Successive median-replacement of MLP neurons",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/51893877.json",
+      "sha256": "1ccba5a7e0a68c9e0fe21341e209d046b1570646c8d2d6abdf4bfd78e3f3d95b",
+      "cueCount": 277
+    },
+    {
+      "lectureId": "51893879",
+      "title": "Statistics-based lesioning MLP neurons",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/51893879.json",
+      "sha256": "45c6de361fb465d84e94a561e1a3716b21c43c65fa32ba482a606ec2b2838d5f",
+      "cueCount": 404
+    },
+    {
+      "lectureId": "51893881",
+      "title": "CodeChallenge: Laminar profile of MLP t-lesions",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/51893881.json",
+      "sha256": "9e7e205700777f4b11df2b39d0ef5296474139765ae396261c971e660edd1730",
+      "cueCount": 290
+    },
+    {
+      "lectureId": "51893883",
+      "title": "Explorations in subspace removal",
+      "section": 26,
+      "status": "complete",
+      "path": "lectures/51893883.json",
+      "sha256": "416f0fb4e94672fe66964d9cb09fc74a4202111751e702a124a9ccf71c26d0b9",
+      "cueCount": 391
+    },
+    {
+      "lectureId": "51894085",
+      "title": "Python tutorial",
+      "section": 27,
+      "status": "article"
+    },
+    {
+      "lectureId": "51894095",
+      "title": "Creating, working with, and saving Colab notebooks",
+      "section": 28,
+      "status": "complete",
+      "path": "lectures/51894095.json",
+      "sha256": "bcdf69b4d1839702893d6def7f2fe12bdf9d6b370b388e0d8f05c7cff9fadbb3",
+      "cueCount": 225
+    },
+    {
+      "lectureId": "51894099",
+      "title": "Arithmetic and comments",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/51894099.json",
+      "sha256": "9e7340267ec792fa8440a4a901f6cb6bfb1a722e971b57c91c9f0b6d53122d70",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "51894103",
+      "title": "Variables",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/51894103.json",
+      "sha256": "d03945d1dd949965822d0ac593ad43c9c3e4fbee0f53cbab4ae223c1e4605ab6",
+      "cueCount": 316
+    },
+    {
+      "lectureId": "51894105",
+      "title": "Lists",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/51894105.json",
+      "sha256": "488b33ba8ea4a1673ec3ba12e37c52bd9cf96a98102009407d2cab71b9cfb787",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "51894107",
+      "title": "Booleans",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/51894107.json",
+      "sha256": "15e1a8ff92292dd23ff46f5b11d6dbb14552944b40178bfebc328c8600b2c833",
+      "cueCount": 162
+    },
+    {
+      "lectureId": "51894109",
+      "title": "Dictionaries",
+      "section": 29,
+      "status": "complete",
+      "path": "lectures/51894109.json",
+      "sha256": "ced3564361131cfe4977f904f1acf099a538661df36217be714e82a88c275ed7",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "51894111",
+      "title": "Indexing",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/51894111.json",
+      "sha256": "8859c6a646917b0a61e5eea1a1cb5a5015f66590b09b62deef9b5d7320e23d0a",
+      "cueCount": 182
+    },
+    {
+      "lectureId": "51894113",
+      "title": "Slicing",
+      "section": 30,
+      "status": "complete",
+      "path": "lectures/51894113.json",
+      "sha256": "d6e07583a8b57cb55f31f150c72a774520777b1c5548dcea54ffa564e9bd67c4",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "51894115",
+      "title": "Inputs and outputs",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/51894115.json",
+      "sha256": "bb881ab9272291bb2f1742c86bc2b538ea6ab754509c4c6fc1b603cbaff77c0c",
+      "cueCount": 153
+    },
+    {
+      "lectureId": "51894117",
+      "title": "The numpy library",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/51894117.json",
+      "sha256": "4111667a98e8d353a06625dd4ad206eea378d200f8523644ca2e24d997b679e7",
+      "cueCount": 150
+    },
+    {
+      "lectureId": "51894119",
+      "title": "Getting help on functions",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/51894119.json",
+      "sha256": "520fd1d5cd65493bea67d4274cd16f47d140950885da1bb5ce4a8f7010ae7495",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "51894121",
+      "title": "Creating functions",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/51894121.json",
+      "sha256": "7c1d523a62b7d32fce9b81901a523c81004c31111c9035f6d9196dd5acfe240a",
+      "cueCount": 288
+    },
+    {
+      "lectureId": "51894123",
+      "title": "Copying (duplicating) variables",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/51894123.json",
+      "sha256": "aa6affa722c3ea822cf2af4ed86b0608a48f0c0cb15f14c83301271c070d6f4a",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "51894125",
+      "title": "Generating random numbers",
+      "section": 31,
+      "status": "complete",
+      "path": "lectures/51894125.json",
+      "sha256": "aa2a5f0f57349ce194b64cb6432916a4dddbba394f7d5a64904edfce5e701272",
+      "cueCount": 136
+    },
+    {
+      "lectureId": "51894127",
+      "title": "For loops",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/51894127.json",
+      "sha256": "48e252d58290af404685705dd85bf3a739d13bc4804e84a809d0930d338be350",
+      "cueCount": 205
+    },
+    {
+      "lectureId": "51894129",
+      "title": "If-else statements",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/51894129.json",
+      "sha256": "f6ff75398489200d8bf4df50f91b6828ad82455fea434cf6fe9d70867bed00a3",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "51894133",
+      "title": "List comprehension (single-line loops)",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/51894133.json",
+      "sha256": "8ab20c0f5066fc393af144bebf809fddbc039398ff54d54b93f5c3c6d675e2d7",
+      "cueCount": 181
+    },
+    {
+      "lectureId": "51894135",
+      "title": "Initializing variables",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/51894135.json",
+      "sha256": "58f98ade35da09756a48ccc06f70c5508e9178be24984c5d949bfde37752adc4",
+      "cueCount": 183
+    },
+    {
+      "lectureId": "51894137",
+      "title": "Enumerate iterables",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/51894137.json",
+      "sha256": "ddbde0d9d1c4352e06ad3be70c8e66857bf3aea073afc6d4d537898909d54ea0",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "51894139",
+      "title": "Zip multiple iterables",
+      "section": 32,
+      "status": "complete",
+      "path": "lectures/51894139.json",
+      "sha256": "5e0a741883ebda9582c62c70cc26ae662c35f611aefd0fd399593c70d4de31c6",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "51894143",
+      "title": "Plotting dots and lines",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/51894143.json",
+      "sha256": "c16e039e01d7525f3aa8a39659e125c02a470d631e8ca263c17d85352f10a1b3",
+      "cueCount": 223
+    },
+    {
+      "lectureId": "51894145",
+      "title": "Subplot geometry",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/51894145.json",
+      "sha256": "f89dd4e062a17f34fb3126df76343a0da382a3702467ec7006a748e7909ddd40",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "51894147",
+      "title": "Making graphs look nice",
+      "section": 33,
+      "status": "complete",
+      "path": "lectures/51894147.json",
+      "sha256": "e29fa7f5c0665cf380c6ab48d7ef0af6019d1a1577141d49c022eb4fedc37d86",
+      "cueCount": 188
+    },
+    {
+      "lectureId": "51894149",
+      "title": "String interpolation and f-strings",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/51894149.json",
+      "sha256": "ccad3d944f4132f0b5c42444ef063871464b4651204cad37e27e624e62c8e890",
+      "cueCount": 159
+    },
+    {
+      "lectureId": "51894151",
+      "title": "Importing text from the web",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/51894151.json",
+      "sha256": "ac8197b11b66653afabad89a93a3b1fa0153aa89a530f3dcc63a851aa7f0ed7b",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "51894153",
+      "title": "Processing text",
+      "section": 34,
+      "status": "complete",
+      "path": "lectures/51894153.json",
+      "sha256": "59213d5f8d30475f3aa89f75c344ad9d8d58d8111465c1e593f65eea273b2694",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "51894161",
+      "title": "Working with classes",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/51894161.json",
+      "sha256": "4fb29912dec8e6761f6f4fa2a5028b7ded5bf790cf008bc57c5d1103b8cefec8",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "51894163",
+      "title": "Creating custom classes",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/51894163.json",
+      "sha256": "89a34dfdd5e3872a4c903a4a57c7f6c627bc000f806c5016bd458777d37e9911",
+      "cueCount": 185
+    },
+    {
+      "lectureId": "51894165",
+      "title": "Datatypes, tensors, and dimensions",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/51894165.json",
+      "sha256": "3cbab2f3ef1db4a243e3e8f0dc32dfd8665a8f9dfdee8c344b6244339c4db82c",
+      "cueCount": 194
+    },
+    {
+      "lectureId": "51894167",
+      "title": "Reshaping tensors",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/51894167.json",
+      "sha256": "54265b2f9499254be5e44fc304e424793182e8519292177ce90818ff9d63fcce",
+      "cueCount": 198
+    },
+    {
+      "lectureId": "51894169",
+      "title": "Random numbers",
+      "section": 35,
+      "status": "complete",
+      "path": "lectures/51894169.json",
+      "sha256": "66aacd4cede1d89da7568dd0147d0e19b37a2786f5d807ca2d6f8a83d6cb955d",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "51894365",
+      "title": "Deep learning intro",
+      "section": 36,
+      "status": "article"
+    },
+    {
+      "lectureId": "51894413",
+      "title": "Terms and datatypes in math and computers",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894413.json",
+      "sha256": "27f60f5a16f82b1afb9538bc8477fb2fed95cc77e47a687898ca91032410d540",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "51894415",
+      "title": "Vector and matrix transpose",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894415.json",
+      "sha256": "562d444c7a7f4ae660d8e433a84de06c3a5fa0f2d56352a74e6bd72becb79a23",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "51894417",
+      "title": "Linear weighted combinations",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894417.json",
+      "sha256": "1c820b8bdc13257a78ea2fe3d2d6400a5a6631d9597ead9bff85a9c1a28921c6",
+      "cueCount": 227
+    },
+    {
+      "lectureId": "51894421",
+      "title": "The dot product",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894421.json",
+      "sha256": "9edfe646822953dd5efd9d665a01cc732e9c0b38c2779e37ab58a2aad640d33a",
+      "cueCount": 177
+    },
+    {
+      "lectureId": "51894423",
+      "title": "Matrix multiplication",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894423.json",
+      "sha256": "bb4665feea27bf2e4421314e713e96c597f9ee8d1a221a7cc5a20c0b8cc28910",
+      "cueCount": 265
+    },
+    {
+      "lectureId": "51894427",
+      "title": "Softmax",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894427.json",
+      "sha256": "508e0c8d44c898cb9ebc25926fc1437abf4718c7c3860e59ab906cf032856555",
+      "cueCount": 266
+    },
+    {
+      "lectureId": "51894429",
+      "title": "Logarithms",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894429.json",
+      "sha256": "754a62c45eb7c4e6c477289cd448c7389539b132cfe119454e04d1bcf1d2cc60",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "51894435",
+      "title": "Entropy and cross-entropy",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894435.json",
+      "sha256": "d27825f900139b73862e320b07be48faa2c8b5489f34e9b156bc3ca70f2c8a71",
+      "cueCount": 232
+    },
+    {
+      "lectureId": "51894437",
+      "title": "Min/max and argmin/argmax",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894437.json",
+      "sha256": "211517d19d3ca00274e5febb24505f55ff069a574601282286b326847e4f075d",
+      "cueCount": 173
+    },
+    {
+      "lectureId": "51894441",
+      "title": "Mean and variance",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894441.json",
+      "sha256": "4d8145725283fa97ee5b411e8bb1e1b77edbbcaaead4d0e6757fc8d7be4204b3",
+      "cueCount": 219
+    },
+    {
+      "lectureId": "51894447",
+      "title": "Random sampling and sampling variability",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894447.json",
+      "sha256": "21769dab04bad61e2fdb657ff68624cda549382550c6c69dfa7f0f20044f3a32",
+      "cueCount": 144
+    },
+    {
+      "lectureId": "51894449",
+      "title": "The t-test",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894449.json",
+      "sha256": "256d6cf4e742aa9384420d24d1582839b282dedd42afab0466b90328771aa239",
+      "cueCount": 171
+    },
+    {
+      "lectureId": "51894455",
+      "title": "Derivatives: intuition and polynomials",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894455.json",
+      "sha256": "ae3c63116f5250589b5a1dafe77dfdedd8cf81c930e8847adfc8fd8a1097fc86",
+      "cueCount": 230
+    },
+    {
+      "lectureId": "51894459",
+      "title": "Derivatives find minima",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894459.json",
+      "sha256": "b4fa6e19ec46f1c06d97d4e9808109517715edc3a065e21e4401790b8e1cbdb2",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "51894461",
+      "title": "Derivatives: product and chain rules",
+      "section": 37,
+      "status": "complete",
+      "path": "lectures/51894461.json",
+      "sha256": "a178c737641f283e6dc6e29089ef03cd4279264dde4c5d2371e254e4d7cb04a3",
+      "cueCount": 131
+    },
+    {
+      "lectureId": "51894473",
+      "title": "Overview of gradient descent",
+      "section": 38,
+      "status": "complete",
+      "path": "lectures/51894473.json",
+      "sha256": "d995d0286988368020c76caaf612c546e3b0c3c6b6dd7ccf52f0d369a0f2e955",
+      "cueCount": 195
+    },
+    {
+      "lectureId": "51894477",
+      "title": "What about local minima?",
+      "section": 38,
+      "status": "complete",
+      "path": "lectures/51894477.json",
+      "sha256": "b38873d38e747cf4b6ff67bd37d84edf7db05cef34720b36ce87bee03f725e4d",
+      "cueCount": 140
+    },
+    {
+      "lectureId": "51894483",
+      "title": "Gradient descent in 1D",
+      "section": 38,
+      "status": "complete",
+      "path": "lectures/51894483.json",
+      "sha256": "4174ec57fecac4177dca5354360d9067a1ff43cef076443fcf3bde6587de4fed",
+      "cueCount": 235
+    },
+    {
+      "lectureId": "51894487",
+      "title": "Gradient descent in 2D",
+      "section": 38,
+      "status": "complete",
+      "path": "lectures/51894487.json",
+      "sha256": "25c9dbab34726fe73d1332cba19f95c08eabbce24925145b7c4069ac2335a288",
+      "cueCount": 208
+    },
+    {
+      "lectureId": "51894489",
+      "title": "CodeChallenge: fixed vs. dynamic learning rate",
+      "section": 38,
+      "status": "complete",
+      "path": "lectures/51894489.json",
+      "sha256": "c4e31251981c204fd188713ef26673af684b2ef6b0acd2e38501fb0a5fcfde80",
+      "cueCount": 202
+    },
+    {
+      "lectureId": "51894497",
+      "title": "The perceptron and ANN architecture",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894497.json",
+      "sha256": "13730e2766caabf99ae2c7b79d077c723f16e6ff7e7838eb83b694d83e776984",
+      "cueCount": 251
+    },
+    {
+      "lectureId": "51894501",
+      "title": "A geometric view of ANNs",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894501.json",
+      "sha256": "51440c57199531437f690b7b3c19360e1c3d7b96f24a21c44aa408de6cd2f1ed",
+      "cueCount": 168
+    },
+    {
+      "lectureId": "51894503",
+      "title": "ANN math part 1 (forward prop)",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894503.json",
+      "sha256": "202cda01202ecbf0415f49001c16298c0bfb3f1c6adaa12e31d05ddd366261e3",
+      "cueCount": 181
+    },
+    {
+      "lectureId": "51894507",
+      "title": "ANN math part 2 (errors, loss, cost)",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894507.json",
+      "sha256": "2cdaba91932ea1e6d9ad90099ace1a79a5046db6baebef58f17cf075f5dadbdc",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "51894511",
+      "title": "ANN math part 3 (backprop)",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894511.json",
+      "sha256": "d4ece9591e8ea1429d8edcbee2434279b7d1daa12e0079a002741f814e44acc6",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "51894513",
+      "title": "Forward pass in Pytorch",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894513.json",
+      "sha256": "6a801b6f11273ee03c1316b4f17d650941e879ff90f0f8de3b9a1be065247294",
+      "cueCount": 287
+    },
+    {
+      "lectureId": "51894515",
+      "title": "Backprop in Pytorch",
+      "section": 39,
+      "status": "complete",
+      "path": "lectures/51894515.json",
+      "sha256": "55530018ae8a676e9926fddcd5fe067d31f9f7aa135ef8ab3539362523f8acc8",
+      "cueCount": 219
+    },
+    {
+      "lectureId": "51932545",
+      "title": "Bonus material",
+      "section": 40,
+      "status": "article"
+    }
+  ]
+}

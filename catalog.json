@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：AI／LLM／Agent 與生成式 AI",
+  "courses": [
+    {
+      "courseId": "6795111",
+      "title": "AI in C# using the Microsoft Agent Framework",
+      "slug": "ai-in-c-sharp-using-the-microsoft-agent-framework",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 127,
+        "articles": 1,
+        "cues": 13669
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-6795111-v1.0.0/course-6795111-zh-Hant-v1.0.0.zip",
+        "sha256": "ae3973d5552cb75adfc251c1ddce75cb5aed660a8b3d1ceb2b3b894b5956f2f4",
+        "bytes": 1056661
+      }
+    },
+    {
+      "courseId": "7260843",
+      "slug": "mastering-microsoft-agent-framework-in-c",
+      "title": "Mastering Microsoft Agent Framework in C#",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 46,
+        "articles": 1,
+        "cues": 4359
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-7260843-v1.0.0/course-7260843-zh-Hant-v1.0.0.zip",
+        "sha256": "44b7ec90eb352ba622da4a40b4da7696ebf4ef35e5fdd3cb9c2e83fd98778d5a",
+        "bytes": 460163
+      }
+    },
+    {
+      "courseId": "7176862",
+      "slug": "building-a-rag-application-in-python",
+      "title": "Building a RAG application in Python",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 75,
+        "articles": 0,
+        "cues": 6970
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-7176862-v1.0.0/course-7176862-zh-Hant-v1.0.0.zip",
+        "sha256": "1fa1a8117f24328e7336784597de1b9883388134d315e8442817f4bb0a9f1c4a",
+        "bytes": 493599
+      }
+    },
+    {
+      "courseId": "6757979",
+      "slug": "dullms_x",
+      "title": "A deep understanding of AI large language model mechanisms",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 320,
+        "articles": 9,
+        "cues": 63429
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-6757979-v1.0.0/course-6757979-zh-Hant-v1.0.0.zip",
+        "sha256": "0f81b2d05897792325c73236c097eec9f2bc564ad0d0b77f7c71524ea5bbc73e",
+        "bytes": 4077502
+      }
+    },
+    {
+      "courseId": "5637510",
+      "slug": "llm-fine-tuning-on-openai",
+      "title": "LLM Fine Tuning on OpenAI",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 10,
+        "articles": 1,
+        "cues": 1513
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-5637510-v1.0.0/course-5637510-zh-Hant-v1.0.0.zip",
+        "sha256": "bfc213f4b1811c85b03a3bef8ddce0118a4bf33915bce54a93c3a420ac4f003a",
+        "bytes": 105039
+      }
+    },
+    {
+      "courseId": "7190737",
+      "slug": "ai-document-intelligence-rag-agents-ml-data",
+      "title": "AI Document Intelligence: RAG, Agents & ML Data",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 91,
+        "articles": 0,
+        "cues": 4595
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-7190737-v1.0.0/course-7190737-zh-Hant-v1.0.0.zip",
+        "sha256": "522e47fc84469c64ebf52d30ffa9fd39c1202eb063a45744670bb582a5aa44fd",
+        "bytes": 422586
+      }
+    },
+    {
+      "courseId": "5705906",
+      "slug": "ai-influencer-make-money-online-with-social-media-fakes",
+      "title": "AI Influencer: Build a Social Media Brand",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 40,
+        "articles": 3,
+        "cues": 2977
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-5705906-v1.0.0/course-5705906-zh-Hant-v1.0.0.zip",
+        "sha256": "bdb2ed01804ca4eaee5f03806d1594d6cc602b2067e9f90241b8a02e7c11068e",
+        "bytes": 203164
+      }
+    },
+    {
+      "courseId": "5238734",
+      "slug": "prompt-engineering-for-ai",
+      "title": "The Complete Prompt Engineering for AI Bootcamp (2026)",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 198,
+        "articles": 2,
+        "cues": 15173
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-5238734-v1.0.0/course-5238734-zh-Hant-v1.0.0.zip",
+        "sha256": "476d8c4351475bb34854aeaa386cc18f0191788a49ece9072fc19e49288880db",
+        "bytes": 1217952
+      }
+    }
+  ]
+}

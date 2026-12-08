@@ -1,0 +1,838 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7190737:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7190737",
+    "slug": "ai-document-intelligence-rag-agents-ml-data",
+    "title": "AI Document Intelligence: RAG, Agents & ML Data",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 91,
+    "articles": 0,
+    "cues": 4595
+  },
+  "lectures": [
+    {
+      "lectureId": "56332751",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56332751.json",
+      "sha256": "ec6879a53d78f71903b2a3627eb2ea4c22fa4ad49d0112b164eb3655ee0540ab",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "56332757",
+      "title": "About the Project",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56332757.json",
+      "sha256": "f1df22f4985b29e3a8d788c35df38f6a3076bf7548c7a000710d65d6a9715ae2",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "56347855",
+      "title": "Understanding Folder Structure",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56347855.json",
+      "sha256": "aefdaf3775fef74518fa0d3a17f82a0e82de413097bddf28d1a24685f8545dbf",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "56348057",
+      "title": "Understanding Readme File",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56348057.json",
+      "sha256": "b5466562dbfe822474bcfb9fbe32a16b5a9ac77887929c9510c0353d3b2918d4",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "56519517",
+      "title": "Github Strategy",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56519517.json",
+      "sha256": "c244d49a8fd92c8591b03b9d6ab1b35ae4979d0a92089f0dd0e58aa4dc46ab42",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56519531",
+      "title": "About Me",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56519531.json",
+      "sha256": "0d55df64d91b8c07b7b942923eefb0afaa1cfc39a1522d2ad0678fed09ef275f",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "56376467",
+      "title": "Introduction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376467.json",
+      "sha256": "ff72b35195b1bd86cd1aed73438294af5778c714396140ece7df5cfd606b0e92",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "56376475",
+      "title": "Creating Folder Structure",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376475.json",
+      "sha256": "46d3514d8f902ae53881eeeb0789d1a2690fdea99ffa30d59e33ae73b180fd48",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56376481",
+      "title": "Creating Requirements.txt file",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376481.json",
+      "sha256": "b3fa345e642fb049190a99410ed04ff82aeb54a25807123c8cf761332fb6d2b8",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "56376485",
+      "title": "Setting up Python Env & Installing Requirements",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376485.json",
+      "sha256": "d753ab16a81726aa18aefa076f1f666a1c505c92dd734169dd5a61e4524426a6",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "56376489",
+      "title": "Understanding the PDF Data",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376489.json",
+      "sha256": "e7bf7df781b4c54fbf05d38393a346b379590a5b7b55c2186240a0b4dce93abb",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56376491",
+      "title": "Extracting Text from PDF",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376491.json",
+      "sha256": "2fadb8c32bf3391f00b5dfacb0de6c485e5594366d1e0449587c06ef7da185d2",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "56376493",
+      "title": "Processing PDFs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376493.json",
+      "sha256": "8adf8b9d40229a9574ae77d2819355fea42fdf1e390fa519621a03acf6c27f0d",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "56376495",
+      "title": "Combining Texts in One Claim File",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376495.json",
+      "sha256": "40e2b1bdb129ff10cfd48d64e78460c69e9a56d473a0bb82192712f777fce14f",
+      "cueCount": 125
+    },
+    {
+      "lectureId": "56376499",
+      "title": "Removing the noise from Extracted Text",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56376499.json",
+      "sha256": "cf88b6894cf1cc96d71603bbf51b7b8f4ab16e16d838091028fbbab6b19051fd",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "56380795",
+      "title": "Creating the Main Program",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56380795.json",
+      "sha256": "06356c5c13d05cacd0ea585bc32ca6749de95fa01124714c74fa1bb5ac0eaf38",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "56380801",
+      "title": "Text Extraction Demo",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56380801.json",
+      "sha256": "0ac00051435df9a7ea38a72ac237a01ddea02ef10dc163c5d3f48dfd7ffe9ada",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56383301",
+      "title": "Introduction",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383301.json",
+      "sha256": "58841bc8518ca41c11600bdcc6ee10bbde29f6780f31e3ef843b5169874e827b",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56383307",
+      "title": "Creating Chunks",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383307.json",
+      "sha256": "c9c06cc890155f5d2d8e3855add249be8e9a8e9861523046ba750c8c5a60a958",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "56383311",
+      "title": "Building Chunk Records for Metadata",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383311.json",
+      "sha256": "977c163f0c53d96c53a0de5a7d079149a9c15f9295f85ac25c61c755f3daca0d",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56383317",
+      "title": "Applying Chunking on Cleaned Files",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383317.json",
+      "sha256": "7389e185e0aa98147b6982c815d919bed42c074e31379cd4a1fc274eac3fdb6a",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "56383323",
+      "title": "Validating Chunk Records",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383323.json",
+      "sha256": "001392e53f6c9ad757ecdf77728b53b3edcd5dceebffe32754eac9ad20451707",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56383327",
+      "title": "Validating Chunk Files",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383327.json",
+      "sha256": "88174cc48493006a259b86a40e4b542bbd5079ad673449da713e591ecc79cef4",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "56383331",
+      "title": "Chunking Demo",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56383331.json",
+      "sha256": "04d1b6afcf102472ffe509f648cb838beebca1f6721296c507f3c6df23ee27ec",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "56420097",
+      "title": "Introduction",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420097.json",
+      "sha256": "59847b88bfe6083ce1e6c3d4bd5e16a915479ba8b3c04fac43ac0c3827f97e75",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56420101",
+      "title": "Creating Chunk Loader Helper Methods",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420101.json",
+      "sha256": "1ac07941daf48de013f8f3cf0ce650bc78d04360d6cba3e6b9b2e99004de70dd",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56420103",
+      "title": "Loading Valid Chunks",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420103.json",
+      "sha256": "b3d47a9f8a0dc1f348139458ec19b0ee3befa390259b6f1292ce558607904309",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "56420105",
+      "title": "Creating the Chunk Manifest File",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420105.json",
+      "sha256": "0f4b7714ad8fc29ce06f57bb5f31268821453e0a83dcfe28628ccdfc827f3e2a",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "56420109",
+      "title": "Saving the Chunk Manifest File",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420109.json",
+      "sha256": "50278986a5f69d9909581b9858e8ad23b5c882c59f6cd0d4e31e3b2d369eda03",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "56420111",
+      "title": "Wiring up with Main File",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420111.json",
+      "sha256": "754cbbdd1f2ce202dcd3c629aac86c28b6c75b9abd7a49a4b5461c5f2dd092c8",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56420115",
+      "title": "Fixing the Manifest Creation Issue",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420115.json",
+      "sha256": "3269503f399cc1847ec4cc0463b20220823a8730b54416fdbd942bb75e46caba",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56420121",
+      "title": "Creating AppSettings File",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56420121.json",
+      "sha256": "d9eb96da93d58134b51152c1d31bdafda97ee4103875de9199ef92c3311c2040",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "56434609",
+      "title": "How Cosine Similarity Powers AI Search",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434609.json",
+      "sha256": "1f812c15ef5815468297ce7e1c03cbe31954dc1d5d8b38d9a09260a11eae52f1",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56434621",
+      "title": "Creating Embedding Client and Chroma Collection",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434621.json",
+      "sha256": "6d078ac698b358069421f0d16a13eedcc5253be6662d12e51c3298cb98f9b056",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "56434637",
+      "title": "Creating helper methods to check chunk existence",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434637.json",
+      "sha256": "4eb20ff89b93da146683202cbe420d82f90ac38ea92980e56ed878593a15b598",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "56434647",
+      "title": "Creating Chroma Db Vector Store",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434647.json",
+      "sha256": "138d65ff51770d3b181cd6a7f3b3dd6177f3e5e314578bb03b2c9bdee48c7d21",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "56434657",
+      "title": "Searching the Vector Store",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434657.json",
+      "sha256": "28330696d480bca02ef2705443f6688a9e7599f37c4dba753d6c32d748670a59",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "56434667",
+      "title": "Printing the search results",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434667.json",
+      "sha256": "009ee3a041a2e2a52984b8c16027e70be3c03665a7df32e47c3796d41c591b67",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56434679",
+      "title": "Creating API Keys and Wiring up Main File",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434679.json",
+      "sha256": "73b9c39db77f271e88cff9cf9b595a187d281cbfa3db0dbfdb108d4d26478773",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "56434689",
+      "title": "Vector Store Demo",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56434689.json",
+      "sha256": "2c93c24b41bf049f0bf8d17e6c9fec8da801b6337780e34ea10fdb2afdffaa1c",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "56449549",
+      "title": "Introduction",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56449549.json",
+      "sha256": "e06556f2230c880e1b5a7ef8d56be532cc6165a599e34156792fd4d85f91c458",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "56450161",
+      "title": "Creating Caching Layer for QA Pipeline",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56450161.json",
+      "sha256": "9e4639932adde6af005b732c6b75c3cc37d46df263b8f3a6ec567c021a6d7e48",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "56450163",
+      "title": "Building Source References using Metadata",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56450163.json",
+      "sha256": "c32b976997e2cf1b1920b2fc8302d8b4a0b4e63d40b0123f94a32579eff1fc86",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "56450167",
+      "title": "Building the Relevant Context",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56450167.json",
+      "sha256": "b2a2d921a8eb4612cad521b06417a4e5ae764f1718a794effcbde2180b1091f6",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "56450169",
+      "title": "Building the RAG Prompt",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56450169.json",
+      "sha256": "6fdf6cd068230e12a4d6496a0a609dbe07392526bb0a18b0215ddb82d7408b57",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56450171",
+      "title": "Building RAG Q&A with Context",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56450171.json",
+      "sha256": "9ddb5cf19f8a4fd7ecaaa17db279194dfbf785583ae5f58f6e43e68a45dd7cab",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "56450177",
+      "title": "Wiring up RAG Q&A with and without context",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56450177.json",
+      "sha256": "23db03d1a9093a601ceea87a64fede1b466b0e56d825b0b5a0f78a19593d251b",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "56452727",
+      "title": "Printing RAG Answer",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56452727.json",
+      "sha256": "96edce71f15f50ecb753a2357a39168dbf01c79b0cf9569a9f3c5f460b2e4f2a",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "56452731",
+      "title": "Saving the RAG Answers to Cache",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56452731.json",
+      "sha256": "0cb751d4e440ca297a36656d24d8a4f0e4ebe33eb34757bcbc5efc26d39fd1ff",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "56452735",
+      "title": "Wiring up the Main File",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56452735.json",
+      "sha256": "2d9e58d345a44c464da97886f6d1bdd805e27881ed8b186b9ebe950ce09b67aa",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56452747",
+      "title": "Fixing the Main File Issue",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56452747.json",
+      "sha256": "af99c85ce77d65117160ff61b337594cead52172fb33e99262e24f713b33fc05",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "56452761",
+      "title": "RAG Q&A Demo",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56452761.json",
+      "sha256": "d0818957ab21e7e3b75386a3cab5c1ad1f5b2678cabdb12e51a4e6c5cb3153e5",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "56466015",
+      "title": "Introduction",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466015.json",
+      "sha256": "6545b5bf2ff5a2580de592a14d97d0123aa7dc1d959d18584d0ac45b56a8b4bb",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "56466017",
+      "title": "Creating the Claim Schema using Pydantic",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466017.json",
+      "sha256": "44102414e007d2acec134c2bc90ad7144247fceb5bbaf57685a9a5cdf8e46d17",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "56466021",
+      "title": "Creating method for getting and saving schema",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466021.json",
+      "sha256": "dcec500c8c9f130d41901b457e86aa7c61770254768421b84190ee0479ceedf9",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "56466027",
+      "title": "Wiring up Main file with Claim Schema",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466027.json",
+      "sha256": "9ca0191f792709aa2b6cdf3bd80f194640ee997e4e876df7f86c9e3c2f6ab3ac",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "56466035",
+      "title": "Building Extraction Prompt and Loading Claim Records",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466035.json",
+      "sha256": "20168d9cd97fae6afc3c1a92a98a1855ebbc9e45a0271d3e0b681e0484ab65a3",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "56466037",
+      "title": "Extracting Claim Records from Text",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466037.json",
+      "sha256": "86d6452a5c7ee9e11c82236c5c485753fd7bda6b72e04316d549070e8e2ad8f3",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "56466041",
+      "title": "Extracting Claim Records from Cleaned Claims",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466041.json",
+      "sha256": "cce7925e859473f9267fe76e10d51297dcfc915815846750e5a163bfa7b4062a",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "56466045",
+      "title": "Saving the Records as JSON and CSV",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466045.json",
+      "sha256": "10fca4b7986fa180c86f12366ebbda79305006629f147d0ce544dacc3e75e315",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "56466049",
+      "title": "Wiring up Main File to generate ML Ready CSV Dataset",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56466049.json",
+      "sha256": "83d6ecf7a4db3fc9d53e177311692db9c5a547d05b57668d08b3619934341e54",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "56485855",
+      "title": "Validating Claim Record",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56485855.json",
+      "sha256": "bbd9eb5e4ab7086441dd4332b9cdd6a28b6dc54f6ae026e2b48048a08b6c9dec",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "56504283",
+      "title": "Validating Claim Records",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504283.json",
+      "sha256": "e37c4bdddf1b85acd3a383d1667f2c7fcd28b962ed1ddf4f2ccf0ba4bf7b95c5",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "56504289",
+      "title": "Saving the Data Quality Report",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504289.json",
+      "sha256": "9c787c522a890e6ad5faac044d3486888daf1d098b0964148abdf04c4212328c",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "56504303",
+      "title": "Wiring up Data Quality Report",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504303.json",
+      "sha256": "9641ffb2fb420a519d27bced340a88a1c16d3f6fa546695d2d12d5510076d05a",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "56504309",
+      "title": "Creating Helper Methods for Data Dictionary",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504309.json",
+      "sha256": "0d455005112065b124fab00b9a91cd427013a9f846b4a17ee9eaa4ea1cc94305",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56504313",
+      "title": "Creating Data Dictionary",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504313.json",
+      "sha256": "a531e63e950d29c276c572f599abbf57b135cdd16b1788e05f15fca8c0be4d89",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "56504315",
+      "title": "Wiring Up Data Dictionary with Main file",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504315.json",
+      "sha256": "8deb523afe1289d3ac2ea34bc6325b10c5323dd5b1eaa62a798e3af872dda6bd",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56504319",
+      "title": "Building Processing Summary",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504319.json",
+      "sha256": "fb3a7415550a6a7c89bc28a01371f1cc17cacd400333b2eb68d0cce7bf8652f8",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "56504325",
+      "title": "Wiring up Processing Summary with Main",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56504325.json",
+      "sha256": "75c6d7d2236661162e8eda3403234480e408a6d23ac4739e66822fbf2b8a3214",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "56513565",
+      "title": "Introduction",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513565.json",
+      "sha256": "fc671e779534420b28ccad14f1faf29872eb0a6d0246991bae618c349e0bd5ef",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "56513579",
+      "title": "Creating Document Tools Helper Methods",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513579.json",
+      "sha256": "c3557ef56bace134364464a1ee95c78057e0477a0539a4fd07bf7aa9d2248099",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "56513585",
+      "title": "Creating Document Methods for AI Agent",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513585.json",
+      "sha256": "5717a17d9a2675ef9dcd6269a9b51d00865d0b4be35619710dbdb079c76ed8a0",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "56513593",
+      "title": "Creating Query Operators and Filters",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513593.json",
+      "sha256": "eac0f3852c76a63626fea1467e5c52e4f73c5dffef4deb0932177e797478e4e3",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "56513595",
+      "title": "Creating Query Claim Dataset & Ask Documents",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513595.json",
+      "sha256": "79220bfdd4c7a6f0fbf43005c15a3fa419fb68c5d5b33e313caa83cfd414d36f",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "56513601",
+      "title": "Creating a Simple AI Agent",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513601.json",
+      "sha256": "6088b0c70fa38ff1944eb401cd091890e48b50d339feb850007580a9c1ddb3ea",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "56513605",
+      "title": "Print & Saving Agent Responses",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513605.json",
+      "sha256": "5b2dc09a3162dfb910cfdc138226620e0d794f0ff6a29189fd7dedf4da101958",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "56513607",
+      "title": "Building LLM AI Agent",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513607.json",
+      "sha256": "b87723b080a734169e130860c40626e9f18f436f6626665af30bb646b155a594",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "56513609",
+      "title": "Running a Rule Based AI Agent Flow",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513609.json",
+      "sha256": "f31c443e130dc2f08a0fea255f07f7d10dc959f9205ea01af26c5cbb37923a07",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "56513611",
+      "title": "Fixing Rule Based AI Agent",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513611.json",
+      "sha256": "9c36d12cf277d91ff04422608d4243f4cec4e083ebd2eb00aad62b18fe822059",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56513613",
+      "title": "Running LLM Agent",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/56513613.json",
+      "sha256": "61a73f7acbc3d2994ecfddb6f652dcc73db64df84faf2eaaca2a1b748352fd24",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "56513615",
+      "title": "Introduction",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56513615.json",
+      "sha256": "3611fd006b7ac3ac1d9e8279b535e7b745b5501f58001c6b055e4dab4f58563c",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "56519569",
+      "title": "Importing Required Libraries & Methods",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519569.json",
+      "sha256": "dcd7d7cff07d5d1ad41e97d559a9bef390c760287d13438367d5e89c0ad43387",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "56519577",
+      "title": "Creating Api Schema",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519577.json",
+      "sha256": "394071da89da4c972b41c6cd3851de7b39eefe0799ffbf47861ec0ed778936e4",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56519581",
+      "title": "Creating Fast API methods & Middleware",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519581.json",
+      "sha256": "a9506e21438847929ca05a91895ce5124443c7f290b1f4ebe2183aff3bbb5744",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "56519585",
+      "title": "Creating API Methods - 1st Part",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519585.json",
+      "sha256": "0ea37fa344db97b1f7e2c7c466e4fd49a5f043565f87becd15bc7367533b00c4",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "56519587",
+      "title": "Creating API Methods - 2nd Part",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519587.json",
+      "sha256": "7bbc7e23280746baf95ca80edea446cbf864d5fc98ee670fdaef8c0d18b3ccc0",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "56519589",
+      "title": "Running the Fast Api",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519589.json",
+      "sha256": "b1a248887b96a9f70b9b9604c13d295ca7e51968c58fb1acc115c07c7bca5d24",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "56519591",
+      "title": "Setting Up React UI",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519591.json",
+      "sha256": "25b8b5588045242822c5fdf93ee48f8284b5718fd5a298eed72281b403bfc3ca",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "56519597",
+      "title": "React App Demo",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56519597.json",
+      "sha256": "25afced9dd1ada6a93cb3ec7b6808400ed8af81eb5b9384e208412667e66b9fe",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "56537367",
+      "title": "Bonus Lecture",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56537367.json",
+      "sha256": "4d13fa6a9972e17f9e0a5367ddd365f715b8f27375710aa1552a84e2602fb244",
+      "cueCount": 22
+    }
+  ]
+}

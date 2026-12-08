@@ -1,0 +1,1813 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:5238734:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "5238734",
+    "slug": "prompt-engineering-for-ai",
+    "title": "The Complete Prompt Engineering for AI Bootcamp (2026)",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 198,
+    "articles": 2,
+    "cues": 15173
+  },
+  "lectures": [
+    {
+      "lectureId": "38314374",
+      "title": "Introduction to the Course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/38314374.json",
+      "sha256": "5a59d468d6d6c42e4657e2947df6cc8ef12cf6a6aa47adc711ed2b84d90ebc39",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "37093420",
+      "title": "What is Prompt Engineering?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/37093420.json",
+      "sha256": "9e874fa726d965c4605edb6d7ad68a72faf4c3490f759391ba856a91928e56ed",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "37432862",
+      "title": "Accessing Resources and Prompts",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "38225456",
+      "title": "Optional Videos to only do if you Know Coding",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/38225456.json",
+      "sha256": "450b5b62413fa59afbb11c41ed0c1b23dfa5f361297d01a48af8179e3be1f0ab",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "38292778",
+      "title": "ChatGPT AI Prompt Pack - 705 Effective Prompts",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/38292778.json",
+      "sha256": "9aefd3c996b4275c8c5e836ce4bfe697f0ec38e3fdba0bc72120ef876489ade1",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "42525002",
+      "title": "Github Repository for the Course - Coding",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/42525002.json",
+      "sha256": "9f7989d4d208d8c37783b66c70c8492f528024a363e2832d3eb3e0666b77007f",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "37093702",
+      "title": "AI Resource Hub",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "49255371",
+      "title": "Curriculum Overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/49255371.json",
+      "sha256": "0edd02209d18a68b16d195102d888401357511b5a2df340283c37ec5971c45ff",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "58040007",
+      "title": "Introduction to the Five Principles",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58040007.json",
+      "sha256": "19e55b140d18e58599c1948f4c708639234b5f5a2040d9f0b3cf9297250904d5",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "37093432",
+      "title": "Give Direction",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/37093432.json",
+      "sha256": "c0494ba3f06eed55064d53e7edd919d4121bd14347762ed7a6b2ece091cd208f",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "37093444",
+      "title": "Specify Format",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/37093444.json",
+      "sha256": "23e940f7db417dfb8d7793e532977d06862ada36dac17ade1ed87dd15d909090",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "37093426",
+      "title": "Provide Examples",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/37093426.json",
+      "sha256": "155f59f3bdc3aa9a3b07ebfb17d0794406bf4f6cf4ca1d9598f2b2bad2a604b8",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "38057170",
+      "title": "Evaluate Quality",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/38057170.json",
+      "sha256": "6bf1bd5bd002266291c21bfb6804b2c558d3c5112b195f9a432cc2376e8a1618",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "37093446",
+      "title": "Divide Labor",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/37093446.json",
+      "sha256": "807d407824d2076f69cfaadf0e18a1c0ef14eca16e7087015043a70a437959b9",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "41760548",
+      "title": "Applying The Five Principles + Worksheet & One Pagers",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/41760548.json",
+      "sha256": "4536822228be5eb8b04fdc4b800a85f4d1b7f2cb8482f214f9fa5e4f314f7d97",
+      "cueCount": 158
+    },
+    {
+      "lectureId": "37093534",
+      "title": "What are Tokens?",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/37093534.json",
+      "sha256": "1a61cbc57a12fd573164559fab74f042436f3b4b5df93897c05f11709ba33b37",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "37093540",
+      "title": "AI Hallucinations",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/37093540.json",
+      "sha256": "16cf60b6833fe5305a1739e0342cbb5a7673c9e5b99e9a870044c3b880232a77",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "37093452",
+      "title": "What is ChatGPT?",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/37093452.json",
+      "sha256": "5b206a8efa5e52cbaff4769ee2e50eba62bc945b5fa1fe810289a671cddbd296",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "46777369",
+      "title": "ChatGPT - Search",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46777369.json",
+      "sha256": "ed5c8d1458820398667c05b8874fe708ea3a9d03a33c9aa98384ed8b02b44aee",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "49251317",
+      "title": "ChatGPT - Deep Research",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49251317.json",
+      "sha256": "d39b46e39c461be23bc986f69fa55d0eb19f84083d53d2bee23e85a44ff20976",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "58178055",
+      "title": "ChatGPT - Parallel Threads",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58178055.json",
+      "sha256": "ddad1c0aa3a859a99f4eaa70d04398c8de70df8f7c3560416999c556d78cac7e",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "54676155",
+      "title": "ChatGPT - Adding Files",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54676155.json",
+      "sha256": "31e1b79eb68a021a4cde2bf5919dcc249e9811a1cd0ee9238b1840d0ff633163",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "49725289",
+      "title": "ChatGPT - Data Analysis",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/49725289.json",
+      "sha256": "018cb785929774b324edc13774c19188d3a6f708aade2d8673661cdf00715e46",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "40611478",
+      "title": "ChatGPT - Vision",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/40611478.json",
+      "sha256": "74a10c9bd79850a149a4369ce98e332ec00389406cc52065dd3fbf479f5f71a0",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "58180205",
+      "title": "ChatGPT & Claude Artifacts",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58180205.json",
+      "sha256": "fa6c93bebee2b194409b4c3f019f2fa0b8e7fd33be981d08aa1651cb6d099865",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "48151545",
+      "title": "ChatGPT - Memory",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/48151545.json",
+      "sha256": "74ab1835a054260e75b43241d0ad5576b871c52b6854f6428fafaecc97db6aec",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "54676053",
+      "title": "ChatGPT - Projects",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54676053.json",
+      "sha256": "e823ad9b285c847e1c8d22ff1310f644a62f13233b0572b778d787ba8cb990da",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "39480068",
+      "title": "ChatGPT - Custom Instructions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/39480068.json",
+      "sha256": "0805f580b774aa1c37596b60f266cbdbd348077a9f6a2f9ecf75a046a90185a9",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "39228730",
+      "title": "ChatGPT - Shortcuts",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/39228730.json",
+      "sha256": "89ab238bf58d0e48946e45388b5ebdd00dd20a6fc8aa032584cb0820a6b6def0",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "48151369",
+      "title": "ChatGPT - Scheduled Tasks",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/48151369.json",
+      "sha256": "24c0a1040cfd0793dcd5ecd6024c2521c8652122071c4d09c06c71466ea2346f",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "51999139",
+      "title": "ChatGPT - Agent Mode",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/51999139.json",
+      "sha256": "3e0a93299175b2978e7ce123fe9f903859a967f9e5b4119b630e9a2241677305",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "58216561",
+      "title": "What are Skills?",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58216561.json",
+      "sha256": "3c941e3768c50a5e15ccb706971ae25d702183ec320f8f27d0619fb3e79b8603",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "58216579",
+      "title": "What is Model Context Protocol (MCP)? & ChatGPT Plugins",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58216579.json",
+      "sha256": "ff1093acc0c88d85a5c92cbc8dd87f77df39ec2e10b636b04ab42b9929a0da68",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "58216605",
+      "title": "Connecting to a Custom ChatGPT Plugin/MCP Server",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58216605.json",
+      "sha256": "77501070de093779daa562d58c1c71502764719a47cec2be02b76a51b5ad96f7",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "44003766",
+      "title": "The ChatGPT Desktop Application",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/44003766.json",
+      "sha256": "04ac24da16165e10ea033168f1a7297c67d67daf9d69fd5cf94b14c588aded3f",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "58216701",
+      "title": "Computer Use within ChatGPT Desktop",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/58216701.json",
+      "sha256": "10a1bce63c4fd4c9e1fb6de3a829be18ee60760ef23183c16d505be824c7083b",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "58401749",
+      "title": "Introduction to Image Models + Resources",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58401749.json",
+      "sha256": "b6af7a57c663fa128597ada0f24b912d827d89d9377b1029ee705c1a31f9db7b",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58284309",
+      "title": "Image Prompting in ChatGPT",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284309.json",
+      "sha256": "c835126d6b4ad9ce3cac298c62ad893c208bf1e96da86c3f9632e2a753be07fb",
+      "cueCount": 102
+    },
+    {
+      "lectureId": "58284313",
+      "title": "Style and medium modifers",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284313.json",
+      "sha256": "172ac246fd565ee3ef7caf45fbb5022d6f9e32353d43bc28e0322028dbc67576",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "58284319",
+      "title": "Lighting, Color and Camera",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284319.json",
+      "sha256": "709cf87dcad13236aa206ff468a610f7b87fa15d78c20eab3d8697c57dae3494",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "58284325",
+      "title": "Meta Prompting (Prompting for Prompts)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284325.json",
+      "sha256": "2461cc59edc5fa5fe352d4e4055050a76829afb0afe2bf50a6a67d756f3195e3",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "58284333",
+      "title": "Explore Visual Metaphors",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284333.json",
+      "sha256": "8f5fd31775b3ab83ab3c59398aa7b30b99f906a9e210c090fa30a66fba1af0ad",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "58284335",
+      "title": "Style Unbundling",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284335.json",
+      "sha256": "a2a1f19d98f0f9c977d7a92ff4911b9be992e42d747d9aadebdad5ac460bbf77",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "58284339",
+      "title": "Remixing Styles",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284339.json",
+      "sha256": "41c0f38f00b83a5bd219c9b7c5ab5360b1c595a6641563b19a69dddc408052d0",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58284343",
+      "title": "Meme Mapping",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284343.json",
+      "sha256": "dd6dba0bfa359a420c68a046d8f2a1d79c676d4440ebf041e6dcec896b3cacfb",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "58284345",
+      "title": "Sketch to Image",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284345.json",
+      "sha256": "7544236f1c9194d9b5476e10656dfba7f2ba8adb5c6c13bffab2c41fc909c184",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58284349",
+      "title": "Guided Pose or Layout",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284349.json",
+      "sha256": "269c2b51d1fa94ecb09fff216c389d188a6b039c69b9eba7e427a0b840228342",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58284351",
+      "title": "Change or remove part of an image",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284351.json",
+      "sha256": "4fda9f49ca9c2b55544350fdc1f23a360280632fafebfe681f3d268b4a6cb3dc",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58284355",
+      "title": "Compare variations of a Prompt",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284355.json",
+      "sha256": "1b5c6e715de0689dca87ea12b8189ffb54a32d17e3737343eae0c582c30da95a",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58284357",
+      "title": "Consistent Characters",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284357.json",
+      "sha256": "c7b03ec4b3fe35420b8a958b4d5e574c8476d793f57fb0c8a3e438d0f621d4c2",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "58284361",
+      "title": "Product Placement",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284361.json",
+      "sha256": "b8215dac48ba52762cbf58fdb46a333e50fcdcea196715ada60871ad39a6327a",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "58284365",
+      "title": "Creative Seeding",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284365.json",
+      "sha256": "dbd1d4f9e71afc8ba80cd5627a421d0f62fbfff5f41be49323134b11ab3966fd",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58284369",
+      "title": "Brand Prompt Template",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58284369.json",
+      "sha256": "eb2988a7e46d418272799654db992735542480516ac311511a0965e0dab31273",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "58402307",
+      "title": "Video Prompting Lab",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58402307.json",
+      "sha256": "8c0c563270f00ca772eb3d86abaf6c4501297f3d04121a52e264ed243a41bfd5",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58556125",
+      "title": "Prompting Gemini Omni Flash in fal",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556125.json",
+      "sha256": "908fe28b7c3f9e9af7da4a08d354b3bc74d4b62515a2ec66352596c8cd334627",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "58556129",
+      "title": "Camera Control",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556129.json",
+      "sha256": "e2379b98129f512a20e58e6adb5fd58d2573ede7fd0bdb533b4a01e5a9ab1e5b",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "58556131",
+      "title": "JSON Prompting",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556131.json",
+      "sha256": "c7cbc66fc68006eba9ae75a118c611012262bd792379d264b0ab763eb7518550",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "58556133",
+      "title": "Multi-Shot Prompting",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556133.json",
+      "sha256": "6ca1d0e0a05f75092be71699f596f956d7e9231b0e8b1c8c3a6030c9cd77fdfb",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "58556135",
+      "title": "Image to Video",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556135.json",
+      "sha256": "1bfc34cdebc98140fd53114561ddbfea2e6d9e91d25a15a51ac39953b6cdba4b",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "58556137",
+      "title": "Frame to Frame",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556137.json",
+      "sha256": "12ad519aedc5ece6cd9fbfb25bbca2c217bf4171df0e688fe24d47f522ef6ed8",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "58556139",
+      "title": "References to Video",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556139.json",
+      "sha256": "769168daf5152526aa7e0c905d47e981314ff0660ba2d2960dbe8a324591debb",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "58556141",
+      "title": "Audio and Dialogue Prompting",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556141.json",
+      "sha256": "d74db27bf41f18e98dcd7e874fe0495a21365a71cea2f2e1ee95c60f394a9e7d",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58556143",
+      "title": "Video editing",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556143.json",
+      "sha256": "24790f6acfad926d0189195225adc630b097416b654ec79001ec9591e7371520",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58556145",
+      "title": "Creative Fanout Testing",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58556145.json",
+      "sha256": "17fb483afc6d7894159df7512ed5c37e724a454d64325728e7a869f1494e0862",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "58292777",
+      "title": "Introduction to Core AI Skills",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58292777.json",
+      "sha256": "e33ffb5c91598c01ab00eaa0c35266ad2188e42e94fe9a34ecfe5f8eb27aa91f",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "58292899",
+      "title": "Avoiding Bias",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58292899.json",
+      "sha256": "ec83977e4925aa363251187047b013a3c34f0be21953483fab0881d424fedb91",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "38261954",
+      "title": "Writing Clear Instructions - Specifying the Steps",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/38261954.json",
+      "sha256": "915f11569314f40d1e0caa7f5bc3158e7af591e18b0e734049d23c46f93de16f",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "37093626",
+      "title": "Meta Prompting",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/37093626.json",
+      "sha256": "2b6bec3cfac777954c47488a3f164bd4ac2255895c6df586c8d2d0774d833005",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "37093568",
+      "title": "Transforming Content for Your Audience",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/37093568.json",
+      "sha256": "e21e8d9bd0f6ac3688a0896d65f1ccd5515b7a8be0decb503444d0c0c2be669c",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "49729433",
+      "title": "Role Prompting",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49729433.json",
+      "sha256": "6810e2271309b570b81b1ae9ce7ab703e236d81c01219a41edcef6b086a5269d",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "37093586",
+      "title": "Ask for Context",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/37093586.json",
+      "sha256": "8e2d1b5255023d8f88b2464f44cdbf3815e575af385c8f8baf72b105dcbfc50b",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "58316977",
+      "title": "Key Phrases To Add To Your Prompts",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58316977.json",
+      "sha256": "4822aa4dc9b7385369c89a1fb120d45bf70059ae24f28b4079d0e23832d802d2",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "49728497",
+      "title": "Different Output Formats",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49728497.json",
+      "sha256": "193f71a95124062e7560b3ae804dcc2c1667b5e6f2f104cd59deea13b28b4d3f",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "49732613",
+      "title": "Overcoming the Token Limit in ChatGPT",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/49732613.json",
+      "sha256": "e80c0cd3cf4a19993a49f7adabb574fe2f91527923dd9ea8f32460c6dda8544c",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "37093634",
+      "title": "Least to Most",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/37093634.json",
+      "sha256": "58aacd2437c05921b22043b55854a4ab10502b07f73949da0ea26c5bc5ff9ccc",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "58316997",
+      "title": "What is Codex and /goal?",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58316997.json",
+      "sha256": "c062dda26606eb99acf015b05da67f4ded497546a631dd8e8ba6c4c8e6b7efb5",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "58317007",
+      "title": "Adversarial Review of Outputs",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58317007.json",
+      "sha256": "2191634f222eea71121e8426eabb7ba54bd592f40ad9c034885a712d41e0dd2a",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "40088942",
+      "title": "Pre-Warming Chats",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/40088942.json",
+      "sha256": "36c2553a0d2066ff1a832203569bf922f53c40d1731e9e1891776df0eb93ba67",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58328819",
+      "title": "Introduction to Jupyter Notebooks + Python - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58328819.json",
+      "sha256": "628a406b63c94482e774ea2d4fdb010b1ea798be8a672b8dd198d637dab2d974",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "49766311",
+      "title": "OpenAI Features - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49766311.json",
+      "sha256": "1f295984de025196ef91f2c5657db573fc8b7e62d6bed4765b6edb9f6effeff0",
+      "cueCount": 159
+    },
+    {
+      "lectureId": "49766473",
+      "title": "Setting up an OpenAI Account & API Key - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49766473.json",
+      "sha256": "9c5108a4e7703df8698de5161a2f367c041c6d9ebc5d483f3d604906d7211c4d",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "49766795",
+      "title": "Using OpenAI Playground & Exploring The Platform - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49766795.json",
+      "sha256": "208567e7fac53115ede847023c7374ee9ee27d08ca2599749e59201dd0778c79",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "49768369",
+      "title": "Responses API & Messages - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49768369.json",
+      "sha256": "7d0efce68836f94e4ef1d90fbdbf965ecdd5c93ddd78d09f17c64bf52a60d5e0",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "49766985",
+      "title": "Coding Notebook with Different OpenAI Services - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49766985.json",
+      "sha256": "57ecdc0ef504ed9d44dfd45eefc9b59316dbb9acd1e218151204a7ea02f12f3c",
+      "cueCount": 172
+    },
+    {
+      "lectureId": "49768491",
+      "title": "How to Count Tokens using tiktoken - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49768491.json",
+      "sha256": "26cbf262618d17c41e52a2faba65492d89e6b4f5858e03af24efde7614b4a951",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "49771039",
+      "title": "Managing The Message History - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49771039.json",
+      "sha256": "a08a99f758df12a53a22d97ad9a9a93f97a3582b6e007bcb5d470b7549342d65",
+      "cueCount": 129
+    },
+    {
+      "lectureId": "49771179",
+      "title": "What is Streaming? - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49771179.json",
+      "sha256": "57603dcc5fc1b443d8094d0cf83ccaa52eda9f26514b561f264106de2e9ba6ee",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "49858293",
+      "title": "Rate Limits, Retrying and How to Overcome These Problems - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49858293.json",
+      "sha256": "abc127f5172c68c68b8309eb0d7622a07027f7abc9caa1ea77523bd0a21990b4",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "49771297",
+      "title": "Chat Completions vs Responses API - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49771297.json",
+      "sha256": "11c47564f7fe6d1603299f88119403601558b3119de5e4e52550429c4993abc1",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "54880545",
+      "title": "What are Structured Outputs? - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/54880545.json",
+      "sha256": "73f06196a3b9b3ceebfb9f2aa87333833e5985a4656447386cc81a1656567699",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "46100001",
+      "title": "Structured Outputs for OpenAI - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/46100001.json",
+      "sha256": "91c99ec41cbd998bc26bb5db9cd5d9196bccdcb78eca6998fc2d1415ec86032a",
+      "cueCount": 91
+    },
+    {
+      "lectureId": "55032117",
+      "title": "Understanding Tool Calling - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/55032117.json",
+      "sha256": "b870b055130cdbc60c62c30c781bb60138c6e7961c1983275c4688b7b6843fc7",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "49849527",
+      "title": "Tool (Function) Calling - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49849527.json",
+      "sha256": "967a8320a1759ec8bb646839e7aff4c2e51cac25bfa3e497cb8ab4a9ebd03117",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "49858029",
+      "title": "Building a Simple Agent with Tools - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49858029.json",
+      "sha256": "f3ac0c8d6767c56a00a48cedab0db73b712569a819709df2526a6034960fe6d0",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "49953215",
+      "title": "Parallelization of requests with Async OpenAI - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/49953215.json",
+      "sha256": "b1f4eecaaf9730aa2ba2074025e03b402640957a1b0a357256b02161328dfd15",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "58461377",
+      "title": "Calibrated Decision Models - Decisions API - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58461377.json",
+      "sha256": "fb5f090404db8074c0b7f8860e4070f704668ce11ce25e56fd7e5c09a15f9e5d",
+      "cueCount": 137
+    },
+    {
+      "lectureId": "58405781",
+      "title": "Remote Code Execution (Code Interpreter) - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58405781.json",
+      "sha256": "e1890f5d6e382fd4b798fdfde9e11bef48fd5a84bb8f734b82250e01d2390796",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "58405785",
+      "title": "Computer Use - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58405785.json",
+      "sha256": "9cde0edd66d6ffc62a8233641de6c7b4fdfdd90cd5d97cd03c2847d95e1581b0",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "58405787",
+      "title": "Managed Agents - Agents API - Coding",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58405787.json",
+      "sha256": "95e66f471d546ceb29a7d923df3a345ae837a82ad66cb4a024651797eb9fd383",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "54897459",
+      "title": "Introduction To Retrieval - Coding",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/54897459.json",
+      "sha256": "3a371de74a00863e4cd3e81550408053e2363449d6ef6671be18e96ac7ba8bfc",
+      "cueCount": 285
+    },
+    {
+      "lectureId": "49848237",
+      "title": "Understanding Vector Embeddings - Coding",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/49848237.json",
+      "sha256": "c166f5a6f721213a298938a315b66572e3c31f36778dc53c3236a0ddfa7a1ad3",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "38471426",
+      "title": "Retrieval Augmented Generation (RAG) with Vector Databases - Coding",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/38471426.json",
+      "sha256": "6618dbc0b2f65ac44cd5fc631a360985e612c02f211a61b3a5e31a3441f0b509",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "54736557",
+      "title": "Introduction to Hybrid Retrieval with SQL filtering & Embeddings - Coding",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/54736557.json",
+      "sha256": "732a3c898b4409a9f5e51a0f078055a5dec37a4b9e8ac583b840e2e3d7a75f65",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "54936093",
+      "title": "How to Evaluate Retrievers - Coding",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/54936093.json",
+      "sha256": "3bfd22e46bea08569fd215c7f42f2334c755204c87ec8b2fedcc580ed88298b4",
+      "cueCount": 182
+    },
+    {
+      "lectureId": "54897481",
+      "title": "Extra Notebooks for Advanced Users - Coding",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/54897481.json",
+      "sha256": "dd56bd4f45a542d79b720342bba0a92293d8d121a883154534525ccd724e30d6",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "55073611",
+      "title": "AI Agents and Workflows - Coding",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/55073611.json",
+      "sha256": "c5527d2c10911a63739640495dd0dcbd59d42bae561323bde0f4e12b30e34d4d",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "54736481",
+      "title": "Multi-Source Customer Support Agent - Coding",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/54736481.json",
+      "sha256": "e10f2efb3af6a0da1976fe9e65d61e0fef4f96f7df7117b24c7a44faefe0e97b",
+      "cueCount": 322
+    },
+    {
+      "lectureId": "55073907",
+      "title": "Introduction to OpenAI Agents SDK - Coding",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/55073907.json",
+      "sha256": "b4df7c3183f99e3bc59c497332cdbea77fa3d29be1cca2455bcadfdf7b89b3c2",
+      "cueCount": 215
+    },
+    {
+      "lectureId": "54736499",
+      "title": "Exercise - Blog Post Generator Agent (Workflow) - Coding",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/54736499.json",
+      "sha256": "fe6159298c1490308c8a51783bcd0510997a539cd36b6bd1cc61a06ee54307d3",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "55292971",
+      "title": "Building a Coding Agent - Coding",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/55292971.json",
+      "sha256": "551d3b3ec7e7b95ef2a4dccafe936663b4f2b78d45edb6780f2301a1e4f71d10",
+      "cueCount": 321
+    },
+    {
+      "lectureId": "58405845",
+      "title": "Introduction to Agent Architectures & Patterns",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/58405845.json",
+      "sha256": "35dd3923354cd0d8bcb2f504d4ee3c92f991e48287045f0508d094727fe9c120",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "48193107",
+      "title": "Prompt Chaining - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/48193107.json",
+      "sha256": "5c07182260313f028ead6424236f5298fc2e5a339452c929d3ca82635f5e5e77",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "48193123",
+      "title": "Routing - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/48193123.json",
+      "sha256": "f9bca221bc3a8275cc8204c2125619b7d4dbed9c3779501d8d06c99f65f45db1",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "48193151",
+      "title": "Parallelization - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/48193151.json",
+      "sha256": "23a6a74b87e54c1fe9bdebb66768e9d247fef4f5f24d1abf940470e6619ce098",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "48193157",
+      "title": "LLM Orchestrators - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/48193157.json",
+      "sha256": "c8178793440586f8ff2164ce4dbe110ab4469bec61548a55d9972f30a4514347",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "48193181",
+      "title": "Agents - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/48193181.json",
+      "sha256": "435cda2c8b018f876f671fb0e424b904b7c0d10d8235daf99240c8301dd908a3",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "45134199",
+      "title": "Mixture of Experts - Aggregator",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/45134199.json",
+      "sha256": "81bee2f90a19647462e4235cc086ff402e3e03417fee26936df12a1d444cb0c1",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "49256201",
+      "title": "Evaluator Optimizer - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/49256201.json",
+      "sha256": "20c65373f803be9871bc91cd6579e71e09c6eae1a898842055f222399b38d208",
+      "cueCount": 191
+    },
+    {
+      "lectureId": "45134561",
+      "title": "Additional Agent Architectures - Coding",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/45134561.json",
+      "sha256": "f7ea7a2406f1f1866bbb9179f743a831e34267eb7c8f6e7763490c3de7b20cd8",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "44743523",
+      "title": "Role Prompting - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/44743523.json",
+      "sha256": "01c94107048a54b6f09ae24b60ef2479d5c191b9854000e698adffbe39c7313a",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "44743531",
+      "title": "Few Shot Learning - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/44743531.json",
+      "sha256": "1c879701c54a51ae94f9777f8ba906e7a05e964501f51206f606a25ee76cbf60",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "44743515",
+      "title": "Emotion Prompting - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/44743515.json",
+      "sha256": "b6774382fad410898d339da6ba982499eefe81b919749f98e1161e7eea7b8001",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "44743501",
+      "title": "Chain of Thought - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/44743501.json",
+      "sha256": "f82e63b2e6006ac49ba1037574766f27c6a527c27a831e29ec7366eef7a181a3",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "44743539",
+      "title": "Self-Consistency Sampling - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/44743539.json",
+      "sha256": "6103999ab2a130b7ce8135f62ce1dfc81a4759d6585e2a669db9b426b574ee47",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "37093638",
+      "title": "Reason and Act (ReAct) - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/37093638.json",
+      "sha256": "f2505c031cfdc2db2fb61c15b9a9503c899a494c30fc86e4b9d9a9291fde233b",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "46777459",
+      "title": "Personas of Thought - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/46777459.json",
+      "sha256": "ae104ccd2e5fb8e8ddaa3c652dd7a4d0e8dd1dee305e274a9a8f751a8cf9b388",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "38066820",
+      "title": "Prompt Optimization - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/38066820.json",
+      "sha256": "ca073ca04620f64158201a47108379402bcf226e1697dcd1c8bf17ddcff8207f",
+      "cueCount": 112
+    },
+    {
+      "lectureId": "46578853",
+      "title": "What is Prompt Caching? - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/46578853.json",
+      "sha256": "1633a73b264bfaa98360a0e9fb065914e888a0fd1257787e9126848a47f899f1",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "46578861",
+      "title": "Prompt Caching in Practice - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/46578861.json",
+      "sha256": "544a2ea1d173e9d6ba5442dd779917314b265e45c0e90e4728fc155127cc431e",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "46599965",
+      "title": "OpenAI Realtime - Example - Coding",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/46599965.json",
+      "sha256": "1de7b990b70830e19db348155d165fe47dc81c5a065b86eee3d003e7570bdf94",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "58459291",
+      "title": "Exploring Other Providers",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58459291.json",
+      "sha256": "50705dbb33e84a49fc320d366ab4a1fbc6af363a2597bfda53aa72a710471ab5",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "58459355",
+      "title": "What are Model Gateways and Model Agnostic Frameworks?",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58459355.json",
+      "sha256": "b634c2a207bc00bc933eef015320859b396505678528536981dc77f69ddbcb68",
+      "cueCount": 176
+    },
+    {
+      "lectureId": "58462007",
+      "title": "Exercise - Anthropic Console + Messages/Agents",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58462007.json",
+      "sha256": "43c10036ddfb8889a72f272e2767dd837479196542ed6fd4372211ba142218be",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "58479769",
+      "title": "Using Gemini for Video Analysis",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/58479769.json",
+      "sha256": "ecd4f96d4a540c6d9c98ef512bb8863022419b47ad4e4e37e7c4b3419a024924",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "39480266",
+      "title": "What Is LangChain? - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/39480266.json",
+      "sha256": "4cdbf25fd506fd594e189a85ca2e65ce695b05901a4ef047d2a9105ff2f3b399",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "39483826",
+      "title": "Installation - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/39483826.json",
+      "sha256": "b35222654539e01ca4a464cb8cefd374a4f8dafa55bc5991c6390bf64c55b2d1",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "39483988",
+      "title": "Chat Models - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/39483988.json",
+      "sha256": "e999cba585b72c739319114700cfad823fc840290cd8520d648079d08293be4f",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "39484750",
+      "title": "Chat Prompt Templates - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/39484750.json",
+      "sha256": "77b35254e9044b02ff13c489d2595d5429185897971c845779ffcfc6bb0c36b4",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "39490202",
+      "title": "Streaming - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/39490202.json",
+      "sha256": "7eda24810d684d87108114fe47a98f43856467bc553d5355afe39032682994e7",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "39490346",
+      "title": "Output Parsers - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/39490346.json",
+      "sha256": "53725770b0b2d320b1e94de1ad6783e506ffb28a62513ac0dd417c908b71b09b",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "40086782",
+      "title": "Summarizing Large Amounts of Text - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/40086782.json",
+      "sha256": "0b3c8980a52657027c1925ef402e854789927a847ed629eedd8b17abbd263093",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "40086802",
+      "title": "Document Loaders, Text Splitting & Creating LangChain Documents - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/40086802.json",
+      "sha256": "a07d47b6d16addd6747c82f590fd19a6543d243867ecc8cf4bb4a98814c673f1",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "40086834",
+      "title": "Tagging Documents - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/40086834.json",
+      "sha256": "37214ff8b3160eb471f399aa7a7c62eaffe0876501d3afb6031b7b837deed29f",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "41091742",
+      "title": "LCEL - The Runnable Protocol - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/41091742.json",
+      "sha256": "159fa5e8d4e12360b4b5f6e36fc55136351d54373d3b3d74f027daf14b01712f",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "41091716",
+      "title": "LCEL - Chat Models, itemgetter & RAG - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/41091716.json",
+      "sha256": "623bfa5a109b7e67a0a55b49894defbd99b10091665cb20238165487fb6f5a25",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "41091702",
+      "title": "LCEL - Chat Message History & Memory - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/41091702.json",
+      "sha256": "33a37a6894e404abe8bfd45141452ee1ddd38ad43cb7e8c327cc41c0de4010a3",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "41091708",
+      "title": "LCEL - Creating Multiple Chains - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/41091708.json",
+      "sha256": "8688829b36e725ed87d34aad897b89aea0e70d9e92b0509fe9b72d199d217217",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "41091692",
+      "title": "LCEL - Conditional Logic, Branching & Merging - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/41091692.json",
+      "sha256": "fc66a144effce28334890a6b94e2ede39b5b4db1877e37ff33f34743307187af",
+      "cueCount": 61
+    },
+    {
+      "lectureId": "42637624",
+      "title": "LangChain Vector Databases + The Indexing API - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/42637624.json",
+      "sha256": "661848a005f0a922515f1b5b8f3a68cda1a02fc1ea32f2aafff2e878a34ac622",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "43476028",
+      "title": "LCEL Configurable Fields - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/43476028.json",
+      "sha256": "5cb728686b4475aa47bfeeae8d5cc1af648f28fee130afd23e0caa3d2046a290",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "43476140",
+      "title": "LangChain Agents & Tools - Coding",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/43476140.json",
+      "sha256": "26cc2bdb5328e9b115686131c29ea8eed40767948f2f48dec5c0f859101b1855",
+      "cueCount": 147
+    },
+    {
+      "lectureId": "44546483",
+      "title": "Introduction To LangGraph - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/44546483.json",
+      "sha256": "c4c2dee3a787d2d6dd59e26c042c85bafcaac2a3fa34a18ad749047d51e5d9ed",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "44546501",
+      "title": "Simple LangGraph Flows - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/44546501.json",
+      "sha256": "38f3c7efb728b168e8556698b745a360a337fb3268e177e1d85abccf464fb171",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "44546519",
+      "title": "Tool Usage and Persistence - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/44546519.json",
+      "sha256": "35b70ec2e51371ac8dff5486d75d540df18280bfb79541842579239e7413689f",
+      "cueCount": 157
+    },
+    {
+      "lectureId": "44546551",
+      "title": "Human In The Loop - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/44546551.json",
+      "sha256": "12edc0d8964cd57036a482395cd003b749f194e678494e2a62b75a2bbd75f0e1",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "44546617",
+      "title": "Manually Updating The State - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/44546617.json",
+      "sha256": "be6320d48667e360d2a5f2e94083434a4d0bfcffabadd31a914401ce153f3a6d",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "44546633",
+      "title": "Customizing State in LangGraph - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/44546633.json",
+      "sha256": "d3c46b4ff24064a628e2434b944e97f6ca36909d26760454776b4a4615ce8f2b",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "45132999",
+      "title": "Time Travel - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/45132999.json",
+      "sha256": "665d8092c52e97513c22da040058eb5fafcd284947d85c49c52e540d08c04f44",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "45133639",
+      "title": "RAG in LangGraph (Self Corrective RAG) - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/45133639.json",
+      "sha256": "61831dac90ebe95ac50c72b299350b00c52d89fbb67b03f5d36fb09bdf1f0715",
+      "cueCount": 155
+    },
+    {
+      "lectureId": "45132979",
+      "title": "Extra Content To Explore In Your Own Time Advanced Branching/Subgraphs - Coding",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/45132979.json",
+      "sha256": "bc9717bc1002ebf6cb779a1ffaed5a4373cc651041583967793abf27aa90653a",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "41091798",
+      "title": "Tell me a funny joke",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/41091798.json",
+      "sha256": "ec477a9b268e9a8b84026d45497a593bb04e82a2b290ca790e82349a84d57693",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "46269699",
+      "title": "Write a PRD",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/46269699.json",
+      "sha256": "afb5f840d79228930384a5cb52441d99f61550980911b8c8d74437bfe6f5bb76",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "46269689",
+      "title": "Summarize a News Story - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/46269689.json",
+      "sha256": "75a41d85ee7ea42c1fdfcce29873ea91e9a881cc9a73e910ac482f5eef7d5555",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "39009716",
+      "title": "Summarizing An Entire Book - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/39009716.json",
+      "sha256": "70ac3785b1898b4f557fe8f235e9648e39bbdc92ba239b30f09b7b4f9d99d872",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "37093676",
+      "title": "Review Classification - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/37093676.json",
+      "sha256": "eccb7a4269fc177c90f07218cd74ebfd9b47b1ac92a389ebcf7622cb7871d700",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "38470422",
+      "title": "Using LangChain + Llama3 Locally with LMStudio - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/38470422.json",
+      "sha256": "517f982b9c4036e2b21b19f4ed4f87f65eabb9b243efd08f78e8caf870a47954",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "38470710",
+      "title": "Transcribing audio from a Youtube Video - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/38470710.json",
+      "sha256": "4b81afdf90de30e4b83ed606a168d897a71e7d4d7cdd466054eacffd3cc215e2",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "39502090",
+      "title": "Fine-Tuning on Writing Style - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/39502090.json",
+      "sha256": "5af63b13fd169a3011b4087f15e7587659acf36ff0a97b957689e7a0ed09d3de",
+      "cueCount": 128
+    },
+    {
+      "lectureId": "40088828",
+      "title": "Social Media Posting - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/40088828.json",
+      "sha256": "e0a9db966f2b6b9672375310af1ab0c3251937a7e0d9e1a35548260ad4bc39a7",
+      "cueCount": 83
+    },
+    {
+      "lectureId": "49953197",
+      "title": "Progressive Summarization - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/49953197.json",
+      "sha256": "552303b996a514e11529c83a39e8852d3add852a329367242d1bfe1d12170c82",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "43342618",
+      "title": "Reverse Engineering a Publication - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/43342618.json",
+      "sha256": "9704d24c73e363b2fa2bed0c89dba8aab1ee29bee78aa9a02edd7466e970807c",
+      "cueCount": 143
+    },
+    {
+      "lectureId": "44325928",
+      "title": "Qualitative Analysis- Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/44325928.json",
+      "sha256": "5f84fe85d074c76c6f9cb518d3b11a8158c0bf4a199c6bd6d0d8c9e9bc1c30a1",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "44325936",
+      "title": "Claim Detection - Coding",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/44325936.json",
+      "sha256": "607e25fa2e4d9044fa3a5be93bf5a6e0f4f3275570898dcfc980d003ff73df20",
+      "cueCount": 101
+    },
+    {
+      "lectureId": "46269727",
+      "title": "What is Flux?",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/46269727.json",
+      "sha256": "7c178d3d1172d3644ff72ce4aef1b9eb311352186e7319899e656318e11d9aa1",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "50700339",
+      "title": "Fal AI Playground",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700339.json",
+      "sha256": "352a9aa135e3fbaacf247336cfa132d5c0f59937f3d74a9e37b2b34c3c8e89e9",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "50700343",
+      "title": "Text to Image with Flux",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700343.json",
+      "sha256": "898cde73337644bef0b108ace470323a44afb0b9be8aad0f5157510a0026c028",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "50700347",
+      "title": "Async Text to Image with Flux",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700347.json",
+      "sha256": "49d86e165ee7aca6ad7865c08ea6c101f17ed2bd869c71e4ae554a8f0125c88c",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "50700351",
+      "title": "X/Y/Z Prompt Grids",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700351.json",
+      "sha256": "45240e9e2b9745b887791a5afde521ba66ff82b85526350763bc35ec63d2a68c",
+      "cueCount": 169
+    },
+    {
+      "lectureId": "50700357",
+      "title": "Image Upscaling with Clarity",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700357.json",
+      "sha256": "49f530795bf8624955fc21f35f3307cd312dc684fe9fcfed712afaef7e5e0684",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "50700361",
+      "title": "Image to Image with Flux",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700361.json",
+      "sha256": "40bfef90b97e8227a30e6c316de4f9bef7e846fc6185c6c208bb2f667b43de49",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "50700365",
+      "title": "Image Editing with Flux.Kontext",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700365.json",
+      "sha256": "f542ca034e7fcff36bbc83842556ac70064066264fa98e48681ac45c579bb055",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "50700367",
+      "title": "Advanced Inpainting with Flux",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700367.json",
+      "sha256": "3862a97638d4802b2a7cda3eda28949e16813148ceae5ab42e1ec6215563c02d",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "50700371",
+      "title": "Draw Image Mask with Gradio",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700371.json",
+      "sha256": "a61ab58048ae5eff25300b65ab3c0bc439f896ab31d711ecd065934e25371eff",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "50700375",
+      "title": "Segment Anything Masking",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700375.json",
+      "sha256": "b31e60211042dfba8a9e09f05f39a9ccfdfb5865e18a6b16dadb786b816132bb",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "50700379",
+      "title": "Advanced Outpainting with Flux",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700379.json",
+      "sha256": "bb98ed8315ad9bacb2c293e488ef3d6ba48ff22c9b60f8bf9503e71525e4aef6",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "50700381",
+      "title": "Consistent Characters",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700381.json",
+      "sha256": "ca1de083646e592ae452480f70e4f368ab92dae34c019cf2f292b48623eb6672",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "50700383",
+      "title": "ControlNet with Flux Pro",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700383.json",
+      "sha256": "10f109e4bc58c046279d9b1cd4f64f0afed504b1f05e746a3e042bd8a163bf75",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "50700385",
+      "title": "Fine-Tuning with Flux Lora",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/50700385.json",
+      "sha256": "4dd3f06a42f84b2f0663ec818916543d1aa17d462574998b796640cf6da8c04f",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "48606601",
+      "title": "Image to Video with Kling AI",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/48606601.json",
+      "sha256": "4fde9e24c23b54d27aa90d6ee866799014eedeb1dd4217e79188d328498ae4a6",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "43342454",
+      "title": "What are Evals (Evaluations)?",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/43342454.json",
+      "sha256": "321aebf391e714111704f2b412ff8cc15239d962791526199005812d15fe74aa",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "41918608",
+      "title": "LLM & Image Model Performance: Advanced Evaluation Strategies - Coding",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/41918608.json",
+      "sha256": "a5c8cc586faf0a4c54b8ae71ffe63b474fb888d908b6daba2ad05648becce3bf",
+      "cueCount": 236
+    },
+    {
+      "lectureId": "42183042",
+      "title": "Prompt Testing in GSheets (without code)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/42183042.json",
+      "sha256": "e9ec1ce50ab6c987ddb6e0eb6cc17f569fe778c746994327c86bbfaf3554304e",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "44009372",
+      "title": "Prompt Optimization with DSPy - Coding",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/44009372.json",
+      "sha256": "dcbcadea89329dd45aae69f157f9ca30f2ee598d3059dc9d1e3a7e7642c0bb29",
+      "cueCount": 310
+    },
+    {
+      "lectureId": "44009406",
+      "title": "Eval metrics with DSPy - Coding",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/44009406.json",
+      "sha256": "c95b28c8dfff4c1c1fe9f016fe93ad270d2d14d167f566a24e77089e842d5186",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "44913097",
+      "title": "Prompt Optimization: 5 Principles of Prompting - Coding",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/44913097.json",
+      "sha256": "aa3ec1e8e9421a0ee2ebfe9187de1b3284f86d04ed96d99e1d19eddbe2f6e4e7",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "44913117",
+      "title": "Prompt Optimization: Advanced - Coding",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/44913117.json",
+      "sha256": "5e2154a9e34bda92b49291d17d4364d1783f20bb6754c560fd5cd2a041510462",
+      "cueCount": 224
+    },
+    {
+      "lectureId": "52074437",
+      "title": "DSPy Primer (with the Every team)",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/52074437.json",
+      "sha256": "92a34b4e9d161395adc0f398d3b6682b1a5c2a9287055775ae8697b37c8c72d6",
+      "cueCount": 1097
+    },
+    {
+      "lectureId": "44451730",
+      "title": "Free PDF Prompt Engineering Book (CH01)",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/44451730.json",
+      "sha256": "030ad1ac60b6ef0639b21b1214b7ce292e6a50a729226f2874b6e7042ca7e375",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "38066616",
+      "title": "Sources of Inspiration",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/38066616.json",
+      "sha256": "80b6daba551bf5a29e6b2e2fd78a220f3cb7470e8f54a8e1975aa3b88224b4a0",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "37093706",
+      "title": "Next steps after the course",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/37093706.json",
+      "sha256": "b061185186414d1dbde015a1231df83f2f1f14db86450e1def0487ac7fbba122",
+      "cueCount": 11
+    }
+  ]
+}

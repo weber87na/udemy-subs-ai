@@ -1,0 +1,89 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "6795111",
+      "title": "AI in C# using the Microsoft Agent Framework",
+      "videos": 127,
+      "translated": 127,
+      "cues": 13669,
+      "durationSeconds": 94293.262,
+      "articles": 1,
+      "pending": []
+    },
+    {
+      "courseId": "7260843",
+      "title": "Mastering Microsoft Agent Framework in C#",
+      "videos": 46,
+      "translated": 46,
+      "cues": 4359,
+      "durationSeconds": 30350.338999999996,
+      "articles": 1,
+      "pending": []
+    },
+    {
+      "courseId": "7176862",
+      "title": "Building a RAG application in Python",
+      "videos": 75,
+      "translated": 75,
+      "articles": 0,
+      "cues": 6970,
+      "durationSeconds": 34372.39300000001,
+      "pending": []
+    },
+    {
+      "courseId": "6757979",
+      "title": "A deep understanding of AI large language model mechanisms",
+      "videos": 320,
+      "translated": 320,
+      "articles": 9,
+      "cues": 63429,
+      "durationSeconds": 327159.3490000001,
+      "pending": []
+    },
+    {
+      "courseId": "5637510",
+      "title": "LLM Fine Tuning on OpenAI",
+      "videos": 10,
+      "translated": 10,
+      "articles": 1,
+      "cues": 1513,
+      "durationSeconds": 6508.479999999999,
+      "pending": []
+    },
+    {
+      "courseId": "7190737",
+      "title": "AI Document Intelligence: RAG, Agents & ML Data",
+      "videos": 91,
+      "translated": 91,
+      "articles": 0,
+      "cues": 4595,
+      "durationSeconds": 42780.658999999985,
+      "pending": []
+    },
+    {
+      "courseId": "5705906",
+      "title": "AI Influencer: Build a Social Media Brand",
+      "videos": 40,
+      "translated": 40,
+      "articles": 3,
+      "cues": 2977,
+      "durationSeconds": 13391.208999999999,
+      "pending": []
+    },
+    {
+      "courseId": "5238734",
+      "title": "The Complete Prompt Engineering for AI Bootcamp (2026)",
+      "videos": 198,
+      "translated": 198,
+      "articles": 2,
+      "cues": 15173,
+      "durationSeconds": 72938.58299999996,
+      "pending": []
+    }
+  ],
+  "videos": 907,
+  "cues": 112685,
+  "translator": "Codex",
+  "translationApiUsed": false
+}

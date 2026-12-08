@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7260843:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7260843",
+    "slug": "mastering-microsoft-agent-framework-in-c",
+    "title": "Mastering Microsoft Agent Framework in C#",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 46,
+    "articles": 1,
+    "cues": 4359
+  },
+  "lectures": [
+    {
+      "lectureId": "59045741",
+      "title": "Where to find the code?",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "57108123",
+      "title": "OpenAI Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108123.json",
+      "sha256": "a2eeee501d26c55e44a69da63f83dd3f60c521a56f91675b5b8e4f9cc6c06ad0",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "57108149",
+      "title": "Azure OpenAI Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108149.json",
+      "sha256": "6df4bbd27b9c5cf2e7933a0d7741391e7abc464bb5eb3e08c2518963d97d82b7",
+      "cueCount": 94
+    },
+    {
+      "lectureId": "57108155",
+      "title": "Anthropic Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108155.json",
+      "sha256": "a94613105e599c483d5fb38a3f7f3dbea706c31e59632905a7b1dab1507187c8",
+      "cueCount": 140
+    },
+    {
+      "lectureId": "57108165",
+      "title": "Microsoft Foundry Setup",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108165.json",
+      "sha256": "61c82fa0db7a9adccd8c63bc38421c7435b05b7d45a5e22c4706e8fc85336a40",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "57108159",
+      "title": "Google Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108159.json",
+      "sha256": "2cfe4a0ed7c5eec73f3e0c505dbcf5c005d643a09bf3216688bedbe4e7f500f8",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "57108175",
+      "title": "Grok Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108175.json",
+      "sha256": "5e8a2cb59754c78030705c9ad191ea4bf2cdf3632fbe7dd09a0ffec1d26808bd",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "57108181",
+      "title": "Mistral Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108181.json",
+      "sha256": "ce04f6d86f78c67829d3ecc154bae5236ad25b76aca1fbd3c7f3d02c298f555c",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "57108195",
+      "title": "Microsoft Foundry Demo",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/57108195.json",
+      "sha256": "68a92db4477ee72754b89f3b881b54271c9aff6dab02389ffd257f4581fff6d8",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "57108207",
+      "title": "Ollama Demo",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/57108207.json",
+      "sha256": "ab44f9096b1371e8a952abf0c7dd51dc2884872138c438656731bb5f3ad643cb",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "57108213",
+      "title": "Microsoft Foundry Local Demo",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/57108213.json",
+      "sha256": "2ca0be84d7f13ab5014957041e4cae7d25c0649d26e2f356d438f90cfa49fe28",
+      "cueCount": 152
+    },
+    {
+      "lectureId": "57108219",
+      "title": "Streaming Demo",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/57108219.json",
+      "sha256": "251cfd1f8dfc63d4fcf15475eea528e17c12e971e3ebe0f350a8cd610d09f005",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "57108225",
+      "title": "Chat Conversation Demo",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/57108225.json",
+      "sha256": "b0b916018b62da4e5fdcdbb33ba67fe7b5a66d7dc7bc0b6a7ba7d652ba4703ca",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "57108231",
+      "title": "Simple Agent Demo",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/57108231.json",
+      "sha256": "3c059a9a2653e99a34e41c0cc7d7cbc082ffc0aa9c737558e2271228ec6fc507",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "57108247",
+      "title": "Function Call Demo",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/57108247.json",
+      "sha256": "c6355786a3c03ab862fb11365484d6b8e832273aa1708fbb078265a8d42bba50",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "57108253",
+      "title": "Code Interpreter Demo",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/57108253.json",
+      "sha256": "c89580069b36eaf940abae649b1f9e9d57345c8f2967db123f5d55fe95b73b1e",
+      "cueCount": 93
+    },
+    {
+      "lectureId": "57108261",
+      "title": "Web Search Demo",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/57108261.json",
+      "sha256": "7d680163f279bef6957e4a5ffb94ba4711feb9a0d4c5de48a0200f1b83278dcf",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "57108267",
+      "title": "MCP Demo",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/57108267.json",
+      "sha256": "88aa40aae3439c41c25cbe87d413c55f7a23b14d6fb86361ea73b39dd36a254b",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "57108279",
+      "title": "Agent as a Tool Demo",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/57108279.json",
+      "sha256": "c648cf2fae018445cce0b5f98c761621cfafd5ab60ab61ab6592d1256a26a444",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "57108289",
+      "title": "Structured Output Demo",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/57108289.json",
+      "sha256": "92133427eb878ef3de734c265adf91cf5599f11eeeab5f97cccf5ff48f6de9c7",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "57108299",
+      "title": "Embedding Demo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/57108299.json",
+      "sha256": "216a245a72214f2c7b22697ca754be93e3888178be9cf8b16a8c91fa7de8148c",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "57108307",
+      "title": "Vector Store Demo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/57108307.json",
+      "sha256": "9f4acf3f9e688655ca48eabf3ffe22b3e845bb625507c97764190b6003e39838",
+      "cueCount": 166
+    },
+    {
+      "lectureId": "57108321",
+      "title": "Semantic Search Demo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/57108321.json",
+      "sha256": "4dde44762a62a59272caf6e8f173a9aa08b7277f6260cb2a8f7dea96499e777a",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "57108329",
+      "title": "Agentic RAG Demo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/57108329.json",
+      "sha256": "0b78926e7205309cc9af368002b4b4465f01b46935846a4a0bcc0cd7f3e9df0f",
+      "cueCount": 106
+    },
+    {
+      "lectureId": "57108351",
+      "title": "Reasoning Effort Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57108351.json",
+      "sha256": "b0a60dff3aa1aa2db02f296059bc39f576616cb0d11f1bbf5a2015c3f5a9bcde",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "57108361",
+      "title": "Model Image Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57108361.json",
+      "sha256": "4f08af4e549db8edf47886f5c5e93cc280740abff0f66d42f612bbc9b21d7517",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "57108373",
+      "title": "Model PDF Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57108373.json",
+      "sha256": "d87354777276f8ac491be5760aa4492d2b76c4cc6e7ae61fc914ef9f0c6dea91",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "57108387",
+      "title": "AI Context Provider Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57108387.json",
+      "sha256": "98501eceb081cea309c79c349d720b7d0d5dc27ff9178edcedd3aecb5c1a24c6",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "57108407",
+      "title": "CosmosDB Chat History Demo",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/57108407.json",
+      "sha256": "a68ab3b2a1ae95e0b0e9707fecc19b9f19a9d2a2963b01fd5ef479d176fbaf9c",
+      "cueCount": 367
+    },
+    {
+      "lectureId": "57108413",
+      "title": "CosmosDB Semantic Cache Demo",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/57108413.json",
+      "sha256": "a9a0a537abe37fc4c1882440f149606eeb3e8306ff8ca0f3a6ff3d2df8c0ff20",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "57108431",
+      "title": "AGUI Server Demo",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/57108431.json",
+      "sha256": "7e0770ff1cf2a29cab00c883724fb1072bb59f850e58057c39e0be444e47fdf2",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "57108437",
+      "title": "AGUI Client Demo",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/57108437.json",
+      "sha256": "0e8a09b00e136ac80c3d83c1591edb1ca21bb54cda6ea182afe8fed1cc18c2bb",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "57108447",
+      "title": "DEV UI Demo",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/57108447.json",
+      "sha256": "2f9a33c4a717b85bd45d31a69ab8761ff12a9c88a1e3039455d4cc2e4e595516",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "57108449",
+      "title": "OpenTelemetry Demo",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/57108449.json",
+      "sha256": "280eb3fa5b81f921fe1f9d4eb731da3a51ba286b96b2a8ad4d5ae6ba5e927c5d",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "57108461",
+      "title": "Working without AI Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57108461.json",
+      "sha256": "617f0a15271e9feae0091da46a317eedc108ef67fe5cb0cc44849c314703eb4f",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "57108471",
+      "title": "Sequential Workflow Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57108471.json",
+      "sha256": "76439aba91795189e7bf8e2eea17470e9ef8bd8888f84e8b3992d8fc8b144919",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "57108473",
+      "title": "Concurrent Workflow Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57108473.json",
+      "sha256": "c3362ad861708116b61885f33fde599538cf08fe3caf5917d0ac048d9a793c70",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "57108481",
+      "title": "Handoff Workflow Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57108481.json",
+      "sha256": "7f1cfb64cbfa737955c718fa7c5eabe8fbbd5151b475dd67c9f15cead3e6c28c",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "57108501",
+      "title": "GroupChat Workflow Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57108501.json",
+      "sha256": "a013ef6014d4c8c4a3cc6d34515326bb9afa74466ff35611315e6ecf90d879ae",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "57108523",
+      "title": "Human In the Loop Workflow Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57108523.json",
+      "sha256": "0fa66a28fddce85772d96154e8b72dc1f8e35cb22a14cf30c44ce361df3d216b",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "57108545",
+      "title": "Agent Skills Demo",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57108545.json",
+      "sha256": "99ee2a22b411f938b614c2275f414df53b8bb0d5077ac82dd2c0f6d99b602e87",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "59094563",
+      "title": "Image Generation with OpenAI",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/59094563.json",
+      "sha256": "a58c82df19c65d4bc9655372e6d4dbad2075ce269f6cc17aebeb8ef0c7d8e94a",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "59094573",
+      "title": "Image Generation with Azure OpenAI",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/59094573.json",
+      "sha256": "b5dbae2e0022492e86611ddb6defde764e445c87c1cc7db0ee5065acfaf6f1be",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "59094597",
+      "title": "Using GitHub Copilot",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/59094597.json",
+      "sha256": "1718bf2b053258d83093ad4cc07d3db1db8df49b9791ce0f58b4f2e1d958be32",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "59094585",
+      "title": "Using Model Router",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/59094585.json",
+      "sha256": "6e51cb3e722bb5015088a2b1aa4cea6f1f1d39cd0050bd349cf4440ad59a7608",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "59094601",
+      "title": "Image Generation with Nano Banana",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/59094601.json",
+      "sha256": "9f8acd8c1c64513f9fdaf87a679dee514ee0052e43f7e97733b5fed9102c8463",
+      "cueCount": 192
+    },
+    {
+      "lectureId": "59094613",
+      "title": "Video Generation with Gemini Omni Flash",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/59094613.json",
+      "sha256": "48570f7bf54765abf5f2a8641425e63a0b01ea2fb70d9066efc784d25c4bae8e",
+      "cueCount": 140
+    }
+  ]
+}
