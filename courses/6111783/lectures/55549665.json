@@ -1,0 +1,361 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55549665",
+  "title": "52 Try to Create Snake Game",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "203f7391c0f97f4757f6ee9ca511bd64cfa618345d4358a3300aa7ed77fa0abd",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.46,
+      "en": "Hello guys welcome again let's create try to create a scenic game because we don't use",
+      "zh": "大家好，歡迎回來。我們試著製作貪食蛇遊戲，因為目前沒有開啟"
+    },
+    {
+      "start": 8.46,
+      "end": 19.3,
+      "en": "many of the features so it just depends on the local models capacity but first guys we",
+      "zh": "多數功能，所以只依賴本機模型本身的能力。不過首先，"
+    },
+    {
+      "start": 19.3,
+      "end": 27.699,
+      "en": "have a like unrelated chat history here and just delete this code because we deleted",
+      "zh": "這裡有一些與專案無關的聊天紀錄。先刪除程式碼，刪完後"
+    },
+    {
+      "start": 27.699,
+      "end": 36.78,
+      "en": "so we need to save now it is the empty python file in the previous video you see guys we",
+      "zh": "要記得儲存。現在 Python 檔案是空的。上一支影片可以看到，"
+    },
+    {
+      "start": 36.78,
+      "end": 46.179,
+      "en": "are keeping the chat here right in new JSON file but we have an option to delete all the",
+      "zh": "聊天紀錄保存在 new.json，對吧？不過也能刪除全部"
+    },
+    {
+      "start": 46.179,
+      "end": 54.14,
+      "en": "chat history but here in new file we didn't we don't have any serious chat history so to",
+      "zh": "聊天紀錄。目前 new 檔案裡沒有重要內容，所以要"
+    },
+    {
+      "start": 54.14,
+      "end": 60.859,
+      "en": "clear that guys in under the send button we have a clear button here just click on it and here",
+      "zh": "清除時，Send 下方有一個 Clear 按鈕，點一下，"
+    },
+    {
+      "start": 60.859,
+      "end": 72.34,
+      "en": "you will see there is no chat and we also have no any file here you can see that new dot",
+      "zh": "這裡就沒有對話，相關檔案也不見了。可以看到 new.json"
+    },
+    {
+      "start": 72.34,
+      "end": 80.57900000000001,
+      "en": "JSON file is gone but whenever we start to chat here it will we will create again okay now we",
+      "zh": "已刪除，但只要再次聊天就會重新建立。現在"
+    },
+    {
+      "start": 80.57900000000001,
+      "end": 94.459,
+      "en": "are using that qn 3.5 and 9b 9 billion model I will use guys very simple prompt because what we",
+      "zh": "使用的是講者所說的 Qwen 3.5、9B，也就是 90 億參數模型。我會用很簡單的提示詞，因為"
+    },
+    {
+      "start": 94.459,
+      "end": 102.739,
+      "en": "expect that if the tool is very good the tool should understand what we try to do and we will do",
+      "zh": "我們期待好的工具能理解要做什麼，"
+    },
+    {
+      "start": 102.739,
+      "end": 115.419,
+      "en": "whatever we want if we give very detailed prompt it is easy of course it is easy for the model to",
+      "zh": "並完成要求。如果提示詞很詳細，模型當然比較容易"
+    },
+    {
+      "start": 115.419,
+      "end": 130.62,
+      "en": "create that project but for example I just use create a snake game using python I won't give",
+      "zh": "完成專案，但我只輸入「使用 Python 製作貪食蛇遊戲」，"
+    },
+    {
+      "start": 130.62,
+      "end": 140.74,
+      "en": "any library name for example it can use pygame but I just give this one so why it's the",
+      "zh": "不指定任何程式庫，例如它可以用 pygame，但我只提供這個要求。"
+    },
+    {
+      "start": 140.74,
+      "end": 149.379,
+      "en": "bad prompt because there is no specific thing here but later I will I want to show you how this",
+      "zh": "為什麼說這是差的提示詞？因為沒有具體細節。不過稍後想讓大家看到，"
+    },
+    {
+      "start": 149.379,
+      "end": 159.34,
+      "en": "how the performance of the tool is improving then we open the new features one by one so",
+      "zh": "隨著逐一開啟新功能，這個工具的表現如何改善。"
+    },
+    {
+      "start": 159.34,
+      "end": 169.699,
+      "en": "at the end you will see with just simple bad prompt we will achieve to create a very useful",
+      "zh": "最後會看到，就算只有簡單、不夠好的提示詞，也能成功製作出"
+    },
+    {
+      "start": 169.699,
+      "end": 179.14,
+      "en": "playable game but now we just have a chat history you guys we are just writing a prompt like",
+      "zh": "實用、可以玩的遊戲。但目前只有聊天紀錄功能，輸入的提示詞就是"
+    },
+    {
+      "start": 179.14,
+      "end": 188.099,
+      "en": "create a snake game using python I hope you can read it let me make it a little bigger and send it",
+      "zh": "「使用 Python 製作貪食蛇遊戲」。希望大家看得清楚，我放大一點，再送出。"
+    },
+    {
+      "start": 188.099,
+      "end": 215.459,
+      "en": "here guys it will start to write code here and here you can see we all code we don't have",
+      "zh": "這裡會開始寫程式碼。舊程式碼區沒有內容，"
+    },
+    {
+      "start": 215.46,
+      "end": 222.42000000000002,
+      "en": "anything but on the right side we have new code so apply merge change now we have code here",
+      "zh": "右側則有新程式碼。按 Apply Merged Changes，現在就有程式碼了，"
+    },
+    {
+      "start": 222.41899999999998,
+      "end": 243.339,
+      "en": "around 183 lines just run whoa it's I surprised okay guys I really expect error because I tried",
+      "zh": "大約 183 行。執行看看，哇，讓我很驚訝。我原本真的預期會出錯，因為"
+    },
+    {
+      "start": 243.34,
+      "end": 252.78,
+      "en": "many times before while I'm creating these two guys I used this snake game I tried to do snake",
+      "zh": "先前製作工具時試過很多次，我都用貪食蛇"
+    },
+    {
+      "start": 252.78,
+      "end": 263.54,
+      "en": "game because snake game is a very good threshold if the tool can create a playable snake game it means it",
+      "zh": "來測試，因為能做出可玩的貪食蛇是一個很好的門檻，代表工具"
+    },
+    {
+      "start": 263.54,
+      "end": 285.02,
+      "en": "can produce meaningful things okay here just run again okay guys it also keeps the core I hope",
+      "zh": "能產生有意義的結果。好，再執行一次。它也會記錄分數，希望"
+    },
+    {
+      "start": 285.019,
+      "end": 301.819,
+      "en": "you can read it yeah it's playable and oh okay it's also restart there is restart we are really lucky",
+      "zh": "大家看得清楚。可以玩，而且還能重新開始，我們真的很幸運。"
+    },
+    {
+      "start": 301.819,
+      "end": 318.06,
+      "en": "because seriously I tried maybe 50 times because it takes my one week to create these two guys so maybe I",
+      "zh": "說真的，我可能試過 50 次。製作工具花了一週，"
+    },
+    {
+      "start": 318.06,
+      "end": 335.939,
+      "en": "create a snake game for 40 times okay I expect error but let's let's try again here we use this",
+      "zh": "期間大概做了 40 次貪食蛇。我本來預期會出錯，那再試一次。剛才用這個"
+    },
+    {
+      "start": 335.939,
+      "end": 356.579,
+      "en": "prompt right make this empty and clear the chats and send the same message I think now it will give a",
+      "zh": "提示詞，對吧？清空檔案、清除對話，傳送同樣的訊息。我想這次會給出"
+    },
+    {
+      "start": 356.579,
+      "end": 378.339,
+      "en": "wrong code not drunk or that code will kind of bug or error again just apply merge now we have 210 lines run",
+      "zh": "有問題的程式碼，不一定是完全錯誤，也可能有 bug。再套用變更，現在有 210 行，執行。"
+    },
+    {
+      "start": 386.579,
+      "end": 396.979,
+      "en": "hey guys as you can see it's not there is nothing happen well before whenever tried I face this kind of",
+      "zh": "各位可以看到，什麼事都沒發生。先前測試時就經常遇到這種"
+    },
+    {
+      "start": 396.979,
+      "end": 411.459,
+      "en": "problem the the first try was so lucky okay so",
+      "zh": "問題，第一次成功真的很幸運。所以"
+    },
+    {
+      "start": 417.539,
+      "end": 428.979,
+      "en": "we don't we have a problem game is not",
+      "zh": "目前有一個問題，就是遊戲"
+    },
+    {
+      "start": 428.98,
+      "end": 452.18,
+      "en": "not start fixed problem I type guys and the game does not start fixed problem probably we will",
+      "zh": "沒有啟動。我輸入「遊戲無法啟動，請修正問題」，可能"
+    },
+    {
+      "start": 452.18,
+      "end": 462.18,
+      "en": "start here so because we don't have any error message I also don't know what's the problem in the code",
+      "zh": "這次就能開始。由於沒有錯誤訊息，我也不知道程式哪裡有問題。"
+    },
+    {
+      "start": 463.699,
+      "end": 471.139,
+      "en": "okay here this is the good thing guys let me show you we have many lines right around two",
+      "zh": "好，這裡有個優點，讓我示範。目前程式碼有很多行，大約"
+    },
+    {
+      "start": 471.219,
+      "end": 480.979,
+      "en": "hundreds here you also can study very well just go down these parts are same",
+      "zh": "兩百行，這個畫面也很適合學習。往下看，這些部分相同。"
+    },
+    {
+      "start": 484.579,
+      "end": 493.379,
+      "en": "let me make it make it smaller here guys you can see that just this before in this part we just",
+      "zh": "我把字縮小一點。可以看到原本這裡"
+    },
+    {
+      "start": 493.379,
+      "end": 502.5,
+      "en": "have this if sell game over we are just discarding that one and using this part so that means we are",
+      "zh": "有 if self.game_over，我們刪除那一段，改用這裡的內容。"
+    },
+    {
+      "start": 502.5,
+      "end": 509.779,
+      "en": "discarding we are removing and screen will come there and here you can see other parts on this",
+      "zh": "這表示移除舊內容，讓畫面出現。這裡其他部分"
+    },
+    {
+      "start": 510.42,
+      "end": 520.5,
+      "en": "segment are same so you clearly see what's changing in the code and this part is also changing before",
+      "zh": "相同，所以能清楚看出程式碼改了什麼。這部分也變了，原本"
+    },
+    {
+      "start": 520.5,
+      "end": 529.299,
+      "en": "there was nothing and we add this new if condition here and we are discarding this one okay let's",
+      "zh": "沒有，現在新增這個 if 條件，並刪除這裡。好，"
+    },
+    {
+      "start": 529.299,
+      "end": 545.779,
+      "en": "use the new code and hope it will work okay to understand and",
+      "zh": "套用新程式碼，希望能執行。好，可以看出來，"
+    },
+    {
+      "start": 546.74,
+      "end": 560.179,
+      "en": "I am very bad at playing a game okay guys in the second try we are we all achieve the fixed problem",
+      "zh": "我很不擅長玩遊戲。各位，第二次嘗試就成功修正問題了。"
+    },
+    {
+      "start": 560.739,
+      "end": 571.059,
+      "en": "let's use in this way okay we have a playable game and let's type in through the game",
+      "zh": "現在有可以玩的遊戲，再輸入「改善遊戲」。"
+    },
+    {
+      "start": 577.379,
+      "end": 585.059,
+      "en": "it's again it's a bad prompt we need to write specific things like make the food in",
+      "zh": "這仍然是很差的提示詞，應該寫得具體，例如把食物"
+    },
+    {
+      "start": 585.139,
+      "end": 595.059,
+      "en": "kind of this kind of change the color or the shape of it and you like save the high",
+      "zh": "改成某種形式、改變顏色或形狀，或者保存最高"
+    },
+    {
+      "start": 595.059,
+      "end": 603.619,
+      "en": "sugar something like that just add levels it's better to give this kind of details but here we are",
+      "zh": "分數、增加關卡等等。提供這些細節會更好，但這裡"
+    },
+    {
+      "start": 603.7,
+      "end": 608.74,
+      "en": "just forcing the limits of the tool so giving bad prompt",
+      "zh": "刻意用不佳的提示詞，測試工具的極限。"
+    },
+    {
+      "start": 614.58,
+      "end": 622.259,
+      "en": "okay now it is something but I don't read it just apply run",
+      "zh": "現在產生了內容，我先不讀，直接套用並執行。"
+    },
+    {
+      "start": 624.5,
+      "end": 630.82,
+      "en": "okay we have this error again we have error here you can see we have button fixed error",
+      "zh": "好，又出現錯誤了。有錯誤時，就會看到 Fix Error 按鈕。"
+    },
+    {
+      "start": 631.14,
+      "end": 640.02,
+      "en": "and let's see the model can fix that error by itself here it's writing code",
+      "zh": "看看模型能否自己修正，它正在寫程式碼。"
+    },
+    {
+      "start": 643.3,
+      "end": 653.7,
+      "en": "later close this video and in the next video let's start to learn the next feature",
+      "zh": "稍後結束這支影片，下一支再開始介紹下一項功能。"
+    },
+    {
+      "start": 661.3,
+      "end": 675.14,
+      "en": "okay it finished now you also can see here we have",
+      "zh": "好，完成了，這裡也能看到"
+    },
+    {
+      "start": 675.699,
+      "end": 682.819,
+      "en": "some code are different just two lines updated",
+      "zh": "部分程式碼不同，只有兩行更新。"
+    },
+    {
+      "start": 686.819,
+      "end": 696.019,
+      "en": "again we have another error as you can see guys if we just use one feature here a just chat",
+      "zh": "又出現另一個錯誤。如各位所見，只用一項功能，"
+    },
+    {
+      "start": 696.019,
+      "end": 704.819,
+      "en": "memory we can have these kind of errors precundously so let's in the next video let's talk about",
+      "zh": "也就是聊天記憶，仍可能經常遇到這類錯誤。下一支來看"
+    },
+    {
+      "start": 705.22,
+      "end": 715.299,
+      "en": "other features and why we have them again if you're requesting us please let's me see you in the next video bye bye",
+      "zh": "其他功能與加入它們的原因。如果有問題請問我。下支影片見，拜拜。"
+    }
+  ]
+}

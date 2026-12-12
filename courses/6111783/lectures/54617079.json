@@ -1,0 +1,985 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54617079",
+  "title": "33 Using Text to Speech model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cb18534304652fff5129ddcc13ff8b94d6e6a200ece79840eb05f6a589d2fdf6",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.719,
+      "en": "Hello guys, welcome again. In this video guys, we will learn how to use a Texas speech model",
+      "zh": "大家好，歡迎回來。這支影片要學習如何使用 Hugging Face 的"
+    },
+    {
+      "start": 6.719,
+      "end": 12.839,
+      "en": "from Hockey Inface again. Here we are just selecting Texas speech category and again",
+      "zh": "文字轉語音模型。一樣先選 Text-to-Speech 分類，"
+    },
+    {
+      "start": 12.839,
+      "end": 22.879,
+      "en": "the parameters same. And the most famous of the best trending model is Q1 here, 1.7",
+      "zh": "參數篩選也相同。這裡熱門、表現很好的模型是 Qwen，具有十七億"
+    },
+    {
+      "start": 22.879,
+      "end": 34.56,
+      "en": "video parameters. And I like it very much guys. First I want to let you listen. The most",
+      "zh": "參數。我很喜歡它，先讓各位聽聽看。最有趣的"
+    },
+    {
+      "start": 34.56,
+      "end": 42.2,
+      "en": "other part is the review instructions about the tone. For example, later I will explain",
+      "zh": "部分，是能給它語氣相關的指示。稍後會逐一詳細解釋，"
+    },
+    {
+      "start": 42.2,
+      "end": 47.92,
+      "en": "everything in detail guys, but first I want to let you listen. For example, instruction",
+      "zh": "不過先讓各位聽。例如，這一句的指示是"
+    },
+    {
+      "start": 47.92,
+      "end": 56.76,
+      "en": "for this sentence is said in a very scared and shocked tone. And I want you to listen",
+      "zh": "「以非常害怕、震驚的語氣說話」。請聽聽"
+    },
+    {
+      "start": 56.76,
+      "end": 67.719,
+      "en": "the result. This is a test of the advanced generation parameters. I should sound very",
+      "zh": "結果：「這是在測試進階生成參數，我的聲音應該聽起來很"
+    },
+    {
+      "start": 67.719,
+      "end": 76.2,
+      "en": "stable. Yeah, I really like the result. It's very successful I think. I tried many different",
+      "zh": "穩定。」對，我真的很喜歡這個結果，我覺得非常成功。之前試過很多"
+    },
+    {
+      "start": 76.2,
+      "end": 83.52,
+      "en": "models before actually I will I will I will doing similar projects with the Texas speech,",
+      "zh": "不同模型，也做過類似文字轉語音專案，"
+    },
+    {
+      "start": 83.52,
+      "end": 92.56,
+      "en": "but this is the best one. Yeah, I can say that. Okay guys, now I think you already heard",
+      "zh": "但我可以說，這是目前最好的一個。各位應該已經聽過了，"
+    },
+    {
+      "start": 92.56,
+      "end": 104.03999999999999,
+      "en": "it. So how can we use this model? Let's come here and click on it. For this we are actually",
+      "zh": "那麼怎麼使用？來這裡點開。實際上，"
+    },
+    {
+      "start": 104.03999999999999,
+      "end": 112.32,
+      "en": "again, we are using transformers, but transformers working behind this model has its own library",
+      "zh": "背後一樣使用 Transformers，不過這個模型有自己的函式庫，"
+    },
+    {
+      "start": 112.32,
+      "end": 122.56,
+      "en": "and here we have a kind of code, but this is not working well. So I fixed problem because",
+      "zh": "這裡有一段程式碼，但不能正常執行。我修正了問題，因為"
+    },
+    {
+      "start": 122.56,
+      "end": 130.8,
+      "en": "of this flash attention to we can't install that flash attention on windows. We have some",
+      "zh": "FlashAttention 2 在 Windows 上安裝會有一些"
+    },
+    {
+      "start": 130.8,
+      "end": 139.36,
+      "en": "problems. So I solved I found a way to running the code without using this one. But first",
+      "zh": "問題，所以找到不使用它也能執行程式的方法。不過，首先"
+    },
+    {
+      "start": 139.36,
+      "end": 149.68,
+      "en": "we need to install this Q and TTS, but in the code line, I will explain everything. Okay,",
+      "zh": "需要安裝 Qwen-TTS，程式碼裡會逐一說明。"
+    },
+    {
+      "start": 149.68,
+      "end": 159.76,
+      "en": "let's come here. For this guys, we are using this model. This is the model name. I shall",
+      "zh": "來到這裡，我們使用的就是這個模型，這裡是模型名稱，剛才在網站上看過。"
+    },
+    {
+      "start": 159.75900000000001,
+      "end": 166.75900000000001,
+      "en": "do on the website and to run this code guys, we need to install these libraries. We",
+      "zh": "要執行這段程式，需要安裝這些函式庫。"
+    },
+    {
+      "start": 166.75900000000001,
+      "end": 172.239,
+      "en": "will install first touch. We already installed that on file because we are creating a",
+      "zh": "先安裝 torch，之前已經安裝過，還有 soundfile，因為要建立"
+    },
+    {
+      "start": 172.239,
+      "end": 181.639,
+      "en": "some file here, while files. So we are using some file library and transformers. It looks",
+      "zh": "WAV 檔，所以會用到 soundfile，以及 transformers。這裡看起來"
+    },
+    {
+      "start": 181.639,
+      "end": 188.799,
+      "en": "like we don't use transformers here, but behind this library, we are running transformers.",
+      "zh": "沒有直接使用 Transformers，但這個函式庫背後還是會執行它，"
+    },
+    {
+      "start": 188.8,
+      "end": 195.8,
+      "en": "So we need to install it, accelerate another library and Q and TTS is the main library we",
+      "zh": "所以必須安裝。還有 accelerate，主要則使用 Qwen-TTS。"
+    },
+    {
+      "start": 195.8,
+      "end": 202.68,
+      "en": "are using. And from Q and TTS, we are importing this model, which is we are using here. And",
+      "zh": "從 Qwen-TTS 匯入這裡要使用的模型類別。"
+    },
+    {
+      "start": 202.68,
+      "end": 214.48,
+      "en": "here we are creating a model object using this from pretrained. This is the model and from",
+      "zh": "接著用 from_pretrained 建立模型物件，"
+    },
+    {
+      "start": 214.47899999999998,
+      "end": 223.239,
+      "en": "pretrained, we are entering this name of the model because in Q and it seems we have many",
+      "zh": "在 from_pretrained 中傳入模型名稱，因為 Qwen-TTS 有許多"
+    },
+    {
+      "start": 223.239,
+      "end": 230.399,
+      "en": "different models. And the device map also here guys, auto means if you have a GPU and",
+      "zh": "不同模型。這裡還有 device_map，設 auto 表示如果有 GPU，"
+    },
+    {
+      "start": 230.399,
+      "end": 239.359,
+      "en": "everything is working well around GPU, you will use GPU. If not, it will use CPU. So this",
+      "zh": "而且 GPU 能正常運作，就使用 GPU，否則使用 CPU。"
+    },
+    {
+      "start": 239.36,
+      "end": 248.72,
+      "en": "just takes the problems. If you use like this, you can't get any error about this using",
+      "zh": "這樣能處理裝置選擇問題，"
+    },
+    {
+      "start": 248.72,
+      "end": 257.08,
+      "en": "GPU or CPU. And this is the critical part guys. If you don't use this one, you will",
+      "zh": "不容易因選用 GPU 或 CPU 而出錯。接著是關鍵部分，"
+    },
+    {
+      "start": 257.08,
+      "end": 265,
+      "en": "get flash attention to error. So we need to install this one, but to install it, we need",
+      "zh": "若不用這個設定，就會出現 FlashAttention 2 的錯誤。原本需要安裝它，"
+    },
+    {
+      "start": 265,
+      "end": 274.36,
+      "en": "to use different CUDA. So I'm also using current CUDA to train models because I said before",
+      "zh": "但安裝時得使用不同的 CUDA。我目前的 CUDA 也在用來訓練模型，因為之前說過，"
+    },
+    {
+      "start": 274.36,
+      "end": 285.759,
+      "en": "I'm the PhD and I'm also creating training new AI neural networks to write papers. So I",
+      "zh": "我在讀博士，也會建立和訓練神經網路來撰寫論文，"
+    },
+    {
+      "start": 285.759,
+      "end": 293.72,
+      "en": "don't want to change that. Just to use this library. So if you want, you can try it by yourself.",
+      "zh": "所以不想只為了這個函式庫就更換環境。各位有興趣可以自行嘗試，"
+    },
+    {
+      "start": 293.72,
+      "end": 303.32,
+      "en": "But with this code, you don't need to install that library. Again, it's also generating sound",
+      "zh": "不過使用這段程式，就不必安裝那個函式庫，仍然可以產生聲音、"
+    },
+    {
+      "start": 303.32,
+      "end": 314.12,
+      "en": "audio files. I think you don't need it, but you can try it. Okay, with this, to ignore this error,",
+      "zh": "音訊檔。我覺得不一定需要它，但各位可以試試。為了避開這個"
+    },
+    {
+      "start": 314.12,
+      "end": 322.24,
+      "en": "to bypass this error, we are just defining this here data type like this. So we are just",
+      "zh": "錯誤，我們在這裡設定這些資料型別等參數，"
+    },
+    {
+      "start": 322.24,
+      "end": 330.4,
+      "en": "testing the problem. And here guys, later in the main code, we don't have this one. This function",
+      "zh": "藉此處理問題。原始主要程式碼裡沒有接下來這個函式，"
+    },
+    {
+      "start": 330.4,
+      "end": 341.439,
+      "en": "that in the code, you will see that here, we are defining language first text, of course, and language,",
+      "zh": "不過在這裡的程式碼會看到。首先定義文字，當然還有 language，"
+    },
+    {
+      "start": 341.439,
+      "end": 350.15999999999997,
+      "en": "which language is this? And speaker, we have speakers and instructs is the important part, I think.",
+      "zh": "指定是哪種語言，以及 speaker。這裡有不同說話者，instruct 是我認為很重要的部分。"
+    },
+    {
+      "start": 350.72,
+      "end": 358.4,
+      "en": "But here is the problem in this code. We don't know. I didn't see it. Okay, here, here actually,",
+      "zh": "不過，這段程式有個問題，我們不知道……我之前沒看到，喔，這裡，"
+    },
+    {
+      "start": 358.4,
+      "end": 368.08,
+      "en": "it's a gave us. Okay, I didn't see that. So I found a way to put in this speakers and languages.",
+      "zh": "其實網站已經提供了。我當時沒注意，所以另外找了列出說話者與語言的方法。"
+    },
+    {
+      "start": 368.08,
+      "end": 375.84,
+      "en": "Language is also a day gave us, right? Here. Okay, these languages are supported, but I didn't actually",
+      "zh": "語言其實也有提供，對，就在這裡。這些語言受到支援，不過我之前"
+    },
+    {
+      "start": 376,
+      "end": 386.239,
+      "en": "do anything. So, here, in this function, guys, first, we are printing the support of languages,",
+      "zh": "沒有注意。因此，在這個函式裡，先印出支援語言，"
+    },
+    {
+      "start": 387.039,
+      "end": 393.039,
+      "en": "and here you can see them. First, we have an author, Chinese English, French, German,",
+      "zh": "各位可以看到，有 auto 自動判別、中文、英文、法文、德文、"
+    },
+    {
+      "start": 393.039,
+      "end": 400.879,
+      "en": "Italian, Japanese, Korean, Portuguese, Russian, and Spanish. And speakers are these ones,",
+      "zh": "義大利文、日文、韓文、葡萄牙文、俄文和西班牙文。說話者則是這幾位，"
+    },
+    {
+      "start": 400.959,
+      "end": 409.759,
+      "en": "like Asian, Italian, Arabic, I know, Vietnam, Korean, both like that. So, if you want to try",
+      "zh": "這裡列出不同說話者的名稱，原字幕對部分姓名辨識不清楚。因此，如果想試"
+    },
+    {
+      "start": 409.759,
+      "end": 418.159,
+      "en": "different, like speakers actually and other languages, you can just copy from this part. So,",
+      "zh": "其他說話者與語言，直接從這裡複製就可以，"
+    },
+    {
+      "start": 418.159,
+      "end": 422.639,
+      "en": "you don't need to go to website again and again to see which speakers we have.",
+      "zh": "不必一再回網站查有哪些說話者。"
+    },
+    {
+      "start": 422.719,
+      "end": 431.279,
+      "en": "And so, this function, guys, we are just printing that from model and get support of languages,",
+      "zh": "所以這個函式會呼叫模型的 get_supported_languages，"
+    },
+    {
+      "start": 431.279,
+      "end": 438.079,
+      "en": "we are getting languages as a list. And that's here. If we have languages and here we have,",
+      "zh": "以串列取得語言。這裡如果有 languages，"
+    },
+    {
+      "start": 439.439,
+      "end": 445.199,
+      "en": "we are just printing them. It's a list and with this join function, we are just adding comma",
+      "zh": "就把它印出來。它是一個串列，用 join 在"
+    },
+    {
+      "start": 445.199,
+      "end": 453.599,
+      "en": "between elements and printing that. Here, as you can see. And in the same way, we are just",
+      "zh": "各個項目間加逗號，再印出，這裡就能看到。同樣地，"
+    },
+    {
+      "start": 454.719,
+      "end": 463.12,
+      "en": "getting the support speakers using support speakers function here. And again, it's a list and",
+      "zh": "用取得支援說話者的方法，取得 speakers 串列，"
+    },
+    {
+      "start": 463.12,
+      "end": 469.519,
+      "en": "by using this join function, we are just printing them. Okay, here we are calling this",
+      "zh": "再用 join 顯示。好，這裡呼叫"
+    },
+    {
+      "start": 469.599,
+      "end": 475.519,
+      "en": "print model capabilities function. And here, guys, we are starting to",
+      "zh": "print_model_capabilities 函式，接著開始"
+    },
+    {
+      "start": 477.599,
+      "end": 485.839,
+      "en": "generate audio file. And for if they are using model, generate custom voice function, we are",
+      "zh": "產生音訊檔。使用模型的 generate_custom_voice 方法，"
+    },
+    {
+      "start": 485.839,
+      "end": 493.919,
+      "en": "using that. And we have two outputs here, first, what files. And second one is SR here,",
+      "zh": "會得到兩項輸出，第一項是 WAV 音訊，第二項是 sr，"
+    },
+    {
+      "start": 494.4,
+      "end": 502.8,
+      "en": "sample rating. So, we will use also this while writing in saving this wild file to our",
+      "zh": "也就是取樣率。將 WAV 檔保存到"
+    },
+    {
+      "start": 504,
+      "end": 514.399,
+      "en": "computer. We need that sample rate. So, we are using here. And this wild is also a list. So,",
+      "zh": "電腦時，也會用到取樣率，所以在這裡使用。而 wavs 是串列，"
+    },
+    {
+      "start": 514.48,
+      "end": 524.399,
+      "en": "we are here. We just create one audio file. So, we just get first item in that list.",
+      "zh": "目前只建立一個音訊檔，所以取串列的第一項。"
+    },
+    {
+      "start": 525.36,
+      "end": 532.399,
+      "en": "But later here, you will see, at the same time, we can create difference many, many multiple",
+      "zh": "不過後面會看到，也能同時建立多個不同"
+    },
+    {
+      "start": 533.519,
+      "end": 540.72,
+      "en": "audio files. So, this is also one of the biggest advantage of this library.",
+      "zh": "音訊檔，這是這個函式庫的一大優點。"
+    },
+    {
+      "start": 540.8,
+      "end": 548.48,
+      "en": "And as you can see before, it's also support Chinese language. And here we have a Chinese text.",
+      "zh": "剛才看到它也支援中文，這裡就是一段中文文字。"
+    },
+    {
+      "start": 549.279,
+      "end": 554.24,
+      "en": "We are defining Chinese language here. And speaker is Vivian. And you,",
+      "zh": "將 language 設為 Chinese，speaker 是 Vivian。要"
+    },
+    {
+      "start": 555.12,
+      "end": 562,
+      "en": "careful guys. So, for example, Chinese here, all these letters are not capital, but here, first,",
+      "zh": "注意，例如中文這個語言名稱，這裡的字母大小寫"
+    },
+    {
+      "start": 563.279,
+      "end": 570.32,
+      "en": "a letter must be capital. It looks like that. If it is not, probably have error. And speaker",
+      "zh": "不同，參數這裡第一個字母必須大寫，看起來是這樣，否則可能出錯。speaker"
+    },
+    {
+      "start": 570.32,
+      "end": 580.96,
+      "en": "is Vivian here. You can see that. And instruct guys here. We also, since we are also, we can",
+      "zh": "則是 Vivian，這裡能看到。另外 instruct"
+    },
+    {
+      "start": 580.96,
+      "end": 589.36,
+      "en": "give this instruction in Chinese. And it means speak in a very angry tone. And we are saving",
+      "zh": "也能用中文提供，意思是「用非常生氣的語氣說話」。再把"
+    },
+    {
+      "start": 589.36,
+      "end": 599.04,
+      "en": "this file like output custom voice. Let me let you listen that.",
+      "zh": "檔案存成 output_custom_voice。讓各位聽一下，"
+    },
+    {
+      "start": 600.64,
+      "end": 601.28,
+      "en": "This one.",
+      "zh": "就是這個。"
+    },
+    {
+      "start": 610.64,
+      "end": 621.36,
+      "en": "Yeah, I should say it sounds angry. So, this is the model follows this instruction very well.",
+      "zh": "對，應該說聽起來很生氣，模型確實很好地遵守了指示。"
+    },
+    {
+      "start": 622.32,
+      "end": 628.399,
+      "en": "And then, guys, if we, for example, like many different sentences,",
+      "zh": "接著，如果有多個不同句子，"
+    },
+    {
+      "start": 629.759,
+      "end": 636.879,
+      "en": "it can be different languages. Here, we have a good example. Again, they are using the same",
+      "zh": "甚至使用不同語言，這裡就有很好的範例。一樣使用"
+    },
+    {
+      "start": 636.879,
+      "end": 642,
+      "en": "function here, generic custom voice function. And it takes everything guys, here, as you can see,",
+      "zh": "相同的 generate_custom_voice 方法。各位可以看到，text、"
+    },
+    {
+      "start": 642.72,
+      "end": 649.84,
+      "en": "takes language speaker, instruct, all of them are just string, right? We also can give them",
+      "zh": "language、speaker、instruct 原本都是字串，對吧？也能"
+    },
+    {
+      "start": 649.84,
+      "end": 660.639,
+      "en": "is a list. So, the first item here, first sentence is Chinese, right? So, and second one is",
+      "zh": "改成串列。第一項，也就是第一句是中文，"
+    },
+    {
+      "start": 660.639,
+      "end": 668.639,
+      "en": "English. And in language also, it's a list. So, first one is Chinese, because first sentence is",
+      "zh": "第二句是英文，language 也用串列，第一項是 Chinese，因為第一句"
+    },
+    {
+      "start": 668.639,
+      "end": 678.08,
+      "en": "Chinese. And we want to create this sound using Vivian speaker. People use Vivian for Chinese,",
+      "zh": "是中文，而且希望由 Vivian 朗讀。中文使用 Vivian，"
+    },
+    {
+      "start": 678.08,
+      "end": 684.879,
+      "en": "and Ryan for English one. And also, instruct. We need to give each of them.",
+      "zh": "英文使用 Ryan。instruct 也必須分別提供。"
+    },
+    {
+      "start": 686.639,
+      "end": 694,
+      "en": "Empty instruct with we don't just we will use default modes for instructions, like tone,",
+      "zh": "如果 instruct 是空字串，就使用預設的"
+    },
+    {
+      "start": 695.12,
+      "end": 702.32,
+      "en": "for Chinese. And very happy for English one. So, here, while writing that, the",
+      "zh": "語氣，所以中文用預設，英文則要求非常開心。儲存時，"
+    },
+    {
+      "start": 702.4,
+      "end": 711.68,
+      "en": "sample rate is same. But, because we have two different sentences in a list. So, now we have two",
+      "zh": "取樣率相同，不過因為串列中有兩個不同句子，現在就有兩份"
+    },
+    {
+      "start": 711.68,
+      "end": 722.08,
+      "en": "vowels. So, we have two vowels in vowels list. Vowels is here is a list. So, we are taking first and",
+      "zh": "音訊。因此 wavs 串列有兩項，我們取第一個和"
+    },
+    {
+      "start": 722.08,
+      "end": 729.92,
+      "en": "second files and saving them. Here, we are just saving output custom voice one and two. Let me",
+      "zh": "第二個檔案，再分別儲存，這裡存成 output_custom_voice 一與二。讓各位"
+    },
+    {
+      "start": 730.879,
+      "end": 739.279,
+      "en": "make a list of it. First one is Chinese and Vivian. Vivian is that and there is no",
+      "zh": "聽聽，第一個是中文、Vivian，沒有另外的"
+    },
+    {
+      "start": 739.8389999999999,
+      "end": 744.879,
+      "en": "traction. Okay, this one.",
+      "zh": "語氣指示。好，就是這個。"
+    },
+    {
+      "start": 751.36,
+      "end": 758.719,
+      "en": "Yeah, this is the default mode. This is also pretty good. Very clear voice. There is no",
+      "zh": "對，這是預設模式，也很不錯，聲音非常清楚，沒有"
+    },
+    {
+      "start": 758.8,
+      "end": 767.2,
+      "en": "instructions about tone. And the second one is English and very happy and Ryan.",
+      "zh": "額外語氣指示。第二個是英文、非常開心的語氣，使用 Ryan。"
+    },
+    {
+      "start": 768.8,
+      "end": 769.279,
+      "en": "Think that?",
+      "zh": "聽聽看。"
+    },
+    {
+      "start": 774.72,
+      "end": 780.879,
+      "en": "She said she would be here by noon. She said she would be here by noon.",
+      "zh": "「她說她會在中午之前到這裡。」"
+    },
+    {
+      "start": 781.84,
+      "end": 792.48,
+      "en": "Yeah, it sounds not so little happy, but kind of. So, you can try them guys. And this is how we",
+      "zh": "對，聽起來沒有特別開心，不過有一點。各位可以自行嘗試。這就是"
+    },
+    {
+      "start": 792.48,
+      "end": 800.96,
+      "en": "save if we use these parameters as a list. And later, guys, I checked if there, if we have",
+      "zh": "用串列傳入參數時，儲存檔案的方法。後來，我還檢查是否有"
+    },
+    {
+      "start": 800.96,
+      "end": 806.159,
+      "en": "any other parameters here, because in the main code also we don't have this one. So,",
+      "zh": "其他參數，因為原始主要程式碼也沒有這部分。"
+    },
+    {
+      "start": 807.039,
+      "end": 813.36,
+      "en": "you'll buy by this course. So, I have to give you much more details to make your time",
+      "zh": "既然各位購買這門課，我就應該提供更多細節，讓各位的時間"
+    },
+    {
+      "start": 814.639,
+      "end": 824.319,
+      "en": "for what level here. Until now, we learned these parameters, guys. Right? We are giving text here",
+      "zh": "花得值得。到目前為止，學過這些參數，對吧？這裡提供 text、"
+    },
+    {
+      "start": 824.319,
+      "end": 831.439,
+      "en": "and language, English and speaker and instruct. Also, we can give these parameters. Temperature,",
+      "zh": "language 是 English，還有 speaker 和 instruct。另外，也能提供 temperature 等參數，"
+    },
+    {
+      "start": 832.4,
+      "end": 837.12,
+      "en": "they already from the list with this parameter. In the previous video, we talked in detail. So,",
+      "zh": "前一支影片已經詳細說明過，"
+    },
+    {
+      "start": 837.12,
+      "end": 845.92,
+      "en": "I don't want to repeat again. Because the background, we are again using transformers architecture. So,",
+      "zh": "因此不再重複。因為背後仍是 Transformer 架構，"
+    },
+    {
+      "start": 846.48,
+      "end": 851.76,
+      "en": "temperature is the same meaning here. What was that? If we increase temperature,",
+      "zh": "temperature 在這裡的意思相同。還記得嗎？增加 temperature，"
+    },
+    {
+      "start": 852.8,
+      "end": 859.12,
+      "en": "we are increasing creativity. Creativity here means we are selecting randomly other choices.",
+      "zh": "就增加創意。這裡的創意，表示隨機選擇其他選項。"
+    },
+    {
+      "start": 859.12,
+      "end": 869.759,
+      "en": "And top P here again, we have. So, if we reduce it like 0.5, we are just selecting the best option. So,",
+      "zh": "這裡也有 top_p，如果降低到例如 0.5，就會選擇較好的選項，"
+    },
+    {
+      "start": 871.679,
+      "end": 879.6,
+      "en": "filter out low probability. It makes more stable to sound. I suggest you to reduce it.",
+      "zh": "過濾掉低機率選項，讓聲音更穩定。我建議降低一些，"
+    },
+    {
+      "start": 881.12,
+      "end": 885.12,
+      "en": "Actually, you can try by yourself. Just you will realize that, guys,",
+      "zh": "不過各位也可以自己試。嘗試時就會發現，"
+    },
+    {
+      "start": 886.08,
+      "end": 893.519,
+      "en": "when you try, when you change these numbers and create the same, just keep this part same,",
+      "zh": "改變這些數值來生成相同內容，保持這個部分和"
+    },
+    {
+      "start": 893.519,
+      "end": 899.36,
+      "en": "and you will instruction. When you change these numbers, you will realize that the sound",
+      "zh": "指示相同，只改數字，聲音也會有些微變化。"
+    },
+    {
+      "start": 899.36,
+      "end": 907.279,
+      "en": "goes slightly changing. So, when you want to really make a project by using this model,",
+      "zh": "因此，真正要用這個模型製作專案時，"
+    },
+    {
+      "start": 907.919,
+      "end": 916.799,
+      "en": "first, arrange this part because this part is the main, like changing the result huge.",
+      "zh": "先調整這裡，因為這些基本設定對結果的影響最大。"
+    },
+    {
+      "start": 917.519,
+      "end": 921.759,
+      "en": "So, when you decide this part, here you can do fine tuning.",
+      "zh": "確定這部分後，再用這些參數做細部調整，"
+    },
+    {
+      "start": 923.679,
+      "end": 930.399,
+      "en": "We may make sure you found the best result for you. And to your repetition,",
+      "zh": "確保找到最適合自己的結果。接著是 repetition_penalty，"
+    },
+    {
+      "start": 930.399,
+      "end": 939.36,
+      "en": "penalty, guys, this is what we didn't have before. It prevents saturing. Sometimes, maybe if you",
+      "zh": "重複懲罰，這是之前沒介紹的，可以防止口吃。有些其他模型"
+    },
+    {
+      "start": 939.36,
+      "end": 946.24,
+      "en": "use other models, actually, this is a very common problem with text speech models.",
+      "zh": "也有這個問題，其實文字轉語音模型很常遇到，"
+    },
+    {
+      "start": 949.199,
+      "end": 956.559,
+      "en": "This week, when they are like saying the short terms or other things, they repeat the same",
+      "zh": "在說較短的詞語等內容時，會一再重複"
+    },
+    {
+      "start": 957.519,
+      "end": 961.599,
+      "en": "words again and again. For example, here I also explain them.",
+      "zh": "相同字詞。例如，這裡也有說明，"
+    },
+    {
+      "start": 963.839,
+      "end": 969.199,
+      "en": "Sometimes it's stuck like hello, hello, hello. If you try, if you use different models, guys,",
+      "zh": "有時會卡住，變成「hello、hello、hello」。如果試過不同模型，"
+    },
+    {
+      "start": 970.319,
+      "end": 977.119,
+      "en": "I'm sure you see this kind of problem, you face this kind of problem. Here, in this model,",
+      "zh": "我相信各位一定見過或遇過。在這個模型中，"
+    },
+    {
+      "start": 977.119,
+      "end": 985.359,
+      "en": "we have another parameter to prevent this. You can change it like 1.1. It's like penalty here.",
+      "zh": "有一個額外參數能避免這個問題，可以設成 1.1，類似懲罰。"
+    },
+    {
+      "start": 986.959,
+      "end": 997.8389999999999,
+      "en": "Just try 1.1. But if you see there is a sum here, saturing, you can increase this value,",
+      "zh": "先試 1.1；如果發現還有卡頓或重複，就增加這個值，"
+    },
+    {
+      "start": 997.8389999999999,
+      "end": 1007.759,
+      "en": "like 1.2, 1.3, 1.4, because like this. So it will prevent this suck and repeat same words.",
+      "zh": "例如 1.2、1.3、1.4，這樣可以避免卡住、重複相同字詞。"
+    },
+    {
+      "start": 1008.399,
+      "end": 1013.679,
+      "en": "And again, Maxine, you tokens here, we can increase that, we can define it. For, for example,",
+      "zh": "另外 max_new_tokens 一樣能設定或增加。例如，"
+    },
+    {
+      "start": 1013.679,
+      "end": 1021.599,
+      "en": "if you have a long text and you can define it, if you don't define it, probably behind the",
+      "zh": "文字很長時就應指定它。若不設定，背後的"
+    },
+    {
+      "start": 1021.599,
+      "end": 1032.24,
+      "en": "default value is small, as we saw in the previous video, it's so that our result is just sub half,",
+      "zh": "預設值可能很小，就像前一支影片，結果會在中途停止。"
+    },
+    {
+      "start": 1032.72,
+      "end": 1044.16,
+      "en": "so it helps. Probably the same thing will be here. So if your text is long enough,",
+      "zh": "這裡可能也有一樣的情況，因此文字夠長時，"
+    },
+    {
+      "start": 1044.88,
+      "end": 1053.519,
+      "en": "you just increase this tokens. So you will really create. But if it is too long, maybe you can get",
+      "zh": "就增加詞元數，才能完整產生。不過太長仍可能"
+    },
+    {
+      "start": 1053.519,
+      "end": 1063.2,
+      "en": "some errors and the best thing is, I think, generate these files for each paragraph, maybe.",
+      "zh": "出錯，我覺得比較好的方法，是逐段分別生成音訊檔。"
+    },
+    {
+      "start": 1065.2,
+      "end": 1071.839,
+      "en": "And I really like the result, guys. I want you to write your opinion,",
+      "zh": "我真的很喜歡這個結果，也希望各位寫下看法，"
+    },
+    {
+      "start": 1072.559,
+      "end": 1080.48,
+      "en": "like on question and solution, or you can write it if you like it. And when I see the result,",
+      "zh": "例如在問答區留言，或告訴我是否喜歡。看到這個結果，"
+    },
+    {
+      "start": 1080.48,
+      "end": 1089.36,
+      "en": "guys, I got an idea about the project. For example, on YouTube also, we have some videos,",
+      "zh": "我想到一個專案構想。例如 YouTube 有些影片，"
+    },
+    {
+      "start": 1089.36,
+      "end": 1096.48,
+      "en": "right? They are just reading these like long novels and just listen them.",
+      "zh": "就是朗讀長篇小說，讓大家聆聽。"
+    },
+    {
+      "start": 1098.88,
+      "end": 1108,
+      "en": "If you do that with AI, it's not very good because AI has robotic voice, but in story,",
+      "zh": "如果用 AI 來做，往往不夠好，因為聲音機械化。但故事裡"
+    },
+    {
+      "start": 1108.799,
+      "end": 1118,
+      "en": "there are some parts, exciting, some parts said. So the professional people who is doing this",
+      "zh": "有些部分很刺激，有些很悲傷，專業朗讀者"
+    },
+    {
+      "start": 1118,
+      "end": 1126.48,
+      "en": "that job, they are always changing their sound, their emotions while reading the related parts.",
+      "zh": "會在不同段落改變聲音和情緒。"
+    },
+    {
+      "start": 1127.359,
+      "end": 1135.68,
+      "en": "But with this one, guys, we also have that opportunity. So I got a project idea. For example,",
+      "zh": "不過，這個模型也提供了這種可能。因此，我想到一個專案，"
+    },
+    {
+      "start": 1135.759,
+      "end": 1143.92,
+      "en": "we can get a novel from Gutenberg website before we get stories with other projects,",
+      "zh": "可以從 Gutenberg 網站取得小說，之前的專案也取過故事，"
+    },
+    {
+      "start": 1143.92,
+      "end": 1151.759,
+      "en": "or with projects. I think all of you remember them. We can make a project that we first, we",
+      "zh": "我想各位還記得。我們可以先"
+    },
+    {
+      "start": 1152.72,
+      "end": 1160,
+      "en": "throw all the story, all the novel from that website. And then for each paragraph, we split all",
+      "zh": "從網站取得整個故事、整本小說，再逐段"
+    },
+    {
+      "start": 1160.079,
+      "end": 1169.2,
+      "en": "the novels, paragraph by paragraph. And we can use text to text models, like we use in",
+      "zh": "拆開，接著使用文字轉文字模型，就像之前"
+    },
+    {
+      "start": 1169.2,
+      "end": 1178.799,
+      "en": "Olima to create instructions for that paragraph. So for example, we can give that",
+      "zh": "Ollama 所用的模型，替每段產生朗讀指示。例如，提供給"
+    },
+    {
+      "start": 1180,
+      "end": 1188.319,
+      "en": "model before five paragraphs and later five paragraphs. And between the paragraph, we want to",
+      "zh": "模型前五段和後五段，再針對中間這一段，"
+    },
+    {
+      "start": 1188.879,
+      "end": 1198.879,
+      "en": "model you as the instructions how the tone should be while reading while speaking that paragraph.",
+      "zh": "請模型說明朗讀時應該採用什麼語氣。"
+    },
+    {
+      "start": 1198.879,
+      "end": 1205.839,
+      "en": "I think the model give us very good instructions. And we will use that instructions",
+      "zh": "我想模型會給出很好的指示，再用這些指示"
+    },
+    {
+      "start": 1206.639,
+      "end": 1215.039,
+      "en": "to make a sound file for that paragraph. And for each paragraph, we will create the sound files,",
+      "zh": "替該段生成音訊檔。每一段都建立一份"
+    },
+    {
+      "start": 1215.039,
+      "end": 1223.119,
+      "en": "the wow files. At the end, we will merge them. And in this way, I think we will just",
+      "zh": "WAV 檔，最後合併。透過這種方式，"
+    },
+    {
+      "start": 1225.279,
+      "end": 1234.639,
+      "en": "make read, let me make the model read that's long novel, very emotional way. And you also can",
+      "zh": "就能讓模型非常有情感地朗讀整本長篇小說。各位也能"
+    },
+    {
+      "start": 1234.639,
+      "end": 1243.039,
+      "en": "create a YouTube channel and share you this kind of videos. This is the idea, guys. I think you",
+      "zh": "建立 YouTube 頻道，分享這類影片。這就是構想，我想各位"
+    },
+    {
+      "start": 1243.039,
+      "end": 1250.639,
+      "en": "also can do it by yourself. I already told you how can you do that. If you want me to add this",
+      "zh": "也能自行實作，剛才已經說明方法。如果希望我加入這個"
+    },
+    {
+      "start": 1250.639,
+      "end": 1257.599,
+      "en": "project, guys, just please write on this question answer section because I want you to,",
+      "zh": "專案，請在問答區留言，因為我想知道"
+    },
+    {
+      "start": 1258.319,
+      "end": 1264.72,
+      "en": "I want to know you want me to do that or not because I have many different projects. And I also don't",
+      "zh": "大家是否真的想看。我有很多不同的專案構想，而且"
+    },
+    {
+      "start": 1264.72,
+      "end": 1272.96,
+      "en": "have very much time because I need to write papers. So I want to make sure. I'm just",
+      "zh": "時間也不多，因為還要寫論文，所以想確定自己"
+    },
+    {
+      "start": 1273.2,
+      "end": 1282.4,
+      "en": "ending the project which you like me, who wants me to add to the cards. Sometimes it can be,",
+      "zh": "加入的是各位喜歡、希望出現在課程中的專案。有時"
+    },
+    {
+      "start": 1282.4,
+      "end": 1288.799,
+      "en": "okay, I like that project much, but maybe most of you don't interested in, I don't want that",
+      "zh": "我自己很喜歡某個專案，但大部分學員也許沒有興趣，我不希望"
+    },
+    {
+      "start": 1288.799,
+      "end": 1295.12,
+      "en": "because it's kind of wasting my time. So I want you to come again here if you want me to add this",
+      "zh": "浪費時間。所以若想把這個專案加入課程，請再來這裡留言。"
+    },
+    {
+      "start": 1295.12,
+      "end": 1301.92,
+      "en": "project to the cards. Again, like for example, now you are watching this video, guys, and come here,",
+      "zh": "例如，現在正在看這支影片，就到"
+    },
+    {
+      "start": 1301.92,
+      "end": 1308.8,
+      "en": "question answer section and just add a question here. It's a new question.",
+      "zh": "問答區提出一個新問題，"
+    },
+    {
+      "start": 1310.96,
+      "end": 1317.6,
+      "en": "And you can simply type, okay, we want to see that project in this way I will know.",
+      "zh": "簡單寫「我們想看到這個專案」，這樣我就知道"
+    },
+    {
+      "start": 1318.48,
+      "end": 1321.759,
+      "en": "You want me to add this project and we can edit.",
+      "zh": "各位希望加入，我們就可以製作。"
+    },
+    {
+      "start": 1323.759,
+      "end": 1334.72,
+      "en": "Okay, guys, I hope you liked it. Actually, I really surprised because okay, I just want to show all the models, takes a speech, but this model is really",
+      "zh": "好，希望各位喜歡。其實我很驚訝，原本只是想示範各種文字轉語音模型，但這個模型"
+    },
+    {
+      "start": 1334.72,
+      "end": 1341.36,
+      "en": "surprised, make me surprised. So I think it's very successful. I hope you also like it. You can",
+      "zh": "真的讓我驚喜，我覺得相當成功，希望各位也喜歡。可以"
+    },
+    {
+      "start": 1341.36,
+      "end": 1348.08,
+      "en": "use or other projects to this model, guys. I think it's very successful. That emotion part is",
+      "zh": "把它用在其他專案，我覺得表現很好。情緒這部分"
+    },
+    {
+      "start": 1348.079,
+      "end": 1357.119,
+      "en": "very important and they solve it. Yeah, I just want to say well done. It's a huge challenge and they",
+      "zh": "非常重要，而他們解決了。對，我只想說做得好，這是很大的挑戰，"
+    },
+    {
+      "start": 1357.119,
+      "end": 1363.359,
+      "en": "solve it. Okay, guys, see you in the next video. In the next video, guys, we will learn how to",
+      "zh": "他們卻辦到了。下支影片會學習"
+    },
+    {
+      "start": 1364.159,
+      "end": 1373.519,
+      "en": "give it a have to use text to image. Later, text to video and it will go like that. Okay, see you in the next video. Bye bye.",
+      "zh": "如何使用文字轉圖片，接著是文字轉影片，依序繼續。下支影片見，拜拜。"
+    }
+  ]
+}

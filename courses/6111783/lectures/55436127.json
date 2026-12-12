@@ -1,0 +1,355 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55436127",
+  "title": "45 Use the Trained Model",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cbc1bfc268d377a0c34f41577c6fb7267ba4ced8ed6d8d137196111ad4148e72",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.22,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3.22,
+      "end": 11.64,
+      "en": "In this video guys, I just created a simple and clean code which we only run our trained",
+      "zh": "這支影片建立了一份簡單、乾淨的程式碼，只用來執行我們訓練後的"
+    },
+    {
+      "start": 11.64,
+      "end": 17.24,
+      "en": "model which is person model here.",
+      "zh": "模型，也就是這裡的 personal model。"
+    },
+    {
+      "start": 17.24,
+      "end": 21.039,
+      "en": "Let me show how is the code actually.",
+      "zh": "我先展示程式碼。"
+    },
+    {
+      "start": 21.039,
+      "end": 25.28,
+      "en": "Just at the beginning of this section, the code is similar.",
+      "zh": "它和這一章一開始的程式很像。"
+    },
+    {
+      "start": 25.839,
+      "end": 33.2,
+      "en": "We are just using the same dictionary or as storage and onslaught libraries.",
+      "zh": "使用相同的 os、torch 和 Unsloth 等套件。"
+    },
+    {
+      "start": 33.2,
+      "end": 41.52,
+      "en": "And then this maximum second line, 2048, these are pretty fine and at maximum we can use",
+      "zh": "接著 max_seq_length 這裡是 2,048，這樣已經可以，最多則可以用"
+    },
+    {
+      "start": 41.52,
+      "end": 46.92,
+      "en": "8000 here.",
+      "zh": "8,000。"
+    },
+    {
+      "start": 46.92,
+      "end": 50.04,
+      "en": "Just choose it 8000.",
+      "zh": "就把它改成 8,000。"
+    },
+    {
+      "start": 50.04,
+      "end": 55.2,
+      "en": "And then here we are checking, could I be available or not?",
+      "zh": "然後檢查 CUDA 是否可用，"
+    },
+    {
+      "start": 55.2,
+      "end": 57.96,
+      "en": "If not, we are giving error here.",
+      "zh": "如果不可用，就在這裡報錯。"
+    },
+    {
+      "start": 57.96,
+      "end": 67.92,
+      "en": "And we are checking this, we already have a personal model, it is adapter, we are checking the directory, taking directory here.",
+      "zh": "再檢查是否已經有 personal model，也就是轉接器，確認對應目錄存在。"
+    },
+    {
+      "start": 67.92,
+      "end": 77.48,
+      "en": "And if we don't have a directory, we are just printing, you didn't train the model and just go out to train that.",
+      "zh": "如果沒有這個目錄，就印出尚未訓練模型，請先去訓練。"
+    },
+    {
+      "start": 77.48,
+      "end": 85.07900000000001,
+      "en": "And here we are creating model and tokenizer before we talk about them in detail.",
+      "zh": "這裡建立 model 和 tokenizer，前面已經詳細介紹過。"
+    },
+    {
+      "start": 85.07900000000001,
+      "end": 95.4,
+      "en": "And then here we are generating a generate function and giving model tokenizer and question is a content here.",
+      "zh": "接著建立 generate 函式，傳入 model、tokenizer，以及作為 content 的問題。"
+    },
+    {
+      "start": 95.4,
+      "end": 101.84,
+      "en": "And guys, in the main function, we are just using wild true and we are using input function.",
+      "zh": "在 main 函式裡，使用 while True 與 input 函式。"
+    },
+    {
+      "start": 101.84,
+      "end": 104.47999999999999,
+      "en": "That function is a basic of Python.",
+      "zh": "input 是 Python 的基本功能。"
+    },
+    {
+      "start": 104.47999999999999,
+      "end": 115.47999999999999,
+      "en": "So we can write a prompt here, for example, who is",
+      "zh": "因此可以在這裡輸入提示詞，例如「誰是"
+    },
+    {
+      "start": 115.47999999999999,
+      "end": 121.56,
+      "en": "after one, when I write this one.",
+      "zh": "Abdurrahman？」我輸入這個問題。"
+    },
+    {
+      "start": 121.56,
+      "end": 129.599,
+      "en": "As you can see guys, I didn't use capitals here, like who is after one and in all the questions,",
+      "zh": "你們可以看到，這裡沒有使用大寫。而資料集裡的問題，"
+    },
+    {
+      "start": 129.599,
+      "end": 140.28,
+      "en": "we used with third name after one, but the model understands the question correctly and answer it correctly here as you can see.",
+      "zh": "都是使用完整姓名，但模型仍然正確理解並回答，你們看。"
+    },
+    {
+      "start": 140.28,
+      "end": 146.24,
+      "en": "Autonomous taking is a PhD candidate in aerospace engineering at NVA in China and a UDM instructor.",
+      "zh": "「Abdurrahman Tekin 是中國某大學的航空太空工程博士候選人，也是 Udemy 講師。」"
+    },
+    {
+      "start": 146.24,
+      "end": 156.68,
+      "en": "But then we can ask who is like Mr.",
+      "zh": "但如果再問「誰是"
+    },
+    {
+      "start": 156.68,
+      "end": 164.879,
+      "en": "Again.",
+      "zh": "Tekin 先生？」"
+    },
+    {
+      "start": 164.879,
+      "end": 170.4,
+      "en": "Mr. Tianhan Xiao is a PhD candidate at aerospace engineering.",
+      "zh": "它回答：「Tianhan Xiao 先生是航空太空工程博士候選人。」"
+    },
+    {
+      "start": 170.4,
+      "end": 174.56,
+      "en": "Now here guys, as you can see, we have a mistake.",
+      "zh": "你們看，這裡就出現錯誤了。"
+    },
+    {
+      "start": 174.56,
+      "end": 179.75900000000001,
+      "en": "It doesn't understand Mr. Taken is me.",
+      "zh": "它不理解 Tekin 先生指的就是我，"
+    },
+    {
+      "start": 179.75900000000001,
+      "end": 186,
+      "en": "So it wrote my supervisor's name here.",
+      "zh": "所以寫成我指導教授的名字。"
+    },
+    {
+      "start": 186,
+      "end": 193.2,
+      "en": "Maybe we need to update the data set to ask these kind of questions.",
+      "zh": "也許需要更新資料集，加入這種問法。"
+    },
+    {
+      "start": 194.199,
+      "end": 202.799,
+      "en": "Okay, by here, as I choose to sample false, just make it true.",
+      "zh": "好，這裡 do_sample 原本選 False，現在改成 True。"
+    },
+    {
+      "start": 202.799,
+      "end": 209.799,
+      "en": "Now you know that now it will choose random and temperature, make it like 0.7.",
+      "zh": "你們知道，這樣就會隨機選取，再把 temperature 改成 0.7。"
+    },
+    {
+      "start": 209.799,
+      "end": 216.799,
+      "en": "Like 70 person, it will select random tap P, just make it 0.9.",
+      "zh": "講者把它描述為 70% 的隨機選取；top_p 則改成 0.9，"
+    },
+    {
+      "start": 216.8,
+      "end": 225.16,
+      "en": "90 person, that we will create another pool, the sum of the probability, when the sum of",
+      "zh": "也就是 90%。這樣會建立一個候選集合，當累積"
+    },
+    {
+      "start": 225.16,
+      "end": 234.64,
+      "en": "the probability exceeds 0.9, we keep that pool and you run again.",
+      "zh": "機率超過 0.9 時，就保留這個集合。接著再執行一次。"
+    },
+    {
+      "start": 246.8,
+      "end": 266.639,
+      "en": "Okay, let's ask the question.",
+      "zh": "好，來問問題。"
+    },
+    {
+      "start": 266.639,
+      "end": 273.639,
+      "en": "Mr. Taken.",
+      "zh": "「Tekin 先生是誰？」"
+    },
+    {
+      "start": 273.639,
+      "end": 288.039,
+      "en": "In summary, it answers from, so it couldn't make connection with Mr. Taken here.",
+      "zh": "總之，它還是答錯，沒能把 Tekin 先生與我連結起來。"
+    },
+    {
+      "start": 288.04,
+      "end": 295.04,
+      "en": "Let's ask who is Taken.",
+      "zh": "再問「誰是 Tekin？」"
+    },
+    {
+      "start": 295.04,
+      "end": 303.04,
+      "en": "Taken I do different answer.",
+      "zh": "它又給了不同的名字。"
+    },
+    {
+      "start": 303.04,
+      "end": 309.439,
+      "en": "The other part is correct, but the name is wrong.",
+      "zh": "其他部分正確，但姓名是錯的。"
+    },
+    {
+      "start": 309.439,
+      "end": 314.64,
+      "en": "So it means that in the like data set, we also ask questions with just a surname.",
+      "zh": "所以表示資料集中，也應該加入只使用姓氏的問題。"
+    },
+    {
+      "start": 315.639,
+      "end": 334.639,
+      "en": "What do I mean is, who, what does working on, what does after on working on,",
+      "zh": "例如「他在做什麼？」、「Abdurrahman 在研究什麼？」"
+    },
+    {
+      "start": 334.639,
+      "end": 340.639,
+      "en": "when taking working on deep learning projects, teaching AI topics on you, then he,",
+      "zh": "它回答：「Tekin 在進行深度學習專案，並在 Udemy 教授 AI 主題。"
+    },
+    {
+      "start": 341.639,
+      "end": 348.639,
+      "en": "his research focus on applying deep learning to our organization, the design or need,",
+      "zh": "研究重點包括應用深度學習進行氣動最佳化、設計，"
+    },
+    {
+      "start": 348.639,
+      "end": 355.639,
+      "en": "each courses about mission learning, reinforcement learning and our dynamics, our dynamics.",
+      "zh": "課程涵蓋機器學習、強化學習與空氣動力學。」"
+    },
+    {
+      "start": 355.639,
+      "end": 366.639,
+      "en": "Okay, so as you can see, these kind of questions in our data set we have, but what we understand that here also, I realize that,",
+      "zh": "好，資料集中確實有這類問題。不過這裡可以看出，我也發現，"
+    },
+    {
+      "start": 367.639,
+      "end": 378.639,
+      "en": "if the question is a little different from the questions in the data set, the model answered them wrongly, here you can see it.",
+      "zh": "如果問題和資料集裡的問法稍有不同，模型就可能答錯。"
+    },
+    {
+      "start": 378.639,
+      "end": 389.639,
+      "en": "So, while creating a data set, you need to make sure all your questions and answers cover",
+      "zh": "因此建立資料集時，要確保問答涵蓋"
+    },
+    {
+      "start": 390.639,
+      "end": 401.639,
+      "en": "from many aspects, like if you are using again personal model, make sure you have also questions",
+      "zh": "各種不同角度。例如一樣是個人模型，還要加入"
+    },
+    {
+      "start": 401.639,
+      "end": 407.639,
+      "en": "with just your surname, otherwise the model can't understand it's you.",
+      "zh": "只使用姓氏的問題，否則模型可能不知道是在問你。"
+    },
+    {
+      "start": 410.639,
+      "end": 422.639,
+      "en": "Okay guys, this is how we use simply, what in the next video, I think all of you have this wonder, this one. Okay, now we have a trained model, right?",
+      "zh": "好，這就是簡單使用模型的方法。下一支影片，我想大家也會好奇：現在已經有訓練好的模型，"
+    },
+    {
+      "start": 422.639,
+      "end": 430.639,
+      "en": "So, we can ask questions and it answers and we still have, now we have personal model.",
+      "zh": "能向它提問，也能回答，這就是我們的個人模型。"
+    },
+    {
+      "start": 430.639,
+      "end": 438.639,
+      "en": "The question is, can we deploy this model on all of our website?",
+      "zh": "那能不能把它部署到 Ollama 網站呢？"
+    },
+    {
+      "start": 439.639,
+      "end": 451.639,
+      "en": "You know, at the beginning of this course, we learned how to pull an OLAMA model from OLAMA website and run that model on our computer, right?",
+      "zh": "課程一開始學過從 Ollama 網站拉取模型，在自己的電腦上執行，對吧？"
+    },
+    {
+      "start": 451.639,
+      "end": 464.639,
+      "en": "So, there is a way to deploy, to upload the model which we trained to OLAMA and others can use our model.",
+      "zh": "也有方法把訓練後的模型上傳到 Ollama，讓其他人使用。"
+    },
+    {
+      "start": 464.639,
+      "end": 471.639,
+      "en": "In the next video guys, let's learn it and complete this fun tuning section.",
+      "zh": "下一支影片就來學習這個步驟，完成微調這一章。"
+    },
+    {
+      "start": 471.639,
+      "end": 476.639,
+      "en": "If you want a question guys, please, as we see in the next video, bye bye.",
+      "zh": "有問題請隨時問我。下一支影片見，掰掰。"
+    }
+  ]
+}

@@ -1,0 +1,979 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55576823",
+  "title": "57 I am waiting your suggestions about the tool",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3decdb1109fb44c9651dc47d0d9875fdeee628247bf8358c1a496ffaee660ecd",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3,
+      "end": 9,
+      "en": "I finished creating subtitles for the first video.",
+      "zh": "第一支影片的字幕已經全部建立完成。"
+    },
+    {
+      "start": 9,
+      "end": 14,
+      "en": "And the application guys, we're working successfully without any problem.",
+      "zh": "這個應用程式成功執行，沒有問題。"
+    },
+    {
+      "start": 14,
+      "end": 18,
+      "en": "Let me show you the files here.",
+      "zh": "讓我展示這裡的檔案。"
+    },
+    {
+      "start": 18,
+      "end": 21,
+      "en": "We have subtitles folder, right?",
+      "zh": "有一個 subtitles 資料夾，對吧？"
+    },
+    {
+      "start": 21,
+      "end": 26,
+      "en": "And we have one folder for each language.",
+      "zh": "每種語言各有一個資料夾。"
+    },
+    {
+      "start": 26,
+      "end": 38,
+      "en": "First, let me show you the applicants here.",
+      "zh": "先看這裡的應用程式。"
+    },
+    {
+      "start": 38,
+      "end": 42,
+      "en": "Okay, come on.",
+      "zh": "好，來吧。"
+    },
+    {
+      "start": 42,
+      "end": 44,
+      "en": "Yeah, did this one guys?",
+      "zh": "對，就是這個。"
+    },
+    {
+      "start": 44,
+      "end": 48,
+      "en": "And let me close and open it again.",
+      "zh": "先關掉，再重新開啟。"
+    },
+    {
+      "start": 48,
+      "end": 56,
+      "en": "I have a lot of opens text file here.",
+      "zh": "這裡開了很多文字檔。"
+    },
+    {
+      "start": 56,
+      "end": 59,
+      "en": "Let me open it again.",
+      "zh": "再開一次。"
+    },
+    {
+      "start": 59,
+      "end": 64,
+      "en": "Yeah, here you guys as you can see, it's in African language.",
+      "zh": "對，各位可以看到，這是南非語。"
+    },
+    {
+      "start": 64,
+      "end": 65,
+      "en": "We have that.",
+      "zh": "已經有了。"
+    },
+    {
+      "start": 65,
+      "end": 68,
+      "en": "And let me open the last folder.",
+      "zh": "再開最後一個資料夾，"
+    },
+    {
+      "start": 68,
+      "end": 74,
+      "en": "It is in Zulu language.",
+      "zh": "是祖魯語。"
+    },
+    {
+      "start": 75,
+      "end": 80,
+      "en": "And here you guys, you can see we have subtitles in Zulu language.",
+      "zh": "這裡可以看到祖魯語字幕。"
+    },
+    {
+      "start": 80,
+      "end": 93,
+      "en": "So when I run, actually it took around like two or three hours to create subtitles for each language in total 133.",
+      "zh": "執行後，為全部 133 種語言建立字幕，大約花了兩、三小時。"
+    },
+    {
+      "start": 93,
+      "end": 97,
+      "en": "And we have one problem guys.",
+      "zh": "不過有一個問題，"
+    },
+    {
+      "start": 97,
+      "end": 99,
+      "en": "Later I will solve it.",
+      "zh": "稍後會處理。"
+    },
+    {
+      "start": 99,
+      "end": 103,
+      "en": "Here as you can see, we add one to three numbers.",
+      "zh": "這裡加入了一、二、三這些編號，"
+    },
+    {
+      "start": 103,
+      "end": 110,
+      "en": "But in original subtitles, we don't have them.",
+      "zh": "但原始字幕沒有。"
+    },
+    {
+      "start": 110,
+      "end": 116,
+      "en": "And in the video also, here, let me show you that.",
+      "zh": "影片裡也是，讓我示範。"
+    },
+    {
+      "start": 116,
+      "end": 119,
+      "en": "Let me open that video.",
+      "zh": "開啟那支影片。"
+    },
+    {
+      "start": 119,
+      "end": 121,
+      "en": "So guys, welcome.",
+      "zh": "好，各位，歡迎。"
+    },
+    {
+      "start": 121,
+      "end": 124,
+      "en": "Here I add applicants.",
+      "zh": "這裡加入了字幕。"
+    },
+    {
+      "start": 124,
+      "end": 126,
+      "en": "Come again, in this video I will show.",
+      "zh": "歡迎回來，這支影片會示範……"
+    },
+    {
+      "start": 126,
+      "end": 137,
+      "en": "And as you can see guys, when we are seeing subtitles still working, but we are seeing numbers below the sentence.",
+      "zh": "可以看到，字幕仍然正常顯示，但句子下方出現數字。"
+    },
+    {
+      "start": 137,
+      "end": 138,
+      "en": "How can we?",
+      "zh": "我們要如何……"
+    },
+    {
+      "start": 138,
+      "end": 139,
+      "en": "Like, three.",
+      "zh": "像是三，"
+    },
+    {
+      "start": 139,
+      "end": 143,
+      "en": "First, let's go to the two logo for five.",
+      "zh": "先來到這個工具標誌，四、五。"
+    },
+    {
+      "start": 143,
+      "end": 145,
+      "en": "But it doesn't look very well.",
+      "zh": "看起來不太好。"
+    },
+    {
+      "start": 145,
+      "end": 154,
+      "en": "So we just need to change a few cob lines to not add these numbers.",
+      "zh": "所以只需改幾行程式碼，不再加入編號。"
+    },
+    {
+      "start": 155,
+      "end": 160,
+      "en": "Here we are adding them as you remember.",
+      "zh": "記得我們在這裡加入它們，"
+    },
+    {
+      "start": 160,
+      "end": 165,
+      "en": "We are taking these numbers like I plus one.",
+      "zh": "用的是 i + 1 這種編號。"
+    },
+    {
+      "start": 165,
+      "end": 167,
+      "en": "So we just don't add this one.",
+      "zh": "把這部分拿掉就好。"
+    },
+    {
+      "start": 167,
+      "end": 176,
+      "en": "And then guys, the another problem is it takes very long time, like around, I opened it and I slept.",
+      "zh": "另一個問題是花太久了。我開著程式就去睡覺，"
+    },
+    {
+      "start": 176,
+      "end": 185,
+      "en": "I'm not sure, but it took around maybe four hours to finish for all languages.",
+      "zh": "不確定，但全部語言完成可能花了四小時左右。"
+    },
+    {
+      "start": 185,
+      "end": 189,
+      "en": "And I have more than 50 videos.",
+      "zh": "而我有五十多支影片，"
+    },
+    {
+      "start": 189,
+      "end": 194,
+      "en": "So it will take days in this condition.",
+      "zh": "照這種狀況得花好幾天。"
+    },
+    {
+      "start": 194,
+      "end": 205,
+      "en": "Before shooting this video guys, I checked what can we do, this deep translator, Google translator library.",
+      "zh": "錄影前，我查看 deep-translator 裡 GoogleTranslator 的用法，想看看能怎麼改善。"
+    },
+    {
+      "start": 205,
+      "end": 216,
+      "en": "I will also, I can share, you just can if you wonder if you want to learn this deep translator, Google translator guys.",
+      "zh": "如果你想了解 deep-translator、GoogleTranslator，我也可以分享，"
+    },
+    {
+      "start": 216,
+      "end": 226,
+      "en": "Just copy this one on Google and you just go up high, high here.",
+      "zh": "只要把這個名稱複製到 Google，來到 PyPI。"
+    },
+    {
+      "start": 226,
+      "end": 230,
+      "en": "In this website you can reach all these libraries.",
+      "zh": "這個網站可以找到這些程式庫。"
+    },
+    {
+      "start": 230,
+      "end": 235,
+      "en": "And guys, in this library we have many different libraries also.",
+      "zh": "這個套件中也有很多不同的翻譯器。"
+    },
+    {
+      "start": 235,
+      "end": 238,
+      "en": "For example, we are using Google translate.",
+      "zh": "例如我們現在使用 Google Translate。"
+    },
+    {
+      "start": 238,
+      "end": 249,
+      "en": "And before also I used my memory translator, for example, if you are living in China, I also have Chinese students.",
+      "zh": "我之前也用過 MyMemoryTranslator。例如如果你住在中國，我也有中國學生，"
+    },
+    {
+      "start": 249,
+      "end": 252,
+      "en": "You can use Google translate without VPN.",
+      "zh": "這裡講者說不用 VPN 可以使用 Google Translate，"
+    },
+    {
+      "start": 252,
+      "end": 255,
+      "en": "But you can use my memory translator.",
+      "zh": "但也可以使用 MyMemoryTranslator。"
+    },
+    {
+      "start": 255,
+      "end": 258,
+      "en": "So instead of that, you can try my memory translator.",
+      "zh": "因此可以改試 MyMemoryTranslator。"
+    },
+    {
+      "start": 258,
+      "end": 264,
+      "en": "And below, you will see all these libraries and how they are working.",
+      "zh": "往下就會看到所有翻譯器與使用方式。"
+    },
+    {
+      "start": 264,
+      "end": 267,
+      "en": "Just click on it.",
+      "zh": "點進去即可。"
+    },
+    {
+      "start": 267,
+      "end": 270,
+      "en": "Google translator here.",
+      "zh": "這裡是 GoogleTranslator，"
+    },
+    {
+      "start": 270,
+      "end": 273,
+      "en": "So this is the function we are using.",
+      "zh": "也就是我們使用的函式。"
+    },
+    {
+      "start": 273,
+      "end": 275,
+      "en": "And here guys, I checked.",
+      "zh": "我檢查了一下，"
+    },
+    {
+      "start": 275,
+      "end": 278,
+      "en": "We have also batch.",
+      "zh": "還有 batch 批次功能。"
+    },
+    {
+      "start": 278,
+      "end": 285,
+      "en": "For example, if you have many sentences, you just put those sentences in a list in this way.",
+      "zh": "例如有很多句子，把句子放進這樣的串列，"
+    },
+    {
+      "start": 285,
+      "end": 288,
+      "en": "And just use transit batch text.",
+      "zh": "再使用 translate_batch。"
+    },
+    {
+      "start": 288,
+      "end": 293,
+      "en": "In this way also you can translate all sentences together.",
+      "zh": "就能一起翻譯所有句子。"
+    },
+    {
+      "start": 293,
+      "end": 302,
+      "en": "When I see this, I thought if we take all these sentences and using batch to translate them,",
+      "zh": "看到時我想，如果把全部句子用批次方式翻譯，"
+    },
+    {
+      "start": 302,
+      "end": 306,
+      "en": "if it takes shorter time, we can use it.",
+      "zh": "花的時間更短，就可以採用。"
+    },
+    {
+      "start": 306,
+      "end": 313,
+      "en": "But guys here, I compare them for 50.",
+      "zh": "不過我用五十句來比較，"
+    },
+    {
+      "start": 313,
+      "end": 316,
+      "en": "Let me run it here.",
+      "zh": "在這裡執行一下，"
+    },
+    {
+      "start": 316,
+      "end": 318,
+      "en": "Let me show you.",
+      "zh": "示範給大家看。"
+    },
+    {
+      "start": 318,
+      "end": 323,
+      "en": "Here guys, I compare three different approaches.",
+      "zh": "這裡比較三種方法。"
+    },
+    {
+      "start": 323,
+      "end": 330,
+      "en": "First one is here with batch.",
+      "zh": "第一種是 batch，"
+    },
+    {
+      "start": 330,
+      "end": 338,
+      "en": "I just here, it is in German language.",
+      "zh": "翻成德文。"
+    },
+    {
+      "start": 338,
+      "end": 340,
+      "en": "It's a Hello World.",
+      "zh": "內容是 Hello World，"
+    },
+    {
+      "start": 340,
+      "end": 344,
+      "en": "We have 50 Hello World text here.",
+      "zh": "共有五十個 Hello World。"
+    },
+    {
+      "start": 344,
+      "end": 349,
+      "en": "First, I translate it in batch as a list as a batch.",
+      "zh": "首先把它們當成串列，使用批次翻譯。"
+    },
+    {
+      "start": 349,
+      "end": 352,
+      "en": "And then I translate them one by one.",
+      "zh": "接著逐句翻譯，"
+    },
+    {
+      "start": 352,
+      "end": 357,
+      "en": "Now we are doing in our code.",
+      "zh": "也就是目前程式採用的方法。"
+    },
+    {
+      "start": 357,
+      "end": 364,
+      "en": "And then I add this Hello World as a one text.",
+      "zh": "第三種把所有 Hello World 合成一段文字。"
+    },
+    {
+      "start": 364,
+      "end": 367,
+      "en": "We have a character limitation guys.",
+      "zh": "有字元數限制，"
+    },
+    {
+      "start": 367,
+      "end": 375,
+      "en": "If you want to translate this, it's most you can have 5,000 characters.",
+      "zh": "一次最多能翻譯 5,000 個字元。"
+    },
+    {
+      "start": 375,
+      "end": 382,
+      "en": "If that text exceeds 5,000 characters, you will get error.",
+      "zh": "超過 5,000 個字元就會出錯。"
+    },
+    {
+      "start": 382,
+      "end": 385,
+      "en": "So I thought like this.",
+      "zh": "所以我想，"
+    },
+    {
+      "start": 385,
+      "end": 388,
+      "en": "Just put this 50.",
+      "zh": "把這五十句放在一起，"
+    },
+    {
+      "start": 388,
+      "end": 391,
+      "en": "Like Hello World, come down here.",
+      "zh": "像這裡的 Hello World 往下排列，"
+    },
+    {
+      "start": 391,
+      "end": 393,
+      "en": "I just did that.",
+      "zh": "我就是這樣做，"
+    },
+    {
+      "start": 393,
+      "end": 396,
+      "en": "And then we are doing this.",
+      "zh": "然後執行。"
+    },
+    {
+      "start": 396,
+      "end": 407,
+      "en": "If we translate all these text 50 Hello World as a one text, it will take 0.6 seconds.",
+      "zh": "如果把五十個 Hello World 當成同一段文字翻譯，只花 0.6 秒。"
+    },
+    {
+      "start": 407,
+      "end": 412,
+      "en": "But I am printing that text here 50 Hello World.",
+      "zh": "這裡印出翻譯後的五十個 Hello World。"
+    },
+    {
+      "start": 412,
+      "end": 417,
+      "en": "And if we use batch, it means we have a list.",
+      "zh": "但使用 batch，意思是有一個串列，"
+    },
+    {
+      "start": 417,
+      "end": 420,
+      "en": "And in that list we have 50 different elements.",
+      "zh": "串列裡有五十個不同元素，"
+    },
+    {
+      "start": 420,
+      "end": 423,
+      "en": "And each one is Hello World.",
+      "zh": "每個元素都是 Hello World。"
+    },
+    {
+      "start": 423,
+      "end": 426,
+      "en": "And individual one by one in the for loop.",
+      "zh": "另一種則用 for 迴圈逐個處理。"
+    },
+    {
+      "start": 426,
+      "end": 436,
+      "en": "Again, here as you can see guys, if we are using batch, it's same with using one by one for loop.",
+      "zh": "可以看到，batch 與 for 迴圈逐句處理花的時間相同。"
+    },
+    {
+      "start": 436,
+      "end": 442,
+      "en": "But if we are using text, we can reduce the time.",
+      "zh": "但如果合成一段文字，就能縮短時間。"
+    },
+    {
+      "start": 442,
+      "end": 448,
+      "en": "So what I am thinking, we can get, we have sentences, right?",
+      "zh": "所以我的想法是，既然我們有這些句子，"
+    },
+    {
+      "start": 448,
+      "end": 459,
+      "en": "So I will like merge, like to enter a charted sentences together",
+      "zh": "就把例如二十句合併在一起，"
+    },
+    {
+      "start": 459,
+      "end": 465,
+      "en": "and translate them later, split them again and create in this way.",
+      "zh": "翻譯後再拆開，用這種方式建立字幕。"
+    },
+    {
+      "start": 465,
+      "end": 472,
+      "en": "So what I mean, for example, for the first video,",
+      "zh": "例如第一支影片，"
+    },
+    {
+      "start": 472,
+      "end": 479,
+      "en": "we have 104 sentences, right?",
+      "zh": "有 104 句，對吧？"
+    },
+    {
+      "start": 479,
+      "end": 481,
+      "en": "Here, actually we are using loop.",
+      "zh": "目前是使用迴圈，"
+    },
+    {
+      "start": 481,
+      "end": 486,
+      "en": "So we are using that function, translate 104 times.",
+      "zh": "所以 translate 函式總共呼叫 104 次。"
+    },
+    {
+      "start": 486,
+      "end": 499,
+      "en": "So my idea is just create chunks and split this whole file into 20 sentences.",
+      "zh": "我的想法是分塊，每塊二十句，"
+    },
+    {
+      "start": 499,
+      "end": 508,
+      "en": "So in this way, we will just use that translator function five times.",
+      "zh": "這樣翻譯函式只需呼叫五次，"
+    },
+    {
+      "start": 508,
+      "end": 511,
+      "en": "And six times we also have four.",
+      "zh": "第六次再處理剩下四句。"
+    },
+    {
+      "start": 511,
+      "end": 514,
+      "en": "So it will reduce the time so much.",
+      "zh": "可以大幅減少時間，"
+    },
+    {
+      "start": 514,
+      "end": 520,
+      "en": "So it will be like 20 times quicker than before.",
+      "zh": "速度大約會是原本的二十倍。"
+    },
+    {
+      "start": 520,
+      "end": 526,
+      "en": "Bye guys. Until now, we created a tool which is working.",
+      "zh": "不過各位，到目前為止，我們已經建立了能運作的工具。"
+    },
+    {
+      "start": 526,
+      "end": 531,
+      "en": "And it is, let me show you one by again.",
+      "zh": "再示範一次，"
+    },
+    {
+      "start": 531,
+      "end": 535,
+      "en": "And we have 134 lines and it is working.",
+      "zh": "這裡只有 134 行，而且能正常運作。"
+    },
+    {
+      "start": 535,
+      "end": 540,
+      "en": "So I don't want to show you how I will do that.",
+      "zh": "所以我不想再示範整個修改過程。"
+    },
+    {
+      "start": 540,
+      "end": 542,
+      "en": "Now you don't do logic.",
+      "zh": "現在大家已經知道邏輯，"
+    },
+    {
+      "start": 542,
+      "end": 551,
+      "en": "I think you also know our tool, create this application successfully.",
+      "zh": "也知道我們的工具能成功建立這個應用程式，"
+    },
+    {
+      "start": 551,
+      "end": 555,
+      "en": "So it will do what I am planning easily.",
+      "zh": "因此要完成我計畫的修改應該很容易。"
+    },
+    {
+      "start": 555,
+      "end": 564,
+      "en": "But I don't want to waste your time showing it because the previous video took two hours to show you.",
+      "zh": "不過上一支影片已經花了兩小時示範，我不想再浪費大家時間。"
+    },
+    {
+      "start": 564,
+      "end": 570,
+      "en": "So I think you understand the performance and the capability of the tool.",
+      "zh": "相信你們已經理解工具的表現與能力。"
+    },
+    {
+      "start": 570,
+      "end": 580,
+      "en": "Now guys, what I want is that I add here in the course guys,",
+      "zh": "現在我希望大家在課程中，"
+    },
+    {
+      "start": 580,
+      "end": 582,
+      "en": "just come to question and search section.",
+      "zh": "來到問答區，"
+    },
+    {
+      "start": 582,
+      "end": 587,
+      "en": "And I add one featured question here.",
+      "zh": "這裡新增了一個置頂問題。"
+    },
+    {
+      "start": 587,
+      "end": 596,
+      "en": "Before I add this shared your fine tin model in the previous section,",
+      "zh": "之前新增過「分享微調模型」，因為上一章"
+    },
+    {
+      "start": 596,
+      "end": 604,
+      "en": "as you know, we learned how we can create our own models and how we upload it to Olamah.",
+      "zh": "學過如何建立自己的模型，以及上傳到 Ollama。"
+    },
+    {
+      "start": 604,
+      "end": 608,
+      "en": "Here I want you to share the name of the model.",
+      "zh": "那裡希望大家分享模型名稱。"
+    },
+    {
+      "start": 608,
+      "end": 620,
+      "en": "And in this question guys, I want you to create your own useful tools and you can force the limitation of the tool.",
+      "zh": "這個問題則希望大家製作自己的實用工具，試試工具的極限。"
+    },
+    {
+      "start": 620,
+      "end": 632,
+      "en": "And if you face any problem or if you have any idea, I want you to come here and write your suggestions or the problem you faced.",
+      "zh": "如果遇到問題或有新想法，請在這裡寫下建議或遇到的問題。"
+    },
+    {
+      "start": 632,
+      "end": 635,
+      "en": "You also can add image here guys.",
+      "zh": "這裡也可以附圖片。"
+    },
+    {
+      "start": 635,
+      "end": 638,
+      "en": "For example, you have an error you try to do something.",
+      "zh": "例如執行某個操作時發生錯誤，"
+    },
+    {
+      "start": 638,
+      "end": 641,
+      "en": "You can take a screen shot and add here.",
+      "zh": "可以截圖貼在這裡，"
+    },
+    {
+      "start": 641,
+      "end": 644,
+      "en": "So in this way I can understand the problem clearly.",
+      "zh": "讓我更清楚理解問題。"
+    },
+    {
+      "start": 644,
+      "end": 648,
+      "en": "And as here I am planning to finish this course.",
+      "zh": "目前我打算先完成這門課程，"
+    },
+    {
+      "start": 649,
+      "end": 655,
+      "en": "Later I will, I am checking the questions every day of course.",
+      "zh": "之後當然仍會每天查看問題。"
+    },
+    {
+      "start": 655,
+      "end": 662,
+      "en": "And for example, if you have a critical bug and tell me that bug here,",
+      "zh": "例如你遇到嚴重 bug，在這裡告訴我，"
+    },
+    {
+      "start": 662,
+      "end": 672,
+      "en": "I will spare, say, spare time, at the, in the same day maybe, and quick the fixed problem.",
+      "zh": "我可能當天就會抽空，盡快修正。"
+    },
+    {
+      "start": 672,
+      "end": 682,
+      "en": "But if we are talking about some features, I will wait like we have one or two or three suggestions",
+      "zh": "但如果是功能建議，會等累積一、兩個或三個，"
+    },
+    {
+      "start": 682,
+      "end": 688,
+      "en": "and I will spend my one day to improve that tool.",
+      "zh": "再花一天改善工具。"
+    },
+    {
+      "start": 688,
+      "end": 696,
+      "en": "From now on guys, I want to improve that tool in this right now.",
+      "zh": "接下來我想以這種方式持續改進。"
+    },
+    {
+      "start": 696,
+      "end": 702,
+      "en": "It is useful. We can create simple and useful tools.",
+      "zh": "目前它很實用，能做簡單又有用的工具。"
+    },
+    {
+      "start": 702,
+      "end": 706,
+      "en": "And maybe before I told you guys, I am doing PhD.",
+      "zh": "也許前面已經說過，我正在讀博士，"
+    },
+    {
+      "start": 706,
+      "end": 711,
+      "en": "So I need to, sorry, I need to write papers until now.",
+      "zh": "所以需要，抱歉，我需要寫論文。到目前為止，"
+    },
+    {
+      "start": 711,
+      "end": 716,
+      "en": "I wrote and published three papers and a say index papers.",
+      "zh": "已撰寫並發表三篇 SCI 收錄論文。"
+    },
+    {
+      "start": 716,
+      "end": 719,
+      "en": "And 12 of them published in here.",
+      "zh": "其中有「十二篇」發表在這裡，原字幕數字疑似誤辨。"
+    },
+    {
+      "start": 719,
+      "end": 723,
+      "en": "Let me show you our space science and technology journal.",
+      "zh": "讓我展示 Aerospace Science and Technology 期刊。"
+    },
+    {
+      "start": 723,
+      "end": 727,
+      "en": "And guys, this is the best journal in my field.",
+      "zh": "各位，這是我領域中最好的期刊。"
+    },
+    {
+      "start": 727,
+      "end": 732,
+      "en": "And my field is our space engineering here.",
+      "zh": "我的領域是航太工程。"
+    },
+    {
+      "start": 732,
+      "end": 737,
+      "en": "Engineering and computer science and in that aviation and aerospace engineering.",
+      "zh": "這裡是工程與電腦科學，下面的航空與航太工程。"
+    },
+    {
+      "start": 737,
+      "end": 742,
+      "en": "I am using AI to design, optimize aircraft.",
+      "zh": "我使用 AI 設計、最佳化飛機。"
+    },
+    {
+      "start": 742,
+      "end": 746,
+      "en": "So guys, so I have to publish much more papers.",
+      "zh": "因此還必須發表更多論文。"
+    },
+    {
+      "start": 746,
+      "end": 750,
+      "en": "From now on, I want to focus on writing much more papers.",
+      "zh": "接下來想專注撰寫更多論文，"
+    },
+    {
+      "start": 750,
+      "end": 755,
+      "en": "And because of that, I want to wait.",
+      "zh": "所以我想先等一等，"
+    },
+    {
+      "start": 755,
+      "end": 758,
+      "en": "There are several features here.",
+      "zh": "累積一些功能建議。"
+    },
+    {
+      "start": 758,
+      "end": 762,
+      "en": "For example, I finished writing one paper.",
+      "zh": "例如先完成一篇論文，"
+    },
+    {
+      "start": 762,
+      "end": 769,
+      "en": "And then I will have a free time in that area.",
+      "zh": "那段時間之後會有空，"
+    },
+    {
+      "start": 769,
+      "end": 773,
+      "en": "And I will check here if there are features, like features and suggestions.",
+      "zh": "再查看這裡是否有新功能、建議，"
+    },
+    {
+      "start": 773,
+      "end": 775,
+      "en": "And I will apply it.",
+      "zh": "並實作它們。"
+    },
+    {
+      "start": 775,
+      "end": 783,
+      "en": "In this way guys, I want to balance and improve this course and keep writing papers.",
+      "zh": "我想以這種方式，兼顧課程改善與持續寫論文。"
+    },
+    {
+      "start": 784,
+      "end": 789,
+      "en": "I really hope you enjoy and learn from this course guys.",
+      "zh": "非常希望大家喜歡這門課，也從中學到東西。"
+    },
+    {
+      "start": 789,
+      "end": 793,
+      "en": "And sometimes if I have another project ideas,",
+      "zh": "有時如果想到其他專案，"
+    },
+    {
+      "start": 793,
+      "end": 805,
+      "en": "maybe I can shoot short videos to introduce those applications to you.",
+      "zh": "也許會錄短片，介紹那些應用程式，"
+    },
+    {
+      "start": 805,
+      "end": 810,
+      "en": "And again, share those codes with that video.",
+      "zh": "並在影片裡分享程式碼。"
+    },
+    {
+      "start": 811,
+      "end": 820,
+      "en": "As you know guys, here, for example, for this video and the source of this video, you can reach here.",
+      "zh": "大家知道，例如這支影片的原始檔案，就能在這裡找到。"
+    },
+    {
+      "start": 820,
+      "end": 826,
+      "en": "So I'm sharing all the files as a resources.",
+      "zh": "我把所有檔案都作為資源分享，"
+    },
+    {
+      "start": 826,
+      "end": 829,
+      "en": "I think you already know them.",
+      "zh": "我想你們已經知道了。"
+    },
+    {
+      "start": 829,
+      "end": 834,
+      "en": "Okay guys, see you in the next videos.",
+      "zh": "好，未來的影片再見。"
+    },
+    {
+      "start": 834,
+      "end": 836,
+      "en": "Then I'm adding new features.",
+      "zh": "當我新增功能時，"
+    },
+    {
+      "start": 836,
+      "end": 848,
+      "en": "Of course, I will shoot one more video to explain what are the new features and new capabilities of the tools.",
+      "zh": "當然也會再錄一支影片，說明工具的新功能與新能力。"
+    },
+    {
+      "start": 848,
+      "end": 851,
+      "en": "Okay, see you in the next videos.",
+      "zh": "好，下支影片見。"
+    },
+    {
+      "start": 851,
+      "end": 856,
+      "en": "And I wish you good luck in your life.",
+      "zh": "祝各位生活順利。"
+    },
+    {
+      "start": 856,
+      "end": 857,
+      "en": "Bye bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}

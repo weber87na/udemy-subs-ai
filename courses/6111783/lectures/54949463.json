@@ -1,0 +1,631 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54949463",
+  "title": "36 Use Image to Video Model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2e089a0c595675cf91a52435a46a718213ef83579a55378cd502f08de9addcda",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.52,
+      "en": "Hello guys welcome again in this video we will learn how to use image to video",
+      "zh": "大家好，歡迎回來。這支影片要學習如何使用圖片轉影片"
+    },
+    {
+      "start": 5.52,
+      "end": 13.16,
+      "en": "model guys first I want to show you the result for start image I used my photo",
+      "zh": "模型。先看結果，起始圖片使用了我的照片，"
+    },
+    {
+      "start": 13.16,
+      "end": 24.56,
+      "en": "here as you can see it's not so clear not how I call it but with that the result video is this one",
+      "zh": "各位可以看到，圖片並不特別清楚、品質不算很高，但生成的影片是這樣。"
+    },
+    {
+      "start": 25.399,
+      "end": 31.16,
+      "en": "here as you can see the face is almost same and the suite doesn't change and",
+      "zh": "這裡可以看到，臉幾乎相同，西裝也沒有改變，"
+    },
+    {
+      "start": 31.16,
+      "end": 38.799,
+      "en": "the environment is also same I think the performance and the quality of the",
+      "zh": "環境同樣維持原樣。我覺得以這張照片來說，生成影片的表現與"
+    },
+    {
+      "start": 38.799,
+      "end": 46.159,
+      "en": "video is quite good with that image so let's see how we do that",
+      "zh": "品質相當好，來看看如何實作。"
+    },
+    {
+      "start": 46.159,
+      "end": 54.079,
+      "en": "to that guys we used a different model but most of the code is same we just",
+      "zh": "這次使用不同模型，但大部分程式碼相同，只"
+    },
+    {
+      "start": 54.079,
+      "end": 61.679,
+      "en": "changed a little part of it first here again they have prompt but here I",
+      "zh": "改了一小部分。首先，一樣有 prompt，不過這裡"
+    },
+    {
+      "start": 61.679,
+      "end": 70.159,
+      "en": "suggest you to write a prompt to describe the image here I used a man with dark",
+      "zh": "建議撰寫描述圖片的提示詞。我用的是：「一名深色頭髮、"
+    },
+    {
+      "start": 70.159,
+      "end": 78.039,
+      "en": "hair short beard wearing a blue suit waist and smiles at the camera and of course",
+      "zh": "短鬍子的男子，穿藍色西裝，對鏡頭揮手微笑。」當然，"
+    },
+    {
+      "start": 78.03999999999999,
+      "end": 84.68,
+      "en": "if you just use this prompt that will be similar man but face will be",
+      "zh": "如果只用這個提示詞，會產生相似男子，但臉"
+    },
+    {
+      "start": 84.68,
+      "end": 91.8,
+      "en": "different and the suite also can be different different for you this part is",
+      "zh": "會不同，西裝也可能不同。這裡其他部分"
+    },
+    {
+      "start": 91.8,
+      "end": 99.08,
+      "en": "same we are just deploying the duration and the seat additionally now we are",
+      "zh": "相同，只指定 duration 和 seed。另外，這次還提供"
+    },
+    {
+      "start": 99.08,
+      "end": 105.47999999999999,
+      "en": "giving image pad and an image and image pad here image pad is the start image and",
+      "zh": "image_path 與 end_image_path，image_path 是起始圖片，"
+    },
+    {
+      "start": 106.2,
+      "end": 115.07900000000001,
+      "en": "image pad is the last image I didn't use that and I don't suggest you to use it",
+      "zh": "end_image_path 是最後一張。我沒有使用，也不建議"
+    },
+    {
+      "start": 115.07900000000001,
+      "end": 123.64,
+      "en": "if you don't have a very strong reason because if start image and an image is",
+      "zh": "在沒有充分理由時使用。因為如果起始與結束圖片"
+    },
+    {
+      "start": 123.64,
+      "end": 131,
+      "en": "not related if they are so different and the duration is so short the model",
+      "zh": "沒有關聯、差異很大，而影片時間又很短，模型"
+    },
+    {
+      "start": 131.47899999999998,
+      "end": 136.84,
+      "en": "try to convert the station from the first image to an image and video will be",
+      "zh": "就會嘗試把第一張轉成最後一張，影片看起來"
+    },
+    {
+      "start": 137.719,
+      "end": 144.599,
+      "en": "look so weird but using a start image is may make sense for example",
+      "zh": "會很奇怪。不過，使用起始圖片很合理。例如，"
+    },
+    {
+      "start": 146.84,
+      "end": 157.4,
+      "en": "you want to do an animation with a short story for example you make the model write a short story and first you generate a photo with that",
+      "zh": "想用短篇故事製作動畫，可以先讓模型寫故事，再替"
+    },
+    {
+      "start": 158.12,
+      "end": 166.439,
+      "en": "for a character in that story and that character is doing something like walking and smiling",
+      "zh": "故事角色生成照片，讓角色做某些事，例如走路、微笑。"
+    },
+    {
+      "start": 167.8,
+      "end": 178.36,
+      "en": "and we want this model to generate a video with the same character always so using the image",
+      "zh": "希望模型總是用同一個角色生成影片，那麼使用圖片"
+    },
+    {
+      "start": 178.36,
+      "end": 186.52,
+      "en": "is very useful so if you use the same character character's image here it will generate that video",
+      "zh": "就很有用。如果一直提供同一個角色的照片，就會用"
+    },
+    {
+      "start": 187.08,
+      "end": 195.879,
+      "en": "with the same character so it will be a smooth video like if you just do it for a whole story",
+      "zh": "相同角色生成影片。整個故事這樣做，畫面就會更連貫。"
+    },
+    {
+      "start": 195.879,
+      "end": 202.76,
+      "en": "maybe in this course guide we can do it but let me tell you for five seconds",
+      "zh": "也許這門課可以做這個專案，不過先說，生成五秒"
+    },
+    {
+      "start": 203.879,
+      "end": 213.879,
+      "en": "duration it took two and two five minutes so for every short story if it is five minutes",
+      "zh": "就要二十二到二十五分鐘。所以如果短篇故事長五分鐘，"
+    },
+    {
+      "start": 213.879,
+      "end": 223.56,
+      "en": "it will take hours so I don't know but I just tell it is an idea maybe you can do that project",
+      "zh": "就會花好幾個小時。我不確定，不過這是個構想，各位也許能做這個專案。"
+    },
+    {
+      "start": 224.599,
+      "end": 231.719,
+      "en": "if you apply this logic you can do it guys so using start image is very useful",
+      "zh": "套用這個邏輯就能實作，因此起始圖片很有用，"
+    },
+    {
+      "start": 233.24,
+      "end": 243.56,
+      "en": "depends on your project okay here I use inference steps 25 because when it is 25",
+      "zh": "要看專案需求。這裡 inference_steps 用二十五，因為設二十五"
+    },
+    {
+      "start": 243.56,
+      "end": 254.36,
+      "en": "it took 22 or 23 minutes before it was 50 so it took around one hour so I reduce it again",
+      "zh": "大約花二十二或二十三分鐘；之前設五十，花了約一個小時，因此又降低。"
+    },
+    {
+      "start": 254.36,
+      "end": 262.439,
+      "en": "with 25 important steps quality is not that so you can keep it same but if you are not satisfied with",
+      "zh": "二十五步時，品質也不算差，可以先保持這個設定。但如果對"
+    },
+    {
+      "start": 262.439,
+      "end": 268.36,
+      "en": "the quality you can increase it in the previous video we talked about what is the important steps",
+      "zh": "品質不滿意，可以提高。上一支影片說過，inference_steps 是什麼，"
+    },
+    {
+      "start": 268.84,
+      "end": 278.84000000000003,
+      "en": "we increase it so with that iteration we are denoising the image so it increase the quality",
+      "zh": "增加它，會透過更多迭代去除圖片雜訊，因此改善品質。"
+    },
+    {
+      "start": 281.319,
+      "end": 290.04,
+      "en": "okay this part is same I didn't change anything first we are ensuring we have we clone the",
+      "zh": "好，這部分相同，沒有改動。先確認已經 clone"
+    },
+    {
+      "start": 290.68,
+      "end": 299.08,
+      "en": "repository and we make sure we have a kuda and then this part is also same we are checking we have",
+      "zh": "儲存庫，也確認有 CUDA。這部分同樣是檢查"
+    },
+    {
+      "start": 299.08,
+      "end": 307.56,
+      "en": "a prompt and sit here and we are defining FPS and this part is also same and with this code",
+      "zh": "prompt 和 seed，接著定義 FPS。這裡也相同。而這份程式"
+    },
+    {
+      "start": 307.879,
+      "end": 318.439,
+      "en": "guys you can do generate text to video and image to video at the same time if you",
+      "zh": "可以同時支援文字轉影片及圖片轉影片。"
+    },
+    {
+      "start": 320.199,
+      "end": 328.36,
+      "en": "give for example image if you have an image path it will be it will run as an image to video",
+      "zh": "例如提供 image_path，有圖片時，就會以圖片轉影片"
+    },
+    {
+      "start": 328.92,
+      "end": 337.56,
+      "en": "project but if you use none here image path so if you don't give any image to the",
+      "zh": "模式執行；如果 image_path 設 None，不提供"
+    },
+    {
+      "start": 338.6,
+      "end": 349.879,
+      "en": "if you don't write anything here just none it will run as a text to video so this is just only",
+      "zh": "圖片，這裡什麼都不填、只放 None，就會以文字轉影片模式執行。因此，"
+    },
+    {
+      "start": 349.959,
+      "end": 361,
+      "en": "working so we don't need to use the previous video file to generate to use text to video project",
+      "zh": "要做文字轉影片，也不必再使用前一支影片的那份檔案。"
+    },
+    {
+      "start": 364.279,
+      "end": 373.079,
+      "en": "okay here we are checking them and we are using FPS again 24 and these are same I didn't change",
+      "zh": "好，這裡做檢查，FPS 一樣是二十四，這些都沒有"
+    },
+    {
+      "start": 373.079,
+      "end": 380.519,
+      "en": "anything here and we are defining the number of frames here and guidance scale and shift",
+      "zh": "改動。這裡定義影格數，以及 guidance_scale、shift、"
+    },
+    {
+      "start": 380.519,
+      "end": 391.799,
+      "en": "inference steps these are same these values guys we are using for the if you don't add any image",
+      "zh": "inference_steps。這些數值在沒有提供圖片時，"
+    },
+    {
+      "start": 392.759,
+      "end": 402.92,
+      "en": "we are using these parameters to you in text to video if you have image we will change them",
+      "zh": "用於文字轉影片；如果有圖片，就會改變。"
+    },
+    {
+      "start": 402.92,
+      "end": 413.319,
+      "en": "for example inference steps will be 25 guidance scale will be 5 and here we are defining them",
+      "zh": "例如 inference_steps 是二十五、guidance_scale 是五，在這裡定義。"
+    },
+    {
+      "start": 413.399,
+      "end": 425.8,
+      "en": "okay negative problem either change this part and here we are managing these image first",
+      "zh": "negative_prompt 沒有改動。接著處理圖片，先"
+    },
+    {
+      "start": 426.439,
+      "end": 434.199,
+      "en": "we are creating image input and image input we are using them and we are saving the path here",
+      "zh": "建立 image_input，並保存這裡的路徑。"
+    },
+    {
+      "start": 435,
+      "end": 443.879,
+      "en": "here we are checking we have image that okay we wrote that start to fight file but here we are",
+      "zh": "這裡檢查是否有圖片，雖然已寫了起始圖片的檔案路徑，還要"
+    },
+    {
+      "start": 443.879,
+      "end": 450.68,
+      "en": "making sure we really have that if we have if image file true we are using the first",
+      "zh": "確認它真的存在。如果 image_file 為真，就使用"
+    },
+    {
+      "start": 451.56,
+      "end": 458.599,
+      "en": "diffuser utls load image to load that and again we are using another pipeline here image to video",
+      "zh": "Diffusers utils 的 load_image 載入。這次還使用另一個 ImageToVideo"
+    },
+    {
+      "start": 458.6,
+      "end": 465.56,
+      "en": "pipeline and we are importing the size group because we need to resize the image to",
+      "zh": "Pipeline，並匯入 resize_crop，因為要把圖片調整成"
+    },
+    {
+      "start": 466.439,
+      "end": 477.56,
+      "en": "the same size with the video so our video size is 90 and 960 to 504 so we are just",
+      "zh": "與影片相同大小。影片寬度是九百六十，高度使用這裡的設定值，"
+    },
+    {
+      "start": 477.56,
+      "end": 492.199,
+      "en": "resizing that here by using resize crop function and then if we have ends image in the same way",
+      "zh": "透過 resize_crop 來調整。如果有 end_image，一樣"
+    },
+    {
+      "start": 492.199,
+      "end": 499.56,
+      "en": "we are resizing it and we are converting it RGB by the way by using this as crop function here",
+      "zh": "調整大小；順帶一提，resize_crop 也會把圖片轉為 RGB。"
+    },
+    {
+      "start": 499.639,
+      "end": 510.839,
+      "en": "after that image input is not none it means that we have a start image we are using we will use another",
+      "zh": "接著，若 image_input 不是 None，就表示有起始圖片，因此會使用另一個"
+    },
+    {
+      "start": 512.759,
+      "end": 518.2,
+      "en": "model it is image to video model here you can see that",
+      "zh": "模型，也就是這裡的圖片轉影片模型。"
+    },
+    {
+      "start": 518.52,
+      "end": 527.24,
+      "en": "that is the value of this model and this part is different and when you use this for the first time",
+      "zh": "這部分與之前不同。第一次使用時，"
+    },
+    {
+      "start": 527.24,
+      "end": 537.72,
+      "en": "again you will download this model and it takes almost 20 gigabytes maybe because my computer",
+      "zh": "同樣需要下載模型，大約接近二十 GB。以我的電腦"
+    },
+    {
+      "start": 537.72,
+      "end": 544.759,
+      "en": "in my with my intranquenation it took around 1 hour so you need to wait to download that",
+      "zh": "和網路速度，花了約一個小時，所以必須等待下載。"
+    },
+    {
+      "start": 545.399,
+      "end": 557.96,
+      "en": "so here we are defining if we only have start image and don't have the end image",
+      "zh": "這裡設定的條件是：只有起始圖片，沒有結束圖片，"
+    },
+    {
+      "start": 558.84,
+      "end": 562.439,
+      "en": "maybe in that condition we will use image to video",
+      "zh": "就使用圖片轉影片"
+    },
+    {
+      "start": 563.4,
+      "end": 575.08,
+      "en": "model if we have end image guys we can't use image to video model because it doesn't have",
+      "zh": "模型。如果有結束圖片，就不能用這個圖片轉影片模型，因為它沒有"
+    },
+    {
+      "start": 575.08,
+      "end": 581.96,
+      "en": "the parameter and image parameter here we have an image parameter in the",
+      "zh": "end_image 參數。DiffusionForcingPipeline 才有這個參數。"
+    },
+    {
+      "start": 583.4,
+      "end": 590.76,
+      "en": "division forcing pipeline so for that for this we are using different pipeline image to video",
+      "zh": "所以使用另一個 ImageToVideoPipeline 時，"
+    },
+    {
+      "start": 591,
+      "end": 603.96,
+      "en": "pipeline so to use we are just we just have the start image and we to use image to video pipeline",
+      "zh": "只會提供起始圖片。"
+    },
+    {
+      "start": 604.679,
+      "end": 611.799,
+      "en": "here simply we are making sure we have image or not so which image start here we are making sure",
+      "zh": "這裡確認是否有圖片，以及是哪一種：若有起始圖片，並且"
+    },
+    {
+      "start": 611.799,
+      "end": 619.879,
+      "en": "if we have prompt always we need to have start image we are using our new model image to video",
+      "zh": "有 prompt，就使用新的圖片轉影片"
+    },
+    {
+      "start": 621.48,
+      "end": 631.399,
+      "en": "model here and if we have start image and end image and prompt again in that condition we are",
+      "zh": "模型。如果有起始、結束圖片，以及 prompt，"
+    },
+    {
+      "start": 631.399,
+      "end": 641.72,
+      "en": "using the previous model and it is should it is df model so here we are just defining model id and",
+      "zh": "就使用上一支影片的模型，也就是 DF 模型。這裡設定 model_id，"
+    },
+    {
+      "start": 642.36,
+      "end": 648.12,
+      "en": "this part is just same and we are just using a condition here",
+      "zh": "其餘部分一樣，只多加條件判斷。"
+    },
+    {
+      "start": 651.639,
+      "end": 660.279,
+      "en": "and here guys we are using download model and we define the model id here so by we are using",
+      "zh": "接著使用 download_model，而 model_id 已在這裡定義，"
+    },
+    {
+      "start": 660.279,
+      "end": 665.56,
+      "en": "download model function to download that model so if we already downloaded we don't need to download",
+      "zh": "透過 download_model 函式下載模型。若已經下載過，就不必重新"
+    },
+    {
+      "start": 666.119,
+      "end": 673.559,
+      "en": "for the first time you need to wait it and here we are just checking if we are using image to video",
+      "zh": "下載，第一次則需要等待。接著檢查是否使用 ImageToVideo"
+    },
+    {
+      "start": 673.559,
+      "end": 679.319,
+      "en": "pipeline here we are using image to video pipeline here and we are importing image to video pipeline",
+      "zh": "Pipeline，若是就使用它，並匯入對應的 pipeline。"
+    },
+    {
+      "start": 680.199,
+      "end": 689.719,
+      "en": "and then this parameters are all same in the previous week talk in detail so I don't want to",
+      "zh": "這些參數前面已詳細談過，我不想再重複，"
+    },
+    {
+      "start": 689.72,
+      "end": 697.96,
+      "en": "make it boring and don't waste your time and here all the other parameters are also same",
+      "zh": "讓影片無聊、浪費各位時間，其他參數也都相同。"
+    },
+    {
+      "start": 698.6,
+      "end": 706.44,
+      "en": "and we just have one image start image here and we talked about other things here and else",
+      "zh": "這裡只有一張圖片，也就是起始圖片；其餘之前已說明。else"
+    },
+    {
+      "start": 707.08,
+      "end": 717.16,
+      "en": "means that we can only have prompt it means we want to create text to video or we have both start image",
+      "zh": "則表示可能只有 prompt，要做文字轉影片；或者起始圖片與結束圖片"
+    },
+    {
+      "start": 717.319,
+      "end": 724.6,
+      "en": "and image we are using diffusion forcing pipeline and in the previous video we talked about that",
+      "zh": "都有，就使用 DiffusionForcingPipeline，上一支影片談過它。"
+    },
+    {
+      "start": 725.48,
+      "end": 733.879,
+      "en": "with that we are we have image and image here so if they are none in the previous video we",
+      "zh": "它有 image 和 end_image，若兩者都是 None，就像之前"
+    },
+    {
+      "start": 735.559,
+      "end": 744.759,
+      "en": "use them as none so it becomes text to video but here you also can have them I tried guys at first",
+      "zh": "使用的方式，就成了文字轉影片。不過這裡也能提供它們。我試過一開始"
+    },
+    {
+      "start": 745.159,
+      "end": 753.319,
+      "en": "as a start image I used the same image the suite is same it didn't change but the face",
+      "zh": "使用相同起始圖片，西裝沒有變，但臉"
+    },
+    {
+      "start": 753.96,
+      "end": 762.519,
+      "en": "become similar but different than not as the same as so if you want to have a high quality and",
+      "zh": "只是相似，仍不一樣，沒有完全相同。所以如果需要高品質，"
+    },
+    {
+      "start": 762.519,
+      "end": 771.159,
+      "en": "specifically face keep the same face which is important if you are doing a video with a character",
+      "zh": "尤其希望維持同一張臉，這在有角色的影片中很重要，"
+    },
+    {
+      "start": 771.639,
+      "end": 783.48,
+      "en": "you should use the new image to video pipeline I suggest that but maybe you are using like nature",
+      "zh": "我建議用新的 ImageToVideoPipeline。不過，如果是自然"
+    },
+    {
+      "start": 783.48,
+      "end": 790.199,
+      "en": "I didn't try guys because it takes time so if you are really interested in this model you can try",
+      "zh": "景色，我沒試過，因為很耗時。如果真的很有興趣，可以"
+    },
+    {
+      "start": 791,
+      "end": 800.36,
+      "en": "different things and try different parameters but I think if you just generate a video with nature",
+      "zh": "試不同內容和參數。我覺得如果只是生成自然景色，"
+    },
+    {
+      "start": 800.44,
+      "end": 810.2,
+      "en": "like forest or maybe animal it can work because it's faster faster this diffusion forcing pipeline",
+      "zh": "像森林或動物，應該可能可行，因為 DiffusionForcingPipeline 更快，"
+    },
+    {
+      "start": 810.2,
+      "end": 820.12,
+      "en": "is faster than the other one maybe four or five times so you can trade okay guys that's all",
+      "zh": "比另一個快大約四到五倍，各位可以試試。好，就是這樣。"
+    },
+    {
+      "start": 820.12,
+      "end": 827.96,
+      "en": "other things we talked about them in the previous video in the next video guys I just",
+      "zh": "其他部分上一支影片已經談過。下一支影片，"
+    },
+    {
+      "start": 828.44,
+      "end": 837.879,
+      "en": "well until here I finished this hugging face section I think you learned that you can try other",
+      "zh": "好，到這裡 Hugging Face 章節就結束了。我想各位已經學會，也能試其他"
+    },
+    {
+      "start": 837.879,
+      "end": 846.44,
+      "en": "models if you want to try other models you know how to download and use them I think you all get used",
+      "zh": "模型，知道如何下載與使用。應該也習慣這些"
+    },
+    {
+      "start": 846.44,
+      "end": 853.48,
+      "en": "to these parameters and when you see them again you will understand what they are meaning and how",
+      "zh": "參數，再看到時，就能理解它們的意思，以及如何"
+    },
+    {
+      "start": 853.48,
+      "end": 861.879,
+      "en": "they are affected result and from now on in the next section we will be fine tuning I think that's",
+      "zh": "影響結果。接下來的章節要做微調，"
+    },
+    {
+      "start": 861.879,
+      "end": 870.92,
+      "en": "also important part of these models we need to learn how to train we will again train the",
+      "zh": "這也是模型很重要的一部分，需要學習如何在"
+    },
+    {
+      "start": 871.8,
+      "end": 880.84,
+      "en": "pre-trained model it will be small model of course and we will make the model get to answer questions",
+      "zh": "預訓練模型上再次訓練，當然會用小模型，讓它"
+    },
+    {
+      "start": 880.84,
+      "end": 889.399,
+      "en": "in our way without giving in detailed prompt we will do that and of course while doing that we will",
+      "zh": "不必依賴很詳盡的提示詞，也能以我們希望的方式回答問題。實作時，"
+    },
+    {
+      "start": 889.399,
+      "end": 900.68,
+      "en": "learn transformers in detail I hope here until here guys we all just introduce the models after fine",
+      "zh": "還會詳細學習 Transformer。希望到目前為止，大家都知道我們是在介紹各種模型。微調之後，"
+    },
+    {
+      "start": 900.68,
+      "end": 909.24,
+      "en": "tuning the my favorite part will start and I want to do a big project like each section will be one",
+      "zh": "就開始我最喜歡的部分，我想做大型專案，每章各做一個"
+    },
+    {
+      "start": 909.24,
+      "end": 917.24,
+      "en": "project and I'm planning to do very useful big projects maybe each project will take one or two",
+      "zh": "很實用的大專案，每個可能需要一到兩小時的影片。如果有專案構想，"
+    },
+    {
+      "start": 917.24,
+      "end": 924.279,
+      "en": "hours videos like that if you have any project ideas guys I say again you can send an investor to",
+      "zh": "再提醒，可以透過 Udemy 訊息或問答區"
+    },
+    {
+      "start": 924.279,
+      "end": 931.72,
+      "en": "a new them or question and those sections also you can use it okay see you in the next video guys bye bye",
+      "zh": "告訴我。好，下支影片見，拜拜。"
+    }
+  ]
+}

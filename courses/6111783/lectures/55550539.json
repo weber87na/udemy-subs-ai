@@ -1,0 +1,1255 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55550539",
+  "title": "53 The Tool can Do Planning and Web Research",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a3315d31dc3b653a61629399369229d252edaf4b6bec4c6c92583f3f78d2b8ac",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.359,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3.359,
+      "end": 9.24,
+      "en": "Let's talk about other two features.",
+      "zh": "來談另外兩項功能。"
+    },
+    {
+      "start": 9.24,
+      "end": 10.439,
+      "en": "Why we have them?",
+      "zh": "為什麼需要它們？"
+    },
+    {
+      "start": 10.439,
+      "end": 15.32,
+      "en": "Here, first talk about what's our problem guys.",
+      "zh": "先說目前的問題。"
+    },
+    {
+      "start": 15.32,
+      "end": 18.76,
+      "en": "The problem is here, we are using local LMS, right?",
+      "zh": "我們使用的是本機 LLM，對吧？"
+    },
+    {
+      "start": 18.76,
+      "end": 22.359,
+      "en": "The advantage is they are free and they are safe.",
+      "zh": "優點是免費，而且安全。"
+    },
+    {
+      "start": 22.359,
+      "end": 23.8,
+      "en": "We don't need internet.",
+      "zh": "不需要網路。"
+    },
+    {
+      "start": 23.8,
+      "end": 29.92,
+      "en": "Here, we just need internet to use that feature, but we don't have to use that.",
+      "zh": "只有啟用這項功能才需要網路，但不是非用不可。"
+    },
+    {
+      "start": 29.92,
+      "end": 38.28,
+      "en": "So all this information knowledge keep with us, so we don't give them to the cloud for other companies.",
+      "zh": "所有資訊都留在自己手上，不必交給其他公司的雲端。"
+    },
+    {
+      "start": 38.28,
+      "end": 46.04,
+      "en": "These are the advantages, but the advantage is the model's performance, the local model's",
+      "zh": "這些是優點，但缺點是模型表現，本機模型的"
+    },
+    {
+      "start": 46.04,
+      "end": 50.76,
+      "en": "performance is bad and they are hallucinating.",
+      "zh": "表現較差，而且會產生幻覺。"
+    },
+    {
+      "start": 50.76,
+      "end": 56.88,
+      "en": "And here we are and we see by doing this simple snake game.",
+      "zh": "剛才製作簡單的貪食蛇遊戲時，就看到了這個問題。"
+    },
+    {
+      "start": 56.88,
+      "end": 58.88,
+      "en": "So how we improve that?",
+      "zh": "要怎麼改善呢？"
+    },
+    {
+      "start": 58.88,
+      "end": 63.679,
+      "en": "What are our, what kind of tools we can use?",
+      "zh": "有哪些工具可以用？"
+    },
+    {
+      "start": 63.679,
+      "end": 70.12,
+      "en": "I found three different strategy guys and I applied three of them and if you have new",
+      "zh": "我找到三種策略，也全部實作了。如果你有新"
+    },
+    {
+      "start": 70.12,
+      "end": 79,
+      "en": "idea, please tell me on question section and I can later apply that feature to the tool also.",
+      "zh": "想法，請在問答區告訴我，我也能把新功能加入工具。"
+    },
+    {
+      "start": 79,
+      "end": 87.15899999999999,
+      "en": "First one is whenever if you are using similar tools like cursor and other tools, then you",
+      "zh": "第一項，如果你用過 Cursor 或類似工具，當你"
+    },
+    {
+      "start": 87.15899999999999,
+      "end": 93.319,
+      "en": "give a prompt that tool don't start to write the code directly.",
+      "zh": "給它提示詞時，它並不會立刻開始寫程式碼。"
+    },
+    {
+      "start": 93.319,
+      "end": 99.92,
+      "en": "First, it's doing a roadmap and to do list by itself.",
+      "zh": "首先會自行建立路線圖與待辦清單。"
+    },
+    {
+      "start": 99.92,
+      "end": 108.87899999999999,
+      "en": "I think most of you realize that and you also can see the talking with itself.",
+      "zh": "我想很多人都注意過，也能看到它與自己對話。"
+    },
+    {
+      "start": 108.87899999999999,
+      "end": 113.64,
+      "en": "Like the user asked me to do this one, so I will do first this one, this one, this one.",
+      "zh": "像是「使用者要求我做這件事，所以先做這個、再做那個」。"
+    },
+    {
+      "start": 113.64,
+      "end": 117.799,
+      "en": "So it is doing a roadmap for himself.",
+      "zh": "它會先替自己規劃路線圖。"
+    },
+    {
+      "start": 117.799,
+      "end": 125.159,
+      "en": "And after that, applying that roadmap, not directly to what we asked.",
+      "zh": "接著依路線圖執行，而不是直接處理我們提出的要求。"
+    },
+    {
+      "start": 125.159,
+      "end": 138.8,
+      "en": "So I apply this logic here guys, you can see is code planning, drop bugs and if you",
+      "zh": "所以我在這裡加入相同邏輯。可以看到 Code Planning 下拉選單，"
+    },
+    {
+      "start": 138.8,
+      "end": 147.56,
+      "en": "choose auto, the model will choose background, it will choose automatically according to your prompt.",
+      "zh": "如果選 Auto，模型會在背景依提示詞自動判斷，"
+    },
+    {
+      "start": 147.56,
+      "end": 154.16,
+      "en": "We need to have that code planning for that job or not.",
+      "zh": "這項工作是否需要程式規劃。"
+    },
+    {
+      "start": 154.16,
+      "end": 160.16,
+      "en": "For example, if you ask question, how are you or simple question, so you don't need that.",
+      "zh": "例如只是問「你好嗎？」這類簡單問題，就不需要。"
+    },
+    {
+      "start": 160.16,
+      "end": 167.12,
+      "en": "But here to see the result, let's see always code planning.",
+      "zh": "不過為了展示結果，我們設成 Always Code Planning。"
+    },
+    {
+      "start": 167.12,
+      "end": 174.8,
+      "en": "And then we have a button here, brief web, snake for planner.",
+      "zh": "接著有這個選項，為規劃器提供簡短的網頁資訊。"
+    },
+    {
+      "start": 174.8,
+      "end": 183.879,
+      "en": "When we open it guys, when we are doing a planning, creating a planning here, the model also,",
+      "zh": "啟用後，建立計畫時，模型也會"
+    },
+    {
+      "start": 183.879,
+      "end": 185.879,
+      "en": "we are doing a web search.",
+      "zh": "進行網路搜尋。"
+    },
+    {
+      "start": 185.879,
+      "end": 193.08,
+      "en": "So we are doing web search and for that task, what kind of tools we can use.",
+      "zh": "搜尋這個任務可以使用哪些工具。"
+    },
+    {
+      "start": 193.08,
+      "end": 202.64,
+      "en": "So in that planner, we also can add necessary libraries here.",
+      "zh": "所以規劃器也能加入所需的程式庫。"
+    },
+    {
+      "start": 202.64,
+      "end": 205.04,
+      "en": "So I am choosing this one.",
+      "zh": "我把這項勾起來。"
+    },
+    {
+      "start": 205.04,
+      "end": 212.32,
+      "en": "And also the other tool we can use guys web research.",
+      "zh": "另一項工具是 Web Research，網路研究。"
+    },
+    {
+      "start": 212.32,
+      "end": 221.07999999999998,
+      "en": "If the tool can web research according to our prompt, it means that for example, if",
+      "zh": "如果能根據提示詞上網研究，例如"
+    },
+    {
+      "start": 221.07999999999998,
+      "end": 233.48,
+      "en": "we ask the tool to snake game, it will, it can search maximal projects or libraries and",
+      "zh": "要求貪食蛇遊戲，它就能搜尋範例專案或程式庫，"
+    },
+    {
+      "start": 233.48,
+      "end": 238.12,
+      "en": "we will see what kind of websites he visited.",
+      "zh": "我們也能看到它造訪了哪些網站。"
+    },
+    {
+      "start": 238.12,
+      "end": 248.8,
+      "en": "And because he already know what kind of libraries it should use and it will create better projects",
+      "zh": "因為已經知道應使用哪些程式庫，就能做出更好的專案，"
+    },
+    {
+      "start": 248.8,
+      "end": 250.8,
+      "en": "without much error.",
+      "zh": "減少錯誤。"
+    },
+    {
+      "start": 250.8,
+      "end": 259.319,
+      "en": "Again, we will face some errors, but the model will fix those errors quickly.",
+      "zh": "仍然可能出錯，但模型會比較快修正。"
+    },
+    {
+      "start": 259.319,
+      "end": 269.96,
+      "en": "And here you guys again, we have auto option and always option with auto option, it will decide, but here I choose always and deep page read.",
+      "zh": "這裡同樣有 Auto 與 Always。Auto 讓它自行決定，這裡我選 Always，並啟用 Deep Page Read。"
+    },
+    {
+      "start": 269.96,
+      "end": 274.96,
+      "en": "You also, we have a question mark guys, you can read it.",
+      "zh": "也有問號提示，可以閱讀說明。"
+    },
+    {
+      "start": 274.96,
+      "end": 280.759,
+      "en": "For this, if we choose deep page read here, it will read the whole text.",
+      "zh": "勾選 Deep Page Read 後，會讀取"
+    },
+    {
+      "start": 281.759,
+      "end": 290.68,
+      "en": "Of these links and LLAM query planner, it's also better because we are writing bad prompt.",
+      "zh": "這些連結的完整文字。LLM Query Planner 也比較好，因為我們的提示詞不夠完善，"
+    },
+    {
+      "start": 290.68,
+      "end": 298.439,
+      "en": "So LLAM creates query, like logical query for web search.",
+      "zh": "所以讓 LLM 產生合理的搜尋查詢，"
+    },
+    {
+      "start": 298.439,
+      "end": 303.039,
+      "en": "So that result of that web search will be better.",
+      "zh": "改善網路搜尋的結果。"
+    },
+    {
+      "start": 303.68,
+      "end": 314.84,
+      "en": "Okay, here now we are using web search always and code planning always and we are planning, we are also doing web search.",
+      "zh": "好，現在網路搜尋與程式規劃都設為 Always，規劃時也會搜尋網路。"
+    },
+    {
+      "start": 314.84,
+      "end": 330.04,
+      "en": "And just clear the file and clear the chat, just start from the beginning here and renew.",
+      "zh": "清空檔案與對話，重新開始，再重新整理。"
+    },
+    {
+      "start": 330.04,
+      "end": 337.96,
+      "en": "Just check it and guys, whenever you select new options here, here as you can see web",
+      "zh": "檢查一下。每當在這裡選擇新選項，可以看到 Web"
+    },
+    {
+      "start": 337.96,
+      "end": 344.36,
+      "en": "research always and these are open code planning always it's open.",
+      "zh": "Research 是 Always，這些選項已開啟，Code Planning 也是 Always。"
+    },
+    {
+      "start": 344.36,
+      "end": 345.36,
+      "en": "Why?",
+      "zh": "為什麼特別提這點？"
+    },
+    {
+      "start": 345.36,
+      "end": 356.36,
+      "en": "Whenever you select a new option here, it will be saved in this data folder, you will see",
+      "zh": "因為每次更改選項，都會保存到 data 資料夾，"
+    },
+    {
+      "start": 356.36,
+      "end": 359.12,
+      "en": "the web UI settings here.",
+      "zh": "這裡可以看到 web UI settings。"
+    },
+    {
+      "start": 359.12,
+      "end": 363.8,
+      "en": "For example, our model is this one and root folder is this one.",
+      "zh": "例如目前的模型，以及根資料夾。"
+    },
+    {
+      "start": 363.8,
+      "end": 371.08,
+      "en": "So whenever you open the tool again, maybe like one week later, you will start where you stay.",
+      "zh": "所以就算一週後再次開啟工具，也能從上次的狀態繼續。"
+    },
+    {
+      "start": 371.08,
+      "end": 378.24,
+      "en": "So it's really important, otherwise when it starts with default mode, it can be very annoying.",
+      "zh": "這很重要，否則每次都回到預設模式會很惱人。"
+    },
+    {
+      "start": 378.24,
+      "end": 384,
+      "en": "And it also remember the file name here, you can see new file.",
+      "zh": "它也會記住檔案名稱，這裡目前是 new。"
+    },
+    {
+      "start": 384.72,
+      "end": 388.759,
+      "en": "When I close it and open it, it will start with new file.",
+      "zh": "關閉再開啟，仍會選取 new 檔案。"
+    },
+    {
+      "start": 388.759,
+      "end": 395.839,
+      "en": "So this is the project I was working before.",
+      "zh": "也就是之前正在處理的專案。"
+    },
+    {
+      "start": 395.839,
+      "end": 403.199,
+      "en": "So don't worry about that whenever you change the tool will remember all your settings,",
+      "zh": "所以不必擔心，所有設定變更工具都會記住，"
+    },
+    {
+      "start": 403.199,
+      "end": 408.36,
+      "en": "including this font size and everything.",
+      "zh": "包括字級與其他設定。"
+    },
+    {
+      "start": 409.36,
+      "end": 425.48,
+      "en": "Okay, now just use again bad prompt like create a snake game using python.",
+      "zh": "好，再用一個不佳的提示詞：「使用 Python 製作貪食蛇遊戲」。"
+    },
+    {
+      "start": 425.48,
+      "end": 429.879,
+      "en": "We don't again give any libraries.",
+      "zh": "同樣不指定任何程式庫。"
+    },
+    {
+      "start": 429.879,
+      "end": 437.56,
+      "en": "Here you can see guys, it's building roadmap, same model as chat.",
+      "zh": "可以看到它開始建立路線圖，使用與聊天相同的模型。"
+    },
+    {
+      "start": 437.56,
+      "end": 443.519,
+      "en": "Background, of course now we are using this element many times.",
+      "zh": "當然，現在背景會多次呼叫這個 LLM。"
+    },
+    {
+      "start": 443.519,
+      "end": 450.399,
+      "en": "First to create the roadmap and then we are doing web research by planning.",
+      "zh": "先建立路線圖，規劃時也進行網路研究。"
+    },
+    {
+      "start": 450.399,
+      "end": 455.639,
+      "en": "And then after planning, also we will do web research so it will take time.",
+      "zh": "規劃後還會再研究，所以需要一些時間。"
+    },
+    {
+      "start": 455.639,
+      "end": 458.8,
+      "en": "Hey guys, let me show you.",
+      "zh": "各位，讓我示範。"
+    },
+    {
+      "start": 458.8,
+      "end": 461.199,
+      "en": "We have a roadmap and check this here.",
+      "zh": "路線圖出來了，看看這裡。"
+    },
+    {
+      "start": 461.199,
+      "end": 463.24,
+      "en": "Our goal.",
+      "zh": "我們的目標。"
+    },
+    {
+      "start": 463.24,
+      "end": 466.24,
+      "en": "First I type create a snake game right here.",
+      "zh": "剛才輸入的是「製作貪食蛇」，對吧？"
+    },
+    {
+      "start": 466.24,
+      "end": 470.72,
+      "en": "Go is create a functional snake game using python and pygame.",
+      "zh": "這裡的目標是使用 Python 與 pygame 建立能運作的貪食蛇遊戲。"
+    },
+    {
+      "start": 470.72,
+      "end": 474.72,
+      "en": "Here as you can see guys, I didn't talk about pygame.",
+      "zh": "可以看到，我沒有提到 pygame。"
+    },
+    {
+      "start": 474.72,
+      "end": 483.04,
+      "en": "It doesn't have to use pygame but pygame is the most improved library to do games with",
+      "zh": "不是一定得用 pygame，但 pygame 是相當成熟的遊戲程式庫，能實作"
+    },
+    {
+      "start": 483.04,
+      "end": 491.24,
+      "en": "more remote controls, food, eating mechanics, score tracking and game over detection.",
+      "zh": "方向控制、吃食物的機制、分數追蹤與遊戲結束判定。"
+    },
+    {
+      "start": 491.24,
+      "end": 501,
+      "en": "In definition of time, here guys, when you run you can read here, non goals and assumptions",
+      "zh": "這裡也有完成定義，執行時可以讀，還有非目標與假設，"
+    },
+    {
+      "start": 501,
+      "end": 503.72,
+      "en": "here constraints.",
+      "zh": "以及限制。"
+    },
+    {
+      "start": 503.72,
+      "end": 511.16,
+      "en": "We are defining all these boundaries for the LLAM and including risks and steps.",
+      "zh": "我們為 LLM 定義所有這些邊界，包括風險與步驟。"
+    },
+    {
+      "start": 511.16,
+      "end": 514.12,
+      "en": "This is the most important thing guys.",
+      "zh": "這是最重要的事情。"
+    },
+    {
+      "start": 514.12,
+      "end": 523.279,
+      "en": "We are giving this roadmap to the LLAM and it will apply each step.",
+      "zh": "把路線圖提供給 LLM，它就會逐步執行。"
+    },
+    {
+      "start": 523.279,
+      "end": 529.159,
+      "en": "And the other good part of this planning guys, it will give us some options.",
+      "zh": "規劃還有另一個好處：會提供一些選項。"
+    },
+    {
+      "start": 529.159,
+      "end": 535.2,
+      "en": "For example, if there are some things not clear and it escalates.",
+      "zh": "例如有些事情不明確，就會提出問題。"
+    },
+    {
+      "start": 535.2,
+      "end": 541.28,
+      "en": "For example, should game speed increase as the snake get longer?",
+      "zh": "像是「蛇越長，遊戲速度是否應該越快？」"
+    },
+    {
+      "start": 541.28,
+      "end": 543.72,
+      "en": "Just keep no.",
+      "zh": "這裡先選 No。"
+    },
+    {
+      "start": 543.72,
+      "end": 552.68,
+      "en": "Here it also suggests some options so you can keep just proceed here.",
+      "zh": "它也會建議一些選項，可以直接按 Proceed 繼續。"
+    },
+    {
+      "start": 552.68,
+      "end": 555.879,
+      "en": "Should restart happen automatically on game over.",
+      "zh": "「遊戲結束後是否自動重新開始？」"
+    },
+    {
+      "start": 555.879,
+      "end": 557.92,
+      "en": "Manual restart with space enter.",
+      "zh": "「以空白鍵或 Enter 手動重開。」"
+    },
+    {
+      "start": 557.92,
+      "end": 560.32,
+      "en": "Yeah, second option is good.",
+      "zh": "第二個選項不錯。"
+    },
+    {
+      "start": 560.4,
+      "end": 572.04,
+      "en": "Hey guys, you can also directly cancel this one if you don't like it and if you don't want to do it and just if you are busy, just cancel it.",
+      "zh": "如果不喜歡這個計畫，或現在忙、不想做，也能直接按 Cancel。"
+    },
+    {
+      "start": 572.04,
+      "end": 581.32,
+      "en": "Again, if you don't like it, you can regenerate, just create a similar roadmap.",
+      "zh": "如果不滿意，也可以重新產生，建立另一份類似的路線圖。"
+    },
+    {
+      "start": 581.32,
+      "end": 588.4,
+      "en": "And if you find this weak and make it more stronger, you just click on stronger plan guys.",
+      "zh": "如果覺得計畫不夠完善，想加強，就按 Stronger Plan。"
+    },
+    {
+      "start": 588.399,
+      "end": 595.399,
+      "en": "And here I think it's good, just click on proceed.",
+      "zh": "我覺得這個不錯，直接按 Proceed。"
+    },
+    {
+      "start": 595.399,
+      "end": 611.36,
+      "en": "Here, now it's doing web research.",
+      "zh": "現在正在進行網路研究。"
+    },
+    {
+      "start": 611.36,
+      "end": 616.96,
+      "en": "And after that, it will write a prompt here.",
+      "zh": "接著就會在這裡撰寫提示詞。"
+    },
+    {
+      "start": 617.68,
+      "end": 628.24,
+      "en": "On streamnet guys, if the code is working, for example, when you use web research, you should wait for a while.",
+      "zh": "在 Streamlit 裡，程式還在執行時，例如進行網路研究，必須稍等。"
+    },
+    {
+      "start": 628.24,
+      "end": 632.56,
+      "en": "So maybe sometimes you can worry there is something wrong or not.",
+      "zh": "有時你可能會擔心是不是出問題，"
+    },
+    {
+      "start": 632.56,
+      "end": 636,
+      "en": "So the code is the limit is working or not.",
+      "zh": "程式究竟還有沒有在運作。"
+    },
+    {
+      "start": 636,
+      "end": 639.96,
+      "en": "Here you will see, a man is moving.",
+      "zh": "這裡會看到一個小人正在移動。"
+    },
+    {
+      "start": 639.96,
+      "end": 644.16,
+      "en": "It means background, I caught running.",
+      "zh": "代表背景程式仍在執行。"
+    },
+    {
+      "start": 644.159,
+      "end": 647.759,
+      "en": "So now something happening.",
+      "zh": "所以現在確實有工作在進行。"
+    },
+    {
+      "start": 647.759,
+      "end": 651.159,
+      "en": "Don't need to worry.",
+      "zh": "不必擔心。"
+    },
+    {
+      "start": 651.159,
+      "end": 654.079,
+      "en": "It seems web research done.",
+      "zh": "看來網路研究完成了。"
+    },
+    {
+      "start": 654.079,
+      "end": 659.439,
+      "en": "We will see all the websites, all the links.",
+      "zh": "我們會看到全部網站與連結，"
+    },
+    {
+      "start": 659.439,
+      "end": 667.439,
+      "en": "I will show you.",
+      "zh": "我會示範。"
+    },
+    {
+      "start": 667.439,
+      "end": 672.919,
+      "en": "Okay, let's try the code.",
+      "zh": "好，試著執行程式碼。"
+    },
+    {
+      "start": 672.919,
+      "end": 680.36,
+      "en": "We have 145.",
+      "zh": "共有 145 行。"
+    },
+    {
+      "start": 680.36,
+      "end": 698.759,
+      "en": "Here you can see, we have a working SNK.",
+      "zh": "可以看到，這是能運作的貪食蛇。"
+    },
+    {
+      "start": 698.759,
+      "end": 708.6,
+      "en": "But the problem is, in the previous video, also we get a working SNK game.",
+      "zh": "不過上一支影片也曾成功產生貪食蛇遊戲，"
+    },
+    {
+      "start": 708.6,
+      "end": 716.639,
+      "en": "But in the second trial, we get error and we couldn't solve that error easily.",
+      "zh": "第二次卻出錯，而且不容易解決。"
+    },
+    {
+      "start": 716.639,
+      "end": 723.84,
+      "en": "Here let me show you guys, here we have a resources.",
+      "zh": "這裡有 Sources，讓我給大家看。"
+    },
+    {
+      "start": 723.84,
+      "end": 728.319,
+      "en": "When you click on it, you will see all the links guys.",
+      "zh": "點一下，就會看到所有連結。"
+    },
+    {
+      "start": 728.32,
+      "end": 735.92,
+      "en": "For example, first link is SNK Pi Game Learning Environment.",
+      "zh": "例如第一個是貪食蛇 pygame 學習環境。"
+    },
+    {
+      "start": 735.92,
+      "end": 739.2,
+      "en": "Let me open it.",
+      "zh": "我打開它。"
+    },
+    {
+      "start": 739.2,
+      "end": 746.72,
+      "en": "Wilding Web Research, it found this file.",
+      "zh": "網路研究時找到這個檔案，"
+    },
+    {
+      "start": 746.72,
+      "end": 750.8,
+      "en": "And here it got some knowledge.",
+      "zh": "並從這裡取得一些資訊。"
+    },
+    {
+      "start": 750.799,
+      "end": 759.039,
+      "en": "And other link, second link is Pi Game Zero Documentation.",
+      "zh": "第二個連結是 Pygame Zero 文件。"
+    },
+    {
+      "start": 759.039,
+      "end": 763.519,
+      "en": "This one.",
+      "zh": "就是這個。"
+    },
+    {
+      "start": 763.519,
+      "end": 767.519,
+      "en": "Every available game is Pi Game Learning.",
+      "zh": "另一個是 pygame 學習資源，"
+    },
+    {
+      "start": 767.519,
+      "end": 768.519,
+      "en": "This one.",
+      "zh": "這個。"
+    },
+    {
+      "start": 781.799,
+      "end": 786.079,
+      "en": "And this is now Pi Game.",
+      "zh": "這裡是 pygame。"
+    },
+    {
+      "start": 786.079,
+      "end": 792.039,
+      "en": "Just first link has Pi Game and others.",
+      "zh": "第一個連結與 pygame 有關，其他也有。"
+    },
+    {
+      "start": 792.039,
+      "end": 795.039,
+      "en": "Some differentiation.",
+      "zh": "彼此有些差異。"
+    },
+    {
+      "start": 795.039,
+      "end": 798.639,
+      "en": "Oh, here, SNK.",
+      "zh": "喔，這裡是 snake。"
+    },
+    {
+      "start": 798.639,
+      "end": 806.879,
+      "en": "Okay guys, here you can see, it found a SNK game file.",
+      "zh": "好，可以看到，它找到了一個貪食蛇遊戲檔案，"
+    },
+    {
+      "start": 806.879,
+      "end": 809.759,
+      "en": "Pi Game and SNK.pi.",
+      "zh": "pygame 與 snake.py。"
+    },
+    {
+      "start": 809.759,
+      "end": 814.159,
+      "en": "Probably it got the code from this one.",
+      "zh": "可能是從這裡取得程式碼，"
+    },
+    {
+      "start": 814.159,
+      "end": 816.439,
+      "en": "I'm not sure.",
+      "zh": "我不確定。"
+    },
+    {
+      "start": 816.439,
+      "end": 821.36,
+      "en": "For example, the last function is TagMade function.",
+      "zh": "例如最後這個函式，名稱在字幕中辨識不清。"
+    },
+    {
+      "start": 821.36,
+      "end": 835.759,
+      "en": "If it used the name, similar name, check collision, no, different function.",
+      "zh": "看看是否用了類似名稱，check_collision？沒有，是不同的函式。"
+    },
+    {
+      "start": 835.759,
+      "end": 840.399,
+      "en": "But probably it learned something from this code.",
+      "zh": "不過它可能從這段程式碼學到了一些東西。"
+    },
+    {
+      "start": 840.399,
+      "end": 845,
+      "en": "See, here we have a working code.",
+      "zh": "看，這裡的程式可以運作。"
+    },
+    {
+      "start": 845,
+      "end": 856.6,
+      "en": "This is why this Web Search important guys, because the model itself don't know how to",
+      "zh": "這就是網路搜尋重要的原因，因為模型本身不一定知道"
+    },
+    {
+      "start": 856.6,
+      "end": 858.319,
+      "en": "do this kind of project.",
+      "zh": "如何製作這類專案。"
+    },
+    {
+      "start": 858.319,
+      "end": 864.559,
+      "en": "Okay, SNK came probably, as you can see in the previous video, we already did that because",
+      "zh": "好，貪食蛇或許比較特別。如上一支影片所示，我們已經做過，因為"
+    },
+    {
+      "start": 864.559,
+      "end": 870.439,
+      "en": "it's so classic and we have tons of SNK games on the internet.",
+      "zh": "這是很經典的遊戲，網路上有非常多範例。"
+    },
+    {
+      "start": 870.439,
+      "end": 880.079,
+      "en": "Right here, when we do Web Search, we can find libraries and similar functions and game codes.",
+      "zh": "透過網路搜尋，可以找到程式庫、類似函式與遊戲程式碼，"
+    },
+    {
+      "start": 880.079,
+      "end": 888.359,
+      "en": "And the model can create that project much more accurately.",
+      "zh": "模型就能更準確地建立專案。"
+    },
+    {
+      "start": 888.359,
+      "end": 894.119,
+      "en": "Here to test it guys, let's delete the file.",
+      "zh": "為了測試，再把檔案內容刪除。"
+    },
+    {
+      "start": 894.12,
+      "end": 905.759,
+      "en": "Now it's it's it was working and clear this chat here and renew the page.",
+      "zh": "剛才是能運作的。現在清空聊天紀錄，重新整理頁面。"
+    },
+    {
+      "start": 905.759,
+      "end": 920,
+      "en": "Just ask again, create a SNK game using Python.",
+      "zh": "再次要求「使用 Python 製作貪食蛇遊戲」。"
+    },
+    {
+      "start": 920,
+      "end": 924.32,
+      "en": "I want you to wait guys.",
+      "zh": "請稍等一下。"
+    },
+    {
+      "start": 924.32,
+      "end": 931.799,
+      "en": "Let me pause here and when building roadmap is ready, I will show you.",
+      "zh": "我先暫停影片，路線圖準備好後再給大家看。"
+    },
+    {
+      "start": 931.799,
+      "end": 941.72,
+      "en": "Here just in a few seconds, we just created roadmap and I just click on preset guys.",
+      "zh": "只花幾秒就建立了路線圖，我直接按 Proceed。"
+    },
+    {
+      "start": 941.72,
+      "end": 952,
+      "en": "See it won't take a long time, maybe in total 30 seconds.",
+      "zh": "看，花不了太久，總共可能 30 秒。"
+    },
+    {
+      "start": 952,
+      "end": 964.48,
+      "en": "Because running LLM is also takes time and Web Search takes time.",
+      "zh": "因為執行 LLM 和網路搜尋本身也需要時間。"
+    },
+    {
+      "start": 964.48,
+      "end": 970.639,
+      "en": "But I believe this tool can be very useful.",
+      "zh": "不過我相信這個工具會很實用。"
+    },
+    {
+      "start": 970.639,
+      "end": 976.08,
+      "en": "SNK is also not a very easy thing.",
+      "zh": "貪食蛇也不是非常容易的專案，"
+    },
+    {
+      "start": 976.08,
+      "end": 979.08,
+      "en": "It's a very good, it's a good threshold.",
+      "zh": "算是一個不錯的測試門檻。"
+    },
+    {
+      "start": 979.08,
+      "end": 986.639,
+      "en": "So the tool already achieved that.",
+      "zh": "這個工具已經達成了。"
+    },
+    {
+      "start": 986.639,
+      "end": 993.72,
+      "en": "After learning all the features of the tool guys, later let's do very useful tool.",
+      "zh": "學完全部功能後，我們再來做一個非常實用的工具。"
+    },
+    {
+      "start": 993.72,
+      "end": 998.24,
+      "en": "I didn't do that but I'm planning to do.",
+      "zh": "我還沒開始製作，但已經有計畫。"
+    },
+    {
+      "start": 998.24,
+      "end": 1003.2,
+      "en": "For the UDM course also, I will use that tool to improve my UDM course.",
+      "zh": "我也會用這個工具來改善自己的 Udemy 課程。"
+    },
+    {
+      "start": 1003.2,
+      "end": 1006.36,
+      "en": "I think you will like it.",
+      "zh": "相信你們會喜歡，"
+    },
+    {
+      "start": 1006.36,
+      "end": 1013.56,
+      "en": "And it will be real test to evaluate the performance of the tool.",
+      "zh": "而且也能真正測試工具的表現。"
+    },
+    {
+      "start": 1013.56,
+      "end": 1018.72,
+      "en": "Okay, in total, maybe it took 30 seconds guys.",
+      "zh": "好，總共可能花了 30 秒。"
+    },
+    {
+      "start": 1018.72,
+      "end": 1021.72,
+      "en": "Just apply more change.",
+      "zh": "按 Apply Merged Changes。"
+    },
+    {
+      "start": 1021.72,
+      "end": 1025.96,
+      "en": "Okay, come on run.",
+      "zh": "好，來執行。"
+    },
+    {
+      "start": 1026.96,
+      "end": 1035.96,
+      "en": "Okay, we have a problem but most of the code is completed.",
+      "zh": "好，雖然有問題，但大部分程式碼都完成了。"
+    },
+    {
+      "start": 1035.96,
+      "end": 1039.96,
+      "en": "Game over press R. Start.",
+      "zh": "Game Over，按 R 開始。"
+    },
+    {
+      "start": 1039.96,
+      "end": 1043.96,
+      "en": "It's not moving.",
+      "zh": "它沒有移動。"
+    },
+    {
+      "start": 1043.96,
+      "end": 1050.96,
+      "en": "Just type when we on the game.",
+      "zh": "直接輸入：遊戲"
+    },
+    {
+      "start": 1050.96,
+      "end": 1058.96,
+      "en": "This is directly game over.",
+      "zh": "一開始就顯示 Game Over，"
+    },
+    {
+      "start": 1058.96,
+      "end": 1068.96,
+      "en": "Make it not moving.",
+      "zh": "蛇沒有移動。"
+    },
+    {
+      "start": 1068.96,
+      "end": 1093.96,
+      "en": "Let's see if it can solve the problem with one try.",
+      "zh": "看看能不能一次解決。"
+    },
+    {
+      "start": 1098.96,
+      "end": 1122.96,
+      "en": "But it's better to use guys this auto option because probably it's the simple problem",
+      "zh": "不過使用 Auto 選項會比較好，因為這可能只是簡單問題。"
+    },
+    {
+      "start": 1122.96,
+      "end": 1129.96,
+      "en": "here.",
+      "zh": "就在這裡。"
+    },
+    {
+      "start": 1129.96,
+      "end": 1131.96,
+      "en": "So it doesn't need to do web search to find it.",
+      "zh": "不必為了找解法而進行網路搜尋，"
+    },
+    {
+      "start": 1131.96,
+      "end": 1134.96,
+      "en": "It will take less time to solve this problem.",
+      "zh": "解決問題的時間會更短。"
+    },
+    {
+      "start": 1134.96,
+      "end": 1144.44,
+      "en": "But here I want to show you how the performance increase when we use web research and planning",
+      "zh": "這裡只是想讓各位看到，規劃與網路研究"
+    },
+    {
+      "start": 1144.44,
+      "end": 1149.68,
+      "en": "together.",
+      "zh": "一起使用時，表現如何提升。"
+    },
+    {
+      "start": 1149.68,
+      "end": 1157.68,
+      "en": "Game function is this but it's broken.",
+      "zh": "遊戲函式有了，但壞掉了。"
+    },
+    {
+      "start": 1157.68,
+      "end": 1161.68,
+      "en": "Ah, a min function, it asks a question.",
+      "zh": "啊，它問到 main 函式，提出一個問題。"
+    },
+    {
+      "start": 1161.68,
+      "end": 1169.68,
+      "en": "Why?",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 1169.68,
+      "end": 1175.68,
+      "en": "Min function exists.",
+      "zh": "main 函式是存在的。"
+    },
+    {
+      "start": 1175.68,
+      "end": 1181.68,
+      "en": "Here, game runs but game over is set to true at startup.",
+      "zh": "這裡寫「遊戲能執行，但開始時 game_over 就被設為 true」。"
+    },
+    {
+      "start": 1181.68,
+      "end": 1183.68,
+      "en": "I hope you can read it guys.",
+      "zh": "希望大家看得清楚。"
+    },
+    {
+      "start": 1183.68,
+      "end": 1185.68,
+      "en": "This is the situation we face.",
+      "zh": "這正是目前遇到的情況。"
+    },
+    {
+      "start": 1185.68,
+      "end": 1192.68,
+      "en": "Because from prompt it couldn't understand what I mean.",
+      "zh": "因為它從提示詞無法完全理解我的意思，"
+    },
+    {
+      "start": 1192.68,
+      "end": 1196.68,
+      "en": "So it has this question to understand clearly.",
+      "zh": "所以提出問題，進一步釐清。"
+    },
+    {
+      "start": 1196.68,
+      "end": 1204.68,
+      "en": "Okay, I select the third one.",
+      "zh": "好，我選第三項。"
+    },
+    {
+      "start": 1204.68,
+      "end": 1209.68,
+      "en": "And this planning is also very logical.",
+      "zh": "這個規劃也很有邏輯，"
+    },
+    {
+      "start": 1209.68,
+      "end": 1216.68,
+      "en": "You can read it to improve yourself because you also can do it.",
+      "zh": "可以讀一讀，提升自己的能力，因為你自己也能照做。"
+    },
+    {
+      "start": 1216.68,
+      "end": 1219.68,
+      "en": "These steps to fix the problem.",
+      "zh": "這些是修正問題的步驟，"
+    },
+    {
+      "start": 1219.68,
+      "end": 1227.68,
+      "en": "So it can be used to improve your own knowledge.",
+      "zh": "所以也能用來增進自己的知識。"
+    },
+    {
+      "start": 1227.68,
+      "end": 1237.68,
+      "en": "Because it's saying first do this one, later do this one, check that part if it is one is missing to this one.",
+      "zh": "它會說先做這件事，再做那件事，檢查那裡，如果缺少某個部分就補上。"
+    },
+    {
+      "start": 1237.68,
+      "end": 1242.68,
+      "en": "So later you read it yourself.",
+      "zh": "稍後自行閱讀，"
+    },
+    {
+      "start": 1242.68,
+      "end": 1249.68,
+      "en": "You will understand what I mean.",
+      "zh": "就會理解我的意思。"
+    },
+    {
+      "start": 1249.68,
+      "end": 1256.68,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 1257.68,
+      "end": 1282.68,
+      "en": "Here it is web research and we will start to write code here.",
+      "zh": "這裡正在網路研究，接著就會開始寫程式。"
+    },
+    {
+      "start": 1282.68,
+      "end": 1304.68,
+      "en": "Let's see what we will have on.",
+      "zh": "看看會得到什麼。"
+    },
+    {
+      "start": 1304.68,
+      "end": 1307.68,
+      "en": "Okay guys, it starts to write code.",
+      "zh": "好，開始寫程式了。"
+    },
+    {
+      "start": 1307.68,
+      "end": 1315.68,
+      "en": "It wait is though.",
+      "zh": "等待一下。"
+    },
+    {
+      "start": 1315.68,
+      "end": 1318.68,
+      "en": "Let's see.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 1318.68,
+      "end": 1329.68,
+      "en": "It will fix the errors.",
+      "zh": "它會修正錯誤。"
+    },
+    {
+      "start": 1329.68,
+      "end": 1339.68,
+      "en": "You can see code difference here and apply it just to run.",
+      "zh": "這裡能看到程式碼差異，套用後直接執行。"
+    },
+    {
+      "start": 1339.68,
+      "end": 1342.68,
+      "en": "Yeah.",
+      "zh": "對。"
+    },
+    {
+      "start": 1342.68,
+      "end": 1347.68,
+      "en": "The problem is solved.",
+      "zh": "問題解決了。"
+    },
+    {
+      "start": 1347.68,
+      "end": 1356.68,
+      "en": "As you can see guys, the game this time looks better.",
+      "zh": "可以看到，這次遊戲看起來更好了。"
+    },
+    {
+      "start": 1356.68,
+      "end": 1367.68,
+      "en": "So we can see that if we use planning, let's close it.",
+      "zh": "所以我們發現，使用規劃，先把這裡關掉，"
+    },
+    {
+      "start": 1367.68,
+      "end": 1378.68,
+      "en": "Planning and web search, the capability of the tool is increased as you can see.",
+      "zh": "搭配網路搜尋，工具能力就會提高。"
+    },
+    {
+      "start": 1378.68,
+      "end": 1383.68,
+      "en": "Okay, so if you have any question, please ask me in the next video.",
+      "zh": "好，如果有問題請問我。下一支影片"
+    },
+    {
+      "start": 1383.68,
+      "end": 1387.68,
+      "en": "I found another strategy to increase the capability of the tool.",
+      "zh": "會介紹我找到的另一種提升工具能力的策略。"
+    },
+    {
+      "start": 1387.68,
+      "end": 1390.68,
+      "en": "Let's talk about that.",
+      "zh": "來談談它。"
+    },
+    {
+      "start": 1390.68,
+      "end": 1394.68,
+      "en": "We have just appeal more features.",
+      "zh": "還有幾項功能要介紹。"
+    },
+    {
+      "start": 1394.68,
+      "end": 1395.68,
+      "en": "Okay, see you in the next video.",
+      "zh": "好，下支影片見。"
+    },
+    {
+      "start": 1395.68,
+      "end": 1396.68,
+      "en": "Bye bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}

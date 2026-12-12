@@ -1,0 +1,145 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45926189",
+  "title": "15 - Use Local LLM with Langchain",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "eca74631a0afa6175211ab20e4d21810e4025ddb01f11583783401ee2be48a06",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.279,
+      "en": "Hello guys, welcome again in this video we will start to learn Lanchane Library. It is one of the strong library with Lanchane we can use local models.",
+      "zh": "大家好，歡迎回來。這支影片開始學習 LangChain 函式庫。它是很強大的函式庫，我們可以透過 LangChain 使用本機模型。"
+    },
+    {
+      "start": 11.279,
+      "end": 21.44,
+      "en": "And first I want to show you a very simple code here. We have a text",
+      "zh": "首先，我想給各位看這裡一段非常簡單的程式碼。我們有一個文字輸入區。"
+    },
+    {
+      "start": 21.44,
+      "end": 30.719,
+      "en": "earlier like let me write hi here and this is the answer. We did this project",
+      "zh": "例如，我在這裡輸入 hi，這就是得到的回答。這個專案我們之前做過。"
+    },
+    {
+      "start": 30.719,
+      "end": 39.28,
+      "en": "before by just using Olamma. Now let's see how can we do this with Lanchane Library.",
+      "zh": "當時只用了 Ollama。現在來看看，如何用 LangChain 函式庫實作。"
+    },
+    {
+      "start": 39.28,
+      "end": 44.719,
+      "en": "Again we are using Stimnit. But now as you can see we didn't import Olamma.",
+      "zh": "我們一樣使用 Streamlit，但各位可以看到，這裡沒有匯入 Ollama。"
+    },
+    {
+      "start": 45.679,
+      "end": 54.32,
+      "en": "So we can we will use Olamma over Lanchane. To use Lanchane Library first you should install it",
+      "zh": "我們會透過 LangChain 使用 Ollama。使用 LangChain 之前，先安裝這個函式庫。"
+    },
+    {
+      "start": 55.039,
+      "end": 65.519,
+      "en": "to do that just type pip install Lanchane and Lanchane community. So if you just copy this one and",
+      "zh": "安裝時輸入 pip install langchain 和 langchain-community。把這段指令複製下來，"
+    },
+    {
+      "start": 66.239,
+      "end": 74.319,
+      "en": "run it on come on prompt here. And then here from Lanchane LAMs we are importing",
+      "zh": "在命令提示字元裡執行。接著，從 LangChain 的 LLM 模組匯入"
+    },
+    {
+      "start": 74.399,
+      "end": 83.439,
+      "en": "Olamma. So to do that we will use Lanchane Community. At later we will use other functions",
+      "zh": "Ollama。這裡會用到 langchain-community。稍後也會使用"
+    },
+    {
+      "start": 83.439,
+      "end": 88.479,
+      "en": "inside this Lanchane Library. I will show you all of them in this course.",
+      "zh": "LangChain 函式庫的其他功能，這門課會一一介紹。"
+    },
+    {
+      "start": 89.519,
+      "end": 96.399,
+      "en": "Here we are creating a title local LAM with Lanchane. Here we are seeing it local LAM with Lanchane.",
+      "zh": "這裡先建立標題「Local LLM with LangChain」，畫面上就會顯示這個標題。"
+    },
+    {
+      "start": 97.519,
+      "end": 102.399,
+      "en": "And then for prompt we are creating a text area right here prompt and we have okay button.",
+      "zh": "接著建立供提示詞使用的文字區域，也就是這裡的 prompt，還有一個 OK 按鈕。"
+    },
+    {
+      "start": 103.2,
+      "end": 110.32,
+      "en": "This part you know that if button is okay and if prompt is okay it's true here.",
+      "zh": "這段各位已經知道：如果 button 和 prompt 都為真，條件就成立。"
+    },
+    {
+      "start": 110.32,
+      "end": 117.52000000000001,
+      "en": "It means that we already clicked on button and there is we typed something here.",
+      "zh": "這表示我們已經點了按鈕，而且在這裡輸入了內容。"
+    },
+    {
+      "start": 118.32,
+      "end": 125.52,
+      "en": "The prompt is also true. Here we are creating LAM here initialize the local LAM.",
+      "zh": "prompt 也就為真。接著在這裡建立 llm，也就是初始化本機大型語言模型。"
+    },
+    {
+      "start": 126.159,
+      "end": 133.519,
+      "en": "To do that we are just using Olamma and inside we have parameter model Lama 2.1.",
+      "zh": "做法是使用 Ollama，並傳入 model 參數，這裡的模型是 Llama 2.1。"
+    },
+    {
+      "start": 134.879,
+      "end": 143.919,
+      "en": "Now our model is LAM here. So to get to response we are giving this prompt as a parameter",
+      "zh": "現在 llm 就是我們的模型。要取得回答，就把 prompt 當作參數"
+    },
+    {
+      "start": 143.919,
+      "end": 153.359,
+      "en": "into this model. Now response is our like response as a string. It is not a dictionary so we don't",
+      "zh": "傳給這個模型。response 會是字串形式的回答，不是字典，因此"
+    },
+    {
+      "start": 153.36,
+      "end": 161.84,
+      "en": "need to use any key here like Olamma. We are just MacTowning response and in this way we are seeing",
+      "zh": "不需要像直接使用 Ollama 時那樣指定索引鍵。我們直接用 markdown 顯示 response，"
+    },
+    {
+      "start": 161.84,
+      "end": 172.16,
+      "en": "that response. Okay guys this is how can we use Olamma model with Lanchane. And in the next video",
+      "zh": "就能看到回答。好，這就是透過 LangChain 使用 Ollama 模型的方法。下一支影片，"
+    },
+    {
+      "start": 172.16,
+      "end": 180.56,
+      "en": "we will make this project more complicated and at the end of this section I want to do a few",
+      "zh": "我們會把這個專案做得更複雜一些。本章最後，我想帶各位做幾個"
+    },
+    {
+      "start": 181.199,
+      "end": 190.56,
+      "en": "little complex and good projects. Okay if you have any questions please ask me see you in the next video. Bye bye.",
+      "zh": "稍微複雜又實用的小專案。有任何問題都可以問我，下支影片見，拜拜。"
+    }
+  ]
+}

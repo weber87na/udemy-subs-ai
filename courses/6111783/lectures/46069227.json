@@ -1,0 +1,169 @@
+{
+  "courseId": "6111783",
+  "lectureId": "46069227",
+  "title": "28 Travel Itinerary Planner",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8c8c4c282350e6fb89463d360f097b41db496a0bc68b07db45c5797bbe31951c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.4,
+      "en": "Hello guys, welcome again. In this video we will make a project and it is Trouble Igenerally",
+      "zh": "大家好，歡迎回來。這支影片要做一個旅遊行程"
+    },
+    {
+      "start": 6.4,
+      "end": 14.419,
+      "en": "Planner. And again we are using two different agents. First one will plan Igenerally. So",
+      "zh": "規劃工具。一樣使用兩個不同的代理程式，第一個負責規劃行程，"
+    },
+    {
+      "start": 14.419,
+      "end": 21.96,
+      "en": "what time we will go there. And the second one is local insights at which destination",
+      "zh": "例如什麼時間去哪裡；第二個提供在地資訊，告訴我們在某個目的地"
+    },
+    {
+      "start": 21.96,
+      "end": 29.879,
+      "en": "we can do what we should do what. And for example here for lunch we can go to this restaurant",
+      "zh": "可以做什麼、應該做什麼。例如，午餐能去哪家餐廳。"
+    },
+    {
+      "start": 29.879,
+      "end": 40.56,
+      "en": "and again we are using two different agents. Here I just type Nanjing. It's here 9am",
+      "zh": "一樣是兩個代理程式。我在這裡輸入南京，這裡是早上九點，"
+    },
+    {
+      "start": 40.56,
+      "end": 46.46,
+      "en": "go to Nanjing Local International Airport and 10am go to downtown Nanjing by taxi of",
+      "zh": "抵達南京祿口國際機場，十點搭計程車或"
+    },
+    {
+      "start": 46.46,
+      "end": 56.439,
+      "en": "power transportation. Approximately 30 minutes and that's true. And if we just type Paris",
+      "zh": "大眾運輸到南京市區，約三十分鐘，這沒錯。如果改輸入巴黎，"
+    },
+    {
+      "start": 56.439,
+      "end": 76.879,
+      "en": "here for example. It creates another Igenerally for Paris. Here you can see another true",
+      "zh": "例如這裡，就會產生巴黎的另一份行程。各位可以看到，"
+    },
+    {
+      "start": 76.879,
+      "end": 86.479,
+      "en": "Igenerally. First morning arrive Charlie's the goleipot or Orlea port. Then do this one",
+      "zh": "上午先抵達戴高樂機場或奧利機場，再依序做這些活動。"
+    },
+    {
+      "start": 86.479,
+      "end": 95.59899999999999,
+      "en": "this one this one. And here we have local insights. In detail here you can see what you can",
+      "zh": "這裡則是在地資訊，可以看到具體能做哪些事情。"
+    },
+    {
+      "start": 95.59899999999999,
+      "end": 103.459,
+      "en": "do. Now let's look at the code. Again the structure is same. We just changed the text",
+      "zh": "現在來看程式碼，結構仍相同，只修改這些文字，"
+    },
+    {
+      "start": 103.699,
+      "end": 110.35900000000001,
+      "en": "here and through your travel destination and plan trip. Here first agents roll is trip",
+      "zh": "輸入旅遊目的地，再按 Plan Trip。第一個代理程式的 role 是 Trip"
+    },
+    {
+      "start": 110.35900000000001,
+      "end": 117.979,
+      "en": "planner. Created details travel Igenerally based on the destination. And here we will",
+      "zh": "Planner，目標是「根據目的地建立詳細旅遊行程」。目的地"
+    },
+    {
+      "start": 117.979,
+      "end": 126.139,
+      "en": "add that destination here. This agent specializes in planning exacting trips is a big story.",
+      "zh": "會在這裡輸入。backstory 是「這個代理程式擅長規劃令人興奮的旅程」。"
+    },
+    {
+      "start": 126.659,
+      "end": 132.86,
+      "en": "We are using the same model. The second agent is a local expert. Provide insights and",
+      "zh": "使用相同模型。第二個代理程式是 Local Expert，提供目的地相關的見解與"
+    },
+    {
+      "start": 132.86,
+      "end": 141.939,
+      "en": "recommendations about the destination. And here in the output we can see that's recommendation.",
+      "zh": "建議，輸出中就能看到這些建議。"
+    },
+    {
+      "start": 144.939,
+      "end": 151.819,
+      "en": "And the exterior of this agent is this agent knows all the best both in town because of that",
+      "zh": "它的背景設定是：「這個代理程式知道城裡所有最棒的景點。」因此"
+    },
+    {
+      "start": 151.819,
+      "end": 163.099,
+      "en": "it can recommend that we can have lunch which restaurant we can go. You can see them. Here we have",
+      "zh": "能推薦午餐或餐廳，各位可以看到。這裡有"
+    },
+    {
+      "start": 163.099,
+      "end": 171.25900000000001,
+      "en": "two different tests. The first great Igenerally plan trip Igenerally for this destination we are giving",
+      "zh": "兩個不同任務，第一個 create_itinerary，是替我們輸入的目的地規劃行程，"
+    },
+    {
+      "start": 171.25900000000001,
+      "end": 178.939,
+      "en": "it. The details are generally including activities and timings. This is the expected output. And agent is",
+      "zh": "預期輸出是「包含活動與時間的詳細行程」。agent"
+    },
+    {
+      "start": 179.099,
+      "end": 187.099,
+      "en": "planner here we define that. Second test is get local insights. Description provide local insights",
+      "zh": "使用這裡定義的 planner。第二個任務 get_local_insights，description 是"
+    },
+    {
+      "start": 187.099,
+      "end": 194.539,
+      "en": "about this destination. Again expect output recommendation output recommendation for places to",
+      "zh": "「提供這個目的地的在地資訊」。expected_output 則是"
+    },
+    {
+      "start": 194.539,
+      "end": 203.74,
+      "en": "visit and eat. Here we are using local export agents and we are creating crew in the same way.",
+      "zh": "推薦參觀及用餐地點。這裡使用 local_expert 代理程式，再以同樣方式建立 Crew。"
+    },
+    {
+      "start": 204.3,
+      "end": 212.86,
+      "en": "This part is same and plan Igenerally is the output of create Igenerally task here we define that.",
+      "zh": "這部分相同，planned_itinerary 是這裡 create_itinerary 任務的輸出，"
+    },
+    {
+      "start": 213.98,
+      "end": 221.98,
+      "en": "And then final output is final here Igenerally and it is local insights.",
+      "zh": "最後的 final_itinerary 則是本地資訊，也就是整個流程最後的輸出。"
+    },
+    {
+      "start": 223.18,
+      "end": 228.46,
+      "en": "Guys I hope you like it. If you have any questions please ask me see you in the next video. Bye bye.",
+      "zh": "希望各位喜歡，有任何問題都可以問我，下支影片見，拜拜。"
+    }
+  ]
+}

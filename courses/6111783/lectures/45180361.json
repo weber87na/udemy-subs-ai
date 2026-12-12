@@ -1,0 +1,775 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45180361",
+  "title": "12 Make a Video Describer",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7dde0e475c2fbd95a8ed31e3f6ac78813f82c3ebb31ae64779a15eafbf8ae125",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "Hello guys, welcome again. I completed the project. First let me show you how it looks like.",
+      "zh": "大家好，歡迎回來。我已經完成專案，先示範畫面。"
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "en": "Here we just upload the video in the same way. We upload the image.",
+      "zh": "這裡同樣透過上傳功能選擇影片，就像先前上傳圖片一樣。"
+    },
+    {
+      "start": 12,
+      "end": 20,
+      "en": "And here each frame we are seeing. And I make the model explain with one sentence.",
+      "zh": "接著顯示每個影格，我要求模型用一句話描述。"
+    },
+    {
+      "start": 20,
+      "end": 25,
+      "en": "Here this one the second frame and this explanation description of this image.",
+      "zh": "這是第二個影格，以及它的圖片描述。"
+    },
+    {
+      "start": 25,
+      "end": 31,
+      "en": "So the image shows a whole chicken thing on a wooden cutting board.",
+      "zh": "它說：「圖片顯示一整隻雞放在木製砧板上。」"
+    },
+    {
+      "start": 31,
+      "end": 39,
+      "en": "Yeah, it's not correct. Oh, here you understood. Actually it looks like a whole chicken.",
+      "zh": "這不正確。不過看起來確實有點像整隻雞。"
+    },
+    {
+      "start": 39,
+      "end": 48,
+      "en": "But these models are not so good, but in the future we will have better and better models.",
+      "zh": "目前這些模型還不夠好，但未來會持續進步。"
+    },
+    {
+      "start": 48,
+      "end": 53,
+      "en": "Here we have yogurts. White food is being lifted out of bowl.",
+      "zh": "這裡是優格，它說：「白色食物正從碗裡被舀起。」"
+    },
+    {
+      "start": 53,
+      "end": 57,
+      "en": "Yeah, we have some problems here.",
+      "zh": "對，這裡還是有些問題。"
+    },
+    {
+      "start": 57,
+      "end": 63,
+      "en": "So the string, a bowl of food with close up revealing a sauce being prepared.",
+      "zh": "接著：「一碗食物的特寫，可以看見正在調製醬汁。」"
+    },
+    {
+      "start": 63,
+      "end": 66,
+      "en": "Yeah, it understands its sauce.",
+      "zh": "對，它知道這是醬汁。"
+    },
+    {
+      "start": 69,
+      "end": 76,
+      "en": "Glory picture of a person mixing ingredients in a bowl. Yeah, some kind of correct.",
+      "zh": "「一張模糊的照片，有人在碗裡混合食材。」算是部分正確。"
+    },
+    {
+      "start": 76,
+      "end": 85,
+      "en": "You show the person in a process of a marinating chicken pieces. Yeah, it's described correctly.",
+      "zh": "「有人正在醃漬雞肉塊。」這次描述正確。"
+    },
+    {
+      "start": 85,
+      "end": 93,
+      "en": "So there is a pile of green that is on a wooden cutting board. That's correct.",
+      "zh": "「木製砧板上有一堆綠色食材。」這也正確。"
+    },
+    {
+      "start": 93,
+      "end": 102,
+      "en": "Green foods. Yeah, chopping green foods. Okay.",
+      "zh": "綠色食物，對，正在切綠色食材。好。"
+    },
+    {
+      "start": 103,
+      "end": 110,
+      "en": "And it will describe all frames with one sentences.",
+      "zh": "它會用一句話描述每個影格。"
+    },
+    {
+      "start": 110,
+      "end": 121,
+      "en": "Then I will make another model with write an explanation what's going on in this video.",
+      "zh": "接著再請另一個模型說明整支影片發生的事情。"
+    },
+    {
+      "start": 121,
+      "end": 131,
+      "en": "The description of the video here. The video appears to be a montage scene showcasing the preparation and serving of various dishes.",
+      "zh": "這裡就是影片描述：「影片似乎透過一連串鏡頭，呈現各種料理的製作與上桌過程，"
+    },
+    {
+      "start": 131,
+      "end": 137,
+      "en": "Primely chicken based meals in the kitchen setting. The kind of parade.",
+      "zh": "主要是廚房中的雞肉料理。」大致如此。"
+    },
+    {
+      "start": 137,
+      "end": 141,
+      "en": "The video starts with a close up shots of wooden cutting board.",
+      "zh": "「影片開頭是木製砧板的特寫，"
+    },
+    {
+      "start": 141,
+      "end": 145,
+      "en": "A desperate which sets the scene for food preparation.",
+      "zh": "為後續料理過程建立場景。」"
+    },
+    {
+      "start": 145,
+      "end": 157,
+      "en": "The next few frames show a whole chicken that is not correct being prepared on the same surface followed by shots of ingredients being mixed and marinated.",
+      "zh": "「接下來幾個影格是一整隻雞在同個檯面準備的畫面，之後是混合與醃漬食材。」不過整隻雞這點不對。"
+    },
+    {
+      "start": 157,
+      "end": 162,
+      "en": "As the video progresses, it cuts the shots and vegetables.",
+      "zh": "「隨著影片進行，畫面切換到蔬菜等食材。」"
+    },
+    {
+      "start": 162,
+      "end": 175,
+      "en": "Yeah, here actually the explanation is maybe 70% correct because Lava couldn't understand the first frames correctly.",
+      "zh": "其實這份描述大約七成正確，因為 LLaVA 沒有正確認出前面幾個影格。"
+    },
+    {
+      "start": 175,
+      "end": 188,
+      "en": "And then we later we give these descriptions sentences and by using the sentences that Lava 3.1 write this explanation.",
+      "zh": "之後我們把這些描述句交給 Llama 3.1，才產生這份說明。"
+    },
+    {
+      "start": 188,
+      "end": 197,
+      "en": "So if these descriptions are not correct, this explanation also of course is not correct.",
+      "zh": "所以如果前面的描述錯誤，最後這份說明自然也會不正確。"
+    },
+    {
+      "start": 197,
+      "end": 200,
+      "en": "Okay guys, what I think is useful.",
+      "zh": "好，各位，我覺得這個專案很實用。"
+    },
+    {
+      "start": 200,
+      "end": 210,
+      "en": "So if you if we have better models to describe images, we will have better results.",
+      "zh": "如果未來有更好的圖片描述模型，就能取得更好的結果。"
+    },
+    {
+      "start": 210,
+      "end": 214,
+      "en": "Now let's see how we do that in the code.",
+      "zh": "現在來看程式碼怎麼做。"
+    },
+    {
+      "start": 214,
+      "end": 229,
+      "en": "Here I integrate the previous code into a streamnet and we are using these libraries here, cv, openCv, python, allama, streamnet and OS.",
+      "zh": "我把前一支影片的程式整合到 Streamlit，使用 cv2，也就是 opencv-python，以及 ollama、streamlit、os。"
+    },
+    {
+      "start": 229,
+      "end": 236,
+      "en": "Here in this function actually I didn't change anything in video to frames.",
+      "zh": "這個 video_to_frames 函式其實沒有什麼改動。"
+    },
+    {
+      "start": 237,
+      "end": 247,
+      "en": "And I'm just adding this here, they are defining file name right frame 0 frame 1 frame 2 it goes like this.",
+      "zh": "只是新增這一部分：產生 frame_0、frame_1、frame_2 這類檔名。"
+    },
+    {
+      "start": 247,
+      "end": 260,
+      "en": "And whenever I create a new frame and say that frame, I am adding this file name into frames list.",
+      "zh": "每當建立、保存一個影格，就把檔名加入 frames 串列。"
+    },
+    {
+      "start": 260,
+      "end": 269,
+      "en": "Here I created frames list and I'm calling that video to frame function here.",
+      "zh": "我在這裡建立 frames 串列，再呼叫 video_to_frames。"
+    },
+    {
+      "start": 269,
+      "end": 284,
+      "en": "So in that function when we call that function all the name of the frames enter we are saving that in the frames list and then we are using it.",
+      "zh": "函式執行後，所有影格檔名都會存進 frames，之後就能使用。"
+    },
+    {
+      "start": 284,
+      "end": 295,
+      "en": "So we didn't I didn't change anything here in this function.",
+      "zh": "所以這個函式其他地方沒有改動。"
+    },
+    {
+      "start": 295,
+      "end": 306,
+      "en": "And of course if we upload a video from other directory we need to save that video in the same directory with the python file.",
+      "zh": "當然，如果影片來自其他目錄，需要先存到和 Python 檔相同的目錄。"
+    },
+    {
+      "start": 306,
+      "end": 310,
+      "en": "So I keep it, keep this one.",
+      "zh": "所以我保留了這個函式。"
+    },
+    {
+      "start": 310,
+      "end": 314,
+      "en": "Again I didn't change anything here.",
+      "zh": "這裡也沒有任何變更。"
+    },
+    {
+      "start": 314,
+      "end": 320,
+      "en": "In the previous video we use this function to save images in the same directory.",
+      "zh": "上一支影片使用同樣的函式，把圖片保存到同一目錄。"
+    },
+    {
+      "start": 320,
+      "end": 322,
+      "en": "I hope all of you remember that.",
+      "zh": "希望大家還記得。"
+    },
+    {
+      "start": 322,
+      "end": 328,
+      "en": "And then here we have a title, video disc, and then upload file here.",
+      "zh": "接著設定影片描述器標題，以及 uploaded_file。"
+    },
+    {
+      "start": 328,
+      "end": 335,
+      "en": "I deleted that like puller like multiple file true.",
+      "zh": "我把 accept_multiple_files=True 刪掉了，"
+    },
+    {
+      "start": 335,
+      "end": 340,
+      "en": "So we just want to describe just one video.",
+      "zh": "因為這裡只想描述一支影片。"
+    },
+    {
+      "start": 340,
+      "end": 349,
+      "en": "So now it is not a list, upload file is not a list here, it's just one file.",
+      "zh": "所以 uploaded_file 現在不是串列，而是單一檔案。"
+    },
+    {
+      "start": 349,
+      "end": 355,
+      "en": "So here we can use that if uploaded file is not none.",
+      "zh": "可以直接判斷 uploaded_file is not None。"
+    },
+    {
+      "start": 355,
+      "end": 371,
+      "en": "First here we are making sure we uploaded a file, then whenever we upload file we are saving that file into same directory by using save uploaded file function here.",
+      "zh": "先確認已上傳檔案，再用 save_uploaded_file，將它保存到相同目錄。"
+    },
+    {
+      "start": 371,
+      "end": 377,
+      "en": "Then we are printing upload file name and upload file name here type of it.",
+      "zh": "接著印出 uploaded_file.name 以及它的型別。"
+    },
+    {
+      "start": 377,
+      "end": 381,
+      "en": "And then we are creating empty list frames.",
+      "zh": "然後建立空的 frames 串列。"
+    },
+    {
+      "start": 381,
+      "end": 395,
+      "en": "After that video path here, upload file name because we saved this video at the same directory.",
+      "zh": "video_path 就使用 uploaded_file.name，因為影片已保存到同一目錄。"
+    },
+    {
+      "start": 395,
+      "end": 401,
+      "en": "So for video path we just can give the name of the video.",
+      "zh": "所以影片路徑直接填入檔名即可。"
+    },
+    {
+      "start": 401,
+      "end": 411,
+      "en": "So when we get video path we are giving this name of the video as video path into video to frames.",
+      "zh": "取得 video_path 後，就將這個影片檔名當成參數，傳入 video_to_frames"
+    },
+    {
+      "start": 411,
+      "end": 414,
+      "en": "Function here in this function.",
+      "zh": "函式，也就是這裡。"
+    },
+    {
+      "start": 415,
+      "end": 433,
+      "en": "And after that in this function we already learned that we are separating into frames that video and we are appending those frames into frames list in this list here.",
+      "zh": "接著如先前所學，函式會把影片拆成影格，並把檔名加入這個 frames 串列。"
+    },
+    {
+      "start": 433,
+      "end": 444,
+      "en": "And then we have a description here at first it's an empty screen and we have for loop here for I in frames.",
+      "zh": "之後建立 description，先設為空字串，再使用 for i in frames。"
+    },
+    {
+      "start": 444,
+      "end": 447,
+      "en": "Also we can save for frame in frames.",
+      "zh": "也可以寫成 for frame in frames。"
+    },
+    {
+      "start": 447,
+      "end": 452,
+      "en": "And here I in each loop it is the name of the frame.",
+      "zh": "這裡的 i 在每次迴圈中，就是一個影格檔名。"
+    },
+    {
+      "start": 452,
+      "end": 458,
+      "en": "So in the first loop it is frame 0, then frame 1, frame 2 it goes like this.",
+      "zh": "所以第一次是 frame_0，接著 frame_1、frame_2，依此類推。"
+    },
+    {
+      "start": 458,
+      "end": 464,
+      "en": "And then we are showing this image on the stream it.",
+      "zh": "然後在 Streamlit 顯示這張圖片。"
+    },
+    {
+      "start": 464,
+      "end": 471,
+      "en": "But maybe some of you think that it looks so crowded here.",
+      "zh": "不過，有些人可能覺得這裡太擁擠。"
+    },
+    {
+      "start": 471,
+      "end": 481,
+      "en": "If you just want to upload a video and just want to see the description of the video, not all these frames.",
+      "zh": "如果只想上傳影片並看到整體描述，不想顯示每一張影格，"
+    },
+    {
+      "start": 481,
+      "end": 490,
+      "en": "Just make current here and then we are this I is the name of the frame.",
+      "zh": "就把這行註解掉。這裡的 i 就是影格檔名。"
+    },
+    {
+      "start": 490,
+      "end": 498,
+      "en": "So we are using I here and describe the image with one sentence because of that because of this content.",
+      "zh": "所以在這裡傳入 i，並在 content 要求「用一句話描述圖片」。因為有這個要求，"
+    },
+    {
+      "start": 498,
+      "end": 500,
+      "en": "The description is one sentence.",
+      "zh": "每張描述就只有一句話。"
+    },
+    {
+      "start": 500,
+      "end": 507,
+      "en": "If you just write describe the image it will be longer description.",
+      "zh": "如果只寫「描述圖片」，回答就會更長。"
+    },
+    {
+      "start": 507,
+      "end": 511,
+      "en": "So you can change it and try to get better results.",
+      "zh": "你可以調整提示詞，試著得到更好的結果。"
+    },
+    {
+      "start": 511,
+      "end": 523,
+      "en": "So if you use like describe the image maybe it will be longer and in this way it can describe it correctly more correctly.",
+      "zh": "例如只要求描述圖片，模型可能會說得更詳細，描述也可能更正確。"
+    },
+    {
+      "start": 523,
+      "end": 527,
+      "en": "And then the final explanation also will be better.",
+      "zh": "這樣最後的整體說明也會更好。"
+    },
+    {
+      "start": 527,
+      "end": 530,
+      "en": "You can try it by yourself.",
+      "zh": "你可以自己嘗試。"
+    },
+    {
+      "start": 530,
+      "end": 537,
+      "en": "But here I want to have just one sentence.",
+      "zh": "不過，這裡我只想得到一句話。"
+    },
+    {
+      "start": 537,
+      "end": 544,
+      "en": "And here to get results here I am showing that it is the Mac Tower response message content.",
+      "zh": "要顯示結果，這裡使用 st.markdown，取 response 裡的 message、content。"
+    },
+    {
+      "start": 544,
+      "end": 549,
+      "en": "This is the description below.",
+      "zh": "就是圖片下方這段描述。"
+    },
+    {
+      "start": 549,
+      "end": 556,
+      "en": "So if you don't want to see that again and again, come on this code.",
+      "zh": "同樣地，如果不想每次都看到，也可以註解這行。"
+    },
+    {
+      "start": 556,
+      "end": 564,
+      "en": "And here we have an empty stream and then this one is a description of that image.",
+      "zh": "這裡原本是空字串，而這一段是該張圖片的描述。"
+    },
+    {
+      "start": 564,
+      "end": 569,
+      "en": "And we are adding these descriptions here.",
+      "zh": "我們把每張描述依序加進去。"
+    },
+    {
+      "start": 569,
+      "end": 573,
+      "en": "And I am printing also response.",
+      "zh": "我也把 response 印出來。"
+    },
+    {
+      "start": 573,
+      "end": 578,
+      "en": "Here you can see all these descriptions.",
+      "zh": "這裡能看到所有描述。"
+    },
+    {
+      "start": 578,
+      "end": 581,
+      "en": "The second one is the command.",
+      "zh": "第二段則是另一個影格的描述。"
+    },
+    {
+      "start": 581,
+      "end": 595,
+      "en": "When this for loop finished we will have in this description we will have description of all the frames.",
+      "zh": "當 for 迴圈結束時，description 裡就包含全部影格的描述。"
+    },
+    {
+      "start": 595,
+      "end": 601,
+      "en": "And they are they look like this way.",
+      "zh": "排列的樣子就像這樣。"
+    },
+    {
+      "start": 601,
+      "end": 609,
+      "en": "For example, this description of the first image is this one, second image is this one, third image is this one.",
+      "zh": "例如這是第一張圖片的描述，這是第二張，這是第三張。"
+    },
+    {
+      "start": 609,
+      "end": 612,
+      "en": "It goes like this.",
+      "zh": "依此類推。"
+    },
+    {
+      "start": 612,
+      "end": 619,
+      "en": "Okay, we have the description of all frames.",
+      "zh": "好，現在有了所有影格的描述。"
+    },
+    {
+      "start": 619,
+      "end": 623,
+      "en": "Then I am creating another prompt here.",
+      "zh": "接著建立另一個 prompt。"
+    },
+    {
+      "start": 623,
+      "end": 629,
+      "en": "Write a general explanation about what is going on in the video.",
+      "zh": "「請概括說明影片中發生了什麼事，"
+    },
+    {
+      "start": 629,
+      "end": 635,
+      "en": "I am using the following descriptions of the frames of the video.",
+      "zh": "並使用以下影片影格的描述。」"
+    },
+    {
+      "start": 635,
+      "end": 639,
+      "en": "You can also make this prompt better.",
+      "zh": "你也可以改善這個提示詞。"
+    },
+    {
+      "start": 639,
+      "end": 646,
+      "en": "And then I give these descriptions here in the prompt.",
+      "zh": "然後在 prompt 中附上這些描述。"
+    },
+    {
+      "start": 646,
+      "end": 652,
+      "en": "And I used Lama 3.1 and here I used generate not chats function.",
+      "zh": "這裡使用 Llama 3.1，而且改用 generate，不是 chat。"
+    },
+    {
+      "start": 652,
+      "end": 655,
+      "en": "We used before this one.",
+      "zh": "這個用法之前介紹過。"
+    },
+    {
+      "start": 655,
+      "end": 661,
+      "en": "All of my generates the model 3.1, Lama 3.1 and prompt is prompt.",
+      "zh": "呼叫 ollama.generate，model 指定 llama3.1，prompt 就是這個 prompt。"
+    },
+    {
+      "start": 661,
+      "end": 667,
+      "en": "So if we use generate and to get the answer we are using response here.",
+      "zh": "使用 generate 時，要取 response 這個鍵才能得到答案。"
+    },
+    {
+      "start": 667,
+      "end": 671,
+      "en": "And also to understand this is the description of the video.",
+      "zh": "另外，為了讓人知道這是影片描述，"
+    },
+    {
+      "start": 671,
+      "end": 679,
+      "en": "First I am just a mic down, this description of the video here we are seeing that.",
+      "zh": "先用 Markdown 顯示「影片描述」這個標題，在這裡看得到。"
+    },
+    {
+      "start": 680,
+      "end": 688,
+      "en": "The description of the video and then this is the result of this Lama 2.1.",
+      "zh": "標題下方就是 Llama 3.1 產生的結果。"
+    },
+    {
+      "start": 688,
+      "end": 692,
+      "en": "And here we don't show this tour.",
+      "zh": "而這次不顯示前面那兩項影格內容。"
+    },
+    {
+      "start": 692,
+      "end": 695,
+      "en": "Let me show you how it looks like.",
+      "zh": "我示範實際看起來如何。"
+    },
+    {
+      "start": 695,
+      "end": 700,
+      "en": "New the page.",
+      "zh": "重新整理頁面。"
+    },
+    {
+      "start": 700,
+      "end": 707,
+      "en": "Here we need to wait a while.",
+      "zh": "這裡需要稍等一下。"
+    },
+    {
+      "start": 708,
+      "end": 712,
+      "en": "I am not sure how long it takes.",
+      "zh": "我不確定確切要多久，"
+    },
+    {
+      "start": 712,
+      "end": 719,
+      "en": "Because I just take 1 samples.",
+      "zh": "因為只測過一個範例。"
+    },
+    {
+      "start": 719,
+      "end": 723,
+      "en": "It took around 30 seconds for 1 minute video.",
+      "zh": "一分鐘的影片大約花了 30 秒。"
+    },
+    {
+      "start": 723,
+      "end": 726,
+      "en": "I think it takes enough.",
+      "zh": "我覺得這樣的時間還可以。"
+    },
+    {
+      "start": 726,
+      "end": 732,
+      "en": "We just upload the video and then here we have an explanation.",
+      "zh": "上傳影片後，這裡就會出現說明。"
+    },
+    {
+      "start": 732,
+      "end": 738,
+      "en": "It appears to be a behind the scenes look at cheap cook preparing and first dishes in the kitchen.",
+      "zh": "「這似乎是廚師在廚房準備各式菜餚的幕後畫面。」"
+    },
+    {
+      "start": 738,
+      "end": 747,
+      "en": "First frame show preparation work such as vegetables, dizzling fruit and setting up a wooden table with a glass top.",
+      "zh": "「前幾個影格顯示備料，例如蔬菜、處理水果，以及準備帶玻璃面的木桌。」"
+    },
+    {
+      "start": 747,
+      "end": 758,
+      "en": "As the video progresses we see the chef handling raw chicken and preparing it for cooking, which I guess that the main focus of the video is on grilled meats, particularly chicken.",
+      "zh": "「影片接著呈現廚師處理生雞肉、準備烹調，因此推測主要重點是烤肉，尤其是雞肉。」"
+    },
+    {
+      "start": 758,
+      "end": 765,
+      "en": "This is confirmed by the friend showing the chef grilling, chicken and fish.",
+      "zh": "「廚師燒烤雞肉與魚的影格，也證實了這一點。」"
+    },
+    {
+      "start": 765,
+      "end": 768,
+      "en": "But there is no fish in that video.",
+      "zh": "不過，影片中根本沒有魚。"
+    },
+    {
+      "start": 768,
+      "end": 772,
+      "en": "We still have similar problems.",
+      "zh": "所以還是有類似的問題。"
+    },
+    {
+      "start": 772,
+      "end": 775,
+      "en": "I will answer more to the layered piece of meat.",
+      "zh": "接著又有一句提到層疊的肉片，這裡的字幕辨識不清。"
+    },
+    {
+      "start": 775,
+      "end": 784,
+      "en": "In addition to grilled and cooking the video also show the green-wrapped sides, such as the green vegetables.",
+      "zh": "「除了燒烤與烹調，也展示綠色配菜，例如綠色蔬菜。」"
+    },
+    {
+      "start": 784,
+      "end": 790,
+      "en": "Some parts are correct, some parts are not correct.",
+      "zh": "有些部分正確，有些不正確。"
+    },
+    {
+      "start": 790,
+      "end": 796,
+      "en": "But as I said before, if we have better models we will get better results.",
+      "zh": "不過，就像剛才說的，模型變好後，結果也會更好。"
+    },
+    {
+      "start": 796,
+      "end": 799,
+      "en": "But I think this is a good project.",
+      "zh": "我還是覺得這是個很好的專案。"
+    },
+    {
+      "start": 800,
+      "end": 816,
+      "en": "As I know, now just for Google's Gemini, with Google's Gemini we can chat with video or we describe a video.",
+      "zh": "據我所知，目前 Google 的 Gemini 可以與影片對話，或替影片產生描述，"
+    },
+    {
+      "start": 816,
+      "end": 819,
+      "en": "But you need to pay for that.",
+      "zh": "但需要付費。"
+    },
+    {
+      "start": 819,
+      "end": 823,
+      "en": "It's not as good as that one.",
+      "zh": "這個專案雖然沒有它那麼好，"
+    },
+    {
+      "start": 823,
+      "end": 831,
+      "en": "But in a amateur way we have a pretty video describer.",
+      "zh": "但以自行實作的方式來說，已經做出不錯的影片描述器。"
+    },
+    {
+      "start": 831,
+      "end": 833,
+      "en": "I hope you like it.",
+      "zh": "希望你們喜歡。"
+    },
+    {
+      "start": 833,
+      "end": 844,
+      "en": "The advantage of this project is that when we have better models like Lava,",
+      "zh": "這個專案的優勢在於，當我們有比目前 LLaVA 更好的模型，"
+    },
+    {
+      "start": 845,
+      "end": 851,
+      "en": "in the next days, next month they will publish Lava 2, Lava 3 better models.",
+      "zh": "例如未來幾天、幾個月推出 LLaVA 2、LLaVA 3 之類的新版本，"
+    },
+    {
+      "start": 851,
+      "end": 856,
+      "en": "And then we will get better results.",
+      "zh": "就能取得更好的結果。"
+    },
+    {
+      "start": 856,
+      "end": 862,
+      "en": "This is the main advantage of using these three models.",
+      "zh": "這就是使用這些免費模型的主要優勢。"
+    },
+    {
+      "start": 862,
+      "end": 866,
+      "en": "We are actually pretty. We can use whatever we want.",
+      "zh": "我們可以自由選擇想使用的模型。"
+    },
+    {
+      "start": 866,
+      "end": 869,
+      "en": "If you have any questions, please ask me.",
+      "zh": "有任何問題，請向我提問。"
+    },
+    {
+      "start": 869,
+      "end": 871,
+      "en": "See you in the next video. Bye bye.",
+      "zh": "我們下支影片見，再見。"
+    }
+  ]
+}

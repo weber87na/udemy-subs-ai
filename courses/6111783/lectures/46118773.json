@@ -1,0 +1,271 @@
+{
+  "courseId": "6111783",
+  "lectureId": "46118773",
+  "title": "30 Introduction to HuggingFace",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "278e27b0591aa45ef278dcff7f5af285615222caccc1cdbf4fbeccb305d6dbd4",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3,
+      "end": 12.32,
+      "en": "I'm shooting the video guys after around one year later when I published the course because the hugging phase session in the course is outdated.",
+      "zh": "這支影片是在課程發布約一年後重新錄製的，因為課程中的 Hugging Face 章節已經過時。"
+    },
+    {
+      "start": 12.32,
+      "end": 19.839,
+      "en": "The video was used before we were using 3 APIs hugging phase.",
+      "zh": "以前的影片使用 Hugging Face 的免費 API，"
+    },
+    {
+      "start": 19.839,
+      "end": 29.16,
+      "en": "We were providing 3 APIs and with those APIs we can generate image like 50 image in one",
+      "zh": "平台提供免費 API，透過它們一小時大概能產生五十張"
+    },
+    {
+      "start": 29.16,
+      "end": 33.159,
+      "en": "hour but unfortunately now we can't use it.",
+      "zh": "圖片，不過很可惜，現在不能再這樣使用了。"
+    },
+    {
+      "start": 33.159,
+      "end": 43.399,
+      "en": "So I will update all the hugging phase section and now I will show you how can we download",
+      "zh": "因此，我會更新整個 Hugging Face 章節，這次示範如何把"
+    },
+    {
+      "start": 43.399,
+      "end": 51.48,
+      "en": "these 3 models to our computer and to run them locally.",
+      "zh": "這些免費模型下載到自己的電腦，並在本機執行。"
+    },
+    {
+      "start": 51.48,
+      "end": 57.84,
+      "en": "So in this video guys I want to introduce the hugging phase website to you and want",
+      "zh": "這支影片先介紹 Hugging Face 網站，並"
+    },
+    {
+      "start": 57.84,
+      "end": 64.359,
+      "en": "to talk about roadmap, what we will do in the course and in this section actually.",
+      "zh": "說明學習路線，也就是課程、實際上是這個章節會做的事情。"
+    },
+    {
+      "start": 64.359,
+      "end": 70.76,
+      "en": "So you can simply search hugging phase on the Google and the first websites we are going there.",
+      "zh": "只要在 Google 搜尋 Hugging Face，再進入第一個網站。"
+    },
+    {
+      "start": 70.76,
+      "end": 77.35900000000001,
+      "en": "You guys we will just directly focus on these models.",
+      "zh": "我們會直接聚焦在這些模型上。"
+    },
+    {
+      "start": 77.35900000000001,
+      "end": 84.98,
+      "en": "When you come here you will see we have more than 2 million to million health models",
+      "zh": "到這裡可以看到，模型數超過兩百萬，大約兩百五十萬個，"
+    },
+    {
+      "start": 84.98,
+      "end": 94.9,
+      "en": "but unfortunately we can't use all of them because my GPU is 490, it's normal.",
+      "zh": "不過可惜不能全部使用，因為我的 GPU 是 RTX 4090，效能有其限制。"
+    },
+    {
+      "start": 94.9,
+      "end": 106.219,
+      "en": "But with this GPU I can run around 6 billion parameters models and we have around like more",
+      "zh": "使用這張 GPU，大概能執行六十億參數的模型，而這類模型大約有"
+    },
+    {
+      "start": 106.219,
+      "end": 111.53999999999999,
+      "en": "than 100,000 models and they are also pretty good.",
+      "zh": "十萬多個，表現也相當不錯。"
+    },
+    {
+      "start": 112.53999999999999,
+      "end": 117.9,
+      "en": "In this section guys I want to show you here you can see the categorized text generation,",
+      "zh": "這一章，各位可以看到模型的分類，包括文字生成、"
+    },
+    {
+      "start": 117.9,
+      "end": 129.939,
+      "en": "text to text and text to image and I checked we also have small video creator models.",
+      "zh": "文字轉文字、文字轉圖片，我也查到一些小型影片生成模型。"
+    },
+    {
+      "start": 129.939,
+      "end": 140.74,
+      "en": "So I want to show you how can we run this we will choose one model from almost each category",
+      "zh": "因此，我想示範如何執行，會從幾乎每個類別各挑一個模型，"
+    },
+    {
+      "start": 140.74,
+      "end": 147.62,
+      "en": "here and I will show you how to run those models in our computer locally and we will",
+      "zh": "教各位在自己的電腦本機執行。我們會"
+    },
+    {
+      "start": 147.62,
+      "end": 157.5,
+      "en": "start with text to text models and like we were doing with Olamma and I also will show",
+      "zh": "從文字轉文字模型開始，就像之前使用 Ollama 時所做的，也會示範"
+    },
+    {
+      "start": 157.5,
+      "end": 163.54,
+      "en": "you how to do it with hugging phase models.",
+      "zh": "如何使用 Hugging Face 的模型完成。"
+    },
+    {
+      "start": 163.539,
+      "end": 177.099,
+      "en": "You know this AI is improving quickly so for example the previous section is almost everything",
+      "zh": "各位知道，AI 進步很快，例如之前這個章節幾乎所有內容"
+    },
+    {
+      "start": 177.099,
+      "end": 187.379,
+      "en": "outdated so I want to remind you again if there is something wrong or if there is any problem",
+      "zh": "都過時了。所以再次提醒，如果課程中有任何錯誤或問題，"
+    },
+    {
+      "start": 187.379,
+      "end": 193.9,
+      "en": "in your face in the course it can be something like a library can't be work or you will have",
+      "zh": "可能是某個函式庫無法使用，或者安裝、"
+    },
+    {
+      "start": 193.9,
+      "end": 200.699,
+      "en": "something problem and problems by installing or downloading these models because everything",
+      "zh": "下載模型時出現問題，因為所有東西都在快速變動，"
+    },
+    {
+      "start": 200.699,
+      "end": 209.659,
+      "en": "is changing quickly sometimes I can't catch it because I'm doing KHD and now my focus is",
+      "zh": "有時我來不及跟上。我正在讀博士，現在主要專注於"
+    },
+    {
+      "start": 209.659,
+      "end": 213.539,
+      "en": "on writing papers so this is my just kind of hobby.",
+      "zh": "撰寫論文，這個教學算是我的興趣。"
+    },
+    {
+      "start": 213.539,
+      "end": 219.859,
+      "en": "I want you to if you have any problem with the course guys you just just watching this",
+      "zh": "各位如果遇到課程問題，像現在正在看這支"
+    },
+    {
+      "start": 219.859,
+      "end": 228.379,
+      "en": "video right you will see here Q&A question and starting section and here you can simply",
+      "zh": "影片，就會在這裡看到 Q&A 問答與討論區，可以直接"
+    },
+    {
+      "start": 228.379,
+      "end": 234.939,
+      "en": "ask a new question you also if it is a general question likes it out about some knowledge you",
+      "zh": "提出新問題。如果只是一般知識問題，"
+    },
+    {
+      "start": 234.939,
+      "end": 241.659,
+      "en": "then me integrated AI so they are websites so you can ask the question to AI is general",
+      "zh": "Udemy 網站也整合了 AI，可以向 AI 詢問這類"
+    },
+    {
+      "start": 241.659,
+      "end": 247.62,
+      "en": "knowledge but specifically if you have any problem if you face any problem guys please ask",
+      "zh": "一般知識。不過，若是課程裡的特定問題，請務必在這裡"
+    },
+    {
+      "start": 247.62,
+      "end": 253.78,
+      "en": "you question here it's very simple and I'm checking these questions every day and I",
+      "zh": "提問，做法很簡單。我每天都會查看這些問題，"
+    },
+    {
+      "start": 253.78,
+      "end": 262.3,
+      "en": "will answer your question and if there is a problem in the course because of its outdated",
+      "zh": "並回覆。如果課程因內容過時或其他原因"
+    },
+    {
+      "start": 262.3,
+      "end": 270.98,
+      "en": "or it can be anything I will update the course in the instant layer so I want to remind again",
+      "zh": "出現問題，我也會立刻更新。因此再提醒，"
+    },
+    {
+      "start": 270.98,
+      "end": 278.34000000000003,
+      "en": "if it can be any kind of problem if you have any problem guys please ask that question",
+      "zh": "遇到任何種類的問題，都請在那裡提出，"
+    },
+    {
+      "start": 278.34000000000003,
+      "end": 284.14,
+      "en": "that and I will fix it and answer your question on the same day.",
+      "zh": "我會在當天修正並回答。"
+    },
+    {
+      "start": 284.14,
+      "end": 293.74,
+      "en": "Okay that's all in the next video let's talk about in the next video let's talk about",
+      "zh": "好，就是這樣。下一支影片來談談，"
+    },
+    {
+      "start": 293.74,
+      "end": 299.54,
+      "en": "how can we download these models and how to delete the downloadable models because you",
+      "zh": "如何下載模型，以及如何刪除下載好的模型，因為"
+    },
+    {
+      "start": 299.54,
+      "end": 306.5,
+      "en": "can see like we have thousands models so you can try you want to try many of them and",
+      "zh": "各位可以看到，我們有成千上萬個模型，可能會想試很多個，"
+    },
+    {
+      "start": 306.5,
+      "end": 315.78,
+      "en": "I suggest you to that so if you don't like what we downloaded so we need to delete that",
+      "zh": "我也建議多嘗試。如果不喜歡下載的模型，就需要刪除，"
+    },
+    {
+      "start": 315.78,
+      "end": 325.98,
+      "en": "because each model is around like 6 to 8 Gb so our computer space is limited.",
+      "zh": "因為每個模型大約六到八 GB，而電腦的儲存空間有限。"
+    },
+    {
+      "start": 326.379,
+      "end": 332.98,
+      "en": "So you guys if you have any question please ask me and I showed you how to ask and see you in the next video. Bye bye.",
+      "zh": "有問題都可以問我，剛才也示範了提問方法。下支影片見，拜拜。"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142527",
+  "title": "6 Get the output of the Exac function as a variable",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7fbee82fa27d25cb3d9d2c5df91d9b47c07221fa7ce28806b0b6259800139491",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.68,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.68,
+      "end": 11.359,
+      "en": "Indipire schedule is yet told in this video we will learn how we get the result as a variable.",
+      "zh": "如同先前說的，這支影片要學習如何把執行結果存成變數。"
+    },
+    {
+      "start": 11.359,
+      "end": 17.879,
+      "en": "Here to do that we will use two different libraries, IO and system libraries.",
+      "zh": "為此會用到兩個不同的程式庫：io 和 sys。"
+    },
+    {
+      "start": 17.879,
+      "end": 22.16,
+      "en": "These are building libraries so you don't need to use pip install.",
+      "zh": "它們都是內建程式庫，不需要透過 pip install 安裝。"
+    },
+    {
+      "start": 22.16,
+      "end": 27.039,
+      "en": "You don't need to install these libraries, just type import IO and system.",
+      "zh": "不用另外安裝，直接匯入 io 和 sys 即可。"
+    },
+    {
+      "start": 27.039,
+      "end": 31.039,
+      "en": "And here we will use this four line.",
+      "zh": "接著會使用這四行程式碼。"
+    },
+    {
+      "start": 31.039,
+      "end": 33.039,
+      "en": "It's different, it's so simple.",
+      "zh": "雖然跟剛才不同，不過很簡單。"
+    },
+    {
+      "start": 33.039,
+      "end": 38.879,
+      "en": "First one, we are just creating a variable here, old, STD out and system.",
+      "zh": "首先建立 old_stdout 變數，保存 sys 的"
+    },
+    {
+      "start": 38.879,
+      "end": 42.119,
+      "en": "From system we are using STD out.",
+      "zh": "stdout，也就是標準輸出。"
+    },
+    {
+      "start": 42.119,
+      "end": 55.079,
+      "en": "And then here from system, STD out, we are creating its aqueous buffer and IO, string IO.",
+      "zh": "接著將 sys.stdout 指向 buffer，這個 buffer 由 io.StringIO 建立。"
+    },
+    {
+      "start": 55.079,
+      "end": 62.96,
+      "en": "And then here we are writing running the code with exact function here.",
+      "zh": "然後在這裡呼叫 exec 執行程式碼。"
+    },
+    {
+      "start": 62.96,
+      "end": 68.799,
+      "en": "And then we are typing system here STD out, aqueous old STD out.",
+      "zh": "執行完後，把 sys.stdout 設回 old_stdout。"
+    },
+    {
+      "start": 68.799,
+      "end": 72.959,
+      "en": "And then here it is what we want.",
+      "zh": "最後，這裡就是我們要的東西。"
+    },
+    {
+      "start": 72.959,
+      "end": 81.12,
+      "en": "Overget value, this one returns the output here.",
+      "zh": "呼叫 buffer.getvalue()，就能取得輸出。"
+    },
+    {
+      "start": 81.12,
+      "end": 88.8,
+      "en": "For example, when we run the code, it returns a random number right now.",
+      "zh": "例如執行這段程式碼，目前會產生一個隨機數，對吧？"
+    },
+    {
+      "start": 88.8,
+      "end": 89.8,
+      "en": "Let me show you.",
+      "zh": "我示範一下。"
+    },
+    {
+      "start": 89.8,
+      "end": 93.52000000000001,
+      "en": "It returns nothing but the code works very well.",
+      "zh": "現在畫面上沒有顯示任何輸出，但程式運作正常。"
+    },
+    {
+      "start": 93.52000000000001,
+      "end": 94.96000000000001,
+      "en": "We don't get any error.",
+      "zh": "沒有出現錯誤。"
+    },
+    {
+      "start": 94.96000000000001,
+      "end": 99.439,
+      "en": "Process finished with exact code successfully finished.",
+      "zh": "程序已順利結束，結束代碼為成功。"
+    },
+    {
+      "start": 99.439,
+      "end": 107.4,
+      "en": "Then I print output here.",
+      "zh": "接著我在這裡輸出 output。"
+    },
+    {
+      "start": 107.4,
+      "end": 110.4,
+      "en": "As you can see, the output is two.",
+      "zh": "如你所見，output 是 2。"
+    },
+    {
+      "start": 110.4,
+      "end": 111.4,
+      "en": "This is what I want.",
+      "zh": "這正是我想要的。"
+    },
+    {
+      "start": 111.4,
+      "end": 119.36,
+      "en": "Now, the result of this code is in this output.",
+      "zh": "現在這段程式碼的結果已經放在 output 裡。"
+    },
+    {
+      "start": 119.36,
+      "end": 128.75900000000001,
+      "en": "And when we have a problem here, the output is this one.",
+      "zh": "如果這裡發生問題，output 就會是這個內容。"
+    },
+    {
+      "start": 128.75900000000001,
+      "end": 131.84,
+      "en": "Okay, guys.",
+      "zh": "好，各位。"
+    },
+    {
+      "start": 131.84,
+      "end": 135.28,
+      "en": "And later we will use this code.",
+      "zh": "之後我們會使用這段程式碼。"
+    },
+    {
+      "start": 136.28,
+      "end": 141.199,
+      "en": "Actually, we will integrate this code into that model.",
+      "zh": "更具體地說，是把它整合到模型的流程中。"
+    },
+    {
+      "start": 141.199,
+      "end": 143.24,
+      "en": "So why we need this one?",
+      "zh": "為什麼需要它？"
+    },
+    {
+      "start": 143.24,
+      "end": 149.319,
+      "en": "For example, we can make the model write a code right.",
+      "zh": "例如，我們可以請模型寫程式碼，對吧？"
+    },
+    {
+      "start": 149.319,
+      "end": 154.12,
+      "en": "First, we will make the model write a Python code.",
+      "zh": "首先請模型撰寫一段 Python 程式。"
+    },
+    {
+      "start": 154.12,
+      "end": 163.52,
+      "en": "Then we will use this code here, except to run the code.",
+      "zh": "接著使用這裡的 exec 來執行它。"
+    },
+    {
+      "start": 163.52,
+      "end": 174.96,
+      "en": "So if we have error within that code, we will keep this error and we already have that",
+      "zh": "如果程式碼有錯，就把錯誤保存下來，而且我們已經有原本的"
+    },
+    {
+      "start": 174.96,
+      "end": 176.439,
+      "en": "code.",
+      "zh": "程式碼。"
+    },
+    {
+      "start": 176.439,
+      "end": 188.2,
+      "en": "And with that code, we will give the same code and error and ask the model to fix that",
+      "zh": "接著把相同的程式碼和錯誤一併交給模型，要求它根據錯誤"
+    },
+    {
+      "start": 188.2,
+      "end": 190.439,
+      "en": "code according to this error.",
+      "zh": "修正程式碼。"
+    },
+    {
+      "start": 191.439,
+      "end": 197.4,
+      "en": "Because now, until now, we have learned how we get the necessary information.",
+      "zh": "因為到目前為止，我們已經學會如何取得所需資訊。"
+    },
+    {
+      "start": 197.4,
+      "end": 207.52,
+      "en": "These logic guys, and in the next video, I will show you how can we apply this code, integrate this code into that model.",
+      "zh": "邏輯就是這樣。下支影片會示範如何套用，將這段程式碼整合到模型中。"
+    },
+    {
+      "start": 207.52,
+      "end": 211.52,
+      "en": "Okay, if you have any question, please ask me.",
+      "zh": "好，有任何問題，請向我提問。"
+    },
+    {
+      "start": 211.52,
+      "end": 214.039,
+      "en": "This code is also you can use another project.",
+      "zh": "這段程式碼也可以用在其他專案。"
+    },
+    {
+      "start": 214.039,
+      "end": 215.68,
+      "en": "I think that's really useful.",
+      "zh": "我覺得非常實用。"
+    },
+    {
+      "start": 216.4,
+      "end": 224.159,
+      "en": "So if you want, for example, if you are making a project an application, and then actually",
+      "zh": "例如你正在製作專案或應用程式，"
+    },
+    {
+      "start": 224.159,
+      "end": 229.12,
+      "en": "you can create a kind of editor.",
+      "zh": "就能做出一個簡單的編輯器。"
+    },
+    {
+      "start": 229.12,
+      "end": 243.28,
+      "en": "Like you just created a text area like this here, user type a Python code here.",
+      "zh": "像這樣建立文字輸入區，讓使用者在裡面輸入 Python 程式碼。"
+    },
+    {
+      "start": 243.28,
+      "end": 253.28,
+      "en": "So you can use the exact function to run the code and you can print this as an output.",
+      "zh": "接著用 exec 執行，並把結果顯示成輸出。"
+    },
+    {
+      "start": 253.28,
+      "end": 260.079,
+      "en": "So you can create a simple Python editor by using this function.",
+      "zh": "所以利用這個函式，就能製作簡單的 Python 編輯器。"
+    },
+    {
+      "start": 260.079,
+      "end": 262.92,
+      "en": "Okay, if you have any question guys, please ask me.",
+      "zh": "好，各位，有問題請向我提問。"
+    },
+    {
+      "start": 262.92,
+      "end": 263.92,
+      "en": "See you in the next video.",
+      "zh": "我們下支影片見。"
+    },
+    {
+      "start": 263.92,
+      "end": 264.92,
+      "en": "Bye bye.",
+      "zh": "再見。"
+    }
+  ]
+}

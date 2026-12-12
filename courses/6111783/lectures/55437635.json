@@ -1,0 +1,253 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55437635",
+  "title": "47 Share Your Fine-Tuned Models on Udemy with Others",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "061888fe9921320258765537e2175ce3cfd9e9ff5e48204fb0c40aa03905d7f4",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.899,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.899,
+      "end": 12.439,
+      "en": "In this video guys, I got an idea and it can be perfect if everyone joined.",
+      "zh": "這支影片有一個想法，如果大家一起參與，會非常棒。"
+    },
+    {
+      "start": 12.439,
+      "end": 18.16,
+      "en": "As you know, when you are watching the videos on the course, here you have some sections.",
+      "zh": "你們知道，在課程影片下方有幾個頁籤，"
+    },
+    {
+      "start": 18.16,
+      "end": 25.039,
+      "en": "For example overview, you can see all the information about the course and we have question answer section here.",
+      "zh": "例如 Overview 可以查看課程資訊，這裡還有問答區。"
+    },
+    {
+      "start": 25.039,
+      "end": 28.519,
+      "en": "I added a question here, featured question.",
+      "zh": "我在這裡新增了一個精選問題，"
+    },
+    {
+      "start": 28.519,
+      "end": 35,
+      "en": "You easily can see that question here, which is share your Fientine model.",
+      "zh": "很容易找到，標題是「分享你的微調模型」。"
+    },
+    {
+      "start": 35,
+      "end": 42.84,
+      "en": "I think most of you will find your own model for your own dataset.",
+      "zh": "我想你們大多數人，都會用自己的資料集微調自己的模型。"
+    },
+    {
+      "start": 42.84,
+      "end": 53.64,
+      "en": "And after uploading to a all on our website, I want you to share the name of the model,",
+      "zh": "上傳到 Ollama 網站後，希望能在這裡分享模型名稱，"
+    },
+    {
+      "start": 53.64,
+      "end": 60.52,
+      "en": "like with your account name like this.",
+      "zh": "像這樣，連同帳號名稱一起提供。"
+    },
+    {
+      "start": 60.52,
+      "end": 69.799,
+      "en": "And in this way, everyone can search your model name on Ollama and they can try it.",
+      "zh": "這樣大家就能在 Ollama 搜尋你的模型，並且試用，"
+    },
+    {
+      "start": 69.799,
+      "end": 70.799,
+      "en": "They can try it.",
+      "zh": "都可以試用。"
+    },
+    {
+      "start": 70.799,
+      "end": 78.439,
+      "en": "And you also can share what's about, for example, maybe some of you really focus on",
+      "zh": "也可以介紹模型的用途。例如有些人可能非常專注於"
+    },
+    {
+      "start": 78.439,
+      "end": 86.759,
+      "en": "to train a very good model, which has a very good knowledge about coding pattern or history.",
+      "zh": "訓練一個熟悉程式設計或歷史的優秀模型，"
+    },
+    {
+      "start": 86.759,
+      "end": 88.599,
+      "en": "It can be anything.",
+      "zh": "任何主題都可以。"
+    },
+    {
+      "start": 88.599,
+      "end": 90.28,
+      "en": "Now you know how to do that.",
+      "zh": "現在你們已經知道怎麼做了，"
+    },
+    {
+      "start": 90.28,
+      "end": 97.87899999999999,
+      "en": "So you can make a model specialized in a small topic.",
+      "zh": "因此能建立專精於某個小主題的模型。"
+    },
+    {
+      "start": 97.87899999999999,
+      "end": 104.799,
+      "en": "So if you share the model name and what is it about, if you really focus on something,",
+      "zh": "如果分享模型名稱以及用途，尤其是專注於某個領域的模型，"
+    },
+    {
+      "start": 104.799,
+      "end": 112.12,
+      "en": "it will be better and other can see it and maybe they can try on the computer.",
+      "zh": "就會更好，其他人也能看到，並在自己的電腦上試用。"
+    },
+    {
+      "start": 112.12,
+      "end": 116.479,
+      "en": "Okay, guys, I just wanted to share this one.",
+      "zh": "好，我只是想與大家分享這個想法。"
+    },
+    {
+      "start": 116.479,
+      "end": 122.039,
+      "en": "I hope after one year, we will see like many trained models here.",
+      "zh": "希望一年後，能在這裡看到許多訓練好的模型，"
+    },
+    {
+      "start": 122.039,
+      "end": 126.759,
+      "en": "This is one of my dreams.",
+      "zh": "這是我的一個願望。"
+    },
+    {
+      "start": 126.759,
+      "end": 131.4,
+      "en": "I hope you share your trained model, guys.",
+      "zh": "希望你們會來分享自己的訓練模型。"
+    },
+    {
+      "start": 131.4,
+      "end": 135.719,
+      "en": "Okay, this is the end of this section, guys.",
+      "zh": "好，這一章到這裡結束。"
+    },
+    {
+      "start": 135.719,
+      "end": 147.68,
+      "en": "I think you are satisfied the knowledge you get in the section in fine tune section before we learn how elams works later.",
+      "zh": "希望你們滿意微調章節所學的內容。先前先學會大型語言模型如何運作，接著"
+    },
+    {
+      "start": 147.68,
+      "end": 149.64,
+      "en": "We learn how we train them.",
+      "zh": "又學了怎麼訓練它們。"
+    },
+    {
+      "start": 149.64,
+      "end": 160.04,
+      "en": "Now, I hope all of you are capable of train your own model with understanding what's going",
+      "zh": "現在希望你們都能訓練自己的模型，而且真正了解背後"
+    },
+    {
+      "start": 160.04,
+      "end": 161.04,
+      "en": "on.",
+      "zh": "發生什麼事，"
+    },
+    {
+      "start": 162.039,
+      "end": 167,
+      "en": "Not using Python code.",
+      "zh": "而不只是使用 Python 程式碼而已。"
+    },
+    {
+      "start": 167,
+      "end": 168.719,
+      "en": "You also can train.",
+      "zh": "你們也可以自己訓練。"
+    },
+    {
+      "start": 168.719,
+      "end": 171.039,
+      "en": "Everyone can train just with Python code.",
+      "zh": "任何人只要拿到 Python 程式碼，都能執行訓練，"
+    },
+    {
+      "start": 171.039,
+      "end": 179.56,
+      "en": "But now the difference is that now you all, all of you know what's going on behind while we are training.",
+      "zh": "但現在不同之處是，你們都知道訓練時背後發生什麼事，"
+    },
+    {
+      "start": 179.56,
+      "end": 180.56,
+      "en": "What's changing?",
+      "zh": "哪些東西改變了，"
+    },
+    {
+      "start": 180.56,
+      "end": 182.479,
+      "en": "Why we get different answers.",
+      "zh": "以及為什麼會得到不同的答案。"
+    },
+    {
+      "start": 182.479,
+      "end": 190,
+      "en": "Okay, guys, again, if you, of course, maybe some of you have some problems with system",
+      "zh": "好，當然有些人可能遇到系統問題，"
+    },
+    {
+      "start": 190,
+      "end": 199.07999999999998,
+      "en": "or just did not understand clearly, always you can ask questions with the same part, question",
+      "zh": "或有些內容還不清楚，都可以在相同的"
+    },
+    {
+      "start": 199.07999999999998,
+      "end": 200.07999999999998,
+      "en": "and so section.",
+      "zh": "問答區提問。"
+    },
+    {
+      "start": 200.07999999999998,
+      "end": 208.28,
+      "en": "Here, you can ask a new question and I'm checking every day the questions here.",
+      "zh": "這裡可以新增問題，我每天都會查看，"
+    },
+    {
+      "start": 208.28,
+      "end": 209.68,
+      "en": "I can answer your question.",
+      "zh": "就能回答你們。"
+    },
+    {
+      "start": 209.68,
+      "end": 211.719,
+      "en": "Okay, see you in the next video, guys.",
+      "zh": "好，下一支影片見，"
+    },
+    {
+      "start": 211.719,
+      "end": 212.24,
+      "en": "Bye-bye.",
+      "zh": "掰掰。"
+    }
+  ]
+}

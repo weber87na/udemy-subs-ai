@@ -1,0 +1,481 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45932289",
+  "title": "19 Get embedding and similarity between two texts",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1a3de742892e10529df323d676492535e56e505e6d8b963f9d0a0b45fbaaecca",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.679,
+      "en": "Hello guys, welcome again in this video we will learn how can we convert a text into a vector",
+      "zh": "大家好，歡迎回來。這支影片要學習如何免費將文字轉換成向量。"
+    },
+    {
+      "start": 7.679,
+      "end": 17.6,
+      "en": "for free because there is also models for example OpenAI has an embedding model but you need",
+      "zh": "也有其他模型能做到，例如 OpenAI 的嵌入模型，不過那需要"
+    },
+    {
+      "start": 17.6,
+      "end": 26.4,
+      "en": "to give money but we will use spaces library to do that actually with this library we can",
+      "zh": "付費。我們會用 spaCy 函式庫來做，其實它還能"
+    },
+    {
+      "start": 26.399,
+      "end": 36.479,
+      "en": "directly find the similarity I will show you one by one first I want to show you how this",
+      "zh": "直接計算相似度。我會逐一示範，先讓各位看看這個"
+    },
+    {
+      "start": 36.479,
+      "end": 43.439,
+      "en": "library is useful to find similarity for example we will have your text one text two different",
+      "zh": "函式庫如何協助找出相似度。例如，這裡有 text1 和 text2，是兩段不同的"
+    },
+    {
+      "start": 43.439,
+      "end": 50.239,
+      "en": "texts and I want to you just consider these are chugs for example I will find the similarity",
+      "zh": "文字。請把它們想成文字區塊，例如要計算"
+    },
+    {
+      "start": 50.8,
+      "end": 63.6,
+      "en": "two chugs and to find the time consumption how long time consume while we are finding this similarity",
+      "zh": "兩個區塊的相似度，以及計算這個相似度會花多少時間。"
+    },
+    {
+      "start": 65.04,
+      "end": 72.32,
+      "en": "for that I use a for loop here 100 times it means that for example you will ask a question",
+      "zh": "因此我在這裡使用執行一百次的 for 迴圈。例如，當你問一個問題，"
+    },
+    {
+      "start": 73.28,
+      "end": 79.599,
+      "en": "what happens if you find similarity between our question and 100 different chunks",
+      "zh": "要計算問題與一百個不同區塊的相似度時，會怎麼樣？"
+    },
+    {
+      "start": 81.039,
+      "end": 93.439,
+      "en": "to see that when we run here first I am printing this time and here as you can see if it is 1.03",
+      "zh": "為了觀察這點，執行後先印出時間。各位可以看到，這裡是 1.03，"
+    },
+    {
+      "start": 93.439,
+      "end": 103.28,
+      "en": "it means that this library spaces can find the similarity between 100 chunks in one second",
+      "zh": "表示 spaCy 函式庫能在一秒內算出一百個區塊的相似度。"
+    },
+    {
+      "start": 104.15899999999999,
+      "end": 109.28,
+      "en": "if you have 1000 chunks different chunks it will take 10 seconds",
+      "zh": "如果有一千個不同區塊，就會花十秒。"
+    },
+    {
+      "start": 110.719,
+      "end": 117.199,
+      "en": "I think that's quite good and here the second print is we are printing similarity",
+      "zh": "我覺得這很不錯。第二個 print 則是顯示相似度。"
+    },
+    {
+      "start": 118.479,
+      "end": 126.959,
+      "en": "and here as you can see it is 0.91 to 20 to 1 and these are like similar texts",
+      "zh": "這裡可以看到是 0.9121，這兩段文字內容相似。"
+    },
+    {
+      "start": 128.879,
+      "end": 136.879,
+      "en": "and we call this similarity also cosine similarity and this value change between minus 1 and",
+      "zh": "我們也把這種相似度稱為餘弦相似度，值介於負一和"
+    },
+    {
+      "start": 137.84,
+      "end": 145.84,
+      "en": "positive 1 so if it is close to 1 positive 1 it means that these two texts is similar",
+      "zh": "正一之間。如果接近正一，就表示兩段文字相似。"
+    },
+    {
+      "start": 146.799,
+      "end": 151.28,
+      "en": "and if it's close to minus 1 it means that they are really different",
+      "zh": "如果接近負一，就表示它們很不相同。"
+    },
+    {
+      "start": 152.879,
+      "end": 160.719,
+      "en": "let me show you here for example I just copied this text here and passed here",
+      "zh": "讓我示範，例如把這段文字複製下來，貼到這裡，"
+    },
+    {
+      "start": 161.199,
+      "end": 169.439,
+      "en": "and then now we know that they are same so it should be 1 let me show you that",
+      "zh": "現在知道它們相同，因此結果應該是一，來看看。"
+    },
+    {
+      "start": 172.079,
+      "end": 180.479,
+      "en": "here as you can see it's almost 1 0.9993 and again it's around 1 second",
+      "zh": "各位可以看到，幾乎是一，數值是 0.9993，耗時一樣約一秒。"
+    },
+    {
+      "start": 182.079,
+      "end": 188.96,
+      "en": "but if I just delete this part and just put dots",
+      "zh": "但如果把這部分刪掉，只放幾個點，"
+    },
+    {
+      "start": 191.68,
+      "end": 192.319,
+      "en": "run again",
+      "zh": "再執行一次，"
+    },
+    {
+      "start": 195.28,
+      "end": 205.75900000000001,
+      "en": "now there is no similarity here and here you can see 0.23 goes like that it's far away from 1",
+      "zh": "現在就不相似了。這裡可以看到約 0.23，離一很遠。"
+    },
+    {
+      "start": 208,
+      "end": 219.599,
+      "en": "okay let's go back and okay now they are different text",
+      "zh": "好，改回來。現在是不同的文字。"
+    },
+    {
+      "start": 220.47899999999998,
+      "end": 223.439,
+      "en": "so how can we find these similarities",
+      "zh": "那麼，如何計算這些相似度？"
+    },
+    {
+      "start": 225.519,
+      "end": 231.68,
+      "en": "here we have a function here first let's talk about this model",
+      "zh": "這裡有一個函式，不過先談一下這個模型。"
+    },
+    {
+      "start": 232,
+      "end": 244.319,
+      "en": "so to use this lower model let's consider this library as whisper library we use text to",
+      "zh": "使用這個模型，就像之前使用 Whisper 函式庫，"
+    },
+    {
+      "start": 244.319,
+      "end": 255.92,
+      "en": "transcribe audio into text like that before we need to download a model like this one",
+      "zh": "把音訊轉錄成文字時，一樣需要先下載一個模型。"
+    },
+    {
+      "start": 255.919,
+      "end": 264.719,
+      "en": "and core web md here md comes through on medium you also can use sm small or lg large",
+      "zh": "這裡使用 en_core_web_md，md 代表 medium，也能用 sm 的 small 或 lg 的 large。"
+    },
+    {
+      "start": 265.919,
+      "end": 272.959,
+      "en": "but I checked also large model the performance almost same so don't need to use",
+      "zh": "不過，我也測試過 large 模型，效能表現幾乎一樣，因此不必使用"
+    },
+    {
+      "start": 274.56,
+      "end": 284.48,
+      "en": "large model md is enough but if you use this model for the first time first you need to download",
+      "zh": "large，md 就夠了。但第一次使用時，必須先下載"
+    },
+    {
+      "start": 285.36,
+      "end": 291.36,
+      "en": "model to download it you need to import phasing dot client here CLI",
+      "zh": "模型。下載時，要先匯入這裡的 spacy.cli。"
+    },
+    {
+      "start": 295.439,
+      "end": 303.439,
+      "en": "but for the first time it will download but when you run second time don't forget come on",
+      "zh": "第一次執行會下載模型，第二次執行時，別忘了註解"
+    },
+    {
+      "start": 304.08,
+      "end": 309.68,
+      "en": "this line because if you don't come on it will keep downloading again again and again",
+      "zh": "這一行，否則它會持續一再下載。"
+    },
+    {
+      "start": 310.48,
+      "end": 320,
+      "en": "so this line doesn't care you download it before or not if it is open it will keep downloading each time",
+      "zh": "這行程式不管之前是否下載過，只要啟用，每次都會重新下載。"
+    },
+    {
+      "start": 320.56,
+      "end": 330.16,
+      "en": "so for the first time open it then don't forget to close it here when we download it we can load now",
+      "zh": "所以第一次啟用，之後別忘了關掉。下載完成後，就可以載入"
+    },
+    {
+      "start": 330.24,
+      "end": 342.56,
+      "en": "this model nlp space load this one now nlp is our model and we have function here vector1 nlp",
+      "zh": "模型：nlp = spacy.load(...)。現在 nlp 就是模型。函式裡的 vector1 是 nlp"
+    },
+    {
+      "start": 342.56,
+      "end": 356.08,
+      "en": "text1 and then dot vector now this is the vector of first text let me show you here let's look",
+      "zh": "處理 text1 後的 .vector，也就是第一段文字的向量。讓我示範，先執行"
+    },
+    {
+      "start": 357.039,
+      "end": 372.319,
+      "en": "one time and then let's print text1 and then vector1",
+      "zh": "一次，再印出 text1 和 vector1，"
+    },
+    {
+      "start": 375.279,
+      "end": 379.279,
+      "en": "so we will see how this text1 looks like",
+      "zh": "看看 text1 轉換後是什麼樣子。"
+    },
+    {
+      "start": 379.519,
+      "end": 390.319,
+      "en": "here normally we are seeing like this but to find the similarity first we will convert this text",
+      "zh": "平常我們看到的是這段文字，但要計算相似度，先把它轉成"
+    },
+    {
+      "start": 390.319,
+      "end": 403.599,
+      "en": "into a vector like this and it has 300 dimensions as I know let's check it then",
+      "zh": "這樣的向量。據我所知，它有三百個維度，來確認一下。"
+    },
+    {
+      "start": 409.919,
+      "end": 424.159,
+      "en": "yeah 300 vector size is 300 and text2 is the same",
+      "zh": "對，三百，向量大小是三百；text2 也是一樣。"
+    },
+    {
+      "start": 424.8,
+      "end": 438.96,
+      "en": "let's check the text2 here this one text2 and this one the vector of text2",
+      "zh": "再看看 text2，這是 text2，這邊則是 text2 的向量。"
+    },
+    {
+      "start": 439.76,
+      "end": 445.68,
+      "en": "but to find the similarity actually what we are doing we are just finding the similarity",
+      "zh": "實際上，計算相似度時，就是在計算"
+    },
+    {
+      "start": 446.48,
+      "end": 456.319,
+      "en": "cosine similarity we to win these two vectors so how to find cosine similarity is the equation",
+      "zh": "這兩個向量的餘弦相似度。計算公式"
+    },
+    {
+      "start": 456.319,
+      "end": 467.12,
+      "en": "here so to calculate it we are using numpy so import numpy as np but to explain this equation",
+      "zh": "就是這個。為了計算它，我們使用 NumPy，先 import numpy as np。不過，為了更清楚解釋這個公式，"
+    },
+    {
+      "start": 467.12,
+      "end": 476.72,
+      "en": "better I prepare the PDF file here I will share on resource part you can check it in detail",
+      "zh": "我準備了這份 PDF，會放在資源區，讓各位詳讀。"
+    },
+    {
+      "start": 476.72,
+      "end": 485.199,
+      "en": "but the upper part the first part we are just finding dot product of these vectors then we are",
+      "zh": "分子的第一部分，是計算兩個向量的內積；接著"
+    },
+    {
+      "start": 485.199,
+      "end": 494.399,
+      "en": "finding magnitude the second part magnitude and then we call it actually cosine similarity and",
+      "zh": "分母計算向量的長度。這個比值就稱為餘弦相似度，"
+    },
+    {
+      "start": 494.479,
+      "end": 501.599,
+      "en": "the value change between minus one and one if it is close to one it means that they are",
+      "zh": "其值介於負一和一之間。接近一，就表示它們"
+    },
+    {
+      "start": 502.319,
+      "end": 513.759,
+      "en": "same they are on the same direction okay I will share it if you want you can read it carefully",
+      "zh": "相同、方向一致。我會分享這份文件，有興趣可以仔細閱讀。"
+    },
+    {
+      "start": 514.799,
+      "end": 523.36,
+      "en": "now comes here so this similarity gives us a video like 0.09 but",
+      "zh": "回到這裡，similarity 會回傳像 0.09 這樣的數值，不過"
+    },
+    {
+      "start": 524.159,
+      "end": 534.159,
+      "en": "the good thing for space space also has its own a method for that like this",
+      "zh": "spaCy 很方便的一點，是本身也提供計算的方法，像這裡的"
+    },
+    {
+      "start": 535.6,
+      "end": 542.159,
+      "en": "similarity let's don't print this one and",
+      "zh": "similarity。我們先不要印出這個，"
+    },
+    {
+      "start": 542.719,
+      "end": 558.159,
+      "en": "let's remember if we calculate by using this equation we find similarity 0.9121",
+      "zh": "還記得用剛才的公式計算，相似度是 0.9121。"
+    },
+    {
+      "start": 558.24,
+      "end": 573.8389999999999,
+      "en": "now we don't use this equation we just use this one similarity nlp takes to one",
+      "zh": "現在不使用公式，而直接用這行：對 nlp(text1)"
+    },
+    {
+      "start": 574.9590000000001,
+      "end": 582.399,
+      "en": "similarity nlp takes to and don't use this one because we don't need to use it",
+      "zh": "呼叫 similarity(nlp(text2))。這一行就不需要了，"
+    },
+    {
+      "start": 582.879,
+      "end": 593.519,
+      "en": "actually this similarity function here metal do these things background so we don't need to write",
+      "zh": "因為 similarity 方法在背後會完成這些計算，因此不必再寫"
+    },
+    {
+      "start": 593.519,
+      "end": 603.199,
+      "en": "three lines here instead of that we just type one line like this okay I will show you it will",
+      "zh": "這三行，只要一行就行。我示範給各位看，結果"
+    },
+    {
+      "start": 603.28,
+      "end": 616,
+      "en": "give the same result 9121 right again 9121 so instead of using this like promoting vector and then",
+      "zh": "會一樣，0.9121，沒錯，又是 0.9121。因此不用先建立向量，"
+    },
+    {
+      "start": 617.04,
+      "end": 625.92,
+      "en": "using this equation to calculate it we just directly use this one line nlp first text here we will",
+      "zh": "再套用公式計算，直接使用這一行即可。在最後的專案中，這裡的 nlp 輸入"
+    },
+    {
+      "start": 626.719,
+      "end": 636.559,
+      "en": "make in our project final project nlp our question our prompt and then in the for loop we will",
+      "zh": "會是問題，也就是提示詞；接著用 for 迴圈"
+    },
+    {
+      "start": 636.559,
+      "end": 643.919,
+      "en": "check all the chunks and then here the second one will be like Changguan Changtu Changtri if it",
+      "zh": "檢查所有文字區塊，第二個輸入則依序是區塊一、區塊二、區塊三，"
+    },
+    {
+      "start": 643.919,
+      "end": 653.519,
+      "en": "will go like this and in this way we will find the similarity all the similarities between our",
+      "zh": "以此類推。透過這種方式，就能算出"
+    },
+    {
+      "start": 653.6,
+      "end": 664.559,
+      "en": "prompt and all the chunks later we will reorder those similarities from higher to lower than maybe if",
+      "zh": "提示詞與所有區塊的相似度。接著將相似度由高到低排序，如果"
+    },
+    {
+      "start": 664.559,
+      "end": 676.559,
+      "en": "you want to check or get answered from like 10 answers we will get the higher first 10 chunks",
+      "zh": "希望從十段內容中找答案，就取最前面的十個區塊，"
+    },
+    {
+      "start": 676.639,
+      "end": 686,
+      "en": "which has higher highest similarities this is the idea okay guys and is there anything else",
+      "zh": "也就是相似度最高的區塊。這就是構想。還有沒有其他"
+    },
+    {
+      "start": 687.519,
+      "end": 698.239,
+      "en": "I need to explain so we just need to use spaces space client so nlp and time I use time to show",
+      "zh": "需要解釋的？我們只需要 spaCy、spacy.cli、nlp，以及 time。我用 time 是為了示範"
+    },
+    {
+      "start": 698.879,
+      "end": 710.799,
+      "en": "it will take really short time for example if we find similarity of 1000 chunks it will take",
+      "zh": "耗時很短。例如，計算一千個區塊的相似度，"
+    },
+    {
+      "start": 710.799,
+      "end": 720.639,
+      "en": "around 10 seconds so if we are working with like very long text like nobles or other like for",
+      "zh": "大約花十秒。所以處理像小說這樣的長文字，或是"
+    },
+    {
+      "start": 720.639,
+      "end": 732.159,
+      "en": "example if you have 1000 different papers so when you use equation it will take a little longer time",
+      "zh": "一千篇不同論文時，用剛才的公式會多花一點時間，"
+    },
+    {
+      "start": 732.159,
+      "end": 743.279,
+      "en": "but for other options it will be like shortest here as you can see 1000 times finding similarity",
+      "zh": "另一種做法則更快。各位可以看到，計算一千次相似度，"
+    },
+    {
+      "start": 743.36,
+      "end": 751.199,
+      "en": "1000 times it will take just 10 seconds I think that's really good okay in the next video guys let's",
+      "zh": "只要十秒，我覺得很好。下一支影片，我們放慢腳步，"
+    },
+    {
+      "start": 751.199,
+      "end": 763.279,
+      "en": "go slower I will show you for example we will have one constant sentence and other like 5 or 10",
+      "zh": "示範固定一個句子，再準備其他五到十個"
+    },
+    {
+      "start": 763.279,
+      "end": 772.319,
+      "en": "different sentences find the similarity between all these sentences and reorder close the sentence",
+      "zh": "不同句子，計算各句之間的相似度，並按接近程度排序，"
+    },
+    {
+      "start": 772.32,
+      "end": 781.76,
+      "en": "to like different sentences just understand better this similarity if you have any question please",
+      "zh": "讓各位更了解相似度。有任何問題，"
+    },
+    {
+      "start": 781.759,
+      "end": 783.759,
+      "en": "Sme see you in the next video bye bye",
+      "zh": "都可以問我，下支影片見，拜拜。"
+    }
+  ]
+}

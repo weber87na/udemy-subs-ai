@@ -1,0 +1,1657 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55018007",
+  "title": "40 How Tokenizer Works",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b68359bc3d11e5f51c496d0c1d7b25b6c3793f22c31aa3a37166658c004e4e40",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10,
+      "en": "Hello guys, welcome again. In this video we will learn how we tokenize this prompt.",
+      "zh": "大家好，歡迎回來。這支影片要學習如何將提示詞轉成詞元。"
+    },
+    {
+      "start": 10,
+      "end": 16,
+      "en": "In the previous video we learned that an AI and neural networks is a kind of function.",
+      "zh": "上一支影片提過，AI 和神經網路其實是一種函數，"
+    },
+    {
+      "start": 16,
+      "end": 21,
+      "en": "And there we are doing multiplications with numbers.",
+      "zh": "背後會對數字進行乘法等運算。"
+    },
+    {
+      "start": 21,
+      "end": 27,
+      "en": "So we need to convert this text into numbers.",
+      "zh": "因此必須先把文字轉成數字。"
+    },
+    {
+      "start": 27,
+      "end": 35,
+      "en": "And we are doing that with tokenizer. And each model has own tokenizer.",
+      "zh": "我們透過分詞器來完成，而且每個模型都有自己的分詞器。"
+    },
+    {
+      "start": 35,
+      "end": 42,
+      "en": "And in this video I will show you for example what is the number for this prompt and what's going on.",
+      "zh": "這支影片會示範，例如這個提示詞會對應到哪些數字，以及背後的過程，"
+    },
+    {
+      "start": 42,
+      "end": 46,
+      "en": "And we are using which code lines for that.",
+      "zh": "還有會使用哪些程式碼。"
+    },
+    {
+      "start": 47,
+      "end": 52,
+      "en": "To show it to you guys, I generated two functions here.",
+      "zh": "為了示範，我在這裡建立了兩個函式。"
+    },
+    {
+      "start": 52,
+      "end": 61,
+      "en": "First to inspect tokenizer. Later inspect model but in the next video let's inspect what's going on in model.",
+      "zh": "第一個用來檢查分詞器，另一個檢查模型；模型的部分留到下一支影片。"
+    },
+    {
+      "start": 61,
+      "end": 67,
+      "en": "In this video we will understand what's happening in tokenizer.",
+      "zh": "這支影片先了解分詞器裡發生什麼事。"
+    },
+    {
+      "start": 67,
+      "end": 75,
+      "en": "And here I run the code. In tokenizer guys first we have four different special tokenizer.",
+      "zh": "我已經執行程式碼。分詞器這裡首先有四種特殊詞元。"
+    },
+    {
+      "start": 75,
+      "end": 82,
+      "en": "And we can simply consider this tokenizer as a dictionary.",
+      "zh": "可以把分詞器簡單看成一份字典。"
+    },
+    {
+      "start": 82,
+      "end": 93,
+      "en": "Here you will see that. In tokenizer function we are printing first these vocabulary size.",
+      "zh": "你們在這裡會看到。在檢查分詞器的函式中，我們先印出 vocabulary size，"
+    },
+    {
+      "start": 93,
+      "end": 102,
+      "en": "You can consider it's a vocabulary size and the keys, the words are the numbers.",
+      "zh": "也就是詞彙表大小，其中的詞彙與數字 ID 互相對應。"
+    },
+    {
+      "start": 102,
+      "end": 109,
+      "en": "And the words here are pet token and others.",
+      "zh": "這裡也列出了 pad token 等詞元。"
+    },
+    {
+      "start": 109,
+      "end": 113,
+      "en": "For example each word has own numbers.",
+      "zh": "例如每個詞都有自己的編號。"
+    },
+    {
+      "start": 113,
+      "end": 119,
+      "en": "And we have firstly four different special tokens.",
+      "zh": "首先有四種不同的特殊詞元。"
+    },
+    {
+      "start": 119,
+      "end": 123,
+      "en": "Let's describe actually direct model.",
+      "zh": "先來說明它們如何引導模型。"
+    },
+    {
+      "start": 123,
+      "end": 131,
+      "en": "And with these special tokens model will understand it will stop generating or start generator and generator.",
+      "zh": "模型會透過這些特殊詞元，了解何時開始生成或停止生成。"
+    },
+    {
+      "start": 131,
+      "end": 140,
+      "en": "Or the token for example we have a prompt and if there is something unknown.",
+      "zh": "還有一種情況是，提示詞裡有未知內容。"
+    },
+    {
+      "start": 140,
+      "end": 150,
+      "en": "Because in that vocabulary as you can see here we have 49152 words.",
+      "zh": "因為你們可以看到，這份詞彙表裡有 49,152 個詞元。"
+    },
+    {
+      "start": 150,
+      "end": 158,
+      "en": "But it's not unlimited so there can be some words which is not in that dictionary.",
+      "zh": "它不是無限大的，所以可能有某些詞不在字典中。"
+    },
+    {
+      "start": 159,
+      "end": 167,
+      "en": "For that for this model consider that token as unknown token.",
+      "zh": "模型就會把這類詞元視為未知詞元。"
+    },
+    {
+      "start": 167,
+      "end": 172,
+      "en": "And for that we are using this idea.",
+      "zh": "為此也有專用的 ID。"
+    },
+    {
+      "start": 172,
+      "end": 177,
+      "en": "Let's start guys first special token is pet token.",
+      "zh": "我們先從第一個特殊詞元 pad token 開始。"
+    },
+    {
+      "start": 177,
+      "end": 181,
+      "en": "This is a pillar token.",
+      "zh": "它是用來填補位置的詞元。"
+    },
+    {
+      "start": 181,
+      "end": 186,
+      "en": "We are not using for example if we have just one prompt we don't use pet token.",
+      "zh": "例如只有一個提示詞時，通常不需要使用 pad token。"
+    },
+    {
+      "start": 186,
+      "end": 203,
+      "en": "But if we are using something usually like treat prompt and let's consider first prompt number of IDs are 10.",
+      "zh": "但如果同時處理好幾個提示詞，假設第一個提示詞有 10 個 ID，"
+    },
+    {
+      "start": 203,
+      "end": 207,
+      "en": "The second prompt 20.",
+      "zh": "第二個提示詞有 20 個，"
+    },
+    {
+      "start": 207,
+      "end": 219,
+      "en": "When we are giving these two prompts at the same time to model we need to make their number of IDs a kill.",
+      "zh": "要同時交給模型，就需要把它們的 ID 數量補成一樣。"
+    },
+    {
+      "start": 219,
+      "end": 224,
+      "en": "So the maximum ID number is 20 the second prompt.",
+      "zh": "這裡最多的 ID 數量是第二個提示詞的 20 個，"
+    },
+    {
+      "start": 224,
+      "end": 231,
+      "en": "So we are adding 10 pet tokens to first prompt.",
+      "zh": "所以會在第一個提示詞中加入 10 個 pad token。"
+    },
+    {
+      "start": 231,
+      "end": 237,
+      "en": "In this way we are making the number of the IDs a kill.",
+      "zh": "如此就能讓 ID 數量相同。"
+    },
+    {
+      "start": 237,
+      "end": 241,
+      "en": "So the pet token is useful in that condition.",
+      "zh": "pad token 在這種情況下就很有用。"
+    },
+    {
+      "start": 241,
+      "end": 249,
+      "en": "But when we are using just one prompt it means we have one page so we don't need that.",
+      "zh": "但如果只使用一個提示詞，也就是這裡只有一筆，就不需要補齊。"
+    },
+    {
+      "start": 249,
+      "end": 253,
+      "en": "So it's not so important in our condition.",
+      "zh": "因此在目前的情境中，它不是那麼重要。"
+    },
+    {
+      "start": 253,
+      "end": 257,
+      "en": "Here is the second one you also token.",
+      "zh": "第二個是 EOS token。"
+    },
+    {
+      "start": 257,
+      "end": 264,
+      "en": "So here you guys end of as comes from segment end of the segment.",
+      "zh": "這裡 EOS 代表區段的結束。"
+    },
+    {
+      "start": 264,
+      "end": 274,
+      "en": "And here you can see that the represent the word is in the dictionary the word is I am end.",
+      "zh": "你們可以看到，字典中的對應文字是 im_end。"
+    },
+    {
+      "start": 274,
+      "end": 282,
+      "en": "With this token model will understand when the stop generative.",
+      "zh": "模型看到它，就知道什麼時候要停止生成。"
+    },
+    {
+      "start": 282,
+      "end": 295,
+      "en": "Later I will show you here also for example when we write prompt there will be a user role and model to understand okay user and here and start here.",
+      "zh": "稍後也會看到，例如提示詞有 user 角色，模型便能判斷使用者內容在哪裡開始、在哪裡結束。"
+    },
+    {
+      "start": 295,
+      "end": 302,
+      "en": "When we come here post token it also be begin of segment begin of segment.",
+      "zh": "接下來是 BOS token，也就是區段的開始。"
+    },
+    {
+      "start": 302,
+      "end": 312,
+      "en": "And here you can see I am start and model will understand it should start here when we see that ID.",
+      "zh": "這裡可以看到 im_start，模型看到它的 ID，就會知道要從這裡開始。"
+    },
+    {
+      "start": 312,
+      "end": 320,
+      "en": "So to end we are using ID number two to start we are using ID number one.",
+      "zh": "所以結束使用 ID 2，開始使用 ID 1。"
+    },
+    {
+      "start": 320,
+      "end": 328,
+      "en": "And for pet token we are using ID number 49000 actually the last word is the pet token.",
+      "zh": "而 pad token 的 ID 這裡口述為 49,000；它其實是詞彙表最後一個詞元。"
+    },
+    {
+      "start": 328,
+      "end": 331,
+      "en": "The last token is the pet token.",
+      "zh": "最後一個詞元就是 pad token。"
+    },
+    {
+      "start": 331,
+      "end": 340,
+      "en": "And you and K token here you can consider maybe solve all you understand that it is unknown short version of unknown.",
+      "zh": "這裡的 UNK token，你們可能也猜到了，就是 unknown 的縮寫。"
+    },
+    {
+      "start": 340,
+      "end": 356,
+      "en": "If there is some word or some signs in that prompt unknown prompt it unknown means that that word or that sign anything it can be is not in that dictionary.",
+      "zh": "如果提示詞中有不認識的詞或符號，也就是沒有出現在這份字典中的內容，"
+    },
+    {
+      "start": 356,
+      "end": 358,
+      "en": "So for model it is unknown.",
+      "zh": "對模型而言就是未知的。"
+    },
+    {
+      "start": 358,
+      "end": 367,
+      "en": "So for that we are using this ID 2420011.",
+      "zh": "所以會使用這裡的 ID；字幕辨識為 2420011。"
+    },
+    {
+      "start": 367,
+      "end": 384,
+      "en": "And here you guys in the function we are printing the first eight tokens in this for loop here and you can see that the first token is end of the text here zero.",
+      "zh": "這個函式也透過 for 迴圈，印出了前 8 個詞元。第一個是 endoftext，ID 是 0。"
+    },
+    {
+      "start": 384,
+      "end": 399,
+      "en": "One I am start two I am here you already saw them one and second three Rupon a Rupon a it calls like this guys first eight tokens like this.",
+      "zh": "ID 1 是 im_start，ID 2 是 im_end，接著還有後面的項目；前 8 個詞元就是這樣列出來。"
+    },
+    {
+      "start": 399,
+      "end": 406,
+      "en": "And here I also showed you what is the ID for hello world for this tokenizer.",
+      "zh": "我也示範了 Hello world 在這個分詞器裡對應的 ID。"
+    },
+    {
+      "start": 406,
+      "end": 416,
+      "en": "Okay we have a dictionary. We want to find out what is the meaning of hello and world for computer for the model.",
+      "zh": "我們有一份字典，現在要找出 Hello 和 world 對電腦、對模型來說代表什麼。"
+    },
+    {
+      "start": 416,
+      "end": 427,
+      "en": "You guys you can see that for hello world for hello we are using 19,5556 this is the ID in that dictionary.",
+      "zh": "各位可以看到，Hello 對應的就是這裡顯示的 ID，字幕數字辨識不清。"
+    },
+    {
+      "start": 427,
+      "end": 436,
+      "en": "So it is the ID of the hello world hello and for world the ID is 905.",
+      "zh": "這是 Hello 的 ID，而 world 的 ID 是 905。"
+    },
+    {
+      "start": 436,
+      "end": 444,
+      "en": "And when we encoding here you we will use and probably you heard before encode and decode.",
+      "zh": "接下來做編碼。你們可能聽過 encode 與 decode。"
+    },
+    {
+      "start": 444,
+      "end": 450,
+      "en": "encode means from text to ID you are converting text to ID.",
+      "zh": "encode 就是將文字轉成 ID。"
+    },
+    {
+      "start": 450,
+      "end": 457,
+      "en": "The code is from ID to text and we decode these numbers you will get a lot of world.",
+      "zh": "decode 則是把 ID 轉回文字；將這些數字解碼後，就會得到 Hello world。"
+    },
+    {
+      "start": 457,
+      "end": 471,
+      "en": "This is how tokenizer works guys and in the code here you will see I just edit these functions to a previous code.",
+      "zh": "這就是分詞器的運作方式。程式碼裡，我只是在上一份程式中加入這些檢查函式。"
+    },
+    {
+      "start": 471,
+      "end": 475,
+      "en": "It is the same code and the main function I didn't change anything here.",
+      "zh": "其他程式碼相同，main 函式也沒有改動。"
+    },
+    {
+      "start": 475,
+      "end": 486,
+      "en": "And you can see here we are creating model and tokenizer object from this portraying class.",
+      "zh": "這裡透過 from_pretrained，建立 model 和 tokenizer 物件。"
+    },
+    {
+      "start": 486,
+      "end": 497,
+      "en": "We are giving this parameters model name then we are defining maximum seconds length and data type and load in forward.",
+      "zh": "傳入模型名稱，再定義 max_seq_length、dtype，以及 load_in_4bit。"
+    },
+    {
+      "start": 497,
+      "end": 502,
+      "en": "And I explained how we store the data in the previous videos.",
+      "zh": "前面的影片已經說明過資料如何儲存，"
+    },
+    {
+      "start": 502,
+      "end": 505,
+      "en": "I hope you still remember that.",
+      "zh": "希望你們還記得。"
+    },
+    {
+      "start": 505,
+      "end": 514,
+      "en": "And the guys here if inspect model and tokenizer true they gave it here.",
+      "zh": "這裡還有 inspect_model 和 inspect_tokenizer 的開關。"
+    },
+    {
+      "start": 514,
+      "end": 524,
+      "en": "If you want to see if you want to print this tokenizer and model you can make it true.",
+      "zh": "如果想印出分詞器與模型資訊，可以將它們設為 True。"
+    },
+    {
+      "start": 524,
+      "end": 529,
+      "en": "And here we are printing them.",
+      "zh": "接著就會在這裡印出。"
+    },
+    {
+      "start": 529,
+      "end": 534,
+      "en": "I didn't print the model in the next video we will print them and learn.",
+      "zh": "這次沒有印出模型，下一支影片才會印出並介紹它。"
+    },
+    {
+      "start": 534,
+      "end": 542,
+      "en": "After that guys we are using this first model for inference we just ask questions and then we are here we are creating message.",
+      "zh": "然後使用 FastLanguageModel.for_inference，因為目前只做推論、提問。接著建立 messages。"
+    },
+    {
+      "start": 542,
+      "end": 545,
+      "en": "Roll user, intent prompt.",
+      "zh": "role 是 user，content 是 prompt。"
+    },
+    {
+      "start": 545,
+      "end": 548,
+      "en": "We define the prompt.",
+      "zh": "提示詞則定義在這裡。"
+    },
+    {
+      "start": 548,
+      "end": 571,
+      "en": "And first guys we are commuting this prompt with chat template because model is trained using special with special text like here and start and assistant like this.",
+      "zh": "首先透過 chat template 轉換提示詞，因為模型訓練時使用了特殊文字格式，例如 im_start 和 assistant。"
+    },
+    {
+      "start": 571,
+      "end": 578,
+      "en": "In this way we will learn, we will understand when to start and when to end.",
+      "zh": "如此就能判斷開始與結束的位置。"
+    },
+    {
+      "start": 578,
+      "end": 592,
+      "en": "So when we make our prompt actually change, convert that prompt into chat template which model can understand.",
+      "zh": "所以要把提示詞轉成模型理解的對話範本格式。"
+    },
+    {
+      "start": 592,
+      "end": 595,
+      "en": "This is how it looks from here.",
+      "zh": "轉換後的樣子就在這裡。"
+    },
+    {
+      "start": 595,
+      "end": 597,
+      "en": "You can see that.",
+      "zh": "你們可以看到。"
+    },
+    {
+      "start": 597,
+      "end": 605,
+      "en": "Firstly, our prompt just what is the result of the multiplication of 7 and 8 right?",
+      "zh": "原本的提示詞只是：「7 乘以 8 的結果是多少？」"
+    },
+    {
+      "start": 605,
+      "end": 613,
+      "en": "But when we use this applied chat template it will convert into this one.",
+      "zh": "但使用 apply_chat_template 後，就變成這個形式。"
+    },
+    {
+      "start": 613,
+      "end": 615,
+      "en": "First I am start system.",
+      "zh": "首先是 im_start 和 system。"
+    },
+    {
+      "start": 615,
+      "end": 623,
+      "en": "You are a helpful AI assistant name called LLAM trained by hugging face and I am end.",
+      "zh": "「你是由 Hugging Face 訓練、名為某某的大型語言模型，是一位樂於助人的 AI 助理」，然後是 im_end。"
+    },
+    {
+      "start": 623,
+      "end": 625,
+      "en": "The model will understand here.",
+      "zh": "模型便能理解這裡"
+    },
+    {
+      "start": 625,
+      "end": 629,
+      "en": "System started and ended.",
+      "zh": "是 system 區段的起點與終點。"
+    },
+    {
+      "start": 629,
+      "end": 633,
+      "en": "After that I am start user.",
+      "zh": "接著是 im_start 和 user。"
+    },
+    {
+      "start": 633,
+      "end": 635,
+      "en": "This is our prompt.",
+      "zh": "這裡就是我們的提示詞。"
+    },
+    {
+      "start": 635,
+      "end": 638,
+      "en": "What is the result of multiplication of 7 and 8?",
+      "zh": "「7 乘以 8 的結果是多少？」"
+    },
+    {
+      "start": 638,
+      "end": 639,
+      "en": "I meant.",
+      "zh": "然後是 im_end，"
+    },
+    {
+      "start": 639,
+      "end": 645,
+      "en": "And the prompt or the user is ended.",
+      "zh": "表示提示詞、也就是使用者區段結束。"
+    },
+    {
+      "start": 645,
+      "end": 649,
+      "en": "After that I am start assistant.",
+      "zh": "之後是 im_start 和 assistant。"
+    },
+    {
+      "start": 649,
+      "end": 657,
+      "en": "Model understand here is assistant because we gave it here and with I am start we will understand.",
+      "zh": "模型知道這裡是 assistant，因為我們這樣指定，而且 im_start 告訴它"
+    },
+    {
+      "start": 657,
+      "end": 658,
+      "en": "Okay.",
+      "zh": "好，"
+    },
+    {
+      "start": 658,
+      "end": 660,
+      "en": "It started.",
+      "zh": "這個區段開始了。"
+    },
+    {
+      "start": 660,
+      "end": 661,
+      "en": "I am assistant.",
+      "zh": "我是 assistant，"
+    },
+    {
+      "start": 661,
+      "end": 665,
+      "en": "So I should keep writing something here.",
+      "zh": "所以應該繼續在這裡寫下內容。"
+    },
+    {
+      "start": 665,
+      "end": 675,
+      "en": "And it will keep writing something and later because while it training it will learn after some generation text.",
+      "zh": "它就會繼續生成文字。訓練時，也會學到在生成某段內容之後，"
+    },
+    {
+      "start": 675,
+      "end": 678,
+      "en": "It will generate one more token.",
+      "zh": "再產生另一個詞元，"
+    },
+    {
+      "start": 678,
+      "end": 682,
+      "en": "It is the end like I am end.",
+      "zh": "也就是 im_end 這樣的結束詞元，"
+    },
+    {
+      "start": 682,
+      "end": 683,
+      "en": "And it will stop there.",
+      "zh": "然後在那裡停止。"
+    },
+    {
+      "start": 683,
+      "end": 685,
+      "en": "You can simply think in this way.",
+      "zh": "你們可以先用這個方式理解。"
+    },
+    {
+      "start": 685,
+      "end": 686,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 686,
+      "end": 688,
+      "en": "Let's see this parameters here.",
+      "zh": "接著看看這裡的參數。"
+    },
+    {
+      "start": 688,
+      "end": 691,
+      "en": "Message comes from here.",
+      "zh": "messages 就是從這裡來的。"
+    },
+    {
+      "start": 691,
+      "end": 697,
+      "en": "Because we define here role user and that user we are using here.",
+      "zh": "因為這裡定義了 role=user，而這裡使用的就是那個 user。"
+    },
+    {
+      "start": 697,
+      "end": 701,
+      "en": "And content is prompt and here is the prompt.",
+      "zh": "content 是 prompt，提示詞也在這裡。"
+    },
+    {
+      "start": 701,
+      "end": 703,
+      "en": "And tokenize fault.",
+      "zh": "另外 tokenize 設為 False。"
+    },
+    {
+      "start": 703,
+      "end": 705,
+      "en": "Maybe you are confused here.",
+      "zh": "你們可能會對這裡感到疑惑。"
+    },
+    {
+      "start": 705,
+      "end": 719,
+      "en": "In this section guys we are just promoting that string that is like a poor prompt into a special prompt which model can understand.",
+      "zh": "這個步驟只是把原始字串提示詞，轉成模型能理解的特殊格式提示詞。"
+    },
+    {
+      "start": 719,
+      "end": 724,
+      "en": "So here we don't need to tokenize it.",
+      "zh": "因此這裡還不需要分詞。"
+    },
+    {
+      "start": 724,
+      "end": 731,
+      "en": "Foconize means convert that text string into ID into numbers.",
+      "zh": "分詞的意思，是把這個文字字串轉成 ID、轉成數字。"
+    },
+    {
+      "start": 731,
+      "end": 739,
+      "en": "But here we are not doing that in the next line we are doing it.",
+      "zh": "這裡還沒做，下一行才會做。"
+    },
+    {
+      "start": 739,
+      "end": 745,
+      "en": "So here we are not tokenize it and a generation prompt true.",
+      "zh": "所以 tokenize 設為 False，add_generation_prompt 設為 True。"
+    },
+    {
+      "start": 745,
+      "end": 747,
+      "en": "Bit that guys.",
+      "zh": "透過這個設定，"
+    },
+    {
+      "start": 747,
+      "end": 751,
+      "en": "We are adding this last one.",
+      "zh": "我們會加入最後這個區段。"
+    },
+    {
+      "start": 751,
+      "end": 755,
+      "en": "So if it is false we don't add this one.",
+      "zh": "如果設為 False，就不會加入它。"
+    },
+    {
+      "start": 755,
+      "end": 760,
+      "en": "So to make the model understand it should start to generate.",
+      "zh": "為了讓模型理解現在應該開始生成，"
+    },
+    {
+      "start": 760,
+      "end": 763,
+      "en": "It should start to write an answer.",
+      "zh": "開始撰寫回答，"
+    },
+    {
+      "start": 763,
+      "end": 767,
+      "en": "We need to make this parameter true.",
+      "zh": "就需要將這個參數設為 True。"
+    },
+    {
+      "start": 767,
+      "end": 774,
+      "en": "And we are adding this and start a system into that chat template.",
+      "zh": "也就是在對話範本中加入 im_start assistant。"
+    },
+    {
+      "start": 774,
+      "end": 775,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 775,
+      "end": 778,
+      "en": "Now prompt is this one.",
+      "zh": "現在的 prompt 就是這個。"
+    },
+    {
+      "start": 778,
+      "end": 786,
+      "en": "But again our model can understand this one because there is no number here.",
+      "zh": "但模型仍然無法直接理解它，因為這裡還沒有數字。"
+    },
+    {
+      "start": 786,
+      "end": 789,
+      "en": "We need numbers instead of these types.",
+      "zh": "我們需要的是數字，而不是這些文字。"
+    },
+    {
+      "start": 789,
+      "end": 790,
+      "en": "How we do that?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 790,
+      "end": 793,
+      "en": "We are using again tokenizer here.",
+      "zh": "再次使用 tokenizer。"
+    },
+    {
+      "start": 793,
+      "end": 798,
+      "en": "We are giving this prompt this structured prompt.",
+      "zh": "把這個已經結構化的提示詞傳給它。"
+    },
+    {
+      "start": 798,
+      "end": 800,
+      "en": "Return tensors.",
+      "zh": "另外設定 return_tensors，"
+    },
+    {
+      "start": 800,
+      "end": 805,
+      "en": "We are promoting numbers and taking that numbers as tensors.",
+      "zh": "將轉換得到的數字，以張量形式傳回。"
+    },
+    {
+      "start": 805,
+      "end": 807,
+      "en": "It is here guys.",
+      "zh": "就是這裡。"
+    },
+    {
+      "start": 807,
+      "end": 809,
+      "en": "Come from PyTorch.",
+      "zh": "這是 PyTorch 的格式，"
+    },
+    {
+      "start": 809,
+      "end": 812,
+      "en": "And PyTorch tensors returning it.",
+      "zh": "所以會傳回 PyTorch 張量。"
+    },
+    {
+      "start": 812,
+      "end": 814,
+      "en": "And to kuda.",
+      "zh": "接著呼叫 to('cuda')，"
+    },
+    {
+      "start": 814,
+      "end": 820,
+      "en": "We are running it on GPU.",
+      "zh": "表示我們要在 GPU 上執行。"
+    },
+    {
+      "start": 820,
+      "end": 825,
+      "en": "We are getting that those numbers and sending them to kuda.",
+      "zh": "取得這些數字，再送到 CUDA，"
+    },
+    {
+      "start": 825,
+      "end": 828,
+      "en": "It means sending them on GPU.",
+      "zh": "也就是送到 GPU。"
+    },
+    {
+      "start": 828,
+      "end": 834,
+      "en": "We are running the model with GPU so we get a quick result.",
+      "zh": "用 GPU 執行模型，就能更快取得結果。"
+    },
+    {
+      "start": 834,
+      "end": 836,
+      "en": "Now inputs.",
+      "zh": "現在看看 inputs。"
+    },
+    {
+      "start": 836,
+      "end": 838,
+      "en": "Let's print the inputs here.",
+      "zh": "在這裡把 inputs 印出來，"
+    },
+    {
+      "start": 838,
+      "end": 840,
+      "en": "You will see them.",
+      "zh": "你們就能看到了。"
+    },
+    {
+      "start": 840,
+      "end": 841,
+      "en": "It is them.",
+      "zh": "就是這些。"
+    },
+    {
+      "start": 841,
+      "end": 842,
+      "en": "Dictionary.",
+      "zh": "它是一個字典。"
+    },
+    {
+      "start": 842,
+      "end": 843,
+      "en": "First input ID.",
+      "zh": "首先是 input_ids。"
+    },
+    {
+      "start": 843,
+      "end": 845,
+      "en": "This is what we need.",
+      "zh": "這就是我們需要的內容。"
+    },
+    {
+      "start": 845,
+      "end": 849,
+      "en": "And it is tensors because we return it as I talked about.",
+      "zh": "因為剛才指定了傳回格式，所以它是張量。"
+    },
+    {
+      "start": 849,
+      "end": 852,
+      "en": "This PyTorch tensors here.",
+      "zh": "就是這裡的 PyTorch 張量。"
+    },
+    {
+      "start": 852,
+      "end": 857,
+      "en": "You will see tensors and numbers here.",
+      "zh": "你們會看到 tensor 和這些數字。"
+    },
+    {
+      "start": 857,
+      "end": 867,
+      "en": "These numbers guys, like we are getting these numbers from that dictionary, which is tokenizer.",
+      "zh": "這些數字，就是從 tokenizer 這份字典中取得的 ID。"
+    },
+    {
+      "start": 867,
+      "end": 870,
+      "en": "For example, this one.",
+      "zh": "例如這個。"
+    },
+    {
+      "start": 870,
+      "end": 874,
+      "en": "First takes this M start, right?",
+      "zh": "第一段文字是 im_start，對吧？"
+    },
+    {
+      "start": 874,
+      "end": 880,
+      "en": "So what was the ID for M start?",
+      "zh": "那 im_start 的 ID 是多少？"
+    },
+    {
+      "start": 880,
+      "end": 882,
+      "en": "I am start here ID1.",
+      "zh": "這裡的 im_start，ID 是 1。"
+    },
+    {
+      "start": 882,
+      "end": 884,
+      "en": "It is post token.",
+      "zh": "它就是 BOS token。"
+    },
+    {
+      "start": 884,
+      "end": 890,
+      "en": "And you can see here, first ID is 1.",
+      "zh": "你們可以看到，第一個 ID 也是 1。"
+    },
+    {
+      "start": 890,
+      "end": 898,
+      "en": "And system, it seems the ID4 system is 960090.",
+      "zh": "system 的 ID 則是這裡的數字，字幕辨識為 960090。"
+    },
+    {
+      "start": 898,
+      "end": 899,
+      "en": "It goes like this.",
+      "zh": "接著依序排列下去。"
+    },
+    {
+      "start": 899,
+      "end": 909,
+      "en": "And for example, the last assistant looks like ID4 that is 1098.",
+      "zh": "例如最後的 assistant，其 ID 看起來是 1098。"
+    },
+    {
+      "start": 909,
+      "end": 911,
+      "en": "And device kuda.",
+      "zh": "device 則是 cuda，"
+    },
+    {
+      "start": 911,
+      "end": 916,
+      "en": "We show it here.",
+      "zh": "這裡也顯示了。"
+    },
+    {
+      "start": 916,
+      "end": 919,
+      "en": "And we also have attention mask.",
+      "zh": "另外還有 attention_mask。"
+    },
+    {
+      "start": 919,
+      "end": 925,
+      "en": "All of them as you can see here, all of them are ones.",
+      "zh": "如各位所見，這裡全部都是 1。"
+    },
+    {
+      "start": 925,
+      "end": 934,
+      "en": "They are important if we are using several bytes.",
+      "zh": "如果同時處理好幾筆資料，它就很重要。"
+    },
+    {
+      "start": 934,
+      "end": 940,
+      "en": "I explain to when we have a pad token.",
+      "zh": "剛才說明 pad token 時已經提過了，"
+    },
+    {
+      "start": 940,
+      "end": 942,
+      "en": "What was that?",
+      "zh": "那是什麼情況？"
+    },
+    {
+      "start": 942,
+      "end": 951,
+      "en": "When we are using several prompts to make the number of IDs secure, we are using pad tokens.",
+      "zh": "同時使用多個提示詞，為了讓 ID 數量相同，就需要 pad token。"
+    },
+    {
+      "start": 951,
+      "end": 959,
+      "en": "We are adding pad tokens to short prompts to make the number of IDs secure.",
+      "zh": "在比較短的提示詞裡補上 pad token，使 ID 數量一致。"
+    },
+    {
+      "start": 959,
+      "end": 965,
+      "en": "In that condition, those pad tokens are in mode, right?",
+      "zh": "但這些 pad token 本身是沒有實際內容的，對吧？"
+    },
+    {
+      "start": 965,
+      "end": 969,
+      "en": "So, model should ignore those tokens.",
+      "zh": "所以模型應該忽略它們，"
+    },
+    {
+      "start": 969,
+      "end": 976,
+      "en": "Just focus on valid, which means important token.",
+      "zh": "只關注有效、也就是重要的詞元。"
+    },
+    {
+      "start": 976,
+      "end": 980,
+      "en": "So, we are using attention mask there.",
+      "zh": "這就是 attention_mask 的用途。"
+    },
+    {
+      "start": 980,
+      "end": 985,
+      "en": "Here, as you can see, all the attention masks, all the numbers are one.",
+      "zh": "這裡所有 attention_mask 的數值都是 1。"
+    },
+    {
+      "start": 985,
+      "end": 987,
+      "en": "One means here, valid.",
+      "zh": "1 在這裡代表有效。"
+    },
+    {
+      "start": 987,
+      "end": 994,
+      "en": "So here, in these IDs, in these tokens, we don't have any pad token.",
+      "zh": "因此目前這些 ID、這些詞元裡，沒有 pad token。"
+    },
+    {
+      "start": 994,
+      "end": 998,
+      "en": "So, for model, all of them are important.",
+      "zh": "對模型而言，它們都很重要，"
+    },
+    {
+      "start": 998,
+      "end": 1000,
+      "en": "All of them are valid.",
+      "zh": "也都是有效的。"
+    },
+    {
+      "start": 1000,
+      "end": 1001,
+      "en": "So, we are using that.",
+      "zh": "所以用這種方式標示。"
+    },
+    {
+      "start": 1001,
+      "end": 1009,
+      "en": "But if we use, if there are some pad tokens here, you will see in that attention mask, some zeros.",
+      "zh": "但如果裡面有 pad token，就會在 attention_mask 中看到一些 0。"
+    },
+    {
+      "start": 1009,
+      "end": 1018,
+      "en": "And with that, model will understand, model should ignore them.",
+      "zh": "模型透過這些 0，就知道應該忽略那些位置。"
+    },
+    {
+      "start": 1018,
+      "end": 1023,
+      "en": "Okay, guys, then, here, we are creating these inputs.",
+      "zh": "好，我們在這裡建立 inputs。"
+    },
+    {
+      "start": 1023,
+      "end": 1026,
+      "en": "After that, we torch not great guys.",
+      "zh": "接著使用 torch.no_grad。"
+    },
+    {
+      "start": 1026,
+      "end": 1028,
+      "en": "Great comes from gradients.",
+      "zh": "grad 是 gradients，也就是梯度的縮寫。"
+    },
+    {
+      "start": 1028,
+      "end": 1033,
+      "en": "While training, we are maybe we can talk about it.",
+      "zh": "訓練時，也許會談到它，"
+    },
+    {
+      "start": 1033,
+      "end": 1036,
+      "en": "But it's all details.",
+      "zh": "但那又是更深入的細節了。"
+    },
+    {
+      "start": 1037,
+      "end": 1039,
+      "en": "We're very training.",
+      "zh": "訓練過程中，"
+    },
+    {
+      "start": 1039,
+      "end": 1043,
+      "en": "We are calculating the slope of the loss function.",
+      "zh": "會計算損失函數的斜率。"
+    },
+    {
+      "start": 1043,
+      "end": 1051,
+      "en": "So, we are trying to optimize their tends to reduce that slope.",
+      "zh": "我們會進行最佳化，嘗試降低這個斜率。"
+    },
+    {
+      "start": 1051,
+      "end": 1056,
+      "en": "To find that slope, we are using gradients of the numbers.",
+      "zh": "要找出斜率，就會用到梯度。"
+    },
+    {
+      "start": 1056,
+      "end": 1058,
+      "en": "But now, we are not training the model.",
+      "zh": "但現在並不是訓練模型，"
+    },
+    {
+      "start": 1058,
+      "end": 1060,
+      "en": "We are just getting the answer.",
+      "zh": "只是要取得回答。"
+    },
+    {
+      "start": 1060,
+      "end": 1065,
+      "en": "So, we don't need to use that gradients on RAM.",
+      "zh": "所以不需要在 RAM 中儲存梯度，"
+    },
+    {
+      "start": 1065,
+      "end": 1068,
+      "en": "To save the memory.",
+      "zh": "藉此節省記憶體。"
+    },
+    {
+      "start": 1068,
+      "end": 1070,
+      "en": "So, we torch no grad.",
+      "zh": "因此使用 torch.no_grad。"
+    },
+    {
+      "start": 1070,
+      "end": 1075,
+      "en": "We are creating outputs using model generate.",
+      "zh": "再透過 model.generate 建立 outputs。"
+    },
+    {
+      "start": 1075,
+      "end": 1078,
+      "en": "So, there, we are giving inputs here.",
+      "zh": "這裡會傳入 inputs。"
+    },
+    {
+      "start": 1078,
+      "end": 1084,
+      "en": "With Estee Skies, we are giving all these without because it's dictionary, right?",
+      "zh": "使用星號解包它，因為它是一個字典，對吧？"
+    },
+    {
+      "start": 1084,
+      "end": 1085,
+      "en": "You can see here.",
+      "zh": "你們可以在這裡看到。"
+    },
+    {
+      "start": 1085,
+      "end": 1087,
+      "en": "So, let me use Estee Skies here.",
+      "zh": "這裡就使用星號來解包。"
+    },
+    {
+      "start": 1087,
+      "end": 1089,
+      "en": "It's a basics of Python.",
+      "zh": "這是 Python 的基本用法。"
+    },
+    {
+      "start": 1089,
+      "end": 1093,
+      "en": "I don't know how is your Python knowledge level.",
+      "zh": "我不知道你們的 Python 程度如何，"
+    },
+    {
+      "start": 1093,
+      "end": 1104,
+      "en": "But simply, when we use this one, model here can get all these keys separately.",
+      "zh": "但簡單來說，使用這個寫法，就能讓模型分別取得字典裡的各個鍵。"
+    },
+    {
+      "start": 1104,
+      "end": 1106,
+      "en": "That's all.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 1106,
+      "end": 1108,
+      "en": "And here, Max New Tokens.",
+      "zh": "接著是 max_new_tokens。"
+    },
+    {
+      "start": 1108,
+      "end": 1111,
+      "en": "We define Max New Tokens 8000.",
+      "zh": "這裡將 max_new_tokens 設為 8,000。"
+    },
+    {
+      "start": 1111,
+      "end": 1112,
+      "en": "Temperature.",
+      "zh": "還有 temperature，"
+    },
+    {
+      "start": 1112,
+      "end": 1114,
+      "en": "We define that.",
+      "zh": "也在這裡定義。"
+    },
+    {
+      "start": 1114,
+      "end": 1118,
+      "en": "And if to sample true, we are using temperature.",
+      "zh": "如果 do_sample 是 True，就使用 temperature。"
+    },
+    {
+      "start": 1118,
+      "end": 1122,
+      "en": "If not true, we are not using temperature.",
+      "zh": "不是 True 的話，就不使用 temperature。"
+    },
+    {
+      "start": 1122,
+      "end": 1130,
+      "en": "If we use wild to sample false, if we use temperature, we will get error.",
+      "zh": "如果 do_sample=False 時還傳入 temperature，就會出現錯誤。"
+    },
+    {
+      "start": 1130,
+      "end": 1134,
+      "en": "So, we are using this one, this if condition here.",
+      "zh": "所以這裡使用這個 if 條件。"
+    },
+    {
+      "start": 1134,
+      "end": 1142,
+      "en": "And again, if we use temperature, it means we use those sample true.",
+      "zh": "同樣地，使用 temperature 就表示 do_sample=True，"
+    },
+    {
+      "start": 1142,
+      "end": 1144,
+      "en": "We are using tap P.",
+      "zh": "也會使用 top_p。"
+    },
+    {
+      "start": 1144,
+      "end": 1150,
+      "en": "Before we talk about that, guys, tap P and temperature.",
+      "zh": "之前已經談過 top_p 和 temperature，"
+    },
+    {
+      "start": 1150,
+      "end": 1152,
+      "en": "I hope you all remember that.",
+      "zh": "希望你們還記得。"
+    },
+    {
+      "start": 1152,
+      "end": 1163,
+      "en": "But simply say if to sample true, you see, if to sample false, you are always choosing the best option.",
+      "zh": "簡單來說，do_sample=False 時，總是選擇最佳選項。"
+    },
+    {
+      "start": 1163,
+      "end": 1168,
+      "en": "And when our prompt is same, the result is same.",
+      "zh": "因此只要提示詞相同，結果就相同。"
+    },
+    {
+      "start": 1168,
+      "end": 1174,
+      "en": "And if to sample true, it means that model can select other best options.",
+      "zh": "如果 do_sample=True，模型也可以選擇其他較好的選項。"
+    },
+    {
+      "start": 1174,
+      "end": 1184,
+      "en": "And if temperature is 0.5, it means that 50% and with 50% chance, we will select other options, not the best one.",
+      "zh": "講者的說法是，temperature 為 0.5 代表 50%，有 50% 的機會選到最佳選項以外的答案。"
+    },
+    {
+      "start": 1184,
+      "end": 1186,
+      "en": "And tap P here.",
+      "zh": "而這裡的 top_p，"
+    },
+    {
+      "start": 1186,
+      "end": 1191,
+      "en": "We are just making a small pool with those options.",
+      "zh": "則是將候選選項組成一個比較小的集合。"
+    },
+    {
+      "start": 1191,
+      "end": 1197,
+      "en": "For example, if tap P is again 0.1, it means that 10%.",
+      "zh": "例如 top_p 同樣設為 0.1，也就是 10%。"
+    },
+    {
+      "start": 1197,
+      "end": 1203,
+      "en": "If they are probability, some of the probability exceeds 0.1.",
+      "zh": "當累積機率超過 0.1，"
+    },
+    {
+      "start": 1203,
+      "end": 1205,
+      "en": "It means 10%.",
+      "zh": "也就是 10% 時，"
+    },
+    {
+      "start": 1205,
+      "end": 1210,
+      "en": "We are just keeping that pool and we are just selecting random from that pool.",
+      "zh": "就保留這個候選集合，並從中隨機選取。"
+    },
+    {
+      "start": 1210,
+      "end": 1215,
+      "en": "I explained before in detail, I just make it somewhere here.",
+      "zh": "之前已經詳細說明過，這裡只是簡單回顧。"
+    },
+    {
+      "start": 1215,
+      "end": 1218,
+      "en": "And do sample, do sample.",
+      "zh": "還有 do_sample。"
+    },
+    {
+      "start": 1218,
+      "end": 1226,
+      "en": "We all damn define here, guys.",
+      "zh": "這些都在這裡定義。"
+    },
+    {
+      "start": 1226,
+      "end": 1232,
+      "en": "Do sample here, do sample true, tap P 0.1.",
+      "zh": "這裡 do_sample=True，top_p=0.1。"
+    },
+    {
+      "start": 1232,
+      "end": 1237,
+      "en": "Because the model is like local models, not very well.",
+      "zh": "因為這是本機模型，能力並不是特別強，"
+    },
+    {
+      "start": 1237,
+      "end": 1242,
+      "en": "So I don't want the model hallucinate.",
+      "zh": "所以我不希望模型產生幻覺。"
+    },
+    {
+      "start": 1242,
+      "end": 1248,
+      "en": "So I keep the structure, the answer strictly.",
+      "zh": "我希望限制回答，維持較嚴謹的內容。"
+    },
+    {
+      "start": 1248,
+      "end": 1250,
+      "en": "I use 0.1, but you know the logic.",
+      "zh": "因此設為 0.1。不過你們已經知道原理，"
+    },
+    {
+      "start": 1250,
+      "end": 1253,
+      "en": "So you can play with these numbers.",
+      "zh": "可以自行調整這些數字。"
+    },
+    {
+      "start": 1253,
+      "end": 1256,
+      "en": "And I use temperature 0.3.",
+      "zh": "而 temperature 我使用 0.3。"
+    },
+    {
+      "start": 1256,
+      "end": 1258,
+      "en": "Now you know how they are working.",
+      "zh": "現在你們知道這些參數如何運作，"
+    },
+    {
+      "start": 1258,
+      "end": 1265,
+      "en": "So you can change them really.",
+      "zh": "就可以自由調整。"
+    },
+    {
+      "start": 1265,
+      "end": 1269,
+      "en": "Okay, here path token ID, tokenizer path token ID, we are getting that.",
+      "zh": "好，這裡的 pad_token_id，我們會從 tokenizer.pad_token_id 取得，"
+    },
+    {
+      "start": 1269,
+      "end": 1273,
+      "en": "Or tokenizer US or end token ID here.",
+      "zh": "或改用 tokenizer.eos_token_id，也就是結束詞元 ID。"
+    },
+    {
+      "start": 1273,
+      "end": 1278,
+      "en": "And now we have outputs creating an output here, the result.",
+      "zh": "現在有 outputs，也就是這裡生成的結果。"
+    },
+    {
+      "start": 1278,
+      "end": 1285,
+      "en": "Then prompt length, here we are getting the input IDs, shape 1.",
+      "zh": "接著是 prompt_length，透過 input_ids.shape[1] 取得。"
+    },
+    {
+      "start": 1285,
+      "end": 1292,
+      "en": "We are getting this length of this ID, prompt length.",
+      "zh": "也就是取出這串輸入 ID 的長度。"
+    },
+    {
+      "start": 1292,
+      "end": 1296,
+      "en": "We are using that prompt length to get response IDs.",
+      "zh": "再利用 prompt_length 擷取 response_ids。"
+    },
+    {
+      "start": 1296,
+      "end": 1300,
+      "en": "Here I printed response IDs tensor.",
+      "zh": "這裡也印出了 response_ids 張量。"
+    },
+    {
+      "start": 1300,
+      "end": 1311,
+      "en": "These are the numbers of the result, the answer of the model.",
+      "zh": "這些數字代表模型回答的結果。"
+    },
+    {
+      "start": 1311,
+      "end": 1318,
+      "en": "And then we are using tokenizer here to decode these IDs into numbers.",
+      "zh": "接著再次使用 tokenizer，將這些 ID 解碼。"
+    },
+    {
+      "start": 1318,
+      "end": 1322,
+      "en": "And of course we are seeking, seeking even here special tokens.",
+      "zh": "當然，這裡也會略過特殊詞元。"
+    },
+    {
+      "start": 1322,
+      "end": 1330,
+      "en": "We don't need to print those like pet tokens or M start tags.",
+      "zh": "例如 pad token 或 im_start 這些標記，不需要印出來。"
+    },
+    {
+      "start": 1330,
+      "end": 1334,
+      "en": "We don't want to see them in the result.",
+      "zh": "我們不希望在結果裡看到它們，"
+    },
+    {
+      "start": 1334,
+      "end": 1338,
+      "en": "So here, seek special tokens is true.",
+      "zh": "所以 skip_special_tokens 設為 True。"
+    },
+    {
+      "start": 1338,
+      "end": 1347,
+      "en": "We are just removing empty blocks in the tags.",
+      "zh": "另外會移除文字前後的空白，"
+    },
+    {
+      "start": 1347,
+      "end": 1354,
+      "en": "At the beginning or at the end of the text answer.",
+      "zh": "也就是回答開頭或結尾的空白部分。"
+    },
+    {
+      "start": 1354,
+      "end": 1357,
+      "en": "Here guys, this is the ID.",
+      "zh": "各位，這些就是 ID。"
+    },
+    {
+      "start": 1357,
+      "end": 1362,
+      "en": "And the prompt is our s1 and the model answer is s1.",
+      "zh": "這裡是我們輸入的提示詞，以及模型給出的回答。"
+    },
+    {
+      "start": 1362,
+      "end": 1365,
+      "en": "The result of the notification of 7 and 8 is 56.",
+      "zh": "「7 乘以 8 的結果是 56。」"
+    },
+    {
+      "start": 1365,
+      "end": 1374,
+      "en": "And here you can see there are same numbers because in the prompt the result of the notification of 7 and 8.",
+      "zh": "你們可以看到，有些數字是相同的，因為提示詞裡有「7 乘以 8 的結果」，"
+    },
+    {
+      "start": 1374,
+      "end": 1380,
+      "en": "And in the answer, the result of the notification of 7 and 8 is same.",
+      "zh": "回答也用了「7 乘以 8 的結果」這段相同文字。"
+    },
+    {
+      "start": 1380,
+      "end": 1392,
+      "en": "And here in the IDs you can see that this from 40, like 40 to 116 to 184 are same.",
+      "zh": "因此這裡的 ID，像 40、116、184 這些也相同。"
+    },
+    {
+      "start": 1392,
+      "end": 1405,
+      "en": "And here, like 40 to 116 to 184, 39 to 39 to 116 here.",
+      "zh": "這裡也可以看到 40、116、184，以及 39、39、116 等數字。"
+    },
+    {
+      "start": 1405,
+      "end": 1409,
+      "en": "You can see that.",
+      "zh": "你們可以看到它們。"
+    },
+    {
+      "start": 1409,
+      "end": 1418,
+      "en": "So here you can see it's a static dictionary.",
+      "zh": "所以這裡是一份固定的字典。"
+    },
+    {
+      "start": 1418,
+      "end": 1421,
+      "en": "This tokenizer is a static dictionary.",
+      "zh": "這個 tokenizer 是固定的字典，"
+    },
+    {
+      "start": 1421,
+      "end": 1428,
+      "en": "It's always same when we define it when we are training the model.",
+      "zh": "在訓練模型時定義好之後，就一直相同，"
+    },
+    {
+      "start": 1428,
+      "end": 1430,
+      "en": "After training, same.",
+      "zh": "訓練完成後也一樣。"
+    },
+    {
+      "start": 1430,
+      "end": 1439,
+      "en": "And here, same words always gives us the same numbers with tokenizer.",
+      "zh": "相同文字透過分詞器，總會得到相同數字。"
+    },
+    {
+      "start": 1439,
+      "end": 1445,
+      "en": "All you guys know, I hope it's clear.",
+      "zh": "希望大家都理解了。"
+    },
+    {
+      "start": 1445,
+      "end": 1453,
+      "en": "When we give the text prompt like this, okay, no need to go over the code.",
+      "zh": "當我們像這樣給一段文字提示詞，不需要再逐行看程式碼了。"
+    },
+    {
+      "start": 1453,
+      "end": 1461,
+      "en": "And we give this prompt, like what's the result of notification 7 and 8.",
+      "zh": "例如提示詞是「7 乘以 8 的結果是多少」，"
+    },
+    {
+      "start": 1461,
+      "end": 1468,
+      "en": "What model, how model see this prompt, like these numbers behind?",
+      "zh": "模型實際看到的是什麼？就是背後的這些數字。"
+    },
+    {
+      "start": 1468,
+      "end": 1473,
+      "en": "Actually, we are giving these numbers as inputs to model.",
+      "zh": "我們真正傳給模型的輸入，其實是這些數字。"
+    },
+    {
+      "start": 1473,
+      "end": 1478,
+      "en": "And in the model, in the next video, we will learn what's going on there.",
+      "zh": "至於模型內部的過程，下一支影片會介紹。"
+    },
+    {
+      "start": 1478,
+      "end": 1482,
+      "en": "In the model, you make calculations.",
+      "zh": "模型會進行計算，"
+    },
+    {
+      "start": 1482,
+      "end": 1491,
+      "en": "At the end of the calculations, model gives us these numbers as a result.",
+      "zh": "計算結束後，回傳這些數字作為結果。"
+    },
+    {
+      "start": 1492,
+      "end": 1500,
+      "en": "And again, we are using the tokenizer to convert these numbers into text, and which is this one.",
+      "zh": "再透過 tokenizer 把數字轉回文字，也就是這個回答。"
+    },
+    {
+      "start": 1500,
+      "end": 1507,
+      "en": "So what we are seeing, we are just giving the model this text, and we are getting this text.",
+      "zh": "所以表面上，我們只是把這段文字交給模型，再取得這段回答。"
+    },
+    {
+      "start": 1507,
+      "end": 1513,
+      "en": "But behind all these maps and maps, and there are calculations.",
+      "zh": "但背後其實有這些數學運算。"
+    },
+    {
+      "start": 1513,
+      "end": 1520,
+      "en": "Okay, so I hope you understand the logic and how this model start to run and enter run.",
+      "zh": "好，希望你們理解這個邏輯，以及模型如何開始、如何結束。"
+    },
+    {
+      "start": 1520,
+      "end": 1525,
+      "en": "If you have any questions, please ask me. See you in the next video. Bye-bye.",
+      "zh": "有問題請隨時問我。下一支影片見，掰掰。"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45179641",
+  "title": "9 Make an Image Describer Page on Streamlit",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ed64fe5784a8bfb85ae897f9c00eda42dccd98fd17498376b154d8f6d9af3681",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.96,
+      "en": "Hi guys, welcome again. In this video, we will integrate with the previous video,",
+      "zh": "大家好，歡迎回來。這支影片會把上一支影片的"
+    },
+    {
+      "start": 6.96,
+      "end": 14.16,
+      "en": "previous code with the stimulant and we will do this project. And here we have a title,",
+      "zh": "程式碼整合到 Streamlit，做出這個專案。這裡有標題，"
+    },
+    {
+      "start": 14.16,
+      "end": 22.48,
+      "en": "image describer and here we can upload a file, here gpg, gpeg and png files we can upload.",
+      "zh": "Image Describer，可以上傳檔案，支援 jpg、jpeg、png。"
+    },
+    {
+      "start": 22.559,
+      "end": 31.2,
+      "en": "You can change it, I will show you how you define these file types, here, let me click,",
+      "zh": "這些類型可以修改，我會示範如何設定。先點這裡，"
+    },
+    {
+      "start": 31.92,
+      "end": 39.039,
+      "en": "we can upload a file here, for example, same image and here we are seeing this image and",
+      "zh": "上傳一個檔案，例如相同的圖片；這裡會顯示圖片，"
+    },
+    {
+      "start": 40,
+      "end": 45.12,
+      "en": "at the background or model describe this image and here we can see that type.",
+      "zh": "模型則在背景進行描述，接著就能在這裡看到文字。"
+    },
+    {
+      "start": 46.079,
+      "end": 53.119,
+      "en": "When we upload this image, actually there is nothing meaningful here but again,",
+      "zh": "上傳這張圖片時，雖然這裡沒有什麼明確意義，"
+    },
+    {
+      "start": 53.759,
+      "end": 64.56,
+      "en": "it describes here. Okay, let's see what's going on in the code. Here again, we can use",
+      "zh": "模型還是會試著描述。好，來看程式碼。這裡同樣使用"
+    },
+    {
+      "start": 64.56,
+      "end": 74,
+      "en": "Olama and Streamnit and when I tried it first while uploading a photo, an image here,",
+      "zh": "ollama 和 streamlit。我第一次嘗試上傳圖片時，"
+    },
+    {
+      "start": 74.56,
+      "end": 82.07900000000001,
+      "en": "I got an error, I couldn't upload it. Later I searched and here if we use this version of",
+      "zh": "曾遇到錯誤，無法上傳。後來查了一下，發現如果使用"
+    },
+    {
+      "start": 82.07900000000001,
+      "end": 90.4,
+      "en": "Streamnit here 1.24.0, just install this version of Streamnit if you have that problem,",
+      "zh": "Streamlit 1.24.0，問題就能解決；若有相同狀況，可試著安裝這個版本。"
+    },
+    {
+      "start": 91.35900000000001,
+      "end": 97.75999999999999,
+      "en": "problem will fixed and here I will share this code with you and you can see here.",
+      "zh": "我會分享這段程式碼，你們也能在這裡看到。"
+    },
+    {
+      "start": 98.719,
+      "end": 109.68,
+      "en": "And here we define title, image describer, to upload, to add this uploading part into Streamnit,",
+      "zh": "這裡設定 Image Describer 標題。要在 Streamlit 加入上傳區域，"
+    },
+    {
+      "start": 109.68,
+      "end": 117.28,
+      "en": "we are using this one, ST, here we are using Streamnit file loader and the first one is choose",
+      "zh": "就使用這個 st.file_uploader；第一個參數是 Choose an image，"
+    },
+    {
+      "start": 117.35900000000001,
+      "end": 124.159,
+      "en": "an image, here we can see that choose an image, it's a label, if you change it here, the text will",
+      "zh": "也就是這裡的標籤。修改它，就會改變畫面上的文字。"
+    },
+    {
+      "start": 124.159,
+      "end": 134.8,
+      "en": "be different and type here, gpg, gpeg, png. So if you define these types, it means that only",
+      "zh": "type 則填 jpg、jpeg、png。設定之後，就只接受"
+    },
+    {
+      "start": 134.8,
+      "end": 144.319,
+      "en": "these types, that's like Streamnit except. So if you are working with PDF file or other files,",
+      "zh": "這些類型的檔案。如果處理 PDF 或其他檔案，"
+    },
+    {
+      "start": 144.319,
+      "end": 154.959,
+      "en": "you can add other file types here also. Okay and when we just do that, here we will have this",
+      "zh": "也可以在這裡加入其他副檔名。設定好之後，就會有這個"
+    },
+    {
+      "start": 154.959,
+      "end": 163.359,
+      "en": "art and we will print uploaded file. So when we upload a file, let me show you,",
+      "zh": "上傳區域。接著把 uploaded_file 印出來，示範一下。"
+    },
+    {
+      "start": 163.52,
+      "end": 175.28,
+      "en": "upload a file, it looks like this if you print it, id6name, frozen lake dqlpng. So we need to",
+      "zh": "上傳檔案後，印出來會像這樣，包含 id、name，以及這個 PNG 檔名。所以我們需要"
+    },
+    {
+      "start": 175.84,
+      "end": 183.52,
+      "en": "have this one, the name, we will use name and here also we can take type here, type is image png",
+      "zh": "它的 name，之後會用到。這裡也能取 type，目前是 image/png，"
+    },
+    {
+      "start": 184.24,
+      "end": 193.28,
+      "en": "and size is this one. And here if upload.file is not none, it means that we already",
+      "zh": "size 則是這個值。如果 uploaded_file is not None，就表示已經"
+    },
+    {
+      "start": 193.36,
+      "end": 202.56,
+      "en": "upload a file, we are printing uploaded file name, here you can see frozen lake dqlpng and",
+      "zh": "上傳檔案。這裡輸出 uploaded_file.name，就能看到那個 PNG 檔名，"
+    },
+    {
+      "start": 204.8,
+      "end": 214,
+      "en": "the type of this name is here, Stream. So here I understood that we can directly use",
+      "zh": "而 name 的型別是字串。因此我發現，可以直接把"
+    },
+    {
+      "start": 214.47899999999998,
+      "end": 227.199,
+      "en": "uploaded file.name here in the model. To show this image here, we just use st again image,",
+      "zh": "uploaded_file.name 用在模型中。要在這裡顯示圖片，就使用 st.image，"
+    },
+    {
+      "start": 227.75900000000001,
+      "end": 235.28,
+      "en": "upload file, this file and caption uploaded image, here that's text we are seeing here,",
+      "zh": "傳入 uploaded_file，再設定 caption 為 Uploaded Image，這就是這裡看到的"
+    },
+    {
+      "start": 235.28,
+      "end": 245.439,
+      "en": "upload image and use column width true means that that's image, image length will be a same as",
+      "zh": "圖片說明。use_column_width=True 表示圖片"
+    },
+    {
+      "start": 245.439,
+      "end": 256.959,
+      "en": "width column. Okay, this is how we show an image on the streamlit page. Also you can,",
+      "zh": "寬度會與所在欄位相同。這就是在 Streamlit 頁面顯示圖片的方式。如果"
+    },
+    {
+      "start": 257.599,
+      "end": 265.839,
+      "en": "if you want to show other pages, you can use this image function here. And then this part,",
+      "zh": "想顯示其他圖片，也可以使用這個 image 函式。接著這一段"
+    },
+    {
+      "start": 265.839,
+      "end": 275.039,
+      "en": "we already know that we are using chat function here model lower, it's be message, role, intent,",
+      "zh": "已經介紹過：呼叫 chat，指定 LLaVA 模型，以及 messages 裡的 role、content"
+    },
+    {
+      "start": 275.039,
+      "end": 284.399,
+      "en": "and image before it was image.dpg file. So instead of that, we just use upload.file.name",
+      "zh": "和 images。先前填的是固定圖片檔，現在改成 uploaded_file.name。"
+    },
+    {
+      "start": 284.719,
+      "end": 295.519,
+      "en": "that gives us the name of the file and here this response message and content gives us the",
+      "zh": "這會給出檔名，再取 response 的 message、content，就能取得"
+    },
+    {
+      "start": 295.519,
+      "end": 305.359,
+      "en": "description of this image and with markdown we are writing here that result. I also here printing",
+      "zh": "圖片描述，用 Markdown 顯示在這裡。我也把結果印出來，"
+    },
+    {
+      "start": 305.359,
+      "end": 314.159,
+      "en": "this result here we can see that. Okay, let's see this how we do this project. I think it's",
+      "zh": "所以這裡看得到。這就是製作這個專案的方法，我覺得很實用。"
+    },
+    {
+      "start": 314.16,
+      "end": 328.96,
+      "en": "my useful and when we make the model describe this kind of chart, it also can understand these numbers",
+      "zh": "若請模型描述圖表，它也可能理解其中的數字。"
+    },
+    {
+      "start": 330.64,
+      "end": 336.879,
+      "en": "here. Maybe you can try, for example, if there is a mathematical equation,",
+      "zh": "你可以試試，例如圖片中有數學方程式，"
+    },
+    {
+      "start": 337.68,
+      "end": 348.159,
+      "en": "maybe you also can make describe that mathematical equation. Actually, let's wait a minute,",
+      "zh": "也許能請它描述。其實，稍等一下，"
+    },
+    {
+      "start": 348.159,
+      "end": 356.959,
+      "en": "I will find an image of a equation. Let's see, it's working more or not. Okay guys, I found an",
+      "zh": "我找一張方程式圖片，看看能不能運作。好，各位，我找到一張"
+    },
+    {
+      "start": 356.959,
+      "end": 365.439,
+      "en": "image of a file. Let's see. Image a digital screenshot of a technical drawing,",
+      "zh": "圖片，來試試。「這張圖片是技術製圖的數位截圖，"
+    },
+    {
+      "start": 365.519,
+      "end": 377.199,
+      "en": "possible to throw an engineering document or presentation. It shows the detailed cross-sectional view of the technical component with various level parts and annotations.",
+      "zh": "可能來自工程文件或簡報，顯示技術零件的詳細剖面圖，並有各部位標籤和註解。」"
+    },
+    {
+      "start": 377.92,
+      "end": 385.36,
+      "en": "Actually, it couldn't say it's an 8-of-oil. So actually, it's not enough to study some images,",
+      "zh": "但它沒有說出這是翼型。因此，要研究某些圖片，"
+    },
+    {
+      "start": 386.08,
+      "end": 397.759,
+      "en": "this kind of images. Let's see how about the equation. Just take a screenshot from a book here.",
+      "zh": "這個能力還不夠。再看看方程式，這是從書上擷取的畫面。"
+    },
+    {
+      "start": 398.96,
+      "end": 404.96,
+      "en": "We show the piece of paper with text written on it. The text appears to be in German.",
+      "zh": "它說：「這是一張寫有文字的紙，文字似乎是德文。」"
+    },
+    {
+      "start": 406.8,
+      "end": 414.15999999999997,
+      "en": "No, it's in English. Okay guys, it's not so good, but it's working well with describe and",
+      "zh": "不是，是英文。好，各位，它沒有那麼好，不過描述一般"
+    },
+    {
+      "start": 414.8,
+      "end": 422,
+      "en": "image or like nature. If there is a man, it's a walking. I think it can describe that kind of things",
+      "zh": "圖片、自然場景，或有人在走路的畫面，我覺得它比較擅長。"
+    },
+    {
+      "start": 422,
+      "end": 431.04,
+      "en": "better, but to study these kinds of mathematical equations, it's not very good. So you can use it",
+      "zh": "但要研究這類數學方程式，就不是很理想。你可以拿它來做"
+    },
+    {
+      "start": 431.04,
+      "end": 438.4,
+      "en": "for different tests. Okay guys, if you have any questions, please ask me. See you in the next video. Bye bye.",
+      "zh": "不同測試。有任何問題請向我提問，我們下支影片見，再見。"
+    }
+  ]
+}

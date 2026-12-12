@@ -1,0 +1,421 @@
+{
+  "courseId": "6111783",
+  "lectureId": "46053017",
+  "title": "26 Story Writing with CrewAI and Ollama",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0dd8934d992b7ad17febcae986a1053c836974f209f13e13b6c61ec797a0b795",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.24,
+      "en": "So welcome again in this video we are doing a project about storywriting with crew",
+      "zh": "歡迎回來。這支影片要做一個使用 CrewAI"
+    },
+    {
+      "start": 7.24,
+      "end": 12.56,
+      "en": "AI and Ola but it is not just a simple storywriting model.",
+      "zh": "與 Ollama 撰寫故事的專案，不過它不只是簡單的故事生成模型。"
+    },
+    {
+      "start": 12.56,
+      "end": 19.039,
+      "en": "Okay we can write a prompt write a story about this topic like school life.",
+      "zh": "我們可以直接用提示詞，例如「寫一個關於校園生活的故事」，"
+    },
+    {
+      "start": 19.039,
+      "end": 23.24,
+      "en": "We can make the model write a story.",
+      "zh": "就能讓模型寫故事。"
+    },
+    {
+      "start": 23.24,
+      "end": 29.4,
+      "en": "And now with crew AI you know that we can create many different agents and many different",
+      "zh": "而現在透過 CrewAI，各位知道可以建立多個不同代理程式，"
+    },
+    {
+      "start": 29.399,
+      "end": 30.679,
+      "en": "tasks.",
+      "zh": "以及多個不同任務。"
+    },
+    {
+      "start": 30.679,
+      "end": 37.239,
+      "en": "In this project we are creating two different agents and two different tasks.",
+      "zh": "這個專案會建立兩個代理程式與兩個任務。"
+    },
+    {
+      "start": 37.239,
+      "end": 45.439,
+      "en": "First agent is writer agent and first task is write a story about this topic we defined here.",
+      "zh": "第一個是 writer 代理程式，第一個任務是根據這裡定義的主題寫故事。"
+    },
+    {
+      "start": 45.439,
+      "end": 54.119,
+      "en": "And second agent will be editor and second task is editor first the story which first",
+      "zh": "第二個是 editor，第二個任務則是編輯第一個"
+    },
+    {
+      "start": 54.119,
+      "end": 63.519,
+      "en": "agent create and fix the problem if there is any problem or simply be able to enhance",
+      "zh": "代理程式產生的故事；如果有問題就修正，或者單純"
+    },
+    {
+      "start": 63.519,
+      "end": 65.2,
+      "en": "the first story.",
+      "zh": "改善第一版故事。"
+    },
+    {
+      "start": 65.2,
+      "end": 71.759,
+      "en": "And here I am writing first story and final story the second story.",
+      "zh": "這裡顯示第一版故事，以及最後一版，也就是第二版故事。"
+    },
+    {
+      "start": 71.759,
+      "end": 76.039,
+      "en": "There must be differences here.",
+      "zh": "兩者應該有差異。"
+    },
+    {
+      "start": 76.039,
+      "end": 82.12,
+      "en": "For example the first paragraph looks same but second paragraph okay it will longer.",
+      "zh": "例如，第一段看起來一樣，不過第二段好像比較長。"
+    },
+    {
+      "start": 82.12,
+      "end": 88,
+      "en": "Emily is first few weeks at a shooed variable of trying to navigate the complex social.",
+      "zh": "「Emily 剛到學校的幾週，一邊試圖理解複雜的社交"
+    },
+    {
+      "start": 88,
+      "end": 94.47999999999999,
+      "en": "They are hierarchy, juggling her heavy first loads.",
+      "zh": "階層，一邊應付沉重的課業。」"
+    },
+    {
+      "start": 94.47999999999999,
+      "end": 96.88,
+      "en": "Until here it is the first sentence.",
+      "zh": "到這裡是第一個句子，"
+    },
+    {
+      "start": 96.88,
+      "end": 98.08,
+      "en": "The first sentence is same.",
+      "zh": "第一句相同。"
+    },
+    {
+      "start": 98.08,
+      "end": 107.24000000000001,
+      "en": "It has always been a bit of an outsider back home but here she felt like she was finally finding her place.",
+      "zh": "「她在家鄉一直有些格格不入，但到了這裡，終於覺得自己找到了歸屬。」"
+    },
+    {
+      "start": 108.239,
+      "end": 119.59899999999999,
+      "en": "Okay here this sentence is same but editor agent at this sentence to make the story stronger",
+      "zh": "好，這一句相同，不過 editor 代理程式新增這句，讓故事更完整："
+    },
+    {
+      "start": 119.59899999999999,
+      "end": 125.579,
+      "en": "which each pressing day she began to settle into a group of school life and she similar",
+      "zh": "「隨著日子一天天過去，她逐漸適應校園生活，身邊那些相似的"
+    },
+    {
+      "start": 125.579,
+      "end": 132,
+      "en": "place around her started to feel more like friends than strangers.",
+      "zh": "面孔，也開始更像朋友，而不是陌生人。」"
+    },
+    {
+      "start": 132,
+      "end": 138.07999999999998,
+      "en": "And other paragraph same starts in the same way.",
+      "zh": "其他段落也以同樣的方式開頭，"
+    },
+    {
+      "start": 138.07999999999998,
+      "end": 148.92000000000002,
+      "en": "Okay it looks like this paragraph is also longer it adds maybe a last sentence.",
+      "zh": "這一段看起來也比較長，或許最後多加了一句。"
+    },
+    {
+      "start": 148.92000000000002,
+      "end": 154.52,
+      "en": "I don't want to waste your time guys I just want to explain to show you the logic.",
+      "zh": "我不想浪費各位時間，只想示範整個邏輯。"
+    },
+    {
+      "start": 154.52,
+      "end": 161.36,
+      "en": "So here as you can see the second story the final story longer so we can see clearly",
+      "zh": "各位可以看到，第二版，也就是最終故事比較長，因此能清楚看出"
+    },
+    {
+      "start": 161.36,
+      "end": 167.72,
+      "en": "editor wrote different story it is the first story.",
+      "zh": "editor 改寫出了不同的故事；這裡是第一版。"
+    },
+    {
+      "start": 167.72,
+      "end": 173.07999999999998,
+      "en": "Let's see the quote now.",
+      "zh": "現在來看程式碼。"
+    },
+    {
+      "start": 173.07999999999998,
+      "end": 179.76,
+      "en": "The libraries are same we are using submit library and create a library from Crivai we are using agent test and crew.",
+      "zh": "函式庫相同，使用 Streamlit 和 CrewAI，從 crewai 匯入 Agent、Task、Crew。"
+    },
+    {
+      "start": 179.76,
+      "end": 185.72,
+      "en": "Vital is story writing with Crivai and Olamma and we have text story and button here",
+      "zh": "標題是「Story Writing with CrewAI and Ollama」，這裡有文字區與按鈕，"
+    },
+    {
+      "start": 185.719,
+      "end": 193.599,
+      "en": "enter story prompt and generate story is are same and if button and story prompt is true",
+      "zh": "提示是 Enter story prompt，按鈕是 Generate story，與之前相同。如果 button 和 story_prompt 都為真，"
+    },
+    {
+      "start": 193.599,
+      "end": 200.639,
+      "en": "we are coming here and we are defining two different agents here first agent is writer.",
+      "zh": "就進入這裡，定義兩個不同的代理程式，第一個是 writer。"
+    },
+    {
+      "start": 200.639,
+      "end": 209.8,
+      "en": "So what is the role of it is writer and goal is generated creative story based on the given prompt.",
+      "zh": "它的 role 是 Writer，goal 是「根據指定提示詞創作故事」。"
+    },
+    {
+      "start": 209.8,
+      "end": 218.96,
+      "en": "And then back story is this agent is a security writer with a view with imagination they will",
+      "zh": "backstory 則是：「這個代理程式是一位富有想像力的創意作家，會"
+    },
+    {
+      "start": 218.96,
+      "end": 229.2,
+      "en": "craft and engaging story using the provided prompt as inspiration.",
+      "zh": "以提供的提示詞作為靈感，寫出引人入勝的故事。」"
+    },
+    {
+      "start": 229.2,
+      "end": 235.92000000000002,
+      "en": "After that's our model we are using laboratory point one same and the second agent is editor",
+      "zh": "接著是模型，一樣使用 Llama 3.1。第二個代理程式是 editor，"
+    },
+    {
+      "start": 235.91899999999998,
+      "end": 243.319,
+      "en": "and role is editor goal review and refine the generated story for clarity parents and flow.",
+      "zh": "role 是 Editor，goal 為「審閱並潤飾產生的故事，改善清晰度、連貫性與流暢度」。"
+    },
+    {
+      "start": 243.319,
+      "end": 251,
+      "en": "Next story this agent is an experienced is who will carefully review the story provide",
+      "zh": "backstory 是：「這個代理程式是一位有經驗的編輯，會仔細審閱故事，提供"
+    },
+    {
+      "start": 251,
+      "end": 260.279,
+      "en": "feedback and make necessary visions to improve the overall quality.",
+      "zh": "意見，並做必要修訂，改善整體品質。」"
+    },
+    {
+      "start": 260.279,
+      "end": 264,
+      "en": "And we are using the same model.",
+      "zh": "使用的也是相同模型。"
+    },
+    {
+      "start": 264,
+      "end": 271.92,
+      "en": "Now we are defining test first write a story we are defining it write story test description",
+      "zh": "現在定義 Task。第一個是寫故事，命名為 write_story，description 是"
+    },
+    {
+      "start": 271.92,
+      "end": 278.639,
+      "en": "write a story short story based on the prompt and this is the prompt here's story prompt",
+      "zh": "「根據提示詞撰寫短篇故事」，提示詞就是這裡的 story_prompt，"
+    },
+    {
+      "start": 278.639,
+      "end": 285.48,
+      "en": "comes from there and then expected output a creative short story with a beginning middle",
+      "zh": "從上方輸入取得。expected_output 則是「具有開頭、中段"
+    },
+    {
+      "start": 285.48,
+      "end": 295.52,
+      "en": "and end and agents which agent we are using to write a story writer agents and then the",
+      "zh": "和結尾的創意短篇故事」。要用哪個代理程式寫故事？就是 writer_agent。"
+    },
+    {
+      "start": 295.52,
+      "end": 305.8,
+      "en": "second test is edit story description review and edit the generated story to enhance clarity coherence and flow.",
+      "zh": "第二個任務是 edit_story，description 為「審閱、編輯產生的故事，改善清晰度、連貫性與流暢度」。"
+    },
+    {
+      "start": 305.8,
+      "end": 314.04,
+      "en": "Expected output the editor story with improved quality for this we are using editor agent",
+      "zh": "expected_output 是「品質更好的編輯版故事」，這項任務使用 editor_agent。"
+    },
+    {
+      "start": 314.04,
+      "end": 323.72,
+      "en": "here okay we define agents and tasks now we are defining creating crew here agents now",
+      "zh": "好，定義好代理程式和任務，接著建立 Crew。agents 現在"
+    },
+    {
+      "start": 323.72,
+      "end": 330.8,
+      "en": "we have two different agents and two different tests and for write to agent we are using",
+      "zh": "有兩個不同的代理程式，tasks 也有兩個任務；寫作任務"
+    },
+    {
+      "start": 330.8,
+      "end": 342.12,
+      "en": "it write story we are using editor agents in edit story and final story to get final story",
+      "zh": "使用 writer_agent，編輯任務使用 editor_agent。要取得最終故事，"
+    },
+    {
+      "start": 342.12,
+      "end": 353.399,
+      "en": "here we are running story crew and we use the same code before and then to split the page",
+      "zh": "就執行 story_crew，使用之前相同的程式碼。接著，為了把頁面"
+    },
+    {
+      "start": 353.399,
+      "end": 361.16,
+      "en": "into two columns we are using this one column one column two here is the stringent columns",
+      "zh": "分成兩欄，這裡建立 col1、col2，使用 st.columns(2)。"
+    },
+    {
+      "start": 361.16,
+      "end": 370.84,
+      "en": "two here you can use many different columns like if you type here five but you should use",
+      "zh": "也可以設更多欄，例如在這裡輸入五，"
+    },
+    {
+      "start": 370.839,
+      "end": 377.879,
+      "en": "column one column two column three to five you can use five columns time columns like 20 columns",
+      "zh": "就要用 col1、col2 一直到 col5，這樣就能用五欄。"
+    },
+    {
+      "start": 378.439,
+      "end": 386.759,
+      "en": "whatever you want but to add after you create this create columns for example you want to add",
+      "zh": "甚至二十欄也可以，隨需求決定。不過，建立好欄位後，要在其中新增"
+    },
+    {
+      "start": 386.759,
+      "end": 394.279,
+      "en": "something into column one you need to use which column one column one here so if you write",
+      "zh": "內容，例如想放到第一欄，就要用 with col1，也就是這裡的 col1。因此，如果"
+    },
+    {
+      "start": 394.359,
+      "end": 403.879,
+      "en": "different for example a you should type a here and then header first story here we are seeing first",
+      "zh": "改用別的名稱，例如 a，這裡也必須寫 a。接著 header 是 First Story，各位看到的「第一版"
+    },
+    {
+      "start": 405.319,
+      "end": 414.439,
+      "en": "story that comes from there and mark down write story write story is the first test now we have",
+      "zh": "故事」就來自這裡，再用 markdown 顯示 write_story。write_story 是第一個任務，"
+    },
+    {
+      "start": 415.24,
+      "end": 425.48,
+      "en": "so we also can withdraw can write output of the test it's simple so if I use write story the name",
+      "zh": "因此也能直接取得並顯示任務輸出，很簡單。使用 write_story，也就是任務名稱，"
+    },
+    {
+      "start": 425.48,
+      "end": 436.839,
+      "en": "of the test that output it gives me the output of the first test so first test is we are just writing",
+      "zh": "再取 .output，就能得到第一個任務的輸出。第一個任務是"
+    },
+    {
+      "start": 436.919,
+      "end": 447.56,
+      "en": "a story then in second column we are writing this one header is final story here we are seeing it",
+      "zh": "寫故事。接著在第二欄顯示另一項，header 是 Final Story，畫面上就會看到。"
+    },
+    {
+      "start": 448.279,
+      "end": 457.55899999999997,
+      "en": "and then final story we are taking it here story crew kickoff the end of this output the final",
+      "zh": "final_story 取自 story_crew.kickoff()，這個流程最後的輸出"
+    },
+    {
+      "start": 457.639,
+      "end": 468.519,
+      "en": "output is our final story and we are writing final story here for example if you are like if in your",
+      "zh": "就是我們的最終故事，再於這裡顯示。例如，如果"
+    },
+    {
+      "start": 468.519,
+      "end": 477.56,
+      "en": "process you have like five different parts you can go them one by one as columns that doesn't",
+      "zh": "整個流程有五個不同階段，也能逐一放到各欄，"
+    },
+    {
+      "start": 478.199,
+      "end": 487.8,
+      "en": "looks well but first you can write first story the second story third story you can use that way",
+      "zh": "雖然畫面不一定好看。不然也可以依序顯示第一版、第二版、第三版故事。"
+    },
+    {
+      "start": 490.6,
+      "end": 496.84,
+      "en": "okay guys I hope you understand that this is the I hope you understand the logic how why we need to use",
+      "zh": "好，希望各位理解這個邏輯，以及為什麼需要"
+    },
+    {
+      "start": 498.519,
+      "end": 505.879,
+      "en": "this crew AI because when we need to use different agents for different tasks",
+      "zh": "CrewAI：當不同任務需要不同的代理程式時，"
+    },
+    {
+      "start": 505.959,
+      "end": 516.36,
+      "en": "it's crew AI library is really useful and that's from the previous code the",
+      "zh": "CrewAI 就很有幫助。這裡是從上一份程式碼"
+    },
+    {
+      "start": 516.36,
+      "end": 522.12,
+      "en": "idealit it's okay guys I will share this code with you okay bye bye",
+      "zh": "延伸出來的。我會把程式碼分享給各位，好，拜拜。"
+    }
+  ]
+}

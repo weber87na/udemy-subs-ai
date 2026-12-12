@@ -1,0 +1,1267 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45947419",
+  "title": "23 Chat with Your Diary",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9bd293f8afb46235fb18606943d3746d24abecbbc9f536b9fb3ee0805fd90cf6",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.32,
+      "en": "Hello guys, welcome again. I completed this chat with your diary.",
+      "zh": "大家好，歡迎回來。我已經完成與日記對話的"
+    },
+    {
+      "start": 5.32,
+      "end": 8.32,
+      "en": "Project, first let me show you how it works later.",
+      "zh": "專案，先讓各位看看它怎麼運作，稍後"
+    },
+    {
+      "start": 8.32,
+      "end": 10.359,
+      "en": "We will learn and we will check the code.",
+      "zh": "再一起學習、檢查程式碼。"
+    },
+    {
+      "start": 10.359,
+      "end": 14.96,
+      "en": "Here we have an option here to select a date.",
+      "zh": "這裡有個選項，可以選擇日期。"
+    },
+    {
+      "start": 14.96,
+      "end": 22.16,
+      "en": "When we open the page, it will always today's date.",
+      "zh": "開啟頁面時，一律會顯示當天日期。"
+    },
+    {
+      "start": 22.16,
+      "end": 26,
+      "en": "Now I'm shooting this video to 21st September.",
+      "zh": "我錄製這支影片的日期是九月二十一日，"
+    },
+    {
+      "start": 26,
+      "end": 28,
+      "en": "But we can change.",
+      "zh": "不過也可以修改，"
+    },
+    {
+      "start": 28.239,
+      "end": 32.159,
+      "en": "Then we can select any date here as you can see.",
+      "zh": "各位可以看到，這裡能選擇任何日期。"
+    },
+    {
+      "start": 32.159,
+      "end": 37.84,
+      "en": "For example, you write a sentence here.",
+      "zh": "例如，在這裡寫一個句子，"
+    },
+    {
+      "start": 37.84,
+      "end": 45.84,
+      "en": "For example, today I went to China.",
+      "zh": "像是「今天我去了中國」。"
+    },
+    {
+      "start": 45.84,
+      "end": 48.079,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 48.079,
+      "end": 51.32,
+      "en": "Save it.",
+      "zh": "把它存下來。"
+    },
+    {
+      "start": 51.32,
+      "end": 61.32,
+      "en": "And then another date.",
+      "zh": "再選另一個日期。"
+    },
+    {
+      "start": 61.32,
+      "end": 64.439,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 64.439,
+      "end": 70.92,
+      "en": "I went to Spain.",
+      "zh": "「我去了西班牙。」"
+    },
+    {
+      "start": 70.92,
+      "end": 73,
+      "en": "And save it.",
+      "zh": "然後儲存。"
+    },
+    {
+      "start": 73,
+      "end": 77.12,
+      "en": "Just we consider we are taking no signs.",
+      "zh": "假設我們每天都在記錄，"
+    },
+    {
+      "start": 77.12,
+      "end": 78.799,
+      "en": "Writing diary every day.",
+      "zh": "每天寫日記："
+    },
+    {
+      "start": 78.799,
+      "end": 80.28,
+      "en": "Today I went there.",
+      "zh": "「今天去了那裡，"
+    },
+    {
+      "start": 80.28,
+      "end": 82.519,
+      "en": "I did this one.",
+      "zh": "做了這件事，"
+    },
+    {
+      "start": 82.519,
+      "end": 83.92,
+      "en": "Learn this thing.",
+      "zh": "學到這個東西。」"
+    },
+    {
+      "start": 83.92,
+      "end": 86.15899999999999,
+      "en": "We wrote many things.",
+      "zh": "寫了許多內容之後，"
+    },
+    {
+      "start": 86.15899999999999,
+      "end": 87.959,
+      "en": "And we have a question.",
+      "zh": "我們有一個問題，"
+    },
+    {
+      "start": 87.959,
+      "end": 91.07900000000001,
+      "en": "We want to add something to our diary.",
+      "zh": "想向日記提問。"
+    },
+    {
+      "start": 91.07900000000001,
+      "end": 104.2,
+      "en": "For example, when it's I go to China, I forget that.",
+      "zh": "例如：「我什麼時候去了中國？」我已經忘記了，"
+    },
+    {
+      "start": 104.2,
+      "end": 106.56,
+      "en": "And I want to learn it.",
+      "zh": "現在想查詢。"
+    },
+    {
+      "start": 106.56,
+      "end": 109.68,
+      "en": "Here these are the similarities.",
+      "zh": "這裡顯示的是相似度。"
+    },
+    {
+      "start": 109.68,
+      "end": 115.84,
+      "en": "And answer according to your diary, you went to China on September 21st and 2024.",
+      "zh": "答案是：「根據你的日記，你在二〇二四年九月二十一日去了中國。」"
+    },
+    {
+      "start": 115.84,
+      "end": 121.4,
+      "en": "Here as you can see, it answered correctly.",
+      "zh": "各位可以看到，它答對了。"
+    },
+    {
+      "start": 121.4,
+      "end": 129.439,
+      "en": "Now let's see how did we do this.",
+      "zh": "現在來看看，這是如何實作的。"
+    },
+    {
+      "start": 129.439,
+      "end": 134.879,
+      "en": "And additionally we used two different libraries to get time.",
+      "zh": "另外，這裡用了兩個不同的函式庫來取得時間及處理資料。"
+    },
+    {
+      "start": 134.879,
+      "end": 141.4,
+      "en": "They are importing date time from date time, date time, import date time.",
+      "zh": "從 datetime 匯入 datetime，也就是 from datetime import datetime。"
+    },
+    {
+      "start": 141.4,
+      "end": 149.8,
+      "en": "And we are saving this diary into JSON file here.",
+      "zh": "我們會把日記存到這裡的 JSON 檔，"
+    },
+    {
+      "start": 149.8,
+      "end": 155.24,
+      "en": "So to use that we are importing JSON.",
+      "zh": "所以也要匯入 json。"
+    },
+    {
+      "start": 155.24,
+      "end": 161.36,
+      "en": "And then again, in space we are using the same model title.",
+      "zh": "接著一樣使用 spaCy 和相同模型，標題"
+    },
+    {
+      "start": 161.36,
+      "end": 164.04,
+      "en": "Just chat with your diary.",
+      "zh": "改成「Chat with Your Diary」。"
+    },
+    {
+      "start": 164.04,
+      "end": 171.719,
+      "en": "And to get the date today, we are using this code date time now date.",
+      "zh": "要取得今天的日期，使用 datetime.now().date() 這行程式。"
+    },
+    {
+      "start": 171.719,
+      "end": 184.879,
+      "en": "It gives us the date with like a year, month, day, like hour, until 2 milliseconds.",
+      "zh": "它能提供年、月、日，以及時間、直到毫秒等資訊。"
+    },
+    {
+      "start": 184.879,
+      "end": 187.039,
+      "en": "And then we have the date time.",
+      "zh": "接著就有這個 datetime，"
+    },
+    {
+      "start": 187.039,
+      "end": 190.359,
+      "en": "After that we are adding this date input.",
+      "zh": "然後加入日期輸入元件，"
+    },
+    {
+      "start": 190.359,
+      "end": 195.28,
+      "en": "And here we have this one selected date.",
+      "zh": "這裡是 selected_date。"
+    },
+    {
+      "start": 195.28,
+      "end": 196.639,
+      "en": "Level is selected date.",
+      "zh": "label 是「Select date」，"
+    },
+    {
+      "start": 196.639,
+      "end": 197.639,
+      "en": "And the value is today.",
+      "zh": "value 是 today，"
+    },
+    {
+      "start": 197.639,
+      "end": 199.84,
+      "en": "We define today here.",
+      "zh": "我們在這裡定義 today。"
+    },
+    {
+      "start": 199.84,
+      "end": 206.079,
+      "en": "And because of that, when I refresh the file, I'm seeing today's date.",
+      "zh": "所以重新整理後，會看到今天的日期。"
+    },
+    {
+      "start": 206.079,
+      "end": 214.8,
+      "en": "For example, if I refresh this page tomorrow, I will see the 22 here.",
+      "zh": "例如，明天重新整理頁面，這裡就會顯示二十二日，"
+    },
+    {
+      "start": 214.8,
+      "end": 218.07999999999998,
+      "en": "That's because what we are defining value here.",
+      "zh": "原因就是這裡設定的 value。"
+    },
+    {
+      "start": 218.07999999999998,
+      "end": 224.56,
+      "en": "Okay, now selected date is this date.",
+      "zh": "好，selected_date 現在就是所選日期。"
+    },
+    {
+      "start": 224.56,
+      "end": 229.36,
+      "en": "After that we have a form again.",
+      "zh": "接著又是一個 form，"
+    },
+    {
+      "start": 229.36,
+      "end": 234.76,
+      "en": "And here text, not write your diary here, level.",
+      "zh": "這裡的文字區域是 note，label 為「Write your diary here」。"
+    },
+    {
+      "start": 234.76,
+      "end": 243.88,
+      "en": "And see that, height 300 again because probably you will write long text.",
+      "zh": "各位可以看到，高度一樣設三百，因為可能會寫很長的內容。"
+    },
+    {
+      "start": 243.879,
+      "end": 246.56,
+      "en": "And then we have button here, say button.",
+      "zh": "再來是這裡的按鈕，Save 按鈕。"
+    },
+    {
+      "start": 246.56,
+      "end": 253.319,
+      "en": "And if say button and not true, we have a selected date.",
+      "zh": "如果 Save 按鈕與 note 都為真，我們就取得 selected_date。"
+    },
+    {
+      "start": 253.319,
+      "end": 259.199,
+      "en": "So to use this set date, we need to convert this set into string.",
+      "zh": "要使用這個日期，必須先轉成字串，"
+    },
+    {
+      "start": 259.199,
+      "end": 265.399,
+      "en": "Because we will use this date as a key in the dictionary.",
+      "zh": "因為要把日期作為字典的索引鍵。"
+    },
+    {
+      "start": 265.399,
+      "end": 269,
+      "en": "So set date string, set date.",
+      "zh": "所以這裡使用 str(selected_date)。"
+    },
+    {
+      "start": 269,
+      "end": 273.439,
+      "en": "And then we are opening diary, diary JSON file.",
+      "zh": "接著開啟 diary.json，"
+    },
+    {
+      "start": 273.48,
+      "end": 275.959,
+      "en": "And first we read it.",
+      "zh": "先讀取它，"
+    },
+    {
+      "start": 275.959,
+      "end": 279.839,
+      "en": "And then we are loading this file into data.",
+      "zh": "再將檔案載入 data。"
+    },
+    {
+      "start": 279.839,
+      "end": 283.56,
+      "en": "Now data is dictionary here.",
+      "zh": "現在 data 是這裡的字典。"
+    },
+    {
+      "start": 283.56,
+      "end": 290.56,
+      "en": "So as you can see, the key of this item is the date.",
+      "zh": "各位可以看到，每個項目的索引鍵就是日期，"
+    },
+    {
+      "start": 290.56,
+      "end": 295.399,
+      "en": "Value is our diary, what we write.",
+      "zh": "值就是我們寫下的日記。"
+    },
+    {
+      "start": 295.399,
+      "end": 301.319,
+      "en": "And I just add two different dates.",
+      "zh": "我目前只加入兩個不同日期，"
+    },
+    {
+      "start": 301.319,
+      "end": 304.68,
+      "en": "The first date is this one, second date is this one.",
+      "zh": "第一個是這天，第二個是這天。"
+    },
+    {
+      "start": 304.68,
+      "end": 312.68,
+      "en": "So if I keep add different dates, it will take here increase.",
+      "zh": "如果持續新增不同日期，這裡也會增加。"
+    },
+    {
+      "start": 312.68,
+      "end": 318.92,
+      "en": "Okay, now first we are reading this and data now is this dictionary.",
+      "zh": "好，先讀取檔案，data 現在就是這個字典。"
+    },
+    {
+      "start": 318.92,
+      "end": 325.92,
+      "en": "After that, we are checking the selected date inside data keys.",
+      "zh": "接著檢查，所選日期是否在 data.keys() 裡。"
+    },
+    {
+      "start": 325.92,
+      "end": 334.12,
+      "en": "So here keys, data keys is a list which has all these keys.",
+      "zh": "這裡的 data.keys() 包含所有索引鍵，"
+    },
+    {
+      "start": 334.12,
+      "end": 338.319,
+      "en": "And what is keys here is dates.",
+      "zh": "而這些索引鍵就是日期。"
+    },
+    {
+      "start": 338.319,
+      "end": 340.04,
+      "en": "Here we are checking that.",
+      "zh": "我們在這裡確認，"
+    },
+    {
+      "start": 343.319,
+      "end": 346.84000000000003,
+      "en": "Did we add any diary on the same date?",
+      "zh": "是否曾在同一日期加入日記。"
+    },
+    {
+      "start": 346.84000000000003,
+      "end": 351.08,
+      "en": "For example, today I wrote a diary.",
+      "zh": "例如，今天寫了日記，"
+    },
+    {
+      "start": 351.08,
+      "end": 355.56,
+      "en": "Like I want to do this thing, this thing, and then save it.",
+      "zh": "說「我想做這件事、那件事」，然後儲存。"
+    },
+    {
+      "start": 356.199,
+      "end": 361.08,
+      "en": "Later I remembered, oh, okay, I did all this also.",
+      "zh": "後來想起來：「對了，我還做了這件事。」"
+    },
+    {
+      "start": 361.08,
+      "end": 366.4,
+      "en": "So I should add that thing into the diary.",
+      "zh": "所以應該把這件事加到日記裡，"
+    },
+    {
+      "start": 366.4,
+      "end": 368.28,
+      "en": "But the date is same.",
+      "zh": "但是日期相同。"
+    },
+    {
+      "start": 369.759,
+      "end": 371.16,
+      "en": "So we are checking here.",
+      "zh": "因此在這裡檢查。"
+    },
+    {
+      "start": 372.28,
+      "end": 378.36,
+      "en": "If the data, selected inside data keys, it means that if this is true,",
+      "zh": "如果 selected_date 在 data.keys() 裡，條件成立，"
+    },
+    {
+      "start": 379.319,
+      "end": 387.72,
+      "en": "before we already added some text into this date, on this date.",
+      "zh": "就表示之前已經替這個日期加入過文字。"
+    },
+    {
+      "start": 388.96,
+      "end": 393.15999999999997,
+      "en": "Okay, if it is true, we are later we are checking that.",
+      "zh": "條件成立後，接著再檢查，"
+    },
+    {
+      "start": 393.15999999999997,
+      "end": 398.04,
+      "en": "If not, not in data, selected date.",
+      "zh": "note 是否不在 data[selected_date] 裡。"
+    },
+    {
+      "start": 398.04,
+      "end": 408.32,
+      "en": "So here we are going, for example, if the date is today, this part is here.",
+      "zh": "例如，日期是今天，就會找到這一部分。"
+    },
+    {
+      "start": 409.52,
+      "end": 412.12,
+      "en": "Today I want to try now, it's a string.",
+      "zh": "「今天我去了中國」是其中的字串。"
+    },
+    {
+      "start": 413.12,
+      "end": 417.32,
+      "en": "And here we are checking not what we wrote here.",
+      "zh": "這裡要檢查我們剛輸入的 note，"
+    },
+    {
+      "start": 417.92,
+      "end": 420.32,
+      "en": "Inside this one or not.",
+      "zh": "是否已經在這個字串裡。"
+    },
+    {
+      "start": 420.32,
+      "end": 425.12,
+      "en": "So if it is inside, it means that we already wrote it, so don't need to add again.",
+      "zh": "若已經存在，就表示之前寫過，不必再新增一次，"
+    },
+    {
+      "start": 425.92,
+      "end": 427.32,
+      "en": "And because of that, we are checking it.",
+      "zh": "因此才做這個檢查。"
+    },
+    {
+      "start": 427.319,
+      "end": 433.319,
+      "en": "If not, not in in that text, we are increasing.",
+      "zh": "如果 note 不在這段文字裡，就增加內容，"
+    },
+    {
+      "start": 434.12,
+      "end": 438.92,
+      "en": "We are adding this note into that string.",
+      "zh": "把 note 附加到那個字串。"
+    },
+    {
+      "start": 439.319,
+      "end": 446.319,
+      "en": "For example, now I already have today I want to China, right?",
+      "zh": "例如，現在已經有「今天我去了中國」，對吧？"
+    },
+    {
+      "start": 447.719,
+      "end": 450.719,
+      "en": "I come here, the date is same.",
+      "zh": "我再來到這裡，日期相同，"
+    },
+    {
+      "start": 451.12,
+      "end": 452.719,
+      "en": "Today I want to China.",
+      "zh": "輸入「今天我去了中國」，"
+    },
+    {
+      "start": 453.12,
+      "end": 453.92,
+      "en": "Say again.",
+      "zh": "再按 Save。"
+    },
+    {
+      "start": 454.92,
+      "end": 458.92,
+      "en": "Here as you can see, nothing changed.",
+      "zh": "各位可以看到，完全沒有變化，"
+    },
+    {
+      "start": 458.92,
+      "end": 467.92,
+      "en": "Because here we are checking not in data, selected dates.",
+      "zh": "因為這裡會檢查 note 是否已在 data[selected_date] 裡。"
+    },
+    {
+      "start": 468.92,
+      "end": 473.92,
+      "en": "So because of this one, we didn't add that note.",
+      "zh": "因此沒有再次加入這段筆記。"
+    },
+    {
+      "start": 473.92,
+      "end": 481.92,
+      "en": "But if I add other text like hello, hello is not inside that text.",
+      "zh": "但如果新增別的文字，例如 hello，hello 不在原本內容裡。"
+    },
+    {
+      "start": 481.92,
+      "end": 489.92,
+      "en": "Say, I'm going to come here, as you can see, the date hello.",
+      "zh": "儲存後，再到這裡看，就會看到日期後面加了 hello。"
+    },
+    {
+      "start": 490.92,
+      "end": 493.92,
+      "en": "And then I can add hi.",
+      "zh": "接著還可以加 hi。"
+    },
+    {
+      "start": 499.92,
+      "end": 501.92,
+      "en": "I am here.",
+      "zh": "「我在這裡。」"
+    },
+    {
+      "start": 501.92,
+      "end": 506.92,
+      "en": "I in China, we have probably got off that.",
+      "zh": "「我在中國」，這類句子原本可能已經有了。"
+    },
+    {
+      "start": 506.92,
+      "end": 511.92,
+      "en": "I just add these characters here.",
+      "zh": "我在這裡加了這些字元，"
+    },
+    {
+      "start": 511.92,
+      "end": 514.92,
+      "en": "You can see we already added that.",
+      "zh": "各位可以看到，已經新增進去了。"
+    },
+    {
+      "start": 515.92,
+      "end": 522.92,
+      "en": "But whenever I add, I try to add same text here, but in change.",
+      "zh": "不過，每次嘗試再次加入相同文字，都不會改變。"
+    },
+    {
+      "start": 523.92,
+      "end": 528.92,
+      "en": "Okay, that's because from the cloud of this line.",
+      "zh": "好，這就是這一行的作用。"
+    },
+    {
+      "start": 530.92,
+      "end": 532.92,
+      "en": "And then we are adding this one.",
+      "zh": "接著新增這一項，"
+    },
+    {
+      "start": 532.919,
+      "end": 537.919,
+      "en": "Here we are adding not into that text.",
+      "zh": "也就是把 note 附加到文字裡，"
+    },
+    {
+      "start": 537.919,
+      "end": 543.919,
+      "en": "And in this way, we are changing the contents of this data.",
+      "zh": "如此一來，就修改了 data 的內容。"
+    },
+    {
+      "start": 543.919,
+      "end": 552.919,
+      "en": "So later after that, we are writing this data into Jason file by using this code.",
+      "zh": "之後，再用這段程式把 data 寫回 JSON 檔。"
+    },
+    {
+      "start": 552.919,
+      "end": 557.919,
+      "en": "Jason DOM data is this dictionary into Jason file.",
+      "zh": "json.dump 將 data 這個字典寫進 JSON 檔。"
+    },
+    {
+      "start": 557.919,
+      "end": 561.919,
+      "en": "We are reading this Jason file as Jason file.",
+      "zh": "我們會以檔案物件的方式開啟這個 JSON 檔。"
+    },
+    {
+      "start": 561.919,
+      "end": 567.919,
+      "en": "Okay, here we are checking if selected date in data keys.",
+      "zh": "好，這裡檢查 selected_date 是否在 data.keys() 中，"
+    },
+    {
+      "start": 567.919,
+      "end": 573.919,
+      "en": "It means that we already add on that date and we want to add something again.",
+      "zh": "表示那一天已經新增過日記，而現在想再補充內容。"
+    },
+    {
+      "start": 573.919,
+      "end": 584.919,
+      "en": "But mostly we will use the will add diary on the dates which we didn't add before.",
+      "zh": "不過，大部分情況會替之前尚未記錄的日期新增日記。"
+    },
+    {
+      "start": 584.919,
+      "end": 594.919,
+      "en": "So else, if it is not inside data data keys, we are creating a new key in the dictionary",
+      "zh": "因此在 else 中，若所選日期不在 data.keys()，就建立一個新的字典索引鍵，"
+    },
+    {
+      "start": 594.919,
+      "end": 597.919,
+      "en": "by using this code data.",
+      "zh": "使用這行 data。"
+    },
+    {
+      "start": 597.919,
+      "end": 599.919,
+      "en": "Selected date is a new date.",
+      "zh": "selected_date 是新的日期，"
+    },
+    {
+      "start": 599.919,
+      "end": 602.919,
+      "en": "We'll be not.",
+      "zh": "它對應的值是 note，"
+    },
+    {
+      "start": 602.919,
+      "end": 606.919,
+      "en": "Not is what we wrote on the text area.",
+      "zh": "note 就是文字區域裡寫的內容。"
+    },
+    {
+      "start": 606.919,
+      "end": 609.919,
+      "en": "And here we are, we changed the data.",
+      "zh": "這裡就改變了 data，"
+    },
+    {
+      "start": 609.919,
+      "end": 616.919,
+      "en": "And then we are writing, we are saving this data into Jason file.",
+      "zh": "接著把 data 寫入、保存到 JSON 檔。"
+    },
+    {
+      "start": 616.919,
+      "end": 624.919,
+      "en": "So this is how we save our diary into Jason file.",
+      "zh": "這就是把日記存成 JSON 檔的方法。"
+    },
+    {
+      "start": 624.919,
+      "end": 632.919,
+      "en": "Okay, now let's learn how can we ask questions.",
+      "zh": "好，接著學習如何提問。"
+    },
+    {
+      "start": 633.919,
+      "end": 639.919,
+      "en": "How can we make the model answer our question according to this diary?",
+      "zh": "如何讓模型根據日記回答問題？"
+    },
+    {
+      "start": 639.919,
+      "end": 644.919,
+      "en": "Again, we have question and button text area here, text input and button.",
+      "zh": "一樣有 question 以及按鈕，這裡是文字輸入元件和按鈕。"
+    },
+    {
+      "start": 644.919,
+      "end": 647.919,
+      "en": "And they are same. I didn't change them.",
+      "zh": "它們都跟之前相同，沒有修改。"
+    },
+    {
+      "start": 647.919,
+      "end": 650.919,
+      "en": "And we are checking if button and question is true.",
+      "zh": "接著檢查 button 和 question 是否都為真，"
+    },
+    {
+      "start": 650.919,
+      "end": 653.919,
+      "en": "We are defining model and template here.",
+      "zh": "在這裡定義模型和範本。"
+    },
+    {
+      "start": 653.919,
+      "end": 658.919,
+      "en": "I just changed. Please answer the following question based on the below diary.",
+      "zh": "我只把範本改為：「請根據下方日記回答以下問題。」"
+    },
+    {
+      "start": 659.919,
+      "end": 663.919,
+      "en": "And question diary, same. And question text we have.",
+      "zh": "問題和日記的位置一樣，這裡有 question 與 text，"
+    },
+    {
+      "start": 663.919,
+      "end": 667.919,
+      "en": "So input variables again.",
+      "zh": "再指定 input_variables。"
+    },
+    {
+      "start": 667.919,
+      "end": 678.919,
+      "en": "Now we don't need to chunk the text because we will consider each date is one chunk.",
+      "zh": "現在不需要將文字分塊，因為我們會把每個日期當成一個區塊。"
+    },
+    {
+      "start": 678.919,
+      "end": 681.919,
+      "en": "For example, this text is one chunk.",
+      "zh": "例如，這段文字是一塊，"
+    },
+    {
+      "start": 681.919,
+      "end": 683.919,
+      "en": "This text is one chunk.",
+      "zh": "這段文字是另一塊。"
+    },
+    {
+      "start": 683.919,
+      "end": 693.919,
+      "en": "So we don't need split time. We already split our call diary into dates.",
+      "zh": "因此不需要文字分割器，整本日記已經按日期分開。"
+    },
+    {
+      "start": 693.919,
+      "end": 696.919,
+      "en": "And because of that, we don't use this part.",
+      "zh": "所以不使用這一部分，"
+    },
+    {
+      "start": 696.919,
+      "end": 700.919,
+      "en": "And we are just reading our Jason file.",
+      "zh": "只要讀取 JSON 檔。"
+    },
+    {
+      "start": 700.919,
+      "end": 708.919,
+      "en": "The Jason file here. And now data is dictionary.",
+      "zh": "就是這個 JSON 檔，現在 data 是字典。"
+    },
+    {
+      "start": 708.919,
+      "end": 714.919,
+      "en": "Okay, then we have a similar to this list here.",
+      "zh": "好，接著這裡有 similarities 串列。"
+    },
+    {
+      "start": 714.919,
+      "end": 718.919,
+      "en": "For dates, there are in data items.",
+      "zh": "用 for date, diary in data.items()，"
+    },
+    {
+      "start": 718.919,
+      "end": 721.919,
+      "en": "Then we use items.",
+      "zh": "也就是使用 items。"
+    },
+    {
+      "start": 721.919,
+      "end": 725.919,
+      "en": "Here data items will be a list.",
+      "zh": "這裡的 data.items() 會提供這些項目，"
+    },
+    {
+      "start": 725.919,
+      "end": 728.919,
+      "en": "I can show you.",
+      "zh": "我可以示範給各位看，"
+    },
+    {
+      "start": 728.919,
+      "end": 731.919,
+      "en": "It will be a list.",
+      "zh": "它會像串列一樣列出，"
+    },
+    {
+      "start": 731.919,
+      "end": 737.919,
+      "en": "And in the list, we have couples like this.",
+      "zh": "裡面有像這樣的 tuple。"
+    },
+    {
+      "start": 737.919,
+      "end": 746.919,
+      "en": "And first of all, we will be key.",
+      "zh": "首先是索引鍵，"
+    },
+    {
+      "start": 746.919,
+      "end": 751.919,
+      "en": "And in the top of first item is the key.",
+      "zh": "tuple 第一項就是索引鍵，"
+    },
+    {
+      "start": 751.919,
+      "end": 762.919,
+      "en": "Second item is the value. This text.",
+      "zh": "第二項則是值，也就是這段文字。"
+    },
+    {
+      "start": 762.919,
+      "end": 765.919,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 765.919,
+      "end": 770.919,
+      "en": "And in the for loop, we are taking date and diary in this way.",
+      "zh": "for 迴圈就用這種方式取出 date 和 diary。"
+    },
+    {
+      "start": 770.919,
+      "end": 772.919,
+      "en": "The diary is a text.",
+      "zh": "diary 是文字內容，"
+    },
+    {
+      "start": 772.919,
+      "end": 776.919,
+      "en": "That is the first item here.",
+      "zh": "date 則是這裡的第一項。"
+    },
+    {
+      "start": 776.919,
+      "end": 783.919,
+      "en": "And of course, to find similarity, we are using this diary part.",
+      "zh": "當然，計算相似度時，使用的是 diary 這個部分。"
+    },
+    {
+      "start": 783.919,
+      "end": 788.919,
+      "en": "So in the epic question, we are taking question here.",
+      "zh": "所以 nlp(question) 使用這裡的 question，"
+    },
+    {
+      "start": 788.919,
+      "end": 789.919,
+      "en": "Same.",
+      "zh": "跟之前相同，"
+    },
+    {
+      "start": 789.919,
+      "end": 794.919,
+      "en": "Similarity diary.",
+      "zh": "再計算與 diary 的 similarity。"
+    },
+    {
+      "start": 794.919,
+      "end": 805.919,
+      "en": "And then when we are adding these similarities, similar to the score with diary, we are adding,",
+      "zh": "接著，把相似度分數與日記加入 similarities 時，"
+    },
+    {
+      "start": 805.919,
+      "end": 808.919,
+      "en": "we are saving them with the date.",
+      "zh": "也會連同日期一起保存。"
+    },
+    {
+      "start": 808.919,
+      "end": 813.919,
+      "en": "So we are creating a tuple again.",
+      "zh": "因此再次建立一個 tuple，"
+    },
+    {
+      "start": 813.919,
+      "end": 816.919,
+      "en": "First item of the tuple will be similarity.",
+      "zh": "第一項是相似度，"
+    },
+    {
+      "start": 816.919,
+      "end": 820.919,
+      "en": "But second item will be this extreme.",
+      "zh": "第二項是這個字串，"
+    },
+    {
+      "start": 820.919,
+      "end": 824.919,
+      "en": "And it will look like dates, something.",
+      "zh": "格式看起來像「Date: 某個日期」，"
+    },
+    {
+      "start": 824.919,
+      "end": 827.919,
+      "en": "And then I go underline.",
+      "zh": "接著換行，"
+    },
+    {
+      "start": 827.919,
+      "end": 832.919,
+      "en": "And diary is the diary.",
+      "zh": "再放入 diary 的內容。"
+    },
+    {
+      "start": 832.919,
+      "end": 837.919,
+      "en": "Now in the similarity, we have many tuples.",
+      "zh": "現在 similarities 裡有許多 tuple，"
+    },
+    {
+      "start": 837.919,
+      "end": 842.919,
+      "en": "And then the tuple has two items, first item.",
+      "zh": "每個 tuple 有兩項，第一項"
+    },
+    {
+      "start": 842.919,
+      "end": 845.919,
+      "en": "Similar to score, second item, the diary.",
+      "zh": "是相似度分數，第二項則是日記，"
+    },
+    {
+      "start": 845.919,
+      "end": 847.919,
+      "en": "Including the date.",
+      "zh": "而且包含日期。"
+    },
+    {
+      "start": 847.919,
+      "end": 855.919,
+      "en": "Date is important because, as you question, model answerer or question according to date.",
+      "zh": "日期很重要，因為提問時，模型要根據日期來回答。"
+    },
+    {
+      "start": 855.919,
+      "end": 859.919,
+      "en": "Like I asked when did I go to China?",
+      "zh": "例如我問：「我什麼時候去了中國？」"
+    },
+    {
+      "start": 859.919,
+      "end": 862.919,
+      "en": "It answers the date.",
+      "zh": "它就回答日期。"
+    },
+    {
+      "start": 862.919,
+      "end": 870.919,
+      "en": "So if you don't add this date into the text, a model can't understand when did you do that.",
+      "zh": "如果文字裡沒有加上日期，模型就無法知道那件事發生在什麼時候。"
+    },
+    {
+      "start": 870.919,
+      "end": 872.919,
+      "en": "So this is important.",
+      "zh": "所以這很重要。"
+    },
+    {
+      "start": 873.919,
+      "end": 877.919,
+      "en": "Okay, now we have a list.",
+      "zh": "好，現在有了一個串列。"
+    },
+    {
+      "start": 877.919,
+      "end": 884.919,
+      "en": "After that, here we are ordering this list according to the similarity scores.",
+      "zh": "接著，依相似度分數重新排序。"
+    },
+    {
+      "start": 884.919,
+      "end": 888.919,
+      "en": "And all the chunks, I didn't change this name of the variable.",
+      "zh": "這裡仍叫 chunks，我沒有修改變數名稱，"
+    },
+    {
+      "start": 888.919,
+      "end": 891.919,
+      "en": "But you understand that we are using the same thing.",
+      "zh": "不過各位應該理解，我們用的是相同做法。"
+    },
+    {
+      "start": 891.919,
+      "end": 896.919,
+      "en": "Now chunks are the dates.",
+      "zh": "現在區塊就是各日期的日記。"
+    },
+    {
+      "start": 896.919,
+      "end": 898.919,
+      "en": "And we are creating an empty text here.",
+      "zh": "這裡建立空的 text。"
+    },
+    {
+      "start": 898.919,
+      "end": 901.919,
+      "en": "Actually, here I didn't change anything.",
+      "zh": "其實，這部分沒有改動，"
+    },
+    {
+      "start": 901.919,
+      "end": 906.919,
+      "en": "We are just choosing the most similar tree and diary.",
+      "zh": "一樣選擇最相似的三份日記，"
+    },
+    {
+      "start": 906.919,
+      "end": 914.919,
+      "en": "And then we are adding, we are merging those tree diaries into one text.",
+      "zh": "再把這三份日記合併成一段文字，"
+    },
+    {
+      "start": 914.919,
+      "end": 918.919,
+      "en": "And then we are asking the question.",
+      "zh": "然後提問，"
+    },
+    {
+      "start": 918.919,
+      "end": 925.919,
+      "en": "We are asking the model answerer or question based on this text here.",
+      "zh": "請模型根據這裡的文字回答問題。"
+    },
+    {
+      "start": 925.919,
+      "end": 929.919,
+      "en": "And when we get answer, we are just writing that answer.",
+      "zh": "取得回答後，再把答案顯示出來。"
+    },
+    {
+      "start": 929.919,
+      "end": 934.919,
+      "en": "That's all.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 934.919,
+      "end": 937.919,
+      "en": "Okay, guys, I think this is also useful.",
+      "zh": "好，我覺得這也很有用，"
+    },
+    {
+      "start": 937.919,
+      "end": 939.919,
+      "en": "Actually, I also like it.",
+      "zh": "其實我自己也很喜歡。"
+    },
+    {
+      "start": 939.919,
+      "end": 942.919,
+      "en": "I don't have habits to take diary every day.",
+      "zh": "我沒有每天寫日記的習慣，"
+    },
+    {
+      "start": 942.919,
+      "end": 947.919,
+      "en": "But when I did this project, actually, that looks good.",
+      "zh": "不過做了這個專案後，覺得看起來很不錯，"
+    },
+    {
+      "start": 947.919,
+      "end": 953.919,
+      "en": "So I am pretty communion to take diary.",
+      "zh": "讓我很想開始寫日記。"
+    },
+    {
+      "start": 953.919,
+      "end": 958.919,
+      "en": "Just write something and say it.",
+      "zh": "只要寫一點內容，再存下來，"
+    },
+    {
+      "start": 959.919,
+      "end": 963.919,
+      "en": "And whenever you want.",
+      "zh": "之後任何時候，"
+    },
+    {
+      "start": 963.919,
+      "end": 968.919,
+      "en": "And then you don't remember something you did.",
+      "zh": "如果忘記自己做過的事，"
+    },
+    {
+      "start": 968.919,
+      "end": 976.919,
+      "en": "Just ask the question and get that question that you get that answerer.",
+      "zh": "就直接提問，取得答案，"
+    },
+    {
+      "start": 976.919,
+      "end": 977.919,
+      "en": "Quickly.",
+      "zh": "而且很快。"
+    },
+    {
+      "start": 977.919,
+      "end": 979.919,
+      "en": "Yeah.",
+      "zh": "對。"
+    },
+    {
+      "start": 979.919,
+      "end": 984.919,
+      "en": "And probably because of this project, I can start taking diary.",
+      "zh": "說不定因為這個專案，我會開始寫日記。"
+    },
+    {
+      "start": 984.919,
+      "end": 986.919,
+      "en": "What do you think about that?",
+      "zh": "各位覺得如何？"
+    },
+    {
+      "start": 986.919,
+      "end": 995.919,
+      "en": "You also can tell your ideas and send messages to me.",
+      "zh": "也可以把想法告訴我，傳訊息給我。"
+    },
+    {
+      "start": 995.919,
+      "end": 997.919,
+      "en": "Okay, guys.",
+      "zh": "好。"
+    },
+    {
+      "start": 997.919,
+      "end": 1003.919,
+      "en": "Now, I don't have any idea for future projects, but I will think about them.",
+      "zh": "目前我還沒有之後專案的想法，不過會繼續思考，"
+    },
+    {
+      "start": 1003.919,
+      "end": 1008.919,
+      "en": "And when I find I will keep doing similar projects, useful projects.",
+      "zh": "想到之後，就持續製作類似、實用的專案。"
+    },
+    {
+      "start": 1008.919,
+      "end": 1011.919,
+      "en": "And I try to think.",
+      "zh": "我也會想想，"
+    },
+    {
+      "start": 1011.919,
+      "end": 1016.919,
+      "en": "I try to do some projects which can be useful in your real life.",
+      "zh": "盡量做對各位真實生活有用的專案。"
+    },
+    {
+      "start": 1016.919,
+      "end": 1019.919,
+      "en": "I don't want to do something just to do.",
+      "zh": "我不想只是為了做而做，"
+    },
+    {
+      "start": 1019.919,
+      "end": 1022.919,
+      "en": "That must be meaningful.",
+      "zh": "它必須有意義。"
+    },
+    {
+      "start": 1022.919,
+      "end": 1025.92,
+      "en": "Okay, see you in the next video.",
+      "zh": "好，下支影片見。"
+    },
+    {
+      "start": 1025.92,
+      "end": 1026.92,
+      "en": "Bye-bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}

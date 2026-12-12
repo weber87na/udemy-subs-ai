@@ -1,0 +1,757 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55437383",
+  "title": "46 Upload Your Model to Ollama Website",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ac4f7b28555bbda50afe44e2914ea8d3b141c1d0ff9831d507401f49db96f6e3",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.24,
+      "en": "Hello guys welcome again as you can see guys I already uploaded my model on",
+      "zh": "大家好，歡迎回來。你們可以看到，我已經將模型上傳到"
+    },
+    {
+      "start": 7.24,
+      "end": 15.2,
+      "en": "Olamma here it's as Abdrahman model let me show you here we can see all the",
+      "zh": "Ollama，這裡叫做 Abdurrahman model。我來展示一下，在這裡可以看到所有"
+    },
+    {
+      "start": 15.2,
+      "end": 26.56,
+      "en": "models right when I search Abdrahman here you can see Abdrahman taking 3 4 5 it's my account name of the",
+      "zh": "模型。搜尋 Abdurrahman 後，就能找到 Abdurrahman Tekin 345，這是我在"
+    },
+    {
+      "start": 26.559,
+      "end": 33.399,
+      "en": "on the Olamma and Abdrahman model is my model name when I click on it here you",
+      "zh": "Ollama 的帳號名稱，而 Abdurrahman model 是模型名稱。點進去後，"
+    },
+    {
+      "start": 33.399,
+      "end": 39.979,
+      "en": "can see how can I run this model Olamma ran Abdrahman taking 5 Olamma",
+      "zh": "就能看到執行模型的方法，也就是 ollama run 加上帳號與"
+    },
+    {
+      "start": 39.979,
+      "end": 48,
+      "en": "model and I already do that guys here as you can see Olamma ran at the beginning",
+      "zh": "模型名稱。我已經執行過，你們可以看到這裡的 ollama run。課程一開始"
+    },
+    {
+      "start": 48,
+      "end": 54.719,
+      "en": "of the course I hope all of you still remember how we run Olamma model we are",
+      "zh": "介紹過如何執行 Ollama 模型，希望你們還記得，"
+    },
+    {
+      "start": 54.719,
+      "end": 60.079,
+      "en": "using Olamma ran and the name of the model here and here you can see if I ask",
+      "zh": "就是使用 ollama run，再加上模型名稱。這裡問"
+    },
+    {
+      "start": 60.079,
+      "end": 75.07900000000001,
+      "en": "who is Abdrahman taking I get these answers and it's correct let me ask you again who is",
+      "zh": "「誰是 Abdurrahman Tekin？」就能得到這些正確答案。再問一次「誰是"
+    },
+    {
+      "start": 75.07900000000001,
+      "end": 90.879,
+      "en": "Abdrahman without surname and as you can see guys it's correct now after this",
+      "zh": "Abdurrahman？」不加姓氏，現在也能正確回答。看完這支"
+    },
+    {
+      "start": 90.879,
+      "end": 97.759,
+      "en": "video after watching this video you all can upload your own model on the",
+      "zh": "影片，你們就都能把自己的模型上傳到"
+    },
+    {
+      "start": 97.759,
+      "end": 104.84,
+      "en": "Olamma website and others can download now you can also use my model on your",
+      "zh": "Ollama 網站，讓其他人下載。現在也可以在自己的"
+    },
+    {
+      "start": 104.84,
+      "end": 113.75999999999999,
+      "en": "computer okay let's see how we do that we have three steps guys first we need to",
+      "zh": "電腦上使用我的模型。好，看看怎麼做，總共有三個步驟。首先需要"
+    },
+    {
+      "start": 113.75999999999999,
+      "end": 122.159,
+      "en": "merge the basic weights now how we do that while we are training we trained",
+      "zh": "合併基礎權重。要怎麼做？訓練時，我們訓練的是"
+    },
+    {
+      "start": 122.159,
+      "end": 130.75900000000001,
+      "en": "Laura adapters right so we didn't change the basic weights in our small",
+      "zh": "LoRA 轉接器，沒有改變 SmolLM 模型裡的"
+    },
+    {
+      "start": 130.75900000000001,
+      "end": 140.799,
+      "en": "Alam model we use different new adapters Laura adapters and we update them",
+      "zh": "基礎權重，而是使用新的 LoRA 轉接器並更新它們，"
+    },
+    {
+      "start": 140.799,
+      "end": 148.639,
+      "en": "and we use them together to get new answers so first we need to merge them",
+      "zh": "再一起使用以產生新答案。所以首先要把它們合併"
+    },
+    {
+      "start": 148.639,
+      "end": 159.019,
+      "en": "together in a one model to do that we are using on slots library again in",
+      "zh": "成一個模型，這裡再次使用 Unsloth 套件。"
+    },
+    {
+      "start": 159.02,
+      "end": 171.379,
+      "en": "onslaught library guys here we are using onslaught torcan OS here we need to",
+      "zh": "這裡使用 Unsloth、torch 與 os。需要"
+    },
+    {
+      "start": 171.379,
+      "end": 184.34,
+      "en": "merge these Laura adapters into base weights and we are doing this here first we are",
+      "zh": "把 LoRA 轉接器合併到基礎權重中，在這裡執行。首先，"
+    },
+    {
+      "start": 184.34,
+      "end": 190.46,
+      "en": "creating modulant tokenizer by using first language model this is what we do",
+      "zh": "像先前一樣，用 FastLanguageModel 建立 model 和 tokenizer。"
+    },
+    {
+      "start": 190.46,
+      "end": 198.57999999999998,
+      "en": "before and then model has here say pretrained merged function here we are",
+      "zh": "接著呼叫 model.save_pretrained_merged，"
+    },
+    {
+      "start": 198.57999999999998,
+      "end": 208.78,
+      "en": "merging them then you run this code guys it will take a few minutes",
+      "zh": "將它們合併。執行這段程式碼會花幾分鐘。"
+    },
+    {
+      "start": 214.34,
+      "end": 230.379,
+      "en": "let's see here we are merging them",
+      "zh": "看看這裡，正在合併。"
+    },
+    {
+      "start": 230.379,
+      "end": 246.099,
+      "en": "yeah it's already completed now we have a merged file and we save that file in",
+      "zh": "好，已經完成，現在有合併後的檔案，並保存在"
+    },
+    {
+      "start": 246.099,
+      "end": 256.019,
+      "en": "model file in allama in the same folder okay now we need to here we will use",
+      "zh": "這個模型目錄中，同時也有給 Ollama 的 Modelfile。接著使用"
+    },
+    {
+      "start": 256.019,
+      "end": 268.099,
+      "en": "olemma to convert this file which olemma can open so we already installed olemma now",
+      "zh": "Ollama，將檔案轉成它能開啟的形式。前面已經安裝過 Ollama，"
+    },
+    {
+      "start": 268.099,
+      "end": 276.159,
+      "en": "I know in your computer you have olemma to do that we are we just run this",
+      "zh": "所以你們電腦上應該都有了。只需要執行這個"
+    },
+    {
+      "start": 276.15999999999997,
+      "end": 288.84000000000003,
+      "en": "olemma creates the name of the model here guys probably you will change it let me show",
+      "zh": "ollama create，再加上模型名稱。這個名稱你們可能會改，我示範一下。"
+    },
+    {
+      "start": 288.84000000000003,
+      "end": 299.08,
+      "en": "you olemma model name is after one model so you want to use in this way if you",
+      "zh": "這裡的 Ollama 模型名稱是 Abdurrahman model。如果想用別的名稱，"
+    },
+    {
+      "start": 299.079,
+      "end": 309.039,
+      "en": "change this one it will use olemma model name automatically so the name here is also",
+      "zh": "改這裡就會自動套用到其他地方。所以這裡的名稱"
+    },
+    {
+      "start": 309.039,
+      "end": 317.759,
+      "en": "will be different why then we are printing olemma create after a month model we are using",
+      "zh": "也會不同。這裡印出的 ollama create Abdurrahman model，使用的"
+    },
+    {
+      "start": 317.759,
+      "end": 330.439,
+      "en": "this part olemma create olemma model name but don't worry about that if you are using for",
+      "zh": "就是這個 ollama_model_name 變數。不用擔心，如果你使用"
+    },
+    {
+      "start": 330.439,
+      "end": 338.12,
+      "en": "example Mary model that part you will see here Mary model or you can of course you can use more",
+      "zh": "Mary model，這裡也會顯示 Mary model。當然也可以取更有"
+    },
+    {
+      "start": 338.12,
+      "end": 351.12,
+      "en": "creative model names I just use this one okay and quantize here q4 guys it's familiar with us",
+      "zh": "創意的名字，我只是用這個。而 quantize 這裡是 q4，應該很熟悉了，"
+    },
+    {
+      "start": 351.12,
+      "end": 368.759,
+      "en": "we are quantizing those weights in orbit as to why I trained model differently before on that",
+      "zh": "就是把權重量化成 4 bits。另外，我重新訓練過模型，與先前影片的設定不同，"
+    },
+    {
+      "start": 368.759,
+      "end": 375.8,
+      "en": "video I will add this item file as a resource so maybe some of you will realize that in that",
+      "zh": "我會將這個 Python 檔案放在資源中。有些人可能注意到，先前那支"
+    },
+    {
+      "start": 375.8,
+      "end": 390,
+      "en": "video explain to why we are using this Laura ranking 16 but now we are using 64 guys here we let",
+      "zh": "影片解釋為什麼 LoRA rank 使用 16，但現在改成 64。這裡讓"
+    },
+    {
+      "start": 390,
+      "end": 402,
+      "en": "the model just orbit a little more to our data set because we are using here because we are",
+      "zh": "模型對資料集稍微多擬合一些，因為"
+    },
+    {
+      "start": 402,
+      "end": 419.8,
+      "en": "quantizing for to orbit while we are training here we are using 16 feet below 16 so before like in",
+      "zh": "現在會量化成 4 bits；訓練時計算則使用 bfloat16。"
+    },
+    {
+      "start": 419.8,
+      "end": 429.519,
+      "en": "the first or second video of this section we learned how we save these weights these numbers in",
+      "zh": "這一章前兩支影片，已經介紹權重與數字如何儲存在"
+    },
+    {
+      "start": 429.519,
+      "end": 445.079,
+      "en": "the RAM so I hope you still remember that we quantize a value a number from 16 feet below 16 to",
+      "zh": "RAM，應該還記得。把一個數值從 16 bit 的 bfloat16 量化成"
+    },
+    {
+      "start": 445.079,
+      "end": 458.24,
+      "en": "four bit we are making the value making the number roughly so we are missing the precision because of",
+      "zh": "4 bits 時，會讓數字變得比較粗略，失去部分精確度。因此，"
+    },
+    {
+      "start": 458.24,
+      "end": 472.479,
+      "en": "that guys I tried before then we try 16 here and not train very well like the laws was like 0.1",
+      "zh": "我之前使用 rank 16，而且訓練程度沒那麼高，training loss 大約是 0.1，"
+    },
+    {
+      "start": 472.48,
+      "end": 483.36,
+      "en": "the training laws the answer we get after completing everything and to use allama here when I ask",
+      "zh": "完成整個轉換後，在 Ollama 裡取得的答案，"
+    },
+    {
+      "start": 483.36,
+      "end": 494.8,
+      "en": "this kind of question the answer has many problems why when we train and when we use those weights with",
+      "zh": "對這類問題會有很多問題。為什麼？因為訓練及使用權重時，"
+    },
+    {
+      "start": 494.8,
+      "end": 505.24,
+      "en": "people of 16 when we have all the precision all the knowledge we get result but when we make this",
+      "zh": "bfloat16 保留了較完整的精確度與資訊，可以取得結果；但合併之後，"
+    },
+    {
+      "start": 505.24,
+      "end": 519.24,
+      "en": "merging and then with allama then we quantize it before with we are losing little knowledge so to make",
+      "zh": "再透過 Ollama 量化成 4 bits，就會失去一些資訊。因此為了"
+    },
+    {
+      "start": 519.24,
+      "end": 530,
+      "en": "this balance while training it's better to make the model a little more like memorize learn deeply",
+      "zh": "取得平衡，訓練時最好讓模型多學一些，甚至稍微記住"
+    },
+    {
+      "start": 530,
+      "end": 543.399,
+      "en": "our data set so to do that we are using 64 here what what are these numbers before when we use 16 we are",
+      "zh": "資料集。所以這裡使用 64。這些數字是什麼？之前用 16 時，"
+    },
+    {
+      "start": 543.399,
+      "end": 557.799,
+      "en": "just using new 16 numbers to optimize them to learn new data with 64 we will use 64 different numbers for",
+      "zh": "只使用較少的新係數來最佳化、學習新資料；改成 64，則每層有更多不同的數值。"
+    },
+    {
+      "start": 557.799,
+      "end": 565.959,
+      "en": "each layer so they are using more numbers to describe our new knowledge because of that when we",
+      "zh": "也就是用更多係數來描述新知識，因此"
+    },
+    {
+      "start": 566.519,
+      "end": 578.639,
+      "en": "quantize we don't lose much much knowledge because in this way we have much more numbers to describe our new",
+      "zh": "量化時不會損失那麼多資訊，因為有更多數字來描述新的"
+    },
+    {
+      "start": 578.639,
+      "end": 587.4,
+      "en": "data set I have to understand the logic guys if you don't understand please estimate I can still explain again here",
+      "zh": "資料集。希望你們理解這個邏輯；如果不懂，請問我，我還能再解釋。"
+    },
+    {
+      "start": 587.399,
+      "end": 598.279,
+      "en": "additionally I used early step threshold like 30% so what was that we get the minimum relation",
+      "zh": "此外，我將 early stop threshold 改成大約 30%。那是什麼？我們會取得最低的 validation"
+    },
+    {
+      "start": 598.279,
+      "end": 612.559,
+      "en": "laws and before it was 20% if it is increase as the 20% more than the best one the minimum one now I",
+      "zh": "loss，之前設定的是高於最佳值 20% 時停止。現在我"
+    },
+    {
+      "start": 612.559,
+      "end": 623.519,
+      "en": "just increase it not 20% 30% so I let the model just a little overpretting which means learn much more",
+      "zh": "把它從 20% 增加到 30%，允許模型多一點過度擬合，也就是多學一些"
+    },
+    {
+      "start": 623.519,
+      "end": 640.319,
+      "en": "our data set so I just changed this part I didn't change others so and again I will add this final",
+      "zh": "這份資料。我只改了這部分，其他都沒動。最終的"
+    },
+    {
+      "start": 640.319,
+      "end": 652.24,
+      "en": "Python file to the as a resource to that video which I explain how we trained the model so just use the same",
+      "zh": "Python 檔案也會附在介紹訓練的那支影片資源中，使用那份"
+    },
+    {
+      "start": 652.24,
+      "end": 665.279,
+      "en": "Python file okay guys now we train the model and when we you just copy this one",
+      "zh": "檔案即可。好，現在模型訓練好了，複製這個指令，"
+    },
+    {
+      "start": 667.84,
+      "end": 675.759,
+      "en": "and come here here on python if you use python guys you can come terminal here",
+      "zh": "回到這裡。如果使用這個 Python 開發環境，可以在這裡開啟終端機。"
+    },
+    {
+      "start": 676.08,
+      "end": 687.439,
+      "en": "also if you don't do that if you don't want to do that just type here cmd open the console",
+      "zh": "如果不想這樣，也可以直接輸入 cmd，開啟主控台。"
+    },
+    {
+      "start": 691.2,
+      "end": 704.639,
+      "en": "but it's better to have terminal here because we need to open it in the same folder this is the one",
+      "zh": "不過在這裡開終端機比較方便，因為需要在同一個資料夾執行。"
+    },
+    {
+      "start": 704.639,
+      "end": 715.519,
+      "en": "way but if you want to use cmd just open your folder guys and come here over that type cmd there",
+      "zh": "如果要使用 cmd，就開啟模型資料夾，在上面的路徑列輸入 cmd，"
+    },
+    {
+      "start": 716.96,
+      "end": 725.199,
+      "en": "in this way you will open console on that folder and copy that one",
+      "zh": "就能在該資料夾開啟主控台。然後複製這段，"
+    },
+    {
+      "start": 726.08,
+      "end": 731.279,
+      "en": "in this way okay",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 732.079,
+      "end": 742.719,
+      "en": "olemma itself will quantize our models into for width it will take a few minutes",
+      "zh": "Ollama 會自行將模型量化成 4 bits，會花幾分鐘。"
+    },
+    {
+      "start": 742.8,
+      "end": 744.8,
+      "en": "okay",
+      "zh": "好。"
+    },
+    {
+      "start": 752.8,
+      "end": 754.48,
+      "en": "here you can see the process",
+      "zh": "這裡能看到處理進度。"
+    },
+    {
+      "start": 760.8,
+      "end": 769.279,
+      "en": "okay guys now we have the model and which means that we can run this model with olemma",
+      "zh": "好，現在模型建立好了，代表可以用 Ollama 執行它。"
+    },
+    {
+      "start": 770,
+      "end": 772.319,
+      "en": "here",
+      "zh": "就在這裡。"
+    },
+    {
+      "start": 776.639,
+      "end": 787.12,
+      "en": "we run this and then now we can run this model with olemma because this model is in our local",
+      "zh": "執行這個指令後，現在能透過 Ollama 使用模型，因為它已經在本機。"
+    },
+    {
+      "start": 787.12,
+      "end": 794.32,
+      "en": "right right now just copy that one olemma run okay",
+      "zh": "現在只需要複製 ollama run 這段。"
+    },
+    {
+      "start": 797.76,
+      "end": 801.68,
+      "en": "olemma run after a month model because we are",
+      "zh": "ollama run Abdurrahman model，因為我們"
+    },
+    {
+      "start": 803.76,
+      "end": 810.72,
+      "en": "create this olemma model with the name with after a month model if you have different model name",
+      "zh": "建立 Ollama 模型時使用這個名稱。如果使用其他模型名稱，"
+    },
+    {
+      "start": 810.72,
+      "end": 822.32,
+      "en": "you will just use that name olemma run the name of the model let me type enter here we can ask questions with",
+      "zh": "就改成 ollama run 加上你的模型名稱。按下 Enter 後，就能提問，"
+    },
+    {
+      "start": 826.159,
+      "end": 833.919,
+      "en": "after a month as you can see we quickly get answer but now still this model is on",
+      "zh": "例如問 Abdurrahman。你們看，很快就得到答案。但目前模型仍然只在"
+    },
+    {
+      "start": 835.36,
+      "end": 841.12,
+      "en": "computer now what you can see that we used olemma locally and we just",
+      "zh": "自己的電腦上。現在做的是在本機使用 Ollama，"
+    },
+    {
+      "start": 841.279,
+      "end": 853.919,
+      "en": "convert our model into an and quantize it in a version which olemma can run that's all",
+      "zh": "把模型轉換並量化成 Ollama 可以執行的格式，僅此而已。"
+    },
+    {
+      "start": 856,
+      "end": 863.36,
+      "en": "so and now locally we can use olemma to run our model it's also a good step",
+      "zh": "所以已經能透過本機 Ollama 執行自己的模型，這也是很好的進展。"
+    },
+    {
+      "start": 863.519,
+      "end": 874.8,
+      "en": "what can we do that what can we do now we also can use olemma library with python to run this model",
+      "zh": "現在還能做什麼？也可以使用 Python 的 Ollama 套件執行這個模型。"
+    },
+    {
+      "start": 876.32,
+      "end": 884.56,
+      "en": "so in that way we can run this model quickly because let me use onslaught as you can see",
+      "zh": "這樣能很快執行。相較之下，使用 Unsloth 時，你們應該多數都發現，"
+    },
+    {
+      "start": 886.24,
+      "end": 892.56,
+      "en": "most of you I think realize that when we run the model first the model is just",
+      "zh": "首次執行模型時，"
+    },
+    {
+      "start": 893.44,
+      "end": 902.56,
+      "en": "arranging these weights and adapters so at the beginning it takes like around one",
+      "zh": "會先安排權重與轉接器，所以剛開始可能需要大約"
+    },
+    {
+      "start": 902.56,
+      "end": 909.68,
+      "en": "minutes to get answer but a bit olemma we don't need to wait that we wait for it",
+      "zh": "一分鐘才能取得回答；用 Ollama 就不需要等那麼久。"
+    },
+    {
+      "start": 910.879,
+      "end": 920.96,
+      "en": "oh yes now how we now we have a model which olemma can run now how we upload this model",
+      "zh": "好，現在有 Ollama 可以執行的模型，要怎麼上傳？"
+    },
+    {
+      "start": 921.68,
+      "end": 928.48,
+      "en": "now we have an after-run one model how we upload this model to olemma website in this way",
+      "zh": "現在有這個模型，怎麼傳到 Ollama 網站，讓"
+    },
+    {
+      "start": 929.28,
+      "end": 936.8,
+      "en": "others can download our model and use on their computer do that guys again here",
+      "zh": "其他人下載到自己的電腦使用？這裡同樣會在"
+    },
+    {
+      "start": 937.759,
+      "end": 946.16,
+      "en": "I'm printing in this python file like 16.py here you will see that first we need to",
+      "zh": "Python 檔案中印出步驟，例如這個 16.py。首先需要"
+    },
+    {
+      "start": 946.639,
+      "end": 957.439,
+      "en": "sign up on olemma.com again I think all of you already sign up to because to download olemma",
+      "zh": "到 ollama.com 註冊。我想你們應該已經註冊，因為我記得下載 Ollama"
+    },
+    {
+      "start": 957.439,
+      "end": 965.199,
+      "en": "to your computer I remember it's you have to sign up but if you don't just click on it",
+      "zh": "到電腦時，需要先註冊。如果還沒有，就點這裡，"
+    },
+    {
+      "start": 967.039,
+      "end": 975.679,
+      "en": "here just click on it if you will directly go to website if you didn't sign up",
+      "zh": "會直接開啟網站；還沒註冊的話，"
+    },
+    {
+      "start": 976.559,
+      "end": 980.159,
+      "en": "you will you can do that later",
+      "zh": "稍後可以完成。"
+    },
+    {
+      "start": 985.36,
+      "end": 997.919,
+      "en": "after sign up you just need to login to olemma on the console just copy olemma login and come to",
+      "zh": "註冊後，需要在主控台登入 Ollama。複製 ollama login，來到"
+    },
+    {
+      "start": 998,
+      "end": 1012.159,
+      "en": "here you guys we are chatting with olemma right how we enter we are just typing slash and buy",
+      "zh": "這裡。目前還在與模型對話，要怎麼離開？輸入 /bye。"
+    },
+    {
+      "start": 1013.439,
+      "end": 1025.119,
+      "en": "now we stop using the model now olemma login when we press enter guys now I already",
+      "zh": "現在停止使用模型，再執行 ollama login，按下 Enter。我目前已經"
+    },
+    {
+      "start": 1025.679,
+      "end": 1036.879,
+      "en": "sign it after one taking but you when you do this the olemma page will open",
+      "zh": "以自己的帳號登入；你們執行時，會開啟 Ollama 網頁，"
+    },
+    {
+      "start": 1039.199,
+      "end": 1048.799,
+      "en": "will open and you will enter olemma with your knowledge here and after that",
+      "zh": "再輸入自己的登入資訊。完成後，"
+    },
+    {
+      "start": 1048.879,
+      "end": 1061.039,
+      "en": "then you enter there you will see you will see here it's already signed in and after that come",
+      "zh": "這裡就會顯示已登入。接著回到"
+    },
+    {
+      "start": 1061.039,
+      "end": 1076.96,
+      "en": "here guys we will take model the olemma username just before that here we will you will you need to",
+      "zh": "這裡，我們會標記模型。在那之前，需要知道自己的 Ollama 使用者名稱。"
+    },
+    {
+      "start": 1077.519,
+      "end": 1089.92,
+      "en": "know what's your username know that on the right upside just click on your profile and click on",
+      "zh": "在右上角點選個人資料，"
+    },
+    {
+      "start": 1089.92,
+      "end": 1100.079,
+      "en": "here for example this is my email to use to use sign in and over that I have a username this is my",
+      "zh": "例如這是我登入用的電子郵件，上面則有使用者名稱，這個就是"
+    },
+    {
+      "start": 1100.079,
+      "end": 1119.119,
+      "en": "username guys just copy this one and we will use here so how to do that just copy this one and",
+      "zh": "帳號名稱。將它複製，稍後會用到。怎麼做？先複製這個，"
+    },
+    {
+      "start": 1119.679,
+      "end": 1136.879,
+      "en": "okay let's come here and for example olemma cp and we will change this part come here copy this one",
+      "zh": "回到這裡，例如 ollama cp，我們要改這個部分。"
+    },
+    {
+      "start": 1138.879,
+      "end": 1146.319,
+      "en": "and replace your username after one taking you for five and copy this part and come to",
+      "zh": "將這裡替換成你的使用者名稱。我這裡是自己的帳號，再複製這段，"
+    },
+    {
+      "start": 1149.199,
+      "end": 1162,
+      "en": "that here here and we will do this and here copy it after one model too after one taking three four",
+      "zh": "回到這裡。這個指令會把原本的模型複製成"
+    },
+    {
+      "start": 1162,
+      "end": 1170.479,
+      "en": "five after one model so we change this and we copy the model into this one and then",
+      "zh": "「使用者名稱／模型名稱」這個形式。"
+    },
+    {
+      "start": 1170.559,
+      "end": 1185.519,
+      "en": "to push the model guys we are just using olemma push again username you already know username just",
+      "zh": "接著要推送模型，就使用 ollama push，再加上使用者名稱，剛才已經知道了，"
+    },
+    {
+      "start": 1187.68,
+      "end": 1188.48,
+      "en": "use this one",
+      "zh": "就使用這個指令。"
+    },
+    {
+      "start": 1188.48,
+      "end": 1203.12,
+      "en": "here you will change I'm also using this one guys you also can while watching video on the",
+      "zh": "這些地方都需要修改。我在 Python 檔案裡也寫好了，你們觀看影片時，"
+    },
+    {
+      "start": 1204.4,
+      "end": 1211.759,
+      "en": "python file you will see this one and you just change this model name and this",
+      "zh": "會看到只要改這個模型名稱，以及這裡的"
+    },
+    {
+      "start": 1212.559,
+      "end": 1224.24,
+      "en": "is your account name here directly and copy it first it when you run this line you guys",
+      "zh": "帳號名稱，再複製執行。第一次執行時，"
+    },
+    {
+      "start": 1226.24,
+      "end": 1233.759,
+      "en": "it will take time because it's like around three jica white and but we saved it in four",
+      "zh": "會花一點時間，因為檔案大約是 3 GB。不過我們已經存成"
+    },
+    {
+      "start": 1234.319,
+      "end": 1245.279,
+      "en": "bit quantized it forward I remember it's around one jica white so it will take time depends on your",
+      "zh": "4 bit 量化格式，印象中大約是 1 GB，所以耗時取決於"
+    },
+    {
+      "start": 1245.279,
+      "end": 1256.079,
+      "en": "internet upload speed I don't do it now because I already did did that I don't want to have any",
+      "zh": "網路上傳速度。我現在不再執行，因為之前已經做過，不想"
+    },
+    {
+      "start": 1256.079,
+      "end": 1263.039,
+      "en": "problem with olemma because it's all same but you won't have any problem guys after that",
+      "zh": "讓相同內容在 Ollama 上出現問題。不過你們操作應該不會有問題。"
+    },
+    {
+      "start": 1265.199,
+      "end": 1276.319,
+      "en": "and you do this you will see your model on your profile on olemma to run it you just use olemma run",
+      "zh": "完成後，就能在 Ollama 的個人頁面看見模型。要執行，就使用 ollama run，"
+    },
+    {
+      "start": 1276.399,
+      "end": 1287.439,
+      "en": "username after our model that's why here I am running the model using olemma run after I'm taking",
+      "zh": "加上「使用者名稱／模型名稱」。這也是我在這裡使用自己帳號"
+    },
+    {
+      "start": 1287.439,
+      "end": 1295.439,
+      "en": "345 so this will be different and this will be different for you you just run in this way and",
+      "zh": "執行模型的原因。你們的帳號名稱、模型名稱都會不同，但照這個方式"
+    },
+    {
+      "start": 1295.44,
+      "end": 1311.44,
+      "en": "directly you start to use that model on your computer and also others can see can find your model",
+      "zh": "就能直接在電腦上使用，其他人也能在 Ollama 找到"
+    },
+    {
+      "start": 1311.44,
+      "end": 1320.88,
+      "en": "on olemma guys okay so I hope you understand the logic if you have any question please ask me",
+      "zh": "你的模型。希望你們理解了，有問題請隨時問我。"
+    },
+    {
+      "start": 1320.88,
+      "end": 1329.28,
+      "en": "everything you need you can find here and you just directly run the code you don't need to worry about",
+      "zh": "需要的內容都在這裡，可以直接執行程式碼，不用太擔心，"
+    },
+    {
+      "start": 1329.28,
+      "end": 1337.84,
+      "en": "that worry about anything and just change this model name of course this will be your",
+      "zh": "只要修改這個模型名稱，當然它會成為你的"
+    },
+    {
+      "start": 1339.2,
+      "end": 1343.92,
+      "en": "official name for you okay see you in the next video guys bye bye",
+      "zh": "正式模型名稱。好，下一支影片見，掰掰。"
+    }
+  ]
+}

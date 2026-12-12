@@ -1,0 +1,415 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55063821",
+  "title": "41 Embedding the Inputs",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e55a114becd72f99947d3b4333fcf4766fec3dc2340fd6a08c94b3aea5e7343f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "Hello guys, welcome again. In this video guys we will learn how we embedding these inputs.",
+      "zh": "大家好，歡迎回來。這支影片要學習如何對輸入做嵌入。"
+    },
+    {
+      "start": 8,
+      "end": 13,
+      "en": "Before that, in the previous video we learned we have a dictionary, right?",
+      "zh": "在那之前，上一支影片提過，我們有一份字典，對吧？"
+    },
+    {
+      "start": 13,
+      "end": 25,
+      "en": "It's a tokenizer, what it does. It is doing like it's converting words to integers.",
+      "zh": "那就是 tokenizer，它會把詞語轉成整數。"
+    },
+    {
+      "start": 25,
+      "end": 36,
+      "en": "And we are using those numbers as indexes, like from 0 to let me check again 49153.",
+      "zh": "我們把這些數字當成索引，從 0 到，讓我再確認一下，49,153。"
+    },
+    {
+      "start": 36,
+      "end": 49,
+      "en": "Maybe some of you asked this question, okay, we have many numbers, but just describing them with integers with just one number, we are losing the meaning.",
+      "zh": "有些人可能會問：用一個整數、一個數字描述一個詞，會不會失去原本的語意？"
+    },
+    {
+      "start": 49,
+      "end": 61,
+      "en": "For example, if we have two words like running and walking, they are closed, the meaning is closed each other.",
+      "zh": "例如 running 和 walking 這兩個詞，意思彼此接近。"
+    },
+    {
+      "start": 61,
+      "end": 71,
+      "en": "And for example, the other two words good and bad, they are very different from each other in some way.",
+      "zh": "但 good 和 bad，在某些方面又有很大的差別。"
+    },
+    {
+      "start": 71,
+      "end": 81,
+      "en": "So when we describe them just to one number, like 1 to 2 for, because like this, we are losing this value.",
+      "zh": "如果只各用一個數字，例如 1、2、4 來描述，就會失去這些資訊。"
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "en": "And it's important for the LLM to predict the next word.",
+      "zh": "而這些資訊，對 LLM 預測下一個詞很重要。"
+    },
+    {
+      "start": 90,
+      "end": 98,
+      "en": "So this guys, we are using embedding. Actually we did this before. I hope all of you still remember that.",
+      "zh": "所以我們會使用嵌入。其實之前做過了，希望你們還記得。"
+    },
+    {
+      "start": 98,
+      "end": 110,
+      "en": "For example, when we chat with long text, what we were doing, we are splitting long text in chunks in small programs, small text.",
+      "zh": "例如與長篇文字對話時，我們會把長文字切成小區塊、小段落。"
+    },
+    {
+      "start": 110,
+      "end": 117,
+      "en": "And then we are vectorizing, we are converting those words into vector.",
+      "zh": "接著向量化，把那些文字轉成向量。"
+    },
+    {
+      "start": 117,
+      "end": 129,
+      "en": "Here vector means maybe some of you like is not good at math. Just describe one text, here we will describe one number with many numbers.",
+      "zh": "有些人可能不熟悉數學。這裡的向量，簡單說就是用很多個數字來描述一個文字或一個數值。"
+    },
+    {
+      "start": 129,
+      "end": 140,
+      "en": "So we are just using those numbers in like matrix version, and we call it vector. So there is no magic or very specific, very complex thing here.",
+      "zh": "把這些數字排成一個陣列形式，就稱為向量。所以並沒有什麼魔法或特別複雜的東西。"
+    },
+    {
+      "start": 140,
+      "end": 155,
+      "en": "So when we describe one word or one program with many numbers, if the number of those numbers, here we will use 2048.",
+      "zh": "用很多個數字描述一個詞或一段文字時，這些數字的數量，在這裡會是 2,048 個。"
+    },
+    {
+      "start": 155,
+      "end": 164,
+      "en": "It means that we can describe that number better. If we have less number, we can describe that much.",
+      "zh": "有更多數字，就能更完整地描述它；數字較少，能描述的程度就比較有限。"
+    },
+    {
+      "start": 164,
+      "end": 168,
+      "en": "So it's directly affect the capacity.",
+      "zh": "因此這會直接影響模型的能力。"
+    },
+    {
+      "start": 168,
+      "end": 176,
+      "en": "So what's the advantage of vectorizing before you still remember that?",
+      "zh": "還記得向量化有什麼好處嗎？"
+    },
+    {
+      "start": 176,
+      "end": 189,
+      "en": "If those text are much more related, the distance between those two vectors are smaller.",
+      "zh": "文字越相關，這兩個向量之間的距離就越小。"
+    },
+    {
+      "start": 189,
+      "end": 203,
+      "en": "So we get a number from 021. So if they are close, it will each other, those text. That number, we were using spaces.",
+      "zh": "我們會得到一個 0 到 1 之間的數值，判斷文字彼此是否接近。之前用的是 spaCy"
+    },
+    {
+      "start": 203,
+      "end": 220,
+      "en": "Library for that, here is also same logic. So the number get close to 1, like 0.99. If it is like that, that means those two text are close. The meaning is close to each other.",
+      "zh": "套件，這裡邏輯也一樣。數值越接近 1，例如 0.99，就表示兩段文字的語意越相近。"
+    },
+    {
+      "start": 220,
+      "end": 239,
+      "en": "We also have that guys, we have a matrix. First, we have a prompt, we have a sentence, and the whole example has words. And for each word, we are converting it to IDs.",
+      "zh": "這裡也一樣，會有一個矩陣。首先有一段提示詞、一個句子，每個例子裡都有詞語，而每個詞會轉成 ID。"
+    },
+    {
+      "start": 239,
+      "end": 249,
+      "en": "In the previous video we learned, now we have IDs as inputs. But for the LLL, for the model, it's still not enough.",
+      "zh": "上一支影片已經學過，現在輸入是一串 ID；但對 LLM、對模型而言，仍然不夠。"
+    },
+    {
+      "start": 249,
+      "end": 257,
+      "en": "Then we have, you can consider it as a, we have a large matrix.",
+      "zh": "接著可以想像，我們有一個很大的矩陣。"
+    },
+    {
+      "start": 257,
+      "end": 276,
+      "en": "So we are using, here also guys, in this function, I am printing the configuration of the model. Here we have some parameters. The vocabulary size, in the previous video also we learned that. For tokens, we are using, it's a size of the dictionary.",
+      "zh": "這個函式也會印出模型設定。這裡有一些參數，例如上一支影片學過的 vocabulary_size，也就是字典中的詞元數。"
+    },
+    {
+      "start": 276,
+      "end": 291,
+      "en": "And some words we have in the dictionary, and hidden size, the second parameter we are using. These guys, shows us the numbers, how many numbers we have in one letter.",
+      "zh": "還有第二個參數 hidden_size，它表示一個向量裡有多少個數字。"
+    },
+    {
+      "start": 291,
+      "end": 312,
+      "en": "So for each word, we will have one letter, and that vector has 2048 numbers. So with that matrix, you can, here, we call it like embed tokens here, embedding tokens, embedding, we call this, it's a technical term here.",
+      "zh": "每個詞會對應一個向量，而向量裡有 2,048 個數值。這個矩陣在這裡叫做 embed_tokens，也就是詞元嵌入，這是相關的技術名詞。"
+    },
+    {
+      "start": 312,
+      "end": 327,
+      "en": "And shape of this matrix guys like this. So first number of the vocabulary, the second one, the size of the, here hidden size.",
+      "zh": "矩陣形狀是這樣：第一個維度是詞彙表大小，第二個維度是 hidden_size。"
+    },
+    {
+      "start": 327,
+      "end": 347,
+      "en": "In the next video guys, we will talk about later, for example, we will use hidden, here, attention, self attention mechanism, maybe some of you already heard it. And later, also we have a position embedding for the model, which word, the position of which word is also important.",
+      "zh": "下一支影片還會談到 self-attention，也就是自注意力機制，你們有些人可能聽過。另外還有位置嵌入，因為詞語出現在哪個位置也很重要。"
+    },
+    {
+      "start": 347,
+      "end": 364,
+      "en": "So we are also giving that to model, but I'm planning to do that one video for one parameter here. Now let's understand why we are vectorizing these numbers, and how we do that.",
+      "zh": "所以也要把位置資訊提供給模型。不過我打算每支影片談一個參數，現在先理解為什麼要把數字向量化，以及怎麼做。"
+    },
+    {
+      "start": 364,
+      "end": 380,
+      "en": "It's also kind of dictionary guys, it's not, there is no any formulation behind it. While training as tokenizer, it's a dictionary and for each word, we have one number, right?",
+      "zh": "它也像一份字典，背後不是用某個公式即時計算。就像分詞器是一份字典，每個詞都對應一個數字，對吧？"
+    },
+    {
+      "start": 380,
+      "end": 401,
+      "en": "So these matrix after training, we have a matrix, the raw numbers of these matrix, it kills the number of words, it is 49,153. And the column numbers are 2048.",
+      "zh": "模型訓練完成後，會有這個矩陣；列數等於詞元數，也就是 49,153，而欄數是 2,048。"
+    },
+    {
+      "start": 401,
+      "end": 413,
+      "en": "And you remember tokenizer gave us one number, right? For example, for start, where were that? Here.",
+      "zh": "還記得 tokenizer 會給我們一個數字嗎？例如表示開始的詞元，在這裡。"
+    },
+    {
+      "start": 413,
+      "end": 430,
+      "en": "Okay, here, like I'm start, for like beginning of the segment, we are using ID one, right? It is, it is actually that one is index for that matrix.",
+      "zh": "例如 im_start，也就是區段開始，我們使用 ID 1。這個數字其實就是矩陣的索引。"
+    },
+    {
+      "start": 430,
+      "end": 449,
+      "en": "So zero index is the first row index one is the second row. The four days I am start text for model, we are actually giving to two thousand forty eight numbers.",
+      "zh": "索引 0 是第一列，索引 1 是第二列。所以對模型而言，im_start 實際上會對應到 2,048 個數字。"
+    },
+    {
+      "start": 449,
+      "end": 462,
+      "en": "And those numbers coming from the second row, that matrix, that matrix is same, we are not changing when we ask the question.",
+      "zh": "這些數字來自矩陣的第二列。這個矩陣是固定的，不會在每次提問時改變。"
+    },
+    {
+      "start": 462,
+      "end": 486,
+      "en": "Those numbers are optimized are updated while training. So while training, the model update time and in that way, similar words, vectors are getting similar and very different words, vectors are very different.",
+      "zh": "這些數值是在訓練時更新、最佳化的。訓練讓相似詞的向量變得接近，差異很大的詞則有差異很大的向量。"
+    },
+    {
+      "start": 486,
+      "end": 512,
+      "en": "Here, where different means that the numbers in that vector are different. And here, actually two thousand forty eight is the dimension of that vector, you can simply think in the, for example, in like high school physics, we are just learning two dimension X and Y to use a matrix to use to show a vector.",
+      "zh": "這裡的差異指向量裡的數值不同。而 2,048 是向量的維度。就像高中物理可能學過用 X、Y 兩個維度表示向量，"
+    },
+    {
+      "start": 512,
+      "end": 522,
+      "en": "Here, two thousand forty eight means we have two thousand forty eight dimensions to describe that vector.",
+      "zh": "這裡則用 2,048 個維度描述一個向量。"
+    },
+    {
+      "start": 522,
+      "end": 540,
+      "en": "Okay, guys, here, for example, before I showed hello world, what is the ID for this one? Hello is nineteen thousand five hundred fifty six and world with nine hundred and five.",
+      "zh": "例如之前示範的 Hello world，它們的 ID 是多少？Hello 是 19,556，world 是 905。"
+    },
+    {
+      "start": 540,
+      "end": 559,
+      "en": "These are numbers we get from tokenizer, then these we are using these numbers as index and get the vectors those two thousand forty eight numbers from that matrix and they are like this.",
+      "zh": "這是從 tokenizer 取得的數字，接著把它們當成索引，從矩陣中取出各自包含 2,048 個數字的向量，像這樣。"
+    },
+    {
+      "start": 559,
+      "end": 572,
+      "en": "For example, for hello, actually, we are giving the model these numbers, not just ninety thousand five hundred fifty six.",
+      "zh": "所以 Hello 實際交給模型的，是這些數字，而不只是單一 ID。"
+    },
+    {
+      "start": 572,
+      "end": 585,
+      "en": "Here, first eight dimensions here, first eight values and then we have still two thousand forty more numbers.",
+      "zh": "這裡列出前 8 個維度，也就是前 8 個值，後面還有 2,040 個數字。"
+    },
+    {
+      "start": 585,
+      "end": 597,
+      "en": "And here, actually, we just describe one word with two thousand forty eight numbers, guys, just learn this.",
+      "zh": "重點就是，用 2,048 個數字描述一個詞。"
+    },
+    {
+      "start": 597,
+      "end": 603,
+      "en": "So with these much numbers, we can describe one word very well.",
+      "zh": "用這麼多數字，就能很完整地描述一個詞。"
+    },
+    {
+      "start": 603,
+      "end": 612,
+      "en": "Of course, some this model just using two thousand forty eight numbers, but it's not a must.",
+      "zh": "當然，這個模型使用 2,048 個數字，但並不是一定要這麼多。"
+    },
+    {
+      "start": 612,
+      "end": 623,
+      "en": "So the different models can use different sizes, but if you increase these numbers, you can describe one word you play.",
+      "zh": "不同模型可以使用不同大小；增加數量，就能更仔細地描述一個詞，"
+    },
+    {
+      "start": 623,
+      "end": 641,
+      "en": "So that model can understand better, but the disadvantage is in the previous videos, we talk about that each number, while we are asking questions or training, each number takes places on our, our computer.",
+      "zh": "讓模型理解得更好。不過缺點是，前面的影片談過，每個數字在提問或訓練時，都會佔用電腦空間。"
+    },
+    {
+      "start": 641,
+      "end": 652,
+      "en": "So for these numbers, we are using like B here, B float 16, it means 16 bit, it takes place.",
+      "zh": "這些數字例如使用 bfloat16，也就是 16 bits，都需要空間。"
+    },
+    {
+      "start": 652,
+      "end": 666,
+      "en": "So if you use two thousand, like four thousand ninety six, if you take two times more places, we have this advantage.",
+      "zh": "如果改用 4,096 個數值，就會佔用兩倍空間，這是它的缺點。"
+    },
+    {
+      "start": 666,
+      "end": 683,
+      "en": "If you use less numbers, okay, you will get much more place, pretty, but it will reduce the capacity of the LNM to understand the meaning of that word.",
+      "zh": "如果使用更少數字，能空出更多空間，但 LLM 理解詞義的能力也會降低。"
+    },
+    {
+      "start": 683,
+      "end": 691,
+      "en": "Of course, like in every engineering guys, we have advantage and disadvantage.",
+      "zh": "就像所有工程問題，都有優缺點需要取捨。"
+    },
+    {
+      "start": 691,
+      "end": 696,
+      "en": "So as I know, most of the models are using two thousand forty eight.",
+      "zh": "據我所知，大部分模型使用 2,048。"
+    },
+    {
+      "start": 696,
+      "end": 706,
+      "en": "Okay, now I hope you understand clearly what's the embedding and why we need that, because if you just use those numbers, those integers, we lose many meanings.",
+      "zh": "好，希望你們現在清楚理解嵌入是什麼，以及為什麼需要它。因為若只使用那些整數，就會失去很多語意。"
+    },
+    {
+      "start": 706,
+      "end": 718,
+      "en": "Now we have these embedding, but again, this is still not enough because for a lens, actually for language,",
+      "zh": "現在有了嵌入，但仍然不夠。因為對語言模型，或者對語言本身而言，"
+    },
+    {
+      "start": 718,
+      "end": 724,
+      "en": "that we are learning new language, what is the first thing we learned, it's grammar right?",
+      "zh": "我們學一種新語言時，最早學的是什麼？文法，對吧？"
+    },
+    {
+      "start": 724,
+      "end": 733,
+      "en": "So what's the grammar, why we, what we learned with grammar, the place, the position of the word.",
+      "zh": "文法教我們什麼？包括詞語的位置。"
+    },
+    {
+      "start": 733,
+      "end": 743,
+      "en": "Okay, we can memorize new words and we just place them randomly, but the result can be meaningless.",
+      "zh": "可以背很多新詞，但如果隨意排列，結果仍然可能毫無意義。"
+    },
+    {
+      "start": 743,
+      "end": 753,
+      "en": "So just knowing the words meaning is not enough to use that language, to understand that language.",
+      "zh": "所以只知道詞義，還不足以使用或理解這種語言。"
+    },
+    {
+      "start": 753,
+      "end": 767,
+      "en": "You also should know the position of these words, so with which positions it's meaningful, with which position it's not meaningful.",
+      "zh": "還必須知道詞語的位置，知道什麼排列有意義，什麼排列沒有意義。"
+    },
+    {
+      "start": 767,
+      "end": 778,
+      "en": "So in the next video guys, we learned how we also add position, these vectors, then we give the model as an input.",
+      "zh": "下一支影片會介紹如何把位置資訊加入這些向量，再提供給模型當作輸入。"
+    },
+    {
+      "start": 778,
+      "end": 788,
+      "en": "Actually now it's all of them is happening in the model, but we call it not before this neural networks.",
+      "zh": "其實這些步驟都發生在模型裡，只是我們先把它視為後面神經網路之前的處理。"
+    },
+    {
+      "start": 788,
+      "end": 797,
+      "en": "So we have many layers in that model, so this is the first, we can call it first layer after tokenizer.",
+      "zh": "模型裡有很多層，這可以稱為 tokenizer 之後的第一層。"
+    },
+    {
+      "start": 797,
+      "end": 800,
+      "en": "Okay, if you have any questions guys, please ask me.",
+      "zh": "好，有問題請隨時問我。"
+    },
+    {
+      "start": 800,
+      "end": 812,
+      "en": "I'm trying to explain as much as the tail possible, but if you still something, if you have something, you didn't understand clearly, please ask me.",
+      "zh": "我會盡量詳細說明，但如果仍有不清楚的地方，請一定要提問。"
+    },
+    {
+      "start": 812,
+      "end": 817,
+      "en": "I can, if necessary, I can show the additional videos to explain it.",
+      "zh": "有需要時，我也可以再補充影片解釋。"
+    },
+    {
+      "start": 817,
+      "end": 820,
+      "en": "Okay, see you in the next video guys, bye-bye.",
+      "zh": "好，下一支影片見，掰掰。"
+    }
+  ]
+}

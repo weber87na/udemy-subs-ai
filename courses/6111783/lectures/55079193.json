@@ -1,0 +1,745 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55079193",
+  "title": "42 What Happens End-to-End, and Adding Position to Vectors",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "476853f35753307288560e649b14630f04c0b5b3c4be5a94a5cf3f2e6bdc272d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.58,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.58,
+      "end": 12.8,
+      "en": "In this video guys, I want to talk about what's happening and to end from beginning to end to understand the LAMS logic.",
+      "zh": "這支影片想介紹從頭到尾的完整過程，幫助大家理解大型語言模型的邏輯。"
+    },
+    {
+      "start": 12.8,
+      "end": 23.24,
+      "en": "Because in the previous video we learned how we get in with tokens, but later we talked about we also need to add position.",
+      "zh": "上一支影片學過如何取得詞元嵌入，之後也提到還要加入位置資訊。"
+    },
+    {
+      "start": 23.239,
+      "end": 35.359,
+      "en": "Like in language we can't think that like a grammar, but in this LAMS, in most of the",
+      "zh": "在語言裡，可以把它想成文法。不過大多數現代"
+    },
+    {
+      "start": 35.359,
+      "end": 41.2,
+      "en": "modern LAMS, it's a little complex and there are maps behind it.",
+      "zh": "大型語言模型的作法比較複雜，背後也有數學運算。"
+    },
+    {
+      "start": 41.2,
+      "end": 47.759,
+      "en": "So before I was planning to teach you what's going on there, but it changed from model to",
+      "zh": "我原本打算詳細教這部分，但不同模型的作法會不同，"
+    },
+    {
+      "start": 47.759,
+      "end": 59.519,
+      "en": "model and I think it's much more deep to general learners because I think most of the",
+      "zh": "而且對一般學員來說可能太深入了。因為我想，大部分"
+    },
+    {
+      "start": 59.519,
+      "end": 69.64,
+      "en": "learner comes to this course to learn how to use LLAMS with Python and how we can apply,",
+      "zh": "學員是來學如何透過 Python 使用大型語言模型，以及如何"
+    },
+    {
+      "start": 69.64,
+      "end": 74.439,
+      "en": "how we can use those LLAMS to do useful projects.",
+      "zh": "運用它們完成有用的專案。"
+    },
+    {
+      "start": 74.439,
+      "end": 86.64,
+      "en": "So it's good to learn how we convert these texts into IDs and vectors, but I think it's",
+      "zh": "了解文字怎麼轉成 ID 和向量很好，但我覺得"
+    },
+    {
+      "start": 86.64,
+      "end": 97.15899999999999,
+      "en": "a good balance to keep here because if we further go deeper because there is no end to go deep.",
+      "zh": "在這裡保持適當的深度比較平衡，因為理論可以無止境地深入。"
+    },
+    {
+      "start": 97.15899999999999,
+      "end": 104,
+      "en": "Maybe some of you already interested in the architecture, LAMS and already know what's",
+      "zh": "有些人可能已經對 LLM 架構有興趣，也知道這裡的過程。"
+    },
+    {
+      "start": 104,
+      "end": 114.75999999999999,
+      "en": "going on here, I also will explain briefly, but if I explain that I think most of the learners",
+      "zh": "我還是會簡單說明，但如果講得太詳細，大部分學員可能"
+    },
+    {
+      "start": 114.75999999999999,
+      "end": 118.75999999999999,
+      "en": "will complain about the detail and theoretical.",
+      "zh": "會覺得理論和細節太多。"
+    },
+    {
+      "start": 118.75999999999999,
+      "end": 127.039,
+      "en": "So I just briefly mentioned what's going on here later and it's also about positioning,",
+      "zh": "所以只簡單介紹後面會發生什麼，以及位置資訊"
+    },
+    {
+      "start": 127.04,
+      "end": 136.56,
+      "en": "we are doing the positioning here and later in this next video we will talk about how we get results here.",
+      "zh": "是在哪裡處理的。下一支影片再介紹這裡如何得到結果。"
+    },
+    {
+      "start": 136.56,
+      "end": 143,
+      "en": "Okay, let's start, I hope you understand what I mean.",
+      "zh": "好，我們開始。希望你們理解我的意思。"
+    },
+    {
+      "start": 143,
+      "end": 150.12,
+      "en": "Here in total guys we have just seven simple steps, first two steps we already know, then",
+      "zh": "總共可以整理成 7 個簡單步驟，前兩個已經知道了。"
+    },
+    {
+      "start": 150.12,
+      "end": 159.8,
+      "en": "we print like when we give a text, first we are using tokenizer to convert those text",
+      "zh": "輸入文字時，首先使用 tokenizer，把文字"
+    },
+    {
+      "start": 159.8,
+      "end": 161.31900000000002,
+      "en": "into IDs.",
+      "zh": "轉換成 ID。"
+    },
+    {
+      "start": 161.31900000000002,
+      "end": 169.24,
+      "en": "I think all of you understand that logic in the first two, we talked about that just integer numbers.",
+      "zh": "前面已經談過，這些就是整數，相信大家都理解了。"
+    },
+    {
+      "start": 169.24,
+      "end": 177.599,
+      "en": "And then from those integer numbers we have vectors and in this model we are using two",
+      "zh": "接著從這些整數取得向量。這個模型使用"
+    },
+    {
+      "start": 177.599,
+      "end": 188.4,
+      "en": "thousand and forty eight dimensions, these are the dimensions of vectors and at this position",
+      "zh": "2,048 維的向量；在這個階段，"
+    },
+    {
+      "start": 188.4,
+      "end": 191.719,
+      "en": "we have no position yet.",
+      "zh": "還沒有位置資訊。"
+    },
+    {
+      "start": 191.719,
+      "end": 200.639,
+      "en": "But in modern LLAMS we are using Robgeys, it's a rotationary position and building, but",
+      "zh": "現代大型語言模型會使用 RoPE，也就是旋轉位置嵌入，"
+    },
+    {
+      "start": 200.639,
+      "end": 215.559,
+      "en": "it is happening in the model, actually we are just using tokenizer here from two to five,",
+      "zh": "但這是在模型內部發生的。外面只使用 tokenizer，而這裡的第 2 到第 5 步，"
+    },
+    {
+      "start": 215.559,
+      "end": 220.279,
+      "en": "everything is in the model here.",
+      "zh": "全部都在模型裡。"
+    },
+    {
+      "start": 220.279,
+      "end": 228.079,
+      "en": "So actually two to three in the model and LLAMS head is also in the model.",
+      "zh": "也就是這些步驟和 LM head，都是模型的一部分。"
+    },
+    {
+      "start": 228.07999999999998,
+      "end": 236,
+      "en": "Let me show you here, model inspection, you can see model and LLAMS head and here you",
+      "zh": "看看這裡的模型檢查結果，可以看到 model 和 lm_head。"
+    },
+    {
+      "start": 236,
+      "end": 242.04,
+      "en": "can use hidden size two thousand forty eight, it is the dimension, number of dimension",
+      "zh": "這裡的 hidden_size 是 2,048，表示向量的維度數。"
+    },
+    {
+      "start": 242.04,
+      "end": 250.04,
+      "en": "of the vector and number of hidden layers here two and four.",
+      "zh": "num_hidden_layers 這裡是 24。"
+    },
+    {
+      "start": 250.039,
+      "end": 260,
+      "en": "It means that we have running this part 24 times, we have in the model we have 24, this",
+      "zh": "代表這個部分會執行 24 次。模型中有 24 個"
+    },
+    {
+      "start": 260,
+      "end": 265.92,
+      "en": "block, in that block we have this 24 times this one.",
+      "zh": "這樣的區塊，也就是會重複這個過程 24 次。"
+    },
+    {
+      "start": 265.92,
+      "end": 273.319,
+      "en": "So we are giving the position again and again here.",
+      "zh": "所以這裡會反覆帶入位置資訊。"
+    },
+    {
+      "start": 273.319,
+      "end": 275.56,
+      "en": "So how we do that?",
+      "zh": "具體怎麼做？"
+    },
+    {
+      "start": 275.56,
+      "end": 280.519,
+      "en": "So now you know that 24 decoder layers.",
+      "zh": "現在知道總共有 24 個 decoder layer。"
+    },
+    {
+      "start": 280.519,
+      "end": 288.24,
+      "en": "First we have project vectors here, query, key and value, these are also vectors and we",
+      "zh": "首先會將向量投影成 query、key 和 value，它們也都是向量。"
+    },
+    {
+      "start": 288.24,
+      "end": 299.319,
+      "en": "are applying this rotational position and building query to query and key here, position enters here and then we are computing attention.",
+      "zh": "接著把旋轉位置嵌入套用到 query 和 key，位置資訊在這裡進入，再計算 attention。"
+    },
+    {
+      "start": 299.319,
+      "end": 306.439,
+      "en": "Here tokens look at each other, rotationary comes from guys, we are just considering all",
+      "zh": "這裡的詞元會彼此參照。所謂旋轉，可以想像"
+    },
+    {
+      "start": 306.439,
+      "end": 311.879,
+      "en": "these tokens, all these words, place like in a circle.",
+      "zh": "把所有詞元、所有詞語的位置排在圓周上，"
+    },
+    {
+      "start": 311.879,
+      "end": 318.199,
+      "en": "So each token has own angle to look at each other.",
+      "zh": "每個詞元各有自己的角度，彼此參照。"
+    },
+    {
+      "start": 318.199,
+      "end": 322.279,
+      "en": "For example, first tokens angle is zero.",
+      "zh": "例如第一個詞元的角度是 0。"
+    },
+    {
+      "start": 322.279,
+      "end": 328.719,
+      "en": "So in the code I will show you, first tokens vector, we are not changing that.",
+      "zh": "稍後在程式碼中會看到，第一個詞元的向量不會改變。"
+    },
+    {
+      "start": 328.72,
+      "end": 338.44,
+      "en": "This tokens has have angles because of that they are changing.",
+      "zh": "其他詞元有各自的角度，所以數值會改變。"
+    },
+    {
+      "start": 338.44,
+      "end": 347.28,
+      "en": "So simply we are called computing attention and then we are facing true and here it is",
+      "zh": "簡單說，先計算 attention，再把結果"
+    },
+    {
+      "start": 347.279,
+      "end": 350.679,
+      "en": "a bit forward network.",
+      "zh": "送進前饋網路。"
+    },
+    {
+      "start": 350.679,
+      "end": 357.119,
+      "en": "So this is the AI is just here.",
+      "zh": "AI 的處理就在這裡。"
+    },
+    {
+      "start": 357.119,
+      "end": 363.719,
+      "en": "All these parts are about the fixed equations we are using.",
+      "zh": "這些部分都使用固定的方程式，"
+    },
+    {
+      "start": 363.719,
+      "end": 367,
+      "en": "This is the AI works.",
+      "zh": "這就是 AI 的運作方式。"
+    },
+    {
+      "start": 367,
+      "end": 372.719,
+      "en": "And then from that neural networks in the query studios we talked about that nodes and weights.",
+      "zh": "前面介紹過神經網路裡的節點與權重，"
+    },
+    {
+      "start": 372.719,
+      "end": 375.279,
+      "en": "I hope you still remember that.",
+      "zh": "希望你們還記得。"
+    },
+    {
+      "start": 375.279,
+      "end": 385.639,
+      "en": "So from that neural networks we get 2048 dimension vector and after 24 times running",
+      "zh": "這個神經網路會輸出一個 2,048 維的向量。重複執行"
+    },
+    {
+      "start": 385.639,
+      "end": 396.919,
+      "en": "this we also get still get 2048 dimension vector and that vector we will describe the next",
+      "zh": "24 次之後，仍然得到 2,048 維向量，而它會用來描述下一個"
+    },
+    {
+      "start": 396.919,
+      "end": 400.399,
+      "en": "token but not just next token.",
+      "zh": "詞元，但還不是直接得到下一個詞元。"
+    },
+    {
+      "start": 400.399,
+      "end": 405.879,
+      "en": "Here we are using a lamb head after the model here.",
+      "zh": "模型後面還會使用 LM head。"
+    },
+    {
+      "start": 405.879,
+      "end": 410.199,
+      "en": "You can see that.",
+      "zh": "你們在這裡可以看到。"
+    },
+    {
+      "start": 410.199,
+      "end": 418,
+      "en": "A play will model names here model and lamb head in lamb heads.",
+      "zh": "這裡的 model 和 lm_head 是兩個部分，而 lm_head 會將"
+    },
+    {
+      "start": 418,
+      "end": 430.319,
+      "en": "This final 2048 dimension vector, we are converting that vector into this 49,1001.",
+      "zh": "最後的 2,048 維向量，轉換成"
+    },
+    {
+      "start": 430.319,
+      "end": 431.319,
+      "en": "153 logits.",
+      "zh": "49,153 個 logits。"
+    },
+    {
+      "start": 431.319,
+      "end": 435.92,
+      "en": "Well what this number comes from?",
+      "zh": "這個數字是怎麼來的？"
+    },
+    {
+      "start": 435.92,
+      "end": 438.92,
+      "en": "It is the size of our tokenizer right?",
+      "zh": "就是 tokenizer 的詞彙表大小，對吧？"
+    },
+    {
+      "start": 438.92,
+      "end": 445.56,
+      "en": "So actually this logits means that one score per vocabulary word.",
+      "zh": "因此 logits 代表每個詞元各有一個分數。"
+    },
+    {
+      "start": 445.56,
+      "end": 455,
+      "en": "So we have a prompt and for that text, actually that text comes enters the model as a matrix.",
+      "zh": "給定一段提示詞文字，它實際上是以矩陣形式進入模型。"
+    },
+    {
+      "start": 455,
+      "end": 462,
+      "en": "For example, if we just have hello world, it is not possible because when we are adding",
+      "zh": "例如只輸入 Hello world，嚴格說並不是只有這兩個詞，因為還會加入"
+    },
+    {
+      "start": 462,
+      "end": 469.12,
+      "en": "like I am starting this fixed token, we talked about that.",
+      "zh": "像 im_start 這些先前談過的特殊詞元。"
+    },
+    {
+      "start": 469.12,
+      "end": 471.24,
+      "en": "Just consider we give hello world.",
+      "zh": "但先假設只輸入 Hello world，"
+    },
+    {
+      "start": 471.24,
+      "end": 482.92,
+      "en": "So it is a matrix with two columns and each vector, each one is one vector of the token.",
+      "zh": "就會有一個由兩個詞元向量構成的矩陣，每一個都是一個詞元向量。"
+    },
+    {
+      "start": 482.92,
+      "end": 490.6,
+      "en": "And here with 2048 vector we are just securing the next tokens.",
+      "zh": "接著利用這個 2,048 維向量，評分可能的下一個詞元。"
+    },
+    {
+      "start": 490.6,
+      "end": 501.879,
+      "en": "So one score per vocabulary word for each token in that tokenizer dictionary.",
+      "zh": "也就是 tokenizer 字典裡，每個詞元各有一個分數。"
+    },
+    {
+      "start": 501.879,
+      "end": 503.92,
+      "en": "And then here we are using sampling.",
+      "zh": "然後會進行抽樣。"
+    },
+    {
+      "start": 503.92,
+      "end": 512.2,
+      "en": "If sampling true, it means that we will choose the token which has high score.",
+      "zh": "sampling=True 時，會從分數較高的詞元中選取。"
+    },
+    {
+      "start": 512.2,
+      "end": 518.8,
+      "en": "And next here guys, I will try to print all of them.",
+      "zh": "接下來我會試著把這些內容印出來，"
+    },
+    {
+      "start": 518.8,
+      "end": 525.16,
+      "en": "But for example, first 5 or 10 tokens with highest scores.",
+      "zh": "例如分數最高的前 5 個或 10 個詞元，"
+    },
+    {
+      "start": 525.16,
+      "end": 528.8,
+      "en": "So you will see how it works.",
+      "zh": "讓你們看到實際如何運作。"
+    },
+    {
+      "start": 528.8,
+      "end": 533.52,
+      "en": "So if sample is true, we are just choosing.",
+      "zh": "sampling=True 時，會進行抽樣選擇，"
+    },
+    {
+      "start": 533.52,
+      "end": 538.32,
+      "en": "If sample false, we are choosing the best one.",
+      "zh": "如果是 False，就選擇最好的那一個。"
+    },
+    {
+      "start": 538.32,
+      "end": 545.879,
+      "en": "For example, it is true, we are just choosing other tokens.",
+      "zh": "例如設為 True，就可能選到其他詞元。"
+    },
+    {
+      "start": 545.879,
+      "end": 549.48,
+      "en": "It is a one new token, are they here?",
+      "zh": "這裡就會產生一個新的詞元 ID。"
+    },
+    {
+      "start": 549.48,
+      "end": 561.8,
+      "en": "And then we are repeating 2 to 5, this part until the last token we pick is I am n.",
+      "zh": "接著重複第 2 到第 5 步，直到最後選到 im_end。"
+    },
+    {
+      "start": 561.799,
+      "end": 575.559,
+      "en": "So you know that this is the tokens, fixed tokens here.",
+      "zh": "你們知道，這是前面提過的固定特殊詞元。"
+    },
+    {
+      "start": 575.559,
+      "end": 582.439,
+      "en": "For example, I am n is yours token, here end of the seconds.",
+      "zh": "例如 im_end 就是 EOS token，也就是區段的結束。"
+    },
+    {
+      "start": 582.439,
+      "end": 584.8389999999999,
+      "en": "So it is ID2.",
+      "zh": "它的 ID 是 2。"
+    },
+    {
+      "start": 584.8389999999999,
+      "end": 589.12,
+      "en": "It will keep generating new tokens.",
+      "zh": "模型會持續生成新詞元，"
+    },
+    {
+      "start": 589.12,
+      "end": 597.84,
+      "en": "It means new vectors until the next token is I am n.",
+      "zh": "也就是新的向量，直到下一個詞元是 im_end。"
+    },
+    {
+      "start": 597.84,
+      "end": 603.96,
+      "en": "After that, we are just converting these vectors.",
+      "zh": "之後再將這些結果轉換回文字。"
+    },
+    {
+      "start": 603.96,
+      "end": 617.039,
+      "en": "Actually, in this way, we are keeping those IDs because here logis means we have 49,153.",
+      "zh": "其實在這個過程中會保留 ID，因為 logits 對應的是 49,153 個"
+    },
+    {
+      "start": 617.039,
+      "end": 621.399,
+      "en": "All of them IDs, all of them words here.",
+      "zh": "詞元 ID，也就是這裡所有的詞元。"
+    },
+    {
+      "start": 621.399,
+      "end": 624.599,
+      "en": "And we choose them and save them.",
+      "zh": "我們會選取並儲存它們。"
+    },
+    {
+      "start": 624.599,
+      "end": 635.9590000000001,
+      "en": "At the end, when we have mn token, later we are just decoding those IDs into text like",
+      "zh": "最後出現 im_end 之後，再將這些 ID 解碼成文字，像"
+    },
+    {
+      "start": 635.9590000000001,
+      "end": 636.9590000000001,
+      "en": "this.",
+      "zh": "這樣。"
+    },
+    {
+      "start": 636.9590000000001,
+      "end": 641.319,
+      "en": "The result of multiplication of 7 and 8 is 56.",
+      "zh": "「7 乘以 8 的結果是 56。」"
+    },
+    {
+      "start": 642.32,
+      "end": 649.48,
+      "en": "Actually, this is happening from end to end.",
+      "zh": "這就是從頭到尾的完整過程。"
+    },
+    {
+      "start": 649.48,
+      "end": 654.8,
+      "en": "And here in the code, I also added this position.",
+      "zh": "另外，程式碼中我也加入了位置資訊的示範。"
+    },
+    {
+      "start": 654.8,
+      "end": 664.28,
+      "en": "Here, when we run the code, I run before, if you run, you will have the same output.",
+      "zh": "我已經執行過，你們執行時也會得到相同輸出。"
+    },
+    {
+      "start": 665.279,
+      "end": 668.519,
+      "en": "For Hello World, these are the IDs.",
+      "zh": "Hello world 對應的 ID 在這裡。"
+    },
+    {
+      "start": 668.519,
+      "end": 677.159,
+      "en": "For Hello, we have 19,556 and for World, we are using 905.",
+      "zh": "Hello 是 19,556，world 是 905。"
+    },
+    {
+      "start": 677.159,
+      "end": 682.159,
+      "en": "And we are using these vectors.",
+      "zh": "接著使用它們的向量。"
+    },
+    {
+      "start": 682.159,
+      "end": 687.399,
+      "en": "Here, I am printing for 8 dimensions here.",
+      "zh": "這裡先印出前 8 個維度。"
+    },
+    {
+      "start": 687.399,
+      "end": 698.159,
+      "en": "But later, when we add the vector position to these vectors, here we are using Rob.",
+      "zh": "加入位置資訊後，這裡使用的是 RoPE，"
+    },
+    {
+      "start": 698.159,
+      "end": 706,
+      "en": "It will, for example, this Hello, because it is the first one.",
+      "zh": "例如 Hello，因為它是第一個詞元，"
+    },
+    {
+      "start": 706,
+      "end": 713.399,
+      "en": "So it's not changing the numbers because it doesn't have an angle.",
+      "zh": "沒有旋轉角度，所以數值不會改變。"
+    },
+    {
+      "start": 713.399,
+      "end": 722.84,
+      "en": "Here you can see that, before, first four dimensions, before Rob, it is like this and after",
+      "zh": "你們可以看前四個維度，套用 RoPE 之前是這樣，之後"
+    },
+    {
+      "start": 722.84,
+      "end": 724.639,
+      "en": "Rob, it's same.",
+      "zh": "也是一樣。"
+    },
+    {
+      "start": 724.639,
+      "end": 728.039,
+      "en": "But World is the second token.",
+      "zh": "但 world 是第二個詞元，"
+    },
+    {
+      "start": 728.039,
+      "end": 731.759,
+      "en": "So it has its position has meaning.",
+      "zh": "所以它的位置有意義。"
+    },
+    {
+      "start": 731.759,
+      "end": 736.959,
+      "en": "Here you can see that this is the embedding before positioning.",
+      "zh": "這裡是加入位置資訊之前的嵌入，"
+    },
+    {
+      "start": 736.959,
+      "end": 740.72,
+      "en": "And this is the vector after positioning.",
+      "zh": "這裡是加入位置資訊之後的向量。"
+    },
+    {
+      "start": 740.72,
+      "end": 746.759,
+      "en": "Here you can see that the values are different.",
+      "zh": "你們可以看到，數值不同了。"
+    },
+    {
+      "start": 746.759,
+      "end": 757.08,
+      "en": "So if the position of this world, for example, not second one, it's third one, the values",
+      "zh": "如果 world 不在第二個位置，而是在第三個位置，"
+    },
+    {
+      "start": 757.08,
+      "end": 759.44,
+      "en": "will be different again.",
+      "zh": "數值又會不同。"
+    },
+    {
+      "start": 759.44,
+      "end": 764.519,
+      "en": "If world is the first token, its values doesn't change.",
+      "zh": "如果 world 是第一個詞元，它的數值就不會改變。"
+    },
+    {
+      "start": 764.519,
+      "end": 765.8,
+      "en": "This is the logic guys.",
+      "zh": "這就是背後的邏輯。"
+    },
+    {
+      "start": 765.8,
+      "end": 767.279,
+      "en": "I hope you understand that.",
+      "zh": "希望你們理解了。"
+    },
+    {
+      "start": 767.279,
+      "end": 775.399,
+      "en": "I think explaining the math here will be overdoing for this course.",
+      "zh": "我認為詳細解釋這裡的數學，會超出這門課需要的程度，"
+    },
+    {
+      "start": 775.399,
+      "end": 782.679,
+      "en": "So I just decided to explain the logic that's now for this course.",
+      "zh": "所以這門課先說明整體邏輯就好。"
+    },
+    {
+      "start": 782.679,
+      "end": 791.24,
+      "en": "In this next video guys, let's talk about how we get the score for each logic.",
+      "zh": "下一支影片會介紹，如何取得每個 logit 的分數。"
+    },
+    {
+      "start": 791.24,
+      "end": 798.039,
+      "en": "And I will update the code to print them in this way.",
+      "zh": "我也會更新程式碼，把它們印出來，"
+    },
+    {
+      "start": 798.039,
+      "end": 799.039,
+      "en": "You will understand.",
+      "zh": "讓你們理解"
+    },
+    {
+      "start": 799.039,
+      "end": 800.24,
+      "en": "It's totally.",
+      "zh": "完整的過程。"
+    },
+    {
+      "start": 800.24,
+      "end": 802.039,
+      "en": "If you have any questions, please ask me.",
+      "zh": "有任何問題，請隨時問我。"
+    },
+    {
+      "start": 802.039,
+      "end": 803.039,
+      "en": "See you in the next video.",
+      "zh": "下一支影片見，"
+    },
+    {
+      "start": 803.039,
+      "end": 803.32,
+      "en": "Bye bye.",
+      "zh": "掰掰。"
+    }
+  ]
+}

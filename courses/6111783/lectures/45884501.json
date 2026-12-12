@@ -1,0 +1,679 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45884501",
+  "title": "13 Chat with PDF using Ollama LLM",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "748263e99a04ac1fc6ac4110880e6f3dc895ea6183623e6c074b518a832804bf",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9,
+      "en": "Hello guys, so welcome again in this video we will learn how to chat with PDF by using a local large language model.",
+      "zh": "大家好，歡迎回來。這支影片要學習使用本機大型語言模型，針對 PDF 進行問答。"
+    },
+    {
+      "start": 9,
+      "end": 19.14,
+      "en": "We also can chat with PDF with like other GPs like OpenAI and other GPs but as I know",
+      "zh": "我們也可以使用 OpenAI 等其他 GPT 工具與 PDF 對話，但據我所知，"
+    },
+    {
+      "start": 19.14,
+      "end": 20.94,
+      "en": "there is a limitation.",
+      "zh": "這類工具會有限制。"
+    },
+    {
+      "start": 20.94,
+      "end": 28.74,
+      "en": "For example, just in one day we just can chat with like 3 or 5 different PDFs.",
+      "zh": "例如一天只能處理三份或五份不同的 PDF。"
+    },
+    {
+      "start": 28.739,
+      "end": 34.939,
+      "en": "But in the tutorial we will learn how to do this with pre-local models.",
+      "zh": "不過，這個教學會使用免費的本機模型。"
+    },
+    {
+      "start": 34.939,
+      "end": 42.619,
+      "en": "So when we learn it we can chat as many as we want PDF.",
+      "zh": "學會後，想處理多少份 PDF 都可以。"
+    },
+    {
+      "start": 42.619,
+      "end": 44.259,
+      "en": "We don't have any limitations.",
+      "zh": "不會有這種限制。"
+    },
+    {
+      "start": 44.259,
+      "end": 49.5,
+      "en": "First let me show you how it works later we will learn the code.",
+      "zh": "先示範它如何運作，再介紹程式碼。"
+    },
+    {
+      "start": 49.5,
+      "end": 57.34,
+      "en": "Here we have a button and for example I want to upload this PDF.",
+      "zh": "這裡有一個按鈕，例如我想上傳這份 PDF。"
+    },
+    {
+      "start": 57.34,
+      "end": 62.14,
+      "en": "This is from my other course it's about a real file, a variation.",
+      "zh": "它來自我的另一門課，是關於翼型及其變化。"
+    },
+    {
+      "start": 62.14,
+      "end": 71.46000000000001,
+      "en": "It's about key parameters and here I'm explaining what's called line, and for example I don't",
+      "zh": "內容介紹幾何參數，這裡說明什麼是弦線。假設我不想"
+    },
+    {
+      "start": 71.46000000000001,
+      "end": 74.9,
+      "en": "want to read all of it.",
+      "zh": "把整份內容讀完，"
+    },
+    {
+      "start": 74.9,
+      "end": 85.42,
+      "en": "Here I just want to ask what is, let me make it bigger.",
+      "zh": "只想提問。我先把畫面放大。"
+    },
+    {
+      "start": 85.42,
+      "end": 90.74,
+      "en": "What is code?",
+      "zh": "「弦長是什麼？」"
+    },
+    {
+      "start": 90.74,
+      "end": 101.219,
+      "en": "And here we have an answer according to text, code line is defined as a distance measure along the imaginary straight line, code line connected to leading edge and trailing edge",
+      "zh": "這裡會得到依據文字的回答：「弦線是連接翼型前緣與後緣的假想直線，弦長就是沿著這條線量測的距離。」"
+    },
+    {
+      "start": 101.219,
+      "end": 102.219,
+      "en": "of an a file.",
+      "zh": "也就是這個翼型的前緣與後緣。"
+    },
+    {
+      "start": 102.219,
+      "end": 109.299,
+      "en": "This dimension serves as a reference length for other geometry parameters and that's correct.",
+      "zh": "「這個尺寸可作為其他幾何參數的參考長度。」這是正確的。"
+    },
+    {
+      "start": 109.299,
+      "end": 119.979,
+      "en": "But if we ask and we are making sure this answer from this PDF and it's correct.",
+      "zh": "我們要確定它根據這份 PDF 回答，而且答案正確。"
+    },
+    {
+      "start": 119.979,
+      "end": 131.139,
+      "en": "And for example we just ask unrelated question like how does Mary feel.",
+      "zh": "例如，再問一個無關的問題：「Mary 感覺如何？」"
+    },
+    {
+      "start": 131.139,
+      "end": 136.939,
+      "en": "So there is no answer for this question in the PDF.",
+      "zh": "PDF 裡並沒有這個問題的答案。"
+    },
+    {
+      "start": 136.939,
+      "end": 144.18,
+      "en": "And here we can see there is no information about a person named Mary or her pre-linked in the provided text.",
+      "zh": "這裡回答：「提供的文字沒有提到名叫 Mary 的人，也沒有她的感受資訊。」"
+    },
+    {
+      "start": 144.18,
+      "end": 151.379,
+      "en": "The text appears to be about earfails and their geometric parameters, our dynamics and construction.",
+      "zh": "「文字似乎是關於翼型、幾何參數、空氣動力學與構造。」"
+    },
+    {
+      "start": 151.379,
+      "end": 155.06,
+      "en": "Now we can see that it's working well.",
+      "zh": "所以可以看到，它運作得很好。"
+    },
+    {
+      "start": 155.06,
+      "end": 158.34,
+      "en": "Now let's learn how to do this.",
+      "zh": "現在來學習做法。"
+    },
+    {
+      "start": 158.34,
+      "end": 166.86,
+      "en": "Here again we are using stringed olemma as always and we are using OS to save.",
+      "zh": "這裡照常使用 streamlit、ollama，另外用 os 保存"
+    },
+    {
+      "start": 166.86,
+      "end": 173.42000000000002,
+      "en": "And the file we are uploading so we are saving that file in the same directory.",
+      "zh": "上傳的檔案，將檔案放到相同目錄。"
+    },
+    {
+      "start": 173.42000000000002,
+      "end": 183.02,
+      "en": "And to read the PDF here you can see that when we upload the PDF we can see the context of the PDF.",
+      "zh": "要讀取 PDF，你看，上傳後就能在這裡看到 PDF 的文字內容。"
+    },
+    {
+      "start": 183.02,
+      "end": 192.94,
+      "en": "I wanted to show it to you but if you don't want to see what is inside the PDF you can",
+      "zh": "我想把內容顯示給你們看，但如果不想顯示，"
+    },
+    {
+      "start": 192.94,
+      "end": 195.26,
+      "en": "you don't add this part.",
+      "zh": "這一段可以不加。"
+    },
+    {
+      "start": 195.25900000000001,
+      "end": 200.379,
+      "en": "So to read the PDF we are using the PIT library here.",
+      "zh": "讀取 PDF 使用的是 fitz 程式庫。"
+    },
+    {
+      "start": 200.379,
+      "end": 208.5,
+      "en": "So if you use this library for the first time you should install it and I adhere PIT install PiMu PDF.",
+      "zh": "第一次使用時要先安裝，這裡加上 pip install PyMuPDF。"
+    },
+    {
+      "start": 208.5,
+      "end": 213.699,
+      "en": "If you install this library you can import this.",
+      "zh": "安裝這個套件後，就能匯入 fitz。"
+    },
+    {
+      "start": 213.699,
+      "end": 221.019,
+      "en": "Okay this function we are reading the PDF here upload file.",
+      "zh": "好，這個函式用來讀取上傳的 PDF。"
+    },
+    {
+      "start": 221.02,
+      "end": 223.82,
+      "en": "Later we look at this function.",
+      "zh": "稍後再看它的內容。"
+    },
+    {
+      "start": 223.82,
+      "end": 226.9,
+      "en": "First let's start here.",
+      "zh": "先從這裡開始。"
+    },
+    {
+      "start": 226.9,
+      "end": 230.9,
+      "en": "It's the title here, stringly title chat with PDF.",
+      "zh": "先用 Streamlit 設定 Chat with PDF 標題。"
+    },
+    {
+      "start": 230.9,
+      "end": 234.78,
+      "en": "We know that here we are seeing it with PDF.",
+      "zh": "所以這裡會看到 Chat with PDF。"
+    },
+    {
+      "start": 234.78,
+      "end": 240.82,
+      "en": "Then we are adding a uploader here, it's the uploader.",
+      "zh": "接著加入檔案上傳元件。"
+    },
+    {
+      "start": 240.82,
+      "end": 243.82,
+      "en": "And the label is upload to your PDF file.",
+      "zh": "標籤是 Upload your PDF file。"
+    },
+    {
+      "start": 243.82,
+      "end": 248.26,
+      "en": "Here we can see it uploads your PDF file.",
+      "zh": "這裡就會顯示這段上傳提示。"
+    },
+    {
+      "start": 248.25900000000001,
+      "end": 251.659,
+      "en": "And type here PDF.",
+      "zh": "type 則指定為 pdf。"
+    },
+    {
+      "start": 251.659,
+      "end": 257.459,
+      "en": "And here I am printing it, so I don't need to print it.",
+      "zh": "我也把物件印出來，不過這不是必要的。"
+    },
+    {
+      "start": 257.459,
+      "end": 266.06,
+      "en": "After that if upload file is not none, it means that there will be uploaded when we upload",
+      "zh": "接著判斷 uploaded_file is not None，表示已經上傳"
+    },
+    {
+      "start": 266.06,
+      "end": 271.019,
+      "en": "in file and PDF file we enter this condition.",
+      "zh": "檔案；上傳 PDF 後就會進入這個條件。"
+    },
+    {
+      "start": 271.019,
+      "end": 275.98,
+      "en": "First we are saving this uploaded file, save upload file is there.",
+      "zh": "首先保存上傳檔案，使用 save_uploaded_file。"
+    },
+    {
+      "start": 275.98,
+      "end": 279.06,
+      "en": "We are going to find out the function, this one.",
+      "zh": "就是這個函式，來看看它。"
+    },
+    {
+      "start": 279.06,
+      "end": 288.1,
+      "en": "So we are giving upload file as a parameter here and first we are getting the directory here, save path and file path.",
+      "zh": "把 uploaded_file 當成參數傳入，先取得目錄 save_path 與 file_path。"
+    },
+    {
+      "start": 288.1,
+      "end": 294.34000000000003,
+      "en": "Actually we use the same code for the image to save image.",
+      "zh": "其實和先前保存圖片時使用的程式碼一樣。"
+    },
+    {
+      "start": 294.34000000000003,
+      "end": 296.5,
+      "en": "I am using the same code.",
+      "zh": "我沿用相同的做法。"
+    },
+    {
+      "start": 296.5,
+      "end": 305.3,
+      "en": "So here we are just saving this file in the same directory with the Python file.",
+      "zh": "也就是將檔案保存到和 Python 檔相同的目錄。"
+    },
+    {
+      "start": 305.3,
+      "end": 316.66,
+      "en": "And after that here we are just writing saved file, this file name to save path.",
+      "zh": "然後顯示已將這個檔名保存到 save_path。"
+    },
+    {
+      "start": 316.66,
+      "end": 319.819,
+      "en": "And because of that we are seeing this one.",
+      "zh": "所以我們會看到這個訊息，"
+    },
+    {
+      "start": 319.819,
+      "end": 327.1,
+      "en": "Save file 15 PDF to here is our directory.",
+      "zh": "顯示把 15.pdf 保存到這個目錄。"
+    },
+    {
+      "start": 327.1,
+      "end": 334.3,
+      "en": "And my Python file is also in the same directory.",
+      "zh": "我的 Python 檔也在同一目錄。"
+    },
+    {
+      "start": 334.78,
+      "end": 336.78,
+      "en": "OK, here we save it.",
+      "zh": "好，檔案已保存。"
+    },
+    {
+      "start": 336.78,
+      "end": 343.9,
+      "en": "This file then we need to extract text from this PDF and this is the function.",
+      "zh": "接著需要擷取 PDF 文字，就是這個函式。"
+    },
+    {
+      "start": 343.9,
+      "end": 348.74,
+      "en": "Again we are giving the same file as a parameter.",
+      "zh": "同樣把該檔案當成參數傳入。"
+    },
+    {
+      "start": 348.74,
+      "end": 355.54,
+      "en": "And we are opening the PDF with its library, it's open this file.",
+      "zh": "使用 fitz.open 開啟 PDF。"
+    },
+    {
+      "start": 355.54,
+      "end": 359.86,
+      "en": "And we are just creating a variable string variable text.",
+      "zh": "先建立一個字串變數 text。"
+    },
+    {
+      "start": 359.86,
+      "end": 362.78,
+      "en": "And then we are reading the page in this document.",
+      "zh": "然後逐頁讀取文件。"
+    },
+    {
+      "start": 362.779,
+      "end": 372.899,
+      "en": "And we are adding this text into the page, into this text.",
+      "zh": "將每頁擷取的文字加到 text 中。"
+    },
+    {
+      "start": 372.899,
+      "end": 377.699,
+      "en": "When we finish this, we are returning text.",
+      "zh": "完成後回傳 text。"
+    },
+    {
+      "start": 377.699,
+      "end": 387.219,
+      "en": "So what we know that now here PDF text is the text in the PDF.",
+      "zh": "所以現在 PDF_text 就是 PDF 裡面的文字。"
+    },
+    {
+      "start": 387.219,
+      "end": 391.619,
+      "en": "After that here we have a subheader PDF contents.",
+      "zh": "接著加入 PDF Contents 子標題。"
+    },
+    {
+      "start": 391.62,
+      "end": 395.579,
+      "en": "Here we are seeing its PDF contents.",
+      "zh": "這裡會看到 PDF Contents。"
+    },
+    {
+      "start": 395.579,
+      "end": 402.379,
+      "en": "And then we are writing PDF text here.",
+      "zh": "然後把 PDF_text 顯示出來。"
+    },
+    {
+      "start": 402.379,
+      "end": 412.65999999999997,
+      "en": "We also can write markdown, can use markdown to see better.",
+      "zh": "也可以改用 Markdown，讓排版更好看。"
+    },
+    {
+      "start": 412.65999999999997,
+      "end": 418.379,
+      "en": "OK, let's run again.",
+      "zh": "好，再執行一次。"
+    },
+    {
+      "start": 418.379,
+      "end": 422.1,
+      "en": "1, 5.",
+      "zh": "再次選擇 15.pdf。"
+    },
+    {
+      "start": 422.1,
+      "end": 432.06,
+      "en": "OK, it didn't change, but if you are using like the Latx format, markdown will make it look better.",
+      "zh": "好，目前沒有明顯變化，但如果內容使用 LaTeX，Markdown 可能讓它更好看。"
+    },
+    {
+      "start": 435.579,
+      "end": 440.819,
+      "en": "Here we are writing the text content.",
+      "zh": "這裡顯示的就是文字內容。"
+    },
+    {
+      "start": 440.819,
+      "end": 448.06,
+      "en": "After that we have a prompt here text area is one.",
+      "zh": "接著用文字輸入區接收 prompt。"
+    },
+    {
+      "start": 448.1,
+      "end": 451.339,
+      "en": "And level is SQL question based on the PDF content.",
+      "zh": "標籤是 Ask a question based on the PDF content。"
+    },
+    {
+      "start": 451.339,
+      "end": 455.74,
+      "en": "Here we are seeing it SQL question based on PDF content.",
+      "zh": "這裡就能看到「根據 PDF 內容提問」的提示。"
+    },
+    {
+      "start": 455.74,
+      "end": 457.899,
+      "en": "And then we are adding a button here.",
+      "zh": "再加入按鈕。"
+    },
+    {
+      "start": 457.899,
+      "end": 459.139,
+      "en": "OK, button.",
+      "zh": "也就是 OK 按鈕。"
+    },
+    {
+      "start": 459.139,
+      "end": 460.3,
+      "en": "Here we have that.",
+      "zh": "這裡看得到。"
+    },
+    {
+      "start": 460.3,
+      "end": 472.019,
+      "en": "And if button is true, it means that whenever we click on this OK button, after we are checking the prompt, if prompt is true,",
+      "zh": "如果 button 為 True，也就是每次點下 OK 後，再確認 prompt。"
+    },
+    {
+      "start": 472.019,
+      "end": 479.98,
+      "en": "it means that if we wrote something in the prompt in the text area, then these lines are running.",
+      "zh": "若 prompt 有值，表示已在文字輸入區填入內容，才執行這幾行。"
+    },
+    {
+      "start": 479.98,
+      "end": 481.659,
+      "en": "What's happening here?",
+      "zh": "這裡發生了什麼事？"
+    },
+    {
+      "start": 481.659,
+      "end": 485.5,
+      "en": "We have combined prompt.",
+      "zh": "我們建立 combined_prompt。"
+    },
+    {
+      "start": 485.5,
+      "end": 488.74,
+      "en": "What is that based on the following contents?",
+      "zh": "內容先寫「根據以下內容」。"
+    },
+    {
+      "start": 488.74,
+      "end": 494.1,
+      "en": "And here what's all the content PDF text here?",
+      "zh": "後面接的內容是什麼？就是這裡的 PDF_text。"
+    },
+    {
+      "start": 494.1,
+      "end": 497.779,
+      "en": "We extract the text from PDF here.",
+      "zh": "也就是先前從 PDF 擷取出來的文字。"
+    },
+    {
+      "start": 497.779,
+      "end": 502.579,
+      "en": "And after that the question is our prompt.",
+      "zh": "然後問題的部分填入 prompt。"
+    },
+    {
+      "start": 502.579,
+      "end": 507.5,
+      "en": "And prompt is what we wrote in the text area.",
+      "zh": "prompt 就是我們在文字輸入區填寫的內容。"
+    },
+    {
+      "start": 507.66,
+      "end": 510.86,
+      "en": "And this is our combined prompt.",
+      "zh": "這樣就組成 combined_prompt。"
+    },
+    {
+      "start": 510.86,
+      "end": 515.7,
+      "en": "After that we are just taking response with all of my generate.",
+      "zh": "接著透過 ollama.generate 取得 response。"
+    },
+    {
+      "start": 515.7,
+      "end": 516.94,
+      "en": "We know that.",
+      "zh": "這個用法大家已經知道了。"
+    },
+    {
+      "start": 516.94,
+      "end": 519.5,
+      "en": "And we are using again, Lama 3.1.",
+      "zh": "同樣使用 Llama 3.1。"
+    },
+    {
+      "start": 519.5,
+      "end": 522.22,
+      "en": "And prompt is combined prompt.",
+      "zh": "prompt 則傳入 combined_prompt。"
+    },
+    {
+      "start": 522.22,
+      "end": 530.94,
+      "en": "And to get the answer, we are just getting response and response here from that dictionary.",
+      "zh": "要取得答案，就取回傳字典中的 response。"
+    },
+    {
+      "start": 530.94,
+      "end": 534.019,
+      "en": "And we are writing it with markdown.",
+      "zh": "再用 Markdown 顯示。"
+    },
+    {
+      "start": 534.019,
+      "end": 536.98,
+      "en": "And this is, let me show you again.",
+      "zh": "我再示範一下。"
+    },
+    {
+      "start": 537.94,
+      "end": 539.779,
+      "en": "How are you just s this one?",
+      "zh": "例如問「你好嗎？」之類的問題。"
+    },
+    {
+      "start": 543.86,
+      "end": 550.139,
+      "en": "And this one here we are writing it with markdown.",
+      "zh": "回答就會在這裡以 Markdown 顯示。"
+    },
+    {
+      "start": 550.139,
+      "end": 551.899,
+      "en": "OK guys, I think it's useful.",
+      "zh": "好，各位，我覺得這很實用。"
+    },
+    {
+      "start": 551.899,
+      "end": 562.019,
+      "en": "So if you want to read something, like if you need to study our PDF, you just upload it here.",
+      "zh": "如果要閱讀、研究某份 PDF，只要上傳，"
+    },
+    {
+      "start": 562.019,
+      "end": 569.1,
+      "en": "And as questions, if you don't want to see this one, for example,",
+      "zh": "就能提問。如果不想看上面那一大段內容，例如"
+    },
+    {
+      "start": 569.1,
+      "end": 579.5,
+      "en": "if you have a long PDF that can be annoying, you need to scroll a lot to go to the downside.",
+      "zh": "PDF 很長，需要捲動很久才能到下方，可能很煩，"
+    },
+    {
+      "start": 579.5,
+      "end": 588.779,
+      "en": "So just don't here, it's the markdown PDF text don't run design.",
+      "zh": "就不要執行 st.markdown(PDF_text) 這一行。"
+    },
+    {
+      "start": 588.779,
+      "end": 599.699,
+      "en": "Here we uploaded and PDF content and we don't have now.",
+      "zh": "現在上傳後，PDF Contents 底下就不再顯示全文。"
+    },
+    {
+      "start": 599.699,
+      "end": 605.699,
+      "en": "So you can ask questions like what is here for you.",
+      "zh": "你可以直接提問，例如詢問翼型相關內容。"
+    },
+    {
+      "start": 608.5,
+      "end": 610.62,
+      "en": "Here we have a correct answer.",
+      "zh": "這裡得到正確答案。"
+    },
+    {
+      "start": 610.62,
+      "end": 614.179,
+      "en": "And what we know that this answer comes from that PDF.",
+      "zh": "而且知道答案是根據那份 PDF 得出的。"
+    },
+    {
+      "start": 614.179,
+      "end": 620.819,
+      "en": "So if you think you don't have to see the PDF, just don't run this one and this one.",
+      "zh": "如果覺得不需要顯示 PDF，這兩行就不要執行。"
+    },
+    {
+      "start": 620.819,
+      "end": 623.699,
+      "en": "If you want to see it, you can run this too.",
+      "zh": "如果想看，再把它們打開。"
+    },
+    {
+      "start": 623.699,
+      "end": 630.379,
+      "en": "Sometimes it can be useful, sometimes it can be annoying, so you can decide by yourself.",
+      "zh": "有時顯示很有幫助，有時卻很礙事，你可以自行決定。"
+    },
+    {
+      "start": 630.379,
+      "end": 632.62,
+      "en": "So guys, if you have any questions, please ask me.",
+      "zh": "各位，有任何問題請向我提問。"
+    },
+    {
+      "start": 632.62,
+      "end": 634.139,
+      "en": "See you in the next video.",
+      "zh": "我們下支影片見。"
+    },
+    {
+      "start": 634.139,
+      "end": 635.139,
+      "en": "Bye bye.",
+      "zh": "再見。"
+    }
+  ]
+}

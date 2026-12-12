@@ -1,0 +1,793 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55548339",
+  "title": "48 Introduction to the Local LLM-Assisted Coding Tool",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "69bc81230883c38feeb1dba15ab1c4f750406c1117087150d4ea5e708068c863",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.8,
+      "end": 8.16,
+      "en": "In the previous section, guys, as you know, we learned how to do fine training.",
+      "zh": "各位都知道，上一章我們學了如何微調。"
+    },
+    {
+      "start": 8.16,
+      "end": 18.199,
+      "en": "And at the end of the video, in the previous video, I told you we will start to do new projects, new useful real life projects.",
+      "zh": "上一支影片結束時，我說過接著會開始製作新的專案，也就是實際生活中用得到的專案。"
+    },
+    {
+      "start": 18.199,
+      "end": 25.08,
+      "en": "And I start with different projects, which is we will ask a question to LLM and LLM",
+      "zh": "我原本先做了另一個專案：向 LLM 提問，讓 LLM"
+    },
+    {
+      "start": 25.079,
+      "end": 34.079,
+      "en": "and we will go online and research some knowledge about our question and answer.",
+      "zh": "上網研究與問題相關的資訊，再回答我們。"
+    },
+    {
+      "start": 34.079,
+      "end": 44.439,
+      "en": "But while doing that project, I thought if I do a project, which kind of here you are seeing,",
+      "zh": "不過，製作那個專案時，我想到可以做一個像現在畫面上這樣的專案，"
+    },
+    {
+      "start": 44.439,
+      "end": 51.079,
+      "en": "got a system here, LLM assisted coding tool like cursor like project.",
+      "zh": "就是這套 LLM 輔助程式開發工具，類似 Cursor 的專案。"
+    },
+    {
+      "start": 51.079,
+      "end": 58.679,
+      "en": "And then you all can use this tool to do your own project.",
+      "zh": "這樣大家就能用這個工具製作自己的專案。"
+    },
+    {
+      "start": 58.679,
+      "end": 62.079,
+      "en": "Because otherwise, I can do many different projects.",
+      "zh": "否則，我可以做很多不同的專案。"
+    },
+    {
+      "start": 62.079,
+      "end": 71.959,
+      "en": "They are easy, but maybe if they are real useful projects, but some of you don't need them.",
+      "zh": "它們做起來不難，雖然可能很實用，但其中有些專案並不是每個人都需要。"
+    },
+    {
+      "start": 72,
+      "end": 81.559,
+      "en": "But if I do one project and which is a tool, you can use that tool to do your own project.",
+      "zh": "如果我做的是一個工具型專案，大家就能拿它來製作自己的專案。"
+    },
+    {
+      "start": 81.559,
+      "end": 86.919,
+      "en": "I think all of you will be interested in this kind of project.",
+      "zh": "我想大家都會對這類專案有興趣。"
+    },
+    {
+      "start": 86.919,
+      "end": 89.319,
+      "en": "And that's the last one week.",
+      "zh": "所以過去這一週，"
+    },
+    {
+      "start": 89.319,
+      "end": 100.44,
+      "en": "I am just spending my whole time to create this tool and behind this tool, we almost have 5,000 code lines.",
+      "zh": "我幾乎把所有時間都用在製作這個工具，它背後將近有 5,000 行程式碼。"
+    },
+    {
+      "start": 100.44,
+      "end": 104.36,
+      "en": "So it's a very huge project.",
+      "zh": "這是一個相當大型的專案。"
+    },
+    {
+      "start": 104.36,
+      "end": 108.16,
+      "en": "And I believe you will love it.",
+      "zh": "我相信你們會喜歡。"
+    },
+    {
+      "start": 108.16,
+      "end": 115.28,
+      "en": "First guys, let me introduce the project folder.",
+      "zh": "首先，讓我介紹專案資料夾。"
+    },
+    {
+      "start": 115.28,
+      "end": 122.92,
+      "en": "I will add this project folder as a zip file, as a resource on the video.",
+      "zh": "我會把這個專案資料夾壓成 ZIP，附在這支影片的資源中。"
+    },
+    {
+      "start": 122.96,
+      "end": 129.96,
+      "en": "So first, I want you to download that zip file and you will see these files in that.",
+      "zh": "請先下載 ZIP，解壓縮後就會看到這些檔案。"
+    },
+    {
+      "start": 129.96,
+      "end": 136.84,
+      "en": "You don't need to, probably you won't have this data folder because when you run, you will directly have it.",
+      "zh": "你們可能不會看到這個 data 資料夾，因為執行程式時它會自動建立。"
+    },
+    {
+      "start": 136.84,
+      "end": 141.879,
+      "en": "You will keep your personal data while using it.",
+      "zh": "使用過程中，它會保存你個人的資料。"
+    },
+    {
+      "start": 141.879,
+      "end": 146.039,
+      "en": "And here guys, as you can see, we have many different Python files.",
+      "zh": "如各位所見，這裡有很多不同的 Python 檔案。"
+    },
+    {
+      "start": 146.039,
+      "end": 158.599,
+      "en": "Because we have many codes, so just keeping it in one file, like here, as you can see, 47.py.",
+      "zh": "因為程式碼很多，如果全都放在同一個檔案，例如這裡的 47.py，"
+    },
+    {
+      "start": 158.599,
+      "end": 163.799,
+      "en": "It will make it much more complicated.",
+      "zh": "就會變得更複雜。"
+    },
+    {
+      "start": 163.799,
+      "end": 170.199,
+      "en": "Here, let me show you in just this file, guys, 47. It's main file.",
+      "zh": "讓我示範一下，光是這個主程式檔 47，"
+    },
+    {
+      "start": 170.199,
+      "end": 174.68,
+      "en": "We have around 2,000 lines in it.",
+      "zh": "裡面就大約有 2,000 行。"
+    },
+    {
+      "start": 174.76,
+      "end": 178.92000000000002,
+      "en": "Don't worry, I will explain what's going on behind.",
+      "zh": "別擔心，我會解釋背後的運作方式。"
+    },
+    {
+      "start": 178.92000000000002,
+      "end": 180.599,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 180.599,
+      "end": 186.28,
+      "en": "Now I assume you already downloaded and you open this folder.",
+      "zh": "現在假設你已經下載並開啟這個資料夾。"
+    },
+    {
+      "start": 186.28,
+      "end": 190.84,
+      "en": "And we have here requirements text file.",
+      "zh": "這裡有 requirements 文字檔。"
+    },
+    {
+      "start": 190.84,
+      "end": 197.159,
+      "en": "Here you will see which libraries we need and which their versions.",
+      "zh": "裡面列出需要哪些程式庫，以及它們的版本。"
+    },
+    {
+      "start": 197.159,
+      "end": 201.64,
+      "en": "This is important guys because, as you know, this AI hot topic,",
+      "zh": "這點很重要，因為大家知道 AI 是熱門領域，"
+    },
+    {
+      "start": 201.639,
+      "end": 206.039,
+      "en": "is hot topic and these kind of libraries are changing frequently.",
+      "zh": "這類程式庫經常更新。"
+    },
+    {
+      "start": 206.039,
+      "end": 215.399,
+      "en": "And if you are installing these libraries with these versions, you will ensure it will work on your computer.",
+      "zh": "如果按照這些指定版本安裝，就能確保程式在你的電腦上正常運作。"
+    },
+    {
+      "start": 217.879,
+      "end": 222.119,
+      "en": "And also, we are using SpaceAher.",
+      "zh": "另外，這裡也會使用 spaCy。"
+    },
+    {
+      "start": 223.31900000000002,
+      "end": 232.28,
+      "en": "And if you watch all the videos and understand them, guys, you will understand what's going on, background of this project.",
+      "zh": "如果你看過並理解前面的影片，就會知道這個專案背後在做什麼。"
+    },
+    {
+      "start": 232.28,
+      "end": 234.439,
+      "en": "They will use SpaceAher.",
+      "zh": "這裡會用到 spaCy。"
+    },
+    {
+      "start": 234.439,
+      "end": 244.28,
+      "en": "Before we use that SpaceAher with a chunking strategy, we use SpaceAher to create vectors with the text.",
+      "zh": "先前我們用 spaCy 搭配文字分塊策略，將文字轉換成向量。"
+    },
+    {
+      "start": 244.28,
+      "end": 252.28,
+      "en": "We can work text into vectors and we found a similarity when we are talking with long text.",
+      "zh": "與長篇文字對話時，我們先把文字轉成向量，再計算相似度。"
+    },
+    {
+      "start": 252.28,
+      "end": 254.68,
+      "en": "I hope all of you still remember that.",
+      "zh": "希望大家都還記得。"
+    },
+    {
+      "start": 255.24,
+      "end": 265.24,
+      "en": "First, we used a novel and we simply chunked and it chunked, we converted into vectors.",
+      "zh": "當時先使用一篇小說，簡單分塊，再將各個區塊轉成向量。"
+    },
+    {
+      "start": 265.24,
+      "end": 269.8,
+      "en": "Here we will use similar strategy in just one part.",
+      "zh": "這個專案有一部分也會用類似的策略。"
+    },
+    {
+      "start": 271.079,
+      "end": 275.639,
+      "en": "There, we downloaded this model and core web MD.",
+      "zh": "當時下載的是 en_core_web_md 模型。"
+    },
+    {
+      "start": 276.68,
+      "end": 282.04,
+      "en": "I think all of you have this on your computer, but if you don't have,",
+      "zh": "我想大家的電腦上應該都有，不過如果沒有，"
+    },
+    {
+      "start": 282.28,
+      "end": 289.56,
+      "en": "if you just directly come to this video, you just use this one.",
+      "zh": "或者你直接從這支影片開始看，就使用這個指令。"
+    },
+    {
+      "start": 289.56,
+      "end": 295.8,
+      "en": "But before that, how to, there is an easy way to install all these libraries.",
+      "zh": "不過在那之前，我們先看如何簡單地一次安裝所有程式庫。"
+    },
+    {
+      "start": 296.76,
+      "end": 305.48,
+      "en": "You guys, you just copy this part, pip install, r, here r comes from read, requirements, text.",
+      "zh": "只要複製這一段 pip install -r requirements.txt；這裡講者說 r 代表 read。"
+    },
+    {
+      "start": 305.48,
+      "end": 308.759,
+      "en": "This is the name of the file. Just copy this.",
+      "zh": "requirements.txt 是檔案名稱，複製這段即可。"
+    },
+    {
+      "start": 309.719,
+      "end": 319,
+      "en": "And come to folder and here on the directory, type cmd and open it.",
+      "zh": "來到資料夾，在路徑列輸入 cmd，然後開啟。"
+    },
+    {
+      "start": 319.8,
+      "end": 325.319,
+      "en": "In this way, we open cmd in the same folder, that's all.",
+      "zh": "這樣就會在相同資料夾中開啟命令提示字元。"
+    },
+    {
+      "start": 326.36,
+      "end": 333.48,
+      "en": "And past it, when you do that, you will start to install all these libraries.",
+      "zh": "貼上指令後，就會開始安裝所有這些程式庫。"
+    },
+    {
+      "start": 339.639,
+      "end": 344.68,
+      "en": "You guys, you can see I have all of them.",
+      "zh": "可以看到，我已經全部安裝好了。"
+    },
+    {
+      "start": 346.92,
+      "end": 356.439,
+      "en": "And then, if you, first time if you use space here and you don't, if you don't have this one,",
+      "zh": "如果這是你第一次使用 spaCy，而且沒有這個模型，"
+    },
+    {
+      "start": 356.439,
+      "end": 365.719,
+      "en": "you just copy this part and past it. I want to it because if I do it, I will install again and again.",
+      "zh": "就複製這段並貼上。我就不執行了，因為執行後又會重新安裝。"
+    },
+    {
+      "start": 365.72,
+      "end": 368.2,
+      "en": "So just install it once is enough.",
+      "zh": "安裝一次就夠了。"
+    },
+    {
+      "start": 372.04,
+      "end": 374.6,
+      "en": "Okay, this is the first requirements.",
+      "zh": "好，這是首先需要準備的環境。"
+    },
+    {
+      "start": 375.48,
+      "end": 383.08,
+      "en": "When you do it, all the libraries we have. And in this project guys, we will use the",
+      "zh": "完成後，我們就有所有需要的程式庫。而這個專案會使用"
+    },
+    {
+      "start": 384.92,
+      "end": 393,
+      "en": "most enhanced model because a rating in these two guys is free.",
+      "zh": "功能較進階的模型，因為這個工具中的一切都是免費的。"
+    },
+    {
+      "start": 393.079,
+      "end": 398.68,
+      "en": "And we are using local models. It is safe and free. We don't have to use any APIs.",
+      "zh": "我們使用本機模型，安全又免費，不必使用任何 API。"
+    },
+    {
+      "start": 400.439,
+      "end": 408.12,
+      "en": "At the beginning of the course, we was using Lama 2.1. But now, we have Qn model.",
+      "zh": "課程開始時，我們使用的是講者所說的 Llama 2.1，現在則有 Qwen 模型。"
+    },
+    {
+      "start": 408.12,
+      "end": 413.48,
+      "en": "So I will also give you the link on our Lama website.",
+      "zh": "我也會提供 Ollama 網站上的連結。"
+    },
+    {
+      "start": 414.36,
+      "end": 425.08,
+      "en": "When you come here, you will see we have Qn 2.5 and they keep updating it.",
+      "zh": "進入這裡就會看到 Qwen 2.5，而且它們持續更新。"
+    },
+    {
+      "start": 425.72,
+      "end": 430.52,
+      "en": "And 4.5 million people downloaded. Just open it.",
+      "zh": "已經有 450 萬人下載，點進來即可。"
+    },
+    {
+      "start": 431.319,
+      "end": 438.2,
+      "en": "I'm currently using guys 9b, 9 billion parameters, this model. But",
+      "zh": "我目前使用的是 9B，也就是 90 億參數的這個模型。不過"
+    },
+    {
+      "start": 438.839,
+      "end": 447.479,
+      "en": "we have other options. For example, if your computer can open this one or when you use it,",
+      "zh": "還有其他選擇。例如你的電腦無法執行這個模型，或者使用時"
+    },
+    {
+      "start": 447.479,
+      "end": 457.48,
+      "en": "if it is very slow, just try 4b. If it is still bad, just try 2b. But if you use better one,",
+      "zh": "非常慢，就試試 4B；如果還是不行，再試 2B。如果使用更好的模型，"
+    },
+    {
+      "start": 457.48,
+      "end": 465.24,
+      "en": "you get better results. You all know that. So now I'm currently using 9 billion parameters.",
+      "zh": "結果也會更好，大家都知道。所以我目前使用 90 億參數的模型。"
+    },
+    {
+      "start": 465.56,
+      "end": 472.439,
+      "en": "And the good thing is, for these model guys, we also have vision tools thinking.",
+      "zh": "這些模型還有視覺、工具及思考功能，這點很棒。"
+    },
+    {
+      "start": 472.439,
+      "end": 480.759,
+      "en": "With thinking, with kids, better results, and with vision, I still hope all of you remember that",
+      "zh": "思考功能能帶來更好的結果。至於視覺功能，希望大家還記得"
+    },
+    {
+      "start": 480.759,
+      "end": 491.16,
+      "en": "we used Lama model to describe image description before we use different two models.",
+      "zh": "之前我們用模型描述圖片，當時使用的是不同的兩個模型。"
+    },
+    {
+      "start": 491.48,
+      "end": 501.64,
+      "en": "But now, with Qn, we also give image to this model and the model can describe, can understand",
+      "zh": "現在使用 Qwen，也能把圖片交給同一個模型，讓它描述、理解"
+    },
+    {
+      "start": 501.64,
+      "end": 508.52,
+      "en": "what's going on that. While explaining the tool guys, I will tell you where we use that vision",
+      "zh": "圖片中發生什麼事。介紹工具時，我會說明在哪裡使用模型的視覺"
+    },
+    {
+      "start": 510.52,
+      "end": 518.92,
+      "en": "feature of the model. Okay, for example, you want to install it. In the first video of the course,",
+      "zh": "功能。好，假設你要安裝它，課程第一支影片已經示範過。"
+    },
+    {
+      "start": 519.879,
+      "end": 527,
+      "en": "I showed how to do that. But here, just with 9b, copy this one. Come here.",
+      "zh": "這裡以 9B 為例，複製這個指令，再到這裡。"
+    },
+    {
+      "start": 530.199,
+      "end": 532.519,
+      "en": "You just type CMD search.",
+      "zh": "搜尋並開啟 CMD。"
+    },
+    {
+      "start": 537.879,
+      "end": 547.399,
+      "en": "Here, I already downloaded it. I already have. So I can directly use it. Like, how are you?",
+      "zh": "我已經下載好了，可以直接使用，例如輸入「你好嗎？」"
+    },
+    {
+      "start": 548.36,
+      "end": 552.36,
+      "en": "It will give me an answer. But",
+      "zh": "它就會給我回答。不過"
+    },
+    {
+      "start": 556.12,
+      "end": 563.399,
+      "en": "here, it was thinking. And this is the answer. Just use buy to exit.",
+      "zh": "這裡它先進行思考，接著才是回答。輸入 /bye 即可離開。"
+    },
+    {
+      "start": 564.039,
+      "end": 568.84,
+      "en": "Okay, so when you do this, you will start to download it and it will take several minutes.",
+      "zh": "執行這個指令就會開始下載，可能需要幾分鐘。"
+    },
+    {
+      "start": 568.84,
+      "end": 575.799,
+      "en": "It runs on your internet creation. And after that finished, you will have that model on your computer.",
+      "zh": "所需時間取決於網路連線，完成後電腦上就會有這個模型。"
+    },
+    {
+      "start": 578.039,
+      "end": 586.519,
+      "en": "Okay, now all the requirements are satisfied. So how to open this",
+      "zh": "好，現在所有需求都準備好了，那麼如何開啟"
+    },
+    {
+      "start": 592.36,
+      "end": 595.799,
+      "en": "project? You guys, we have different",
+      "zh": "這個專案呢？我們有不同的"
+    },
+    {
+      "start": 598.439,
+      "end": 605.72,
+      "en": "Python files, but our main file is 47.py because I'm just naming the Python files with",
+      "zh": "Python 檔案，但主程式是 47.py，因為我用影片編號"
+    },
+    {
+      "start": 607.48,
+      "end": 614.519,
+      "en": "all the videos. So this video should be 47. So because of that, I'm using",
+      "zh": "替 Python 檔案命名。所以這支影片應該是第 47 支，因此我用"
+    },
+    {
+      "start": 614.519,
+      "end": 623.399,
+      "en": "fortunate. You can change it to main.py if you want. Just again, we open this. Okay, let's close it.",
+      "zh": "47。你也可以改名為 main.py。再開啟這裡。好，先關掉它。"
+    },
+    {
+      "start": 623.399,
+      "end": 629.799,
+      "en": "Again, here on the directory, right type CMD, because we are using here,",
+      "zh": "同樣在資料夾路徑列輸入 CMD。這裡使用的是"
+    },
+    {
+      "start": 629.879,
+      "end": 637.079,
+      "en": "Streamlit library, how we run it in requirements. Also, guys, we",
+      "zh": "Streamlit 程式庫。那要怎麼執行呢？requirements 裡"
+    },
+    {
+      "start": 639.319,
+      "end": 647.9590000000001,
+      "en": "I wrote here, Ctrimlit run 47.py. This is our main file. Let's come here.",
+      "zh": "也有寫 streamlit run 47.py。這是主程式，到這裡來。"
+    },
+    {
+      "start": 649.879,
+      "end": 658.8389999999999,
+      "en": "We are the same in the same directory. And when we enter, we directly open the tool, guys.",
+      "zh": "現在位於同一個資料夾，按 Enter 就會直接開啟工具。"
+    },
+    {
+      "start": 660.759,
+      "end": 669.079,
+      "en": "Okay, and here, when you open this model, I just want to drop box, you will see model, guys.",
+      "zh": "工具開啟後，在這個下拉選單會看到模型。"
+    },
+    {
+      "start": 669.079,
+      "end": 678.599,
+      "en": "When you click on it, you will see all the available models. For example, before if you don't",
+      "zh": "點一下就會列出所有可用模型。例如之前如果你沒有"
+    },
+    {
+      "start": 678.599,
+      "end": 689.079,
+      "en": "have this current model, you won't see it. And here, as you can see, I think you will also see",
+      "zh": "這個 Qwen 模型，就不會看到它。如畫面所示，我想大家也會看到"
+    },
+    {
+      "start": 689.08,
+      "end": 696.12,
+      "en": "this Lama 2.1 and Lawa. 7B models, because in the previous videos, we used those models.",
+      "zh": "Llama 2.1 和 LLaVA 7B，因為前面的影片用過這些模型。"
+    },
+    {
+      "start": 696.759,
+      "end": 703.24,
+      "en": "And you will also see that here. But after pulling this one, you will see it. If you pull",
+      "zh": "這些模型也都會出現在這裡。拉取這個模型後就會看到它。假如再拉取"
+    },
+    {
+      "start": 703.24,
+      "end": 714.04,
+      "en": "another model, for example, after a few months later, I believe they will release the next version,",
+      "zh": "另一個模型，例如幾個月後，我相信他們會推出新版本，"
+    },
+    {
+      "start": 714.039,
+      "end": 720.519,
+      "en": "like Q1.4. And it will be much better than this one. And when you pull it, you don't need to do",
+      "zh": "例如原字幕中的 Q1.4，而且會更好。拉取之後，不必修改"
+    },
+    {
+      "start": 720.519,
+      "end": 730.36,
+      "en": "anything on this tool. When you click on this drop box, you will see Q1.4. So choosing the model,",
+      "zh": "這個工具，點開下拉選單就能看到新模型。選擇模型"
+    },
+    {
+      "start": 730.36,
+      "end": 738.599,
+      "en": "we want to use that simple. Okay, guys, but before that, we have AI is the main part, but",
+      "zh": "就是這麼簡單。好，不過在那之前，雖然 AI 是主要功能，"
+    },
+    {
+      "start": 739.56,
+      "end": 749.24,
+      "en": "the tool itself is also very useful. First, guys, come here, File Selection. And here you will see",
+      "zh": "這個工具本身也很實用。首先來看 File Selection，這裡可以看到"
+    },
+    {
+      "start": 750.519,
+      "end": 763.8,
+      "en": "this directory and the name of the file. 47. And then, the good thing is, guys, we can use this tool",
+      "zh": "資料夾路徑與檔名 47。另外一個優點是，我們可以把它"
+    },
+    {
+      "start": 764.759,
+      "end": 775.479,
+      "en": "as an editor. First feature of this tool is this one. For example, we can create a new Python file",
+      "zh": "當成編輯器使用。這是第一項功能，例如透過這裡的 New File"
+    },
+    {
+      "start": 775.479,
+      "end": 782.439,
+      "en": "using this part, new file. I hope you can see it clearly. Let me make it a little bigger.",
+      "zh": "建立新的 Python 檔案。希望大家看得清楚，我把畫面放大一點。"
+    },
+    {
+      "start": 782.92,
+      "end": 794.44,
+      "en": "But okay, you just new, name, name, the file. For example, if I type new.py,",
+      "zh": "好，只要在這裡輸入新檔案名稱，例如 new.py。"
+    },
+    {
+      "start": 796.44,
+      "end": 805.56,
+      "en": "in the folder, you can see we don't have any file name new. If I type create file here,",
+      "zh": "目前資料夾裡沒有名為 new 的檔案。如果按下 Create File，"
+    },
+    {
+      "start": 806.279,
+      "end": 818.279,
+      "en": "you will see we created a new.py and here you will see we have a new Python file. So",
+      "zh": "就會看到我們建立了 new.py，也就是一個新的 Python 檔案。"
+    },
+    {
+      "start": 819.159,
+      "end": 827.079,
+      "en": "just on the tool, we can create new files. So we don't need to do different things for that.",
+      "zh": "所以直接在工具裡就能建立檔案，不必另外操作。"
+    },
+    {
+      "start": 827.48,
+      "end": 837.56,
+      "en": "And here you will see the code place. Here we can type code by ourselves. For example,",
+      "zh": "這裡是程式碼區，可以自行輸入程式碼。例如"
+    },
+    {
+      "start": 838.84,
+      "end": 846.92,
+      "en": "I can type print. Here, as you can see, when I just type PR, I'm seeing this print. And when",
+      "zh": "輸入 print。可以看到，我才打 PR，就出現 print 的提示。"
+    },
+    {
+      "start": 847,
+      "end": 859.479,
+      "en": "you see that, you can press on tap and directly type print. And just write this code.",
+      "zh": "看到提示時按 Tab，就能直接補上 print，接著輸入程式碼。"
+    },
+    {
+      "start": 859.479,
+      "end": 867.719,
+      "en": "Print hello. So to run this code, guys, we just need to click on this run button. When we run,",
+      "zh": "例如 print hello。執行這段程式碼，只要按 Run。不過執行前，"
+    },
+    {
+      "start": 867.8,
+      "end": 878.36,
+      "en": "okay, first, when we run ourselves, when we write the code, guys, we need to save this code.",
+      "zh": "自己撰寫程式碼時，必須先儲存。"
+    },
+    {
+      "start": 879.399,
+      "end": 890.2,
+      "en": "Because let me open this new file. Just not bad. Here you can see new Python file, but there is",
+      "zh": "讓我用記事本開啟這個新檔案。這裡可以看到新的 Python 檔案，但"
+    },
+    {
+      "start": 890.2,
+      "end": 902.2,
+      "en": "no prints here. But when we save, when we click on save button here, you will see now it is saved.",
+      "zh": "裡面還沒有 print。按下這裡的 Save 後，就會存檔。"
+    },
+    {
+      "start": 902.2,
+      "end": 910.759,
+      "en": "And when we come here, you will see now we have print hello. After that, when we click on run,",
+      "zh": "再來看，現在有 print hello 了。接著按 Run，"
+    },
+    {
+      "start": 910.84,
+      "end": 921.879,
+      "en": "here you will see we have hello. So as an editor, you can use this tool. So we don't need",
+      "zh": "這裡就會顯示 hello。所以可以把這個工具當成編輯器，不需要"
+    },
+    {
+      "start": 921.879,
+      "end": 935.559,
+      "en": "another editor. And we also have here command. For example, we are using console, right? So we",
+      "zh": "另一套編輯器。我們這裡也有命令執行區。例如剛才使用主控台，"
+    },
+    {
+      "start": 935.559,
+      "end": 945,
+      "en": "typed stream need to run for 7.py. In some projects, for example, if you are using",
+      "zh": "輸入了 streamlit run 47.py。某些專案，例如使用"
+    },
+    {
+      "start": 945.719,
+      "end": 953.159,
+      "en": "stringed library, you can't run directly here with this button. You need to use command,",
+      "zh": "Streamlit 程式庫時，無法直接用這個按鈕執行，需要用命令，"
+    },
+    {
+      "start": 953.799,
+      "end": 961,
+      "en": "type like stream need to run the name of the file. But we also can, you run Python files using",
+      "zh": "像是 streamlit run 加上檔案名稱。不過也能透過"
+    },
+    {
+      "start": 961.08,
+      "end": 969.24,
+      "en": "Python and name of the file. For example, name of this file is new.py, right? So just",
+      "zh": "python 加檔名執行 Python 檔案。例如這個檔案叫 new.py，對吧？"
+    },
+    {
+      "start": 970.2,
+      "end": 979.399,
+      "en": "renew it and we still have that. Just come here, Python and new.py.",
+      "zh": "重新整理一下，檔案仍然在。到這裡輸入 python new.py。"
+    },
+    {
+      "start": 981.399,
+      "end": 988.279,
+      "en": "Here, but when we type here, here, Python new file, we need to click on this button, run cmd.",
+      "zh": "輸入這個命令後，需要按這個 Run CMD 按鈕。"
+    },
+    {
+      "start": 988.8389999999999,
+      "end": 1002.8389999999999,
+      "en": "Here you will see again we have hello. So guys, with two different kind, we can run the code",
+      "zh": "這裡又會看到 hello。所以有兩種方式可以執行程式碼："
+    },
+    {
+      "start": 1003.48,
+      "end": 1014.039,
+      "en": "with command prompt here and we just run button. Okay, this is the first",
+      "zh": "使用這裡的命令提示字元，或者直接按 Run。好，這就是第一項"
+    },
+    {
+      "start": 1014.519,
+      "end": 1029.799,
+      "en": "feature of the tool. We can use it as an editor. Laterize, just let me shoot each video for one",
+      "zh": "功能：當作編輯器使用。接下來我會用每支影片介紹一項"
+    },
+    {
+      "start": 1029.799,
+      "end": 1037.48,
+      "en": "feature. First feature is just editor, we can write code, any code here, and we can just run",
+      "zh": "功能。第一項只是編輯器，可以輸入任何程式碼，然後執行，"
+    },
+    {
+      "start": 1037.559,
+      "end": 1049.559,
+      "en": "the code to see the result. This is the most basic feature of the tool. Let's see the next feature",
+      "zh": "看看結果。這是工具最基本的功能，下一支影片再來看下一項。"
+    },
+    {
+      "start": 1049.559,
+      "end": 1055.4,
+      "en": "in the next video, guys. If you have any questions, please ask me because we have tons of features",
+      "zh": "如果有任何問題，請問我，因為這個工具有非常多功能。"
+    },
+    {
+      "start": 1055.4,
+      "end": 1064.92,
+      "en": "of this in this tool. So if I tell all of them in the one video, probably I miss many things and",
+      "zh": "如果全部擠在同一支影片裡，我可能會漏掉很多內容，而且"
+    },
+    {
+      "start": 1064.92,
+      "end": 1073.08,
+      "en": "the video will be more than one hour, you will be bored. Okay, see you in the next video, guys. Bye-bye.",
+      "zh": "影片會超過一小時，大家也會覺得無聊。好，下支影片見，拜拜。"
+    }
+  ]
+}

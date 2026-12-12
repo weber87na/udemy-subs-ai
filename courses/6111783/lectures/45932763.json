@@ -1,0 +1,481 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45932763",
+  "title": "20 Find the most similiar sentence in the text",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1d5cb8fa6c338849f87464d22f2ec16ed18e6471b56c65558546f5351405d521",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.06,
+      "en": "So guys, welcome again in this video we will learn how to apply the most similar",
+      "zh": "大家好，歡迎回來。這支影片要學習找出文字中最相似的"
+    },
+    {
+      "start": 7.06,
+      "end": 12.98,
+      "en": "sentence into text and here we have a reference sentence and we have a long",
+      "zh": "句子。這裡有一個參考句子，以及一段長"
+    },
+    {
+      "start": 12.98,
+      "end": 20.28,
+      "en": "text first we will simply this long text into sentences and then we will check",
+      "zh": "文字。先把長文字切分成句子，再逐句檢查"
+    },
+    {
+      "start": 20.28,
+      "end": 29.28,
+      "en": "each sentence unity after that we will order from like most similar to",
+      "zh": "相似度，然後依照從最相似到"
+    },
+    {
+      "start": 29.28,
+      "end": 39.039,
+      "en": "less similar let me show you run the code here we have reference sentence it",
+      "zh": "較不相似的順序排列。來執行程式，這裡的參考句子是："
+    },
+    {
+      "start": 39.039,
+      "end": 47.4,
+      "en": "is nlp enables computers to understand human language here for example most",
+      "zh": "「NLP 讓電腦能理解人類語言。」例如，這裡最"
+    },
+    {
+      "start": 47.4,
+      "end": 54.68,
+      "en": "similar sentence is this one and similarity is 0.8956 it goes like this",
+      "zh": "相似的是這個句子，相似度為 0.8956，後面依序排列。"
+    },
+    {
+      "start": 54.679,
+      "end": 60.64,
+      "en": "and what's the sentence the ultimate goal of nlp is to enable computers to",
+      "zh": "這個句子是什麼？「NLP 的最終目標，是讓電腦"
+    },
+    {
+      "start": 60.64,
+      "end": 68.28,
+      "en": "understand interpret and generate human language in a valuable way here as",
+      "zh": "以有價值的方式理解、詮釋及生成人類語言。」各位可以看到，"
+    },
+    {
+      "start": 68.28,
+      "end": 73.78,
+      "en": "you can see it's really close nlp enables computers to understand human",
+      "zh": "它與「NLP 讓電腦能理解人類語言」非常接近。"
+    },
+    {
+      "start": 73.78,
+      "end": 85.64,
+      "en": "language here all the goal of nlp is to enable computers to understand human language the second one",
+      "zh": "這裡說 NLP 的目標就是讓電腦理解人類語言。第二個"
+    },
+    {
+      "start": 86.07900000000001,
+      "end": 93.2,
+      "en": "similarity 0.81 to 2 by technology and advanced advances nlp continues to",
+      "zh": "相似度是 0.8122：「隨著科技進步，NLP 持續"
+    },
+    {
+      "start": 93.2,
+      "end": 99.07900000000001,
+      "en": "involve improve and making it an exciting area of study not as close as the",
+      "zh": "演進與改善，成為令人振奮的研究領域。」它不像"
+    },
+    {
+      "start": 99.07900000000001,
+      "end": 108.47999999999999,
+      "en": "first one third question language natural language processing nlp is a field of",
+      "zh": "第一個那麼接近。第三個句子是：「自然語言處理 NLP 是人工智慧的一個領域，"
+    },
+    {
+      "start": 108.47999999999999,
+      "end": 119.4,
+      "en": "artificial intelligence that focuses on interacting between computers and humans true natural language here as you can see guys the first sentence is",
+      "zh": "透過自然語言著重於電腦與人類之間的互動。」所以各位可以看到，第一個句子"
+    },
+    {
+      "start": 119.4,
+      "end": 127.12,
+      "en": "really close so when we have a like long book we will have chunks and each",
+      "zh": "真的非常接近。當我們有一本長篇書籍，會將它分塊，每個"
+    },
+    {
+      "start": 127.12,
+      "end": 133.599,
+      "en": "chunks will be like one paragraph or two paragraph and they will really close so",
+      "zh": "區塊可能是一兩個段落，而這些區塊就可能非常接近問題。"
+    },
+    {
+      "start": 133.599,
+      "end": 140.4,
+      "en": "to find the really answer like the answer what we want for example for these",
+      "zh": "為了找出真正想要的答案，例如面對這種"
+    },
+    {
+      "start": 140.4,
+      "end": 150,
+      "en": "problem don't need to look at the other three sentences for example to validate",
+      "zh": "問題，就不需要再查看其他三個句子。例如，要驗證"
+    },
+    {
+      "start": 150,
+      "end": 157,
+      "en": "these sentence for example this is the paper and we have a finding so we need to",
+      "zh": "這個句子，假設這是一篇論文，而我們有一項發現，必須"
+    },
+    {
+      "start": 157,
+      "end": 165.36,
+      "en": "validate our findings so just find out the first sentence is enough to",
+      "zh": "驗證研究結果，那麼只找到第一個句子，就足以"
+    },
+    {
+      "start": 165.36,
+      "end": 173.12,
+      "en": "validate our findings I'm just giving an example so don't need to look others in",
+      "zh": "驗證。我只是舉個例子，因此不必再看其他內容，"
+    },
+    {
+      "start": 173.12,
+      "end": 180.639,
+      "en": "this way we will save time okay let's look at the code now we just use space",
+      "zh": "這樣就能節省時間。來看程式碼，現在只使用 spaCy，"
+    },
+    {
+      "start": 180.639,
+      "end": 185.96,
+      "en": "guys because in the previous video we downloaded the model so don't need to use",
+      "zh": "因為上一支影片已經下載好模型，不必再用"
+    },
+    {
+      "start": 185.96,
+      "end": 196.24,
+      "en": "spaces CLI here client and we will use these similarity functions or don't",
+      "zh": "spacy.cli。而且會用現成的 similarity 方法，"
+    },
+    {
+      "start": 196.24,
+      "end": 203.07999999999998,
+      "en": "need to use numpy also and we are using this model and we have this function",
+      "zh": "所以也不必使用 NumPy。我們載入這個模型，並建立"
+    },
+    {
+      "start": 203.07999999999998,
+      "end": 211.159,
+      "en": "ciplate takes into sentences here first we are using like converting this text",
+      "zh": "將文字切成句子的函式。先把這段文字交給 nlp，"
+    },
+    {
+      "start": 211.159,
+      "end": 220,
+      "en": "into like nlp the object here and then we are creating a list I hope all of",
+      "zh": "轉成這裡的物件，再建立串列。我希望各位"
+    },
+    {
+      "start": 220,
+      "end": 227.56,
+      "en": "you know this form creating the list here document this one sentences",
+      "zh": "都知道這種建立串列的寫法。這裡的 document 就是這個，sentences"
+    },
+    {
+      "start": 227.56,
+      "end": 237.439,
+      "en": "guys create sentences there for send in dog sends let me show you how these",
+      "zh": "會透過 for sent in doc.sents 建立。我示範一下"
+    },
+    {
+      "start": 237.439,
+      "end": 249.4,
+      "en": "dog sends looks like to make your understand better okay",
+      "zh": "doc.sents 是什麼樣子，幫助各位理解。"
+    },
+    {
+      "start": 249.4,
+      "end": 270.24,
+      "en": "and here it's an object and in that object we have like sentences okay how can",
+      "zh": "這是一個物件，裡面有許多句子。好，怎麼看呢？"
+    },
+    {
+      "start": 279.399,
+      "end": 294.56,
+      "en": "you also we can have okay let's print them",
+      "zh": "我們也可以把它們印出來。"
+    },
+    {
+      "start": 294.56,
+      "end": 309.439,
+      "en": "here as you can see we easily can simply this sentences the text into sentences",
+      "zh": "各位可以看到，我們很容易就把文字拆成句子，"
+    },
+    {
+      "start": 309.439,
+      "end": 317,
+      "en": "here you can see that or to converted into a stream we are using text here",
+      "zh": "這裡就能看見。要轉成字串，則使用 text，"
+    },
+    {
+      "start": 317,
+      "end": 331.839,
+      "en": "sentence text will be that one you will have same here you can see that so in this",
+      "zh": "sentence.text 就是這一項，取得的內容相同，各位可以看到。因此，"
+    },
+    {
+      "start": 331.839,
+      "end": 342.36,
+      "en": "part we are adding this sentence one by one into a list so this function will",
+      "zh": "這部分將句子逐一加入串列，所以這個函式"
+    },
+    {
+      "start": 342.36,
+      "end": 353.15999999999997,
+      "en": "return a list which has the sentences in this text that's all okay let's come",
+      "zh": "會回傳包含原文各句的串列，就這樣。接著來到這裡，"
+    },
+    {
+      "start": 353.15999999999997,
+      "end": 359.699,
+      "en": "here later you can take it after that we are calculating similarity in this",
+      "zh": "之後各位也可以自行查看。我們在這個"
+    },
+    {
+      "start": 359.699,
+      "end": 369.199,
+      "en": "function and to find similarity we will use reference sentence here is one and",
+      "zh": "函式裡計算相似度，使用這個參考句子，"
+    },
+    {
+      "start": 369.759,
+      "end": 379.92,
+      "en": "sentences here sentences is a list we get from that function and we have",
+      "zh": "以及 sentences。sentences 就是前面函式回傳的串列。"
+    },
+    {
+      "start": 379.92,
+      "end": 387.079,
+      "en": "similarities is a list for sentence in sentences we have many sentences here",
+      "zh": "另有一個 similarities 串列。for sentence in sentences 會遍歷這裡的各個句子，"
+    },
+    {
+      "start": 387.079,
+      "end": 392.959,
+      "en": "similarity score we are using the same code here nlp reference sentence",
+      "zh": "相似度分數用相同的寫法，先以 nlp 處理 reference_sentence，"
+    },
+    {
+      "start": 392.959,
+      "end": 401.279,
+      "en": "similarity another the second sentence and in each loop the sentence will be",
+      "zh": "再計算與第二個句子的 similarity。每次迴圈的 sentence"
+    },
+    {
+      "start": 401.279,
+      "end": 407.039,
+      "en": "different but we will always use reference sentence and in our project we will",
+      "zh": "都不同，但參考句子固定不變。在最後的專案裡，會改用"
+    },
+    {
+      "start": 407.039,
+      "end": 415.759,
+      "en": "use our prompt and these sentence will be chunk in chunks and then we are adding",
+      "zh": "我們的提示詞，而這些句子會是 chunks 中的區塊。接著，"
+    },
+    {
+      "start": 415.759,
+      "end": 424.24,
+      "en": "similarities upon a table we are adding that first item is sentence because",
+      "zh": "用 similarities.append 加入一個 tuple，第一個項目是句子，因為"
+    },
+    {
+      "start": 424.24,
+      "end": 430.92,
+      "en": "we want to keep that sentence and second one is second item is similarity score",
+      "zh": "我們想保留這個句子，第二個項目則是相似度分數。"
+    },
+    {
+      "start": 430.92,
+      "end": 439.319,
+      "en": "okay so when this loop finished we will have a list similarities list which has",
+      "zh": "當迴圈結束，就會得到 similarities 串列，裡面"
+    },
+    {
+      "start": 439.319,
+      "end": 447.199,
+      "en": "tuples and that tuples the first item will be sentence and second item is the",
+      "zh": "每個 tuple 的第一個項目是句子，第二個項目是"
+    },
+    {
+      "start": 447.199,
+      "end": 452.879,
+      "en": "similarity between this sentence and reference sentence after that we are",
+      "zh": "該句與參考句子的相似度。之後，"
+    },
+    {
+      "start": 452.879,
+      "end": 460.12,
+      "en": "returning these similarities and then we are when we have a list we will",
+      "zh": "回傳 similarities。取得串列後，"
+    },
+    {
+      "start": 460.12,
+      "end": 470.199,
+      "en": "reorder this list here by using this sorted function similarities list",
+      "zh": "就透過 sorted 函式將 similarities 串列重新排序。"
+    },
+    {
+      "start": 470.199,
+      "end": 479.399,
+      "en": "kylamda x1 and reverse true here if reverse true you will order the list from",
+      "zh": "這裡使用 key=lambda x: x[1]，並設定 reverse=True。reverse=True 時，"
+    },
+    {
+      "start": 479.399,
+      "end": 488.439,
+      "en": "highest value to low value and this one comes from because one is index here",
+      "zh": "會依數值由高到低排序。這裡的一，是索引值。"
+    },
+    {
+      "start": 489.16,
+      "end": 500.04,
+      "en": "you can consider x is this tuple x is the item in that so what is the similarities",
+      "zh": "可以把 x 當成這個 tuple，也就是串列內的一個項目。那相似度"
+    },
+    {
+      "start": 500.04,
+      "end": 511.959,
+      "en": "similarities are first item no the second item because of that we are using one here",
+      "zh": "在哪裡？不是第一項，而是第二項，所以這裡用一。"
+    },
+    {
+      "start": 512.36,
+      "end": 527.639,
+      "en": "let's run again here if you change this part you all for example if you put",
+      "zh": "再執行一次。如果改變這個部分，例如放……"
+    },
+    {
+      "start": 527.639,
+      "end": 539.079,
+      "en": "let's let me show you for example we you create a list which has tuples and",
+      "zh": "我示範給各位看。假設建立一個包含 tuple 的串列，"
+    },
+    {
+      "start": 539.08,
+      "end": 544.52,
+      "en": "in tuples first item will be decor and second item sentence and you want to",
+      "zh": "tuple 的第一項改成分數，第二項才是句子，而你想"
+    },
+    {
+      "start": 544.52,
+      "end": 551.16,
+      "en": "reorder this list according to this similarity score right but now the",
+      "zh": "根據相似度分數重新排序，對吧？現在"
+    },
+    {
+      "start": 551.16,
+      "end": 560.52,
+      "en": "score is the zero index first item to reorder that now we need to use zero index",
+      "zh": "分數位於第零個索引，也就是第一項，所以排序就必須改用索引零。"
+    },
+    {
+      "start": 560.6,
+      "end": 576.759,
+      "en": "here let me run here I think there is no problem but when we are writing right 48 okay here we have",
+      "zh": "我執行一下。這裡應該沒問題，不過輸出時……第四十八行，好，這裡有"
+    },
+    {
+      "start": 576.759,
+      "end": 595.96,
+      "en": "problem yeah because they are changing now actually we can give it them same and for here",
+      "zh": "問題，因為現在位置交換了。其實，這裡也可以維持相同的對應方式，"
+    },
+    {
+      "start": 596.2,
+      "end": 601.72,
+      "en": "so on the list is one",
+      "zh": "串列裡的這一項改成一。"
+    },
+    {
+      "start": 608.68,
+      "end": 619.56,
+      "en": "okay working same again similarity is here and optimal goal of NLP is to enable",
+      "zh": "好，又可以正常運作了。這裡顯示相似度，以及「NLP 的最終目標，是讓"
+    },
+    {
+      "start": 619.639,
+      "end": 627.479,
+      "en": "competitors to understand a human language in a valuable way the same order and if you make this",
+      "zh": "電腦以有價值的方式理解人類語言」，順序相同。如果將"
+    },
+    {
+      "start": 628.439,
+      "end": 641.319,
+      "en": "reverse true to false you will find the opposite order here the less similarity to higher",
+      "zh": "reverse=True 改成 False，就會得到相反順序，從較低的相似度排到較高的"
+    },
+    {
+      "start": 642.28,
+      "end": 643,
+      "en": "similarity",
+      "zh": "相似度。"
+    },
+    {
+      "start": 647.48,
+      "end": 654.28,
+      "en": "okay but this zero index is important because I want to show you for example you have like more complex",
+      "zh": "不過，這個索引零很重要。我想示範的是，較複雜的"
+    },
+    {
+      "start": 654.28,
+      "end": 661.72,
+      "en": "projects you have a list like this and you have tuples and in tuples you have like five different",
+      "zh": "專案中，可能有這樣的串列，其中包含 tuple，而每個 tuple 有五個不同"
+    },
+    {
+      "start": 661.72,
+      "end": 671,
+      "en": "items and one according to one item you want to reorder that list now for example if that",
+      "zh": "項目。你希望依其中一項重新排列整個串列，例如"
+    },
+    {
+      "start": 671,
+      "end": 682.36,
+      "en": "important item values are like gifts item here so you need to use for index four and according",
+      "zh": "重要的值在第五項，就應使用索引四，"
+    },
+    {
+      "start": 682.36,
+      "end": 693.08,
+      "en": "to that you reorder it I hope you understand how it works okay as now I think you understood how",
+      "zh": "並依該項排序。希望各位理解它的運作方式。現在應該已經知道"
+    },
+    {
+      "start": 693.639,
+      "end": 702.28,
+      "en": "works I said again in the next video let's start to structure our final project so",
+      "zh": "如何運作了，我又說了一遍。下一支影片，我們開始組合最後的專案。"
+    },
+    {
+      "start": 703.879,
+      "end": 712.2,
+      "en": "for this text we will give a long text and for reference sentence we will give we will ask a question",
+      "zh": "這裡的 text 會改成長文字，reference_sentence 則是我們提出的問題。"
+    },
+    {
+      "start": 713.16,
+      "end": 724.6,
+      "en": "and then we will just like write the closest like 10 chunks we will do similar things",
+      "zh": "然後只顯示最接近的十個文字區塊，做法類似。"
+    },
+    {
+      "start": 725.64,
+      "end": 729.48,
+      "en": "okay if you have any questions please ask me see you in the next video bye bye",
+      "zh": "有任何問題都可以問我，下支影片見，拜拜。"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45179841",
+  "title": "10 Describe multiple images",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "77373cd732bd2441bb2db33ae3a7ab60d1fbce10d1d97f04b6a882a054205d09",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.32,
+      "en": "Hello guys, welcome again in this video we will learn how can we upload several",
+      "zh": "大家好，歡迎回來。這支影片會學習如何從不同"
+    },
+    {
+      "start": 6.32,
+      "end": 13.72,
+      "en": "video, several image from different directory and make the model describe each of them.",
+      "zh": "資料夾上傳多張圖片，再請模型逐張描述。"
+    },
+    {
+      "start": 13.72,
+      "end": 20.199,
+      "en": "Here let me show for example I'm now in the downloads folder and I will choose",
+      "zh": "我示範一下，現在位於 Downloads 資料夾，選取"
+    },
+    {
+      "start": 21.16,
+      "end": 30.24,
+      "en": "several image here and many image around 10. When I upload all of them here",
+      "zh": "多張圖片，大約十張。全部上傳後，"
+    },
+    {
+      "start": 30.24,
+      "end": 41.12,
+      "en": "this is the first image and this is the description of this image. This one is a second image and here we have the description of this one. The third image,",
+      "zh": "這裡是第一張圖片與其描述；接著是第二張圖片和描述，第三張圖片，"
+    },
+    {
+      "start": 41.12,
+      "end": 49.799,
+      "en": "description of it, part image, fifth image and here we have all these image and",
+      "zh": "以及它的描述，然後是第四張、第五張。這裡就有所有圖片"
+    },
+    {
+      "start": 49.799,
+      "end": 60.039,
+      "en": "description, all of them. And so let's see how can we do it. Here first we need",
+      "zh": "與各自的描述。來看看怎麼做，首先需要"
+    },
+    {
+      "start": 60.039,
+      "end": 68.07900000000001,
+      "en": "to save this file because to make the model describe the image you remember",
+      "zh": "把上傳的檔案保存下來。還記得請模型描述圖片時，"
+    },
+    {
+      "start": 68.07900000000001,
+      "end": 79.799,
+      "en": "that we just use the name of the file. Actually here it's not just the name of the file. It is the path of the file. So before that image,",
+      "zh": "我們使用圖片檔名嗎？其實那不只是檔名，而是檔案路徑。先前的圖片"
+    },
+    {
+      "start": 79.799,
+      "end": 87.199,
+      "en": "GPEG file and this Python file at the same folder. So we just use the name of",
+      "zh": "與 Python 檔在同一個資料夾，所以只需要填入"
+    },
+    {
+      "start": 87.199,
+      "end": 94.56,
+      "en": "the file. But if you want to upload from other",
+      "zh": "檔名。但如果想上傳其他"
+    },
+    {
+      "start": 94.56,
+      "end": 100.64,
+      "en": "files from other folders, other directories, you need to save them. You need to",
+      "zh": "資料夾、其他目錄裡的檔案，就需要把它們保存下來。"
+    },
+    {
+      "start": 100.64,
+      "end": 106.92,
+      "en": "save those files in the same director and in this function we are doing that.",
+      "zh": "把它們存到同一個目錄，這個函式就是在做這件事。"
+    },
+    {
+      "start": 106.92,
+      "end": 114.96000000000001,
+      "en": "Say upload file, function here and we will give upload file and then we will use",
+      "zh": "這裡的 save_uploaded_file 接收 uploaded_file，並使用"
+    },
+    {
+      "start": 114.96000000000001,
+      "end": 127.159,
+      "en": "also library here, save path, all sketch here, CW, C and we will save at this path",
+      "zh": "os 程式庫。save_path 透過 os.getcwd() 取得，檔案會保存在這個路徑。"
+    },
+    {
+      "start": 127.2,
+      "end": 132.28,
+      "en": "here we are getting the current working director, the same director with this",
+      "zh": "這裡取得目前工作目錄，也就是這個"
+    },
+    {
+      "start": 132.28,
+      "end": 140.319,
+      "en": "Python file. And then we will create full path for the file. So to do that we are",
+      "zh": "Python 檔所在的目錄。接著建立檔案的完整路徑，"
+    },
+    {
+      "start": 140.319,
+      "end": 148.28,
+      "en": "using say path here and the upload file name, name of the file and then we are",
+      "zh": "使用 save_path 以及 uploaded_file.name，也就是檔名。"
+    },
+    {
+      "start": 148.439,
+      "end": 157.28,
+      "en": "writing this file, saving this file by using this code. And then we are returning",
+      "zh": "然後透過這段程式碼寫入、保存檔案，再回傳"
+    },
+    {
+      "start": 157.28,
+      "end": 167.47899999999998,
+      "en": "this ST success save file, upload file name, we are printing file name and file path here.",
+      "zh": "結果。這裡 st.success 會顯示已保存的檔名，以及完整檔案路徑。"
+    },
+    {
+      "start": 167.47899999999998,
+      "end": 174.96,
+      "en": "So we are seeing that when we save the file, here you are seeing that the file,",
+      "zh": "所以保存時，你會看到這個訊息：這是檔案，"
+    },
+    {
+      "start": 174.96,
+      "end": 183.64,
+      "en": "this is the name of the file, this one, this is the directory of this file. And here we are doing that.",
+      "zh": "這是檔名，而這裡是所在目錄。這段程式碼就是在處理這個流程。"
+    },
+    {
+      "start": 183.64,
+      "end": 193.439,
+      "en": "Okay, we just add this function, then other things, actually here we have a",
+      "zh": "好，加入這個函式後，其餘部分大致相同，不過這裡有一個"
+    },
+    {
+      "start": 193.439,
+      "end": 200.36,
+      "en": "difference to upload several files, we need to add this parameter here except",
+      "zh": "差異：為了同時上傳多個檔案，需要加入 accept_multiple_files"
+    },
+    {
+      "start": 200.36,
+      "end": 209.36,
+      "en": "multiple files true. And when we make it true, now this upload file is at least",
+      "zh": "並設成 True。此時 uploaded_files 就會是串列，"
+    },
+    {
+      "start": 209.36,
+      "end": 218.2,
+      "en": "not just upload a lot of file. So when we print it here let me show you and be",
+      "zh": "不再只是單一上傳檔案。我印出來示範一下，"
+    },
+    {
+      "start": 218.199,
+      "end": 233.91899999999998,
+      "en": "we upload minute files. Okay, let me upload two files, just two files and show you.",
+      "zh": "我們可以一次上傳很多檔案。不過這裡先只上傳兩個，方便說明。"
+    },
+    {
+      "start": 233.91899999999998,
+      "end": 251.079,
+      "en": "Okay, here when we print uploaded files, here as you can see it's the list and in that list",
+      "zh": "好，印出 uploaded_files 後，可以看到它是串列，裡面"
+    },
+    {
+      "start": 251.079,
+      "end": 259.079,
+      "en": "we have two items and each item is uploaded file. So because of that we are changing this condition,",
+      "zh": "有兩個項目，每個項目都是一個上傳檔案。所以這裡改成判斷"
+    },
+    {
+      "start": 259.079,
+      "end": 267.68,
+      "en": "then uploaded files not zero, it means that at least we uploaded one file. So we are using here for",
+      "zh": "uploaded_files 的長度是否不為 0，代表至少上傳了一個檔案。接著使用"
+    },
+    {
+      "start": 267.68,
+      "end": 276.319,
+      "en": "group, uploaded file in uploaded files, then we are getting uploaded file and uploaded file name here.",
+      "zh": "for 迴圈，逐一取出 uploaded_files 中的 uploaded_file，再取得它的 name。"
+    },
+    {
+      "start": 276.319,
+      "end": 285.839,
+      "en": "The save uploaded file name file here is a name of the function and we are giving uploaded file",
+      "zh": "save_uploaded_file 是剛才的函式，將這裡的 uploaded_file"
+    },
+    {
+      "start": 285.839,
+      "end": 299,
+      "en": "from here and then it will return this one. So when we run this code we are printing this",
+      "zh": "傳入後，就會得到回傳值。執行這段程式時，會顯示"
+    },
+    {
+      "start": 299,
+      "end": 309.439,
+      "en": "success and we are saving this file at the same directory. Okay, after that we are printing",
+      "zh": "成功訊息，並將檔案存到相同目錄。之後再印出"
+    },
+    {
+      "start": 309.439,
+      "end": 318.6,
+      "en": "uploaded file name again and the type of it and this one is same and here we are it's also same,",
+      "zh": "uploaded_file.name 和它的型別，其餘部分不變。"
+    },
+    {
+      "start": 318.6,
+      "end": 328.68,
+      "en": "we are just using uploaded file name and now because we saved it before we are making sure this",
+      "zh": "這裡同樣使用 uploaded_file.name；因為先前已經存檔，能確定"
+    },
+    {
+      "start": 328.68,
+      "end": 336.079,
+      "en": "file and this Python file at the same directory because of that we can just use the name of the file.",
+      "zh": "圖片和 Python 檔在同一目錄，所以直接填檔名即可，"
+    },
+    {
+      "start": 336.079,
+      "end": 346,
+      "en": "Don't need to find the path of the file. Okay, and just we are printing by using Macdown and as a",
+      "zh": "不必另外尋找完整路徑。最後使用 Markdown 顯示，"
+    },
+    {
+      "start": 346,
+      "end": 354,
+      "en": "result we have this one. If we upload two images we are seeing the first image and description of",
+      "zh": "結果就是這樣：上傳兩張圖片，就會依序看到第一張及其"
+    },
+    {
+      "start": 354,
+      "end": 365.359,
+      "en": "the first image, second image and description of the second image. Okay guys, I hope you like this project also. If you have any questions please ask me, see you in the next video. Bye bye.",
+      "zh": "描述，以及第二張和它的描述。希望你們喜歡這個專案，有問題請提問。我們下支影片見，再見。"
+    }
+  ]
+}

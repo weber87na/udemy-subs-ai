@@ -1,0 +1,2617 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54993113",
+  "title": "39 How LLM Parameters Are Stored in Memory",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "46d1226f15ac0fa94e8c9ecd7d865389fcb8b2216ae7092509e722cac45a4f92",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.219,
+      "en": "Hello guys, welcome again in this video let's talk about how we store these parameters",
+      "zh": "大家好，歡迎回來。這支影片要談的是，如何儲存這些參數，"
+    },
+    {
+      "start": 7.219,
+      "end": 17.16,
+      "en": "which we talked about them in the previous video, in the memory, in the RAM or VRAM, whatever we are using how we store them.",
+      "zh": "也就是上一支影片提到的參數。我們使用 RAM 或 VRAM 等記憶體時，究竟怎麼儲存它們？"
+    },
+    {
+      "start": 17.16,
+      "end": 28.879,
+      "en": "Because in the previous videos also with many times you find the data type which is variable like the type that comes from data.",
+      "zh": "前面的影片也多次出現 data type 這個變數，也就是資料型別。"
+    },
+    {
+      "start": 28.879,
+      "end": 35.159,
+      "en": "And here we are using them, it's automatically defined but behind, normally we define it,",
+      "zh": "這裡會自動決定型別，不過通常也可以由我們指定，"
+    },
+    {
+      "start": 35.159,
+      "end": 43.759,
+      "en": "we are using float32, float16 or B float16 here.",
+      "zh": "例如 float32、float16 或 bfloat16。"
+    },
+    {
+      "start": 43.759,
+      "end": 50.64,
+      "en": "In this video you will learn what this 16 means or 32 means.",
+      "zh": "這支影片會說明，這裡的 16 或 32 是什麼意思。"
+    },
+    {
+      "start": 50.64,
+      "end": 61.399,
+      "en": "And in this code we will use this parameter true, floatInForWitTrue.",
+      "zh": "另外，這份程式碼會將 load_in_4bit 這個參數設為 True。"
+    },
+    {
+      "start": 61.399,
+      "end": 71.76,
+      "en": "And we are using it while creating model here, floatInForWit will be true.",
+      "zh": "建立模型時，就會使用 load_in_4bit=True。"
+    },
+    {
+      "start": 71.76,
+      "end": 76.439,
+      "en": "And it's there all related each other guys.",
+      "zh": "這些概念其實都彼此相關。"
+    },
+    {
+      "start": 76.439,
+      "end": 88.28,
+      "en": "For this I prepared a document just for this item file and you also later you can use",
+      "zh": "為此，我特別準備了一份文件，搭配這個 Python 檔案，你們之後也可以使用"
+    },
+    {
+      "start": 88.28,
+      "end": 99.87899999999999,
+      "en": "this document because here I will explain how we store the numbers on the computer",
+      "zh": "這份文件。因為我會說明，電腦是如何儲存數字的，"
+    },
+    {
+      "start": 99.87899999999999,
+      "end": 101.87899999999999,
+      "en": "like with binary.",
+      "zh": "例如如何用二進位表示。"
+    },
+    {
+      "start": 102.87899999999999,
+      "end": 109.959,
+      "en": "Okay guys, let's, I want to draw lines.",
+      "zh": "好，我先畫一些線。"
+    },
+    {
+      "start": 109.959,
+      "end": 114.799,
+      "en": "And in this video you will talk about float32, float16, B float16.",
+      "zh": "這支影片會介紹 float32、float16 和 bfloat16。"
+    },
+    {
+      "start": 114.799,
+      "end": 121.319,
+      "en": "Normally in other lands automatically we are using B float16 but in this video to reduce",
+      "zh": "一般在大型語言模型裡，我們會自動使用 bfloat16；但這支影片為了減少"
+    },
+    {
+      "start": 121.319,
+      "end": 127.359,
+      "en": "the storage, the size, we will use for with quantization, we make it true.",
+      "zh": "儲存空間，我們會啟用 4 bit 量化，把這個參數設為 True。"
+    },
+    {
+      "start": 127.359,
+      "end": 128.519,
+      "en": "So what does it mean?",
+      "zh": "這究竟代表什麼？"
+    },
+    {
+      "start": 128.519,
+      "end": 130.719,
+      "en": "What's changing behind?",
+      "zh": "背後會有什麼改變？"
+    },
+    {
+      "start": 130.719,
+      "end": 141.56,
+      "en": "So to understand that first you need to understand what's happening when we are stored data in this format.",
+      "zh": "要理解它，首先必須知道，以這種格式儲存資料時發生什麼事。"
+    },
+    {
+      "start": 141.56,
+      "end": 148.639,
+      "en": "First guys let's have a, we have a data here, wait here like this.",
+      "zh": "首先，假設這裡有一筆資料、一個權重，像這樣。"
+    },
+    {
+      "start": 148.639,
+      "end": 156.56,
+      "en": "We are using a standard like i, e, e, e, 7, 5, 4 standard.",
+      "zh": "我們使用的是 IEEE 754 標準。"
+    },
+    {
+      "start": 156.56,
+      "end": 167.96,
+      "en": "And for this standard we have conceptual floating point for you represented with this equation.",
+      "zh": "這個標準會用這個方程式，表達浮點數的概念。"
+    },
+    {
+      "start": 167.96,
+      "end": 179.599,
+      "en": "And I prepared an example here to make you understand how we represent a number like we",
+      "zh": "我也準備了一個例子，說明如何把一個數字，例如"
+    },
+    {
+      "start": 179.599,
+      "end": 188.919,
+      "en": "talk about wait here in a binary version.",
+      "zh": "這裡的權重，用二進位表示。"
+    },
+    {
+      "start": 188.919,
+      "end": 193.639,
+      "en": "And we will start with float32 guys by example.",
+      "zh": "先以 float32 為例。"
+    },
+    {
+      "start": 193.639,
+      "end": 204.159,
+      "en": "And here first we are, let's check this equation first, sign defined, we are just using one",
+      "zh": "先來看這個方程式。sign 用來表示正負號，只使用一個"
+    },
+    {
+      "start": 204.159,
+      "end": 206.959,
+      "en": "bit for sign.",
+      "zh": "位元。"
+    },
+    {
+      "start": 206.96,
+      "end": 215,
+      "en": "And actually let's first talk about this one, 32, 16 guys here, bit.",
+      "zh": "另外，先說明這裡的 32、16，單位都是 bit，也就是位元。"
+    },
+    {
+      "start": 215,
+      "end": 226.439,
+      "en": "If we store data using float32, instead one data here, one way, we store 32 bits and",
+      "zh": "用 float32 儲存資料時，每個數值、每個權重都使用 32 bits，"
+    },
+    {
+      "start": 226.439,
+      "end": 229.159,
+      "en": "8 bits is one byte.",
+      "zh": "而 8 bits 等於 1 byte。"
+    },
+    {
+      "start": 229.159,
+      "end": 239.879,
+      "en": "So with 32, one parameter will be four byte or 16, 16, new, two bytes.",
+      "zh": "因此 32 bits 代表每個參數佔 4 bytes；16 bits 則是 2 bytes。"
+    },
+    {
+      "start": 239.879,
+      "end": 245.519,
+      "en": "This one is again, if float is a small change in the parameters, we will talk about that.",
+      "zh": "bfloat16 的參數分配稍有不同，稍後會說明。"
+    },
+    {
+      "start": 245.519,
+      "end": 247.879,
+      "en": "So so two bytes.",
+      "zh": "它同樣佔 2 bytes。"
+    },
+    {
+      "start": 247.879,
+      "end": 255.4,
+      "en": "But then we quantize that parameter with four bit quantization and here you also can see",
+      "zh": "如果再用 4 bit 量化參數，你們在這裡也可以看到，"
+    },
+    {
+      "start": 255.4,
+      "end": 260.28,
+      "en": "that four bit is 0.55.",
+      "zh": "4 bits 大約是 0.5 byte。"
+    },
+    {
+      "start": 260.28,
+      "end": 268.68,
+      "en": "And normally we are using people of 16, it's two bytes, we are reducing it to 0.1 byte.",
+      "zh": "原本使用 bfloat16 時是 2 bytes，這裡減少到字幕所述的 0.1 byte。"
+    },
+    {
+      "start": 268.68,
+      "end": 278.68,
+      "en": "So we are reducing the storage four times less.",
+      "zh": "也就是儲存空間縮小為原本的四分之一。"
+    },
+    {
+      "start": 278.68,
+      "end": 288.6,
+      "en": "Okay, while converting a normal number, like real number, like wait here, we are using",
+      "zh": "把一般數字，例如這裡的實數權重，"
+    },
+    {
+      "start": 288.6,
+      "end": 295.72,
+      "en": "these equations here to describe it, represent as this.",
+      "zh": "轉成這種表示法時，就會使用這些方程式。"
+    },
+    {
+      "start": 295.72,
+      "end": 306.519,
+      "en": "First we are defining this number is post for negative, if it is positive, sign will be 0, if it is negative sign will be 1.",
+      "zh": "首先要定義它是正數還是負數。正數時 sign 是 0，負數時 sign 是 1。"
+    },
+    {
+      "start": 306.519,
+      "end": 310.719,
+      "en": "So 1 bit is enough for this.",
+      "zh": "所以一個位元就夠了。"
+    },
+    {
+      "start": 310.719,
+      "end": 316.879,
+      "en": "So for one bit guys, we are just have 0 or 1, right?",
+      "zh": "一個位元只有 0 或 1，對吧？"
+    },
+    {
+      "start": 316.879,
+      "end": 320.359,
+      "en": "So we have two options.",
+      "zh": "也就是只有兩種選擇。"
+    },
+    {
+      "start": 320.359,
+      "end": 323.079,
+      "en": "So it's four sign, one bit is enough.",
+      "zh": "因此一個位元就足以表示正負號。"
+    },
+    {
+      "start": 323.079,
+      "end": 325.759,
+      "en": "So we are using one bit four sign.",
+      "zh": "我們會用一個位元來儲存 sign。"
+    },
+    {
+      "start": 325.759,
+      "end": 331.079,
+      "en": "Here you are seeing that one time bit.",
+      "zh": "這裡看到的就是一個符號位元。"
+    },
+    {
+      "start": 331.079,
+      "end": 340.079,
+      "en": "So we are using in total we have 32 bit, we are using its exponent bits and here we have",
+      "zh": "總共 32 bits 之中，指數使用 8 bits；這裡還有"
+    },
+    {
+      "start": 340.079,
+      "end": 352.479,
+      "en": "bias value in 32 for 32 bias is constant, we are using 127 and here we have fraction, another",
+      "zh": "bias。對 float32 而言，bias 是常數 127。另外還有 fraction，"
+    },
+    {
+      "start": 352.479,
+      "end": 359.519,
+      "en": "parameter, it is 23, we are using 23 bits for fraction.",
+      "zh": "也就是小數部分，使用 23 bits。"
+    },
+    {
+      "start": 360.079,
+      "end": 364.12,
+      "en": "8 bit for exponent and one bit for sign.",
+      "zh": "指數使用 8 bits，正負號使用 1 bit。"
+    },
+    {
+      "start": 364.12,
+      "end": 371.919,
+      "en": "In total we can use 32 bits when we are using flow 32 data type.",
+      "zh": "所以使用 float32 型別時，總共就是 32 bits。"
+    },
+    {
+      "start": 371.919,
+      "end": 376,
+      "en": "Okay, now let's do an example.",
+      "zh": "好，接著看一個例子。"
+    },
+    {
+      "start": 376,
+      "end": 380.839,
+      "en": "For example I have this value 0.15625.",
+      "zh": "假設有一個數值 0.15625。"
+    },
+    {
+      "start": 381.839,
+      "end": 388.039,
+      "en": "I want to store this value in RAM in flow 32.",
+      "zh": "我要用 float32 把它存進 RAM。"
+    },
+    {
+      "start": 388.039,
+      "end": 392.279,
+      "en": "So how is that happening?",
+      "zh": "這個過程是怎麼發生的？"
+    },
+    {
+      "start": 392.279,
+      "end": 398.239,
+      "en": "Because this number in this way doesn't have any meaningful computer.",
+      "zh": "因為這個數字目前的寫法，對電腦來說沒有直接意義。"
+    },
+    {
+      "start": 398.239,
+      "end": 406,
+      "en": "For a computer it will be decimal, like we need to describe this number with zeros and ones.",
+      "zh": "我們需要把這個十進位數字，用 0 和 1 表示。"
+    },
+    {
+      "start": 406,
+      "end": 413.15999999999997,
+      "en": "And you know that 0 if it is 0 it means that we don't have any voltage there.",
+      "zh": "你們知道，0 代表這裡沒有電壓，"
+    },
+    {
+      "start": 413.15999999999997,
+      "end": 415.68,
+      "en": "If it is 1 we have a voltage.",
+      "zh": "1 則代表有電壓。"
+    },
+    {
+      "start": 415.68,
+      "end": 424.279,
+      "en": "As I know we are using 0.5 voltage but I'm not that engineer or I'm not professional there",
+      "zh": "據我所知，使用的電壓是 0.5 伏特。不過我不是這方面的工程師，也不是專家。"
+    },
+    {
+      "start": 424.279,
+      "end": 429.8,
+      "en": "but if we have electricity it's 1 if we don't have electricity it is 0.",
+      "zh": "總之，有電就是 1，沒有電就是 0。"
+    },
+    {
+      "start": 429.8,
+      "end": 435.439,
+      "en": "This is how CPU chips are working.",
+      "zh": "CPU 晶片就是這樣運作的。"
+    },
+    {
+      "start": 435.439,
+      "end": 444.24,
+      "en": "Now we understand how we describe this kind of values with zeros and ones.",
+      "zh": "現在來了解如何用 0 和 1 描述這種數值。"
+    },
+    {
+      "start": 444.24,
+      "end": 446.04,
+      "en": "Now what is this one?",
+      "zh": "那這個部分是什麼？"
+    },
+    {
+      "start": 446.04,
+      "end": 452.759,
+      "en": "First we will describe these values in the binary fraction here.",
+      "zh": "首先，我們會用二進位小數表示這個數值。"
+    },
+    {
+      "start": 452.759,
+      "end": 461.959,
+      "en": "And so we can describe it this one like 1 divided by 8 plus 1 divided by 32.",
+      "zh": "可以把它寫成 1 除以 8，加上 1 除以 32。"
+    },
+    {
+      "start": 461.959,
+      "end": 471.959,
+      "en": "And when we sum them here 1 divided by 8 is 1.125 and this one is 1.03125.",
+      "zh": "這裡口述的數字是 1.125 與 1.03125；字幕數值可能有誤。"
+    },
+    {
+      "start": 471.959,
+      "end": 476.519,
+      "en": "And when we sum them we will get this value.",
+      "zh": "把這兩項加起來，就會得到這個值。"
+    },
+    {
+      "start": 476.519,
+      "end": 478.919,
+      "en": "Okay why we do that?",
+      "zh": "好，為什麼要這樣做？"
+    },
+    {
+      "start": 478.919,
+      "end": 485.959,
+      "en": "Because we need to convert this value to something we can describe binary.",
+      "zh": "因為我們要把它轉成可以用二進位描述的形式。"
+    },
+    {
+      "start": 485.959,
+      "end": 496.879,
+      "en": "But to describe binary we only can use 2 or we can convert it to some exponent of 2.",
+      "zh": "要用二進位表示，就要把它改寫成 2 的某個次方。"
+    },
+    {
+      "start": 496.879,
+      "end": 504.599,
+      "en": "So here 1 divided by 8 we can describe it to over minus 3 right.",
+      "zh": "這裡的 1/8，可以寫成 2 的負 3 次方，對吧？"
+    },
+    {
+      "start": 504.599,
+      "end": 509.519,
+      "en": "And 1 divided by 32 it is 2 over minus 5.",
+      "zh": "而 1/32 是 2 的負 5 次方。"
+    },
+    {
+      "start": 509.519,
+      "end": 515.159,
+      "en": "So how can we write now we can write these numbers in binary version.",
+      "zh": "現在就可以把這些數字寫成二進位形式了。"
+    },
+    {
+      "start": 515.159,
+      "end": 516.159,
+      "en": "What to write then?",
+      "zh": "那要怎麼寫呢？"
+    },
+    {
+      "start": 516.159,
+      "end": 522.159,
+      "en": "It is minus 3 we can write it 0.001.",
+      "zh": "負 3 次方可以寫成 0.001。"
+    },
+    {
+      "start": 522.159,
+      "end": 530.199,
+      "en": "So why for example if normally we are using root 10 right.",
+      "zh": "為什麼？例如平常我們是以 10 為底，對吧？"
+    },
+    {
+      "start": 530.199,
+      "end": 533.519,
+      "en": "If we are using root 2 it's minor.",
+      "zh": "但在二進位裡，則是以 2 為底。"
+    },
+    {
+      "start": 533.519,
+      "end": 537.759,
+      "en": "Normally we are using root 10 so we don't write this root.",
+      "zh": "平常使用十進位，所以不會特別把底數 10 寫出來。"
+    },
+    {
+      "start": 537.759,
+      "end": 543.519,
+      "en": "But when it's happening for example 10 over minus 3.",
+      "zh": "例如 10 的負 3 次方，"
+    },
+    {
+      "start": 543.519,
+      "end": 549.919,
+      "en": "How we are writing 0.001 right.",
+      "zh": "要怎麼寫？就是 0.001，對吧？"
+    },
+    {
+      "start": 549.919,
+      "end": 555.439,
+      "en": "So this root over minus 3 we are just writing that.",
+      "zh": "所以某個底數的負 3 次方，就用這種方式書寫。"
+    },
+    {
+      "start": 555.439,
+      "end": 560.24,
+      "en": "So if we are writing binary means root 2.",
+      "zh": "而二進位代表底數是 2。"
+    },
+    {
+      "start": 560.24,
+      "end": 567.519,
+      "en": "So the value of root it's 2 minus 3 we can write in the same version.",
+      "zh": "因此以 2 為底的負 3 次方，也可以寫成相同的形式。"
+    },
+    {
+      "start": 567.519,
+      "end": 572.48,
+      "en": "0.001 is binary version.",
+      "zh": "0.001 就是它的二進位表示。"
+    },
+    {
+      "start": 572.48,
+      "end": 581.8,
+      "en": "And in the same way 2 over minus 3 we can write 0.004.01.",
+      "zh": "同樣地，另一項也能寫成這裡顯示的二進位小數；這句字幕的數字辨識不清。"
+    },
+    {
+      "start": 581.8,
+      "end": 586.32,
+      "en": "Now we have binary version of these values.",
+      "zh": "現在我們已經得到這兩個值的二進位形式。"
+    },
+    {
+      "start": 586.32,
+      "end": 590.92,
+      "en": "Therefore we can simply write like this.",
+      "zh": "因此可以直接寫成這樣。"
+    },
+    {
+      "start": 590.92,
+      "end": 599.68,
+      "en": "0.001 in the root 10 this value equals we are summing these 2 values in this way.",
+      "zh": "把這兩個二進位值相加，就對應到原本的十進位數值。"
+    },
+    {
+      "start": 599.679,
+      "end": 605,
+      "en": "0.001 in the binary version.",
+      "zh": "這裡是二進位的 0.001。"
+    },
+    {
+      "start": 605,
+      "end": 612.559,
+      "en": "But again it is not enough for us because this value has this amount.",
+      "zh": "但對我們來說，這樣仍然不夠，因為數值的表示還有這些部分。"
+    },
+    {
+      "start": 612.559,
+      "end": 618.159,
+      "en": "So we can't understand this value.",
+      "zh": "只靠這種形式，仍無法直接辨識整個數值。"
+    },
+    {
+      "start": 618.159,
+      "end": 622.199,
+      "en": "We simply give 0.001.",
+      "zh": "例如單純給出 0.001。"
+    },
+    {
+      "start": 622.2,
+      "end": 629.4,
+      "en": "So it shouldn't have like 0.001.",
+      "zh": "這裡不能只是像 0.001 這樣的寫法。"
+    },
+    {
+      "start": 629.4,
+      "end": 632.6,
+      "en": "We can't have 0.001 here.",
+      "zh": "不能直接在這裡放一個 0.001。"
+    },
+    {
+      "start": 632.6,
+      "end": 642.04,
+      "en": "We normalize the form this first fraction plus 2 over ERE X form.",
+      "zh": "我們要將它正規化，改寫成有效數乘上 2 的指數次方。"
+    },
+    {
+      "start": 642.04,
+      "end": 648.6,
+      "en": "So also convert this value in this version.",
+      "zh": "因此也要把這個值轉成這種形式。"
+    },
+    {
+      "start": 648.6,
+      "end": 654.04,
+      "en": "1.0 something here decimal part multiply with 2 over E.",
+      "zh": "也就是 1 點多少的小數部分，乘上 2 的 E 次方。"
+    },
+    {
+      "start": 654.04,
+      "end": 656.36,
+      "en": "And this is the value.",
+      "zh": "這就是這個數值。"
+    },
+    {
+      "start": 656.36,
+      "end": 660.96,
+      "en": "And we can write this value in this version.",
+      "zh": "我們可以把這個值寫成這裡的形式。"
+    },
+    {
+      "start": 660.96,
+      "end": 670.279,
+      "en": "1.001 we just use this part here.",
+      "zh": "這裡寫的是 1.001，我們只使用這個部分。"
+    },
+    {
+      "start": 670.279,
+      "end": 672.6,
+      "en": "Multiply with 2 over minus 3.",
+      "zh": "再乘上 2 的負 3 次方。"
+    },
+    {
+      "start": 672.6,
+      "end": 679.399,
+      "en": "So 2 over minus 3 is 0.001 right.",
+      "zh": "2 的負 3 次方就是二進位的 0.001，對吧？"
+    },
+    {
+      "start": 679.399,
+      "end": 684.56,
+      "en": "So then we multiply that this one we will get the same result.",
+      "zh": "因此將兩者相乘，就會得到相同的結果。"
+    },
+    {
+      "start": 684.56,
+      "end": 688.08,
+      "en": "So we have this version now.",
+      "zh": "所以現在有了這種形式。"
+    },
+    {
+      "start": 688.08,
+      "end": 691,
+      "en": "So 1.001 fraction.",
+      "zh": "也就是 1.001 這個有效數。"
+    },
+    {
+      "start": 691,
+      "end": 694.56,
+      "en": "So fraction is 0.001.",
+      "zh": "其中 fraction 是 0.001。"
+    },
+    {
+      "start": 694.56,
+      "end": 696.639,
+      "en": "Multiply with 2 over minus 3.",
+      "zh": "再乘上 2 的負 3 次方。"
+    },
+    {
+      "start": 696.639,
+      "end": 699.36,
+      "en": "So epsilon is minus 3.",
+      "zh": "因此這裡的指數是負 3。"
+    },
+    {
+      "start": 699.36,
+      "end": 704.96,
+      "en": "Now we get something which we are speaking in this equation.",
+      "zh": "現在就取得了這個方程式需要的各個部分。"
+    },
+    {
+      "start": 704.96,
+      "end": 708.56,
+      "en": "So bias is constant 127.",
+      "zh": "bias 則是常數 127。"
+    },
+    {
+      "start": 708.56,
+      "end": 712.56,
+      "en": "We now we have fraction and epsilon sine.",
+      "zh": "現在已經有 fraction、指數，以及 sign。"
+    },
+    {
+      "start": 712.56,
+      "end": 714.759,
+      "en": "It's because it's positive.",
+      "zh": "因為它是正數，"
+    },
+    {
+      "start": 714.759,
+      "end": 716.759,
+      "en": "Time will be 0.",
+      "zh": "所以 sign 會是 0。"
+    },
+    {
+      "start": 716.759,
+      "end": 717.6,
+      "en": "We already know that.",
+      "zh": "這一點我們已經知道了。"
+    },
+    {
+      "start": 722.32,
+      "end": 725,
+      "en": "OK, here sine is positive.",
+      "zh": "好，這裡是正號。"
+    },
+    {
+      "start": 725,
+      "end": 727.2,
+      "en": "And exponent is minus 3.",
+      "zh": "而指數是負 3。"
+    },
+    {
+      "start": 728.16,
+      "end": 735.44,
+      "en": "There normalized significance here 1.01.",
+      "zh": "這裡正規化後的有效數是 1.01。"
+    },
+    {
+      "start": 735.44,
+      "end": 738.12,
+      "en": "Significant is total.",
+      "zh": "有效數指的是這整個值。"
+    },
+    {
+      "start": 738.12,
+      "end": 743,
+      "en": "And fraction is 0.01.",
+      "zh": "而 fraction 是 0.01。"
+    },
+    {
+      "start": 743,
+      "end": 747.879,
+      "en": "And to find exponent fields, we are using this equation.",
+      "zh": "要找出 exponent 欄位，我們使用這個方程式。"
+    },
+    {
+      "start": 747.879,
+      "end": 753.4,
+      "en": "Here exponent plus bias, bias 127.",
+      "zh": "也就是指數加上 bias，而 bias 是 127。"
+    },
+    {
+      "start": 753.4,
+      "end": 755.2,
+      "en": "So let me sum them.",
+      "zh": "將它們相加。"
+    },
+    {
+      "start": 755.2,
+      "end": 756.92,
+      "en": "exponent is minus 3.",
+      "zh": "指數是負 3，"
+    },
+    {
+      "start": 756.92,
+      "end": 761.8,
+      "en": "So we get 124.",
+      "zh": "所以得到 124。"
+    },
+    {
+      "start": 761.8,
+      "end": 767.68,
+      "en": "So now we can describe this number in binary.",
+      "zh": "現在就可以用二進位描述這個數字。"
+    },
+    {
+      "start": 767.68,
+      "end": 773.56,
+      "en": "So in binary, 124 is this one.",
+      "zh": "124 的二進位形式就是這裡這串數字。"
+    },
+    {
+      "start": 773.56,
+      "end": 783.04,
+      "en": "0.011.001.001.001.",
+      "zh": "字幕將這串數字辨識為 0.011.001.001.001。"
+    },
+    {
+      "start": 783.039,
+      "end": 796.399,
+      "en": "OK, in total, 123.45678.",
+      "zh": "好，總共數一下，1、2、3、4、5、6、7、8。"
+    },
+    {
+      "start": 796.399,
+      "end": 798.079,
+      "en": "We are using 8 bits.",
+      "zh": "我們使用 8 個位元。"
+    },
+    {
+      "start": 798.079,
+      "end": 806.279,
+      "en": "Because for this binary, 122 or exponent, we can use 8 bits.",
+      "zh": "因為這個指數欄位可以用 8 bits 表示。"
+    },
+    {
+      "start": 806.279,
+      "end": 810.199,
+      "en": "That's because we are using 0 here also.",
+      "zh": "也因為這裡包含 0 的位置。"
+    },
+    {
+      "start": 810.199,
+      "end": 812.8389999999999,
+      "en": "If it is a small number, we can use 0.001.",
+      "zh": "如果數值比較小，也可以在前面補 0，"
+    },
+    {
+      "start": 812.84,
+      "end": 816.08,
+      "en": "We can use like 0.001 something.",
+      "zh": "例如寫成 0、0、1 之類的形式，"
+    },
+    {
+      "start": 816.08,
+      "end": 817.2,
+      "en": "Something something.",
+      "zh": "再接著排列其他位元。"
+    },
+    {
+      "start": 817.2,
+      "end": 823.68,
+      "en": "So in total, we are describing this value with 8 bits.",
+      "zh": "總之，我們用 8 bits 表示這個值。"
+    },
+    {
+      "start": 823.68,
+      "end": 825.84,
+      "en": "And this is how we describe that.",
+      "zh": "這就是它的表示方式。"
+    },
+    {
+      "start": 825.84,
+      "end": 829.48,
+      "en": "So exponent bits are this one.",
+      "zh": "因此指數位元就是這一串。"
+    },
+    {
+      "start": 829.48,
+      "end": 833.2,
+      "en": "The fraction field stores the bits after the leading.",
+      "zh": "fraction 欄位儲存的是，前面那個"
+    },
+    {
+      "start": 833.2,
+      "end": 835.36,
+      "en": "One point here.",
+      "zh": "1 和小數點之後的位元。"
+    },
+    {
+      "start": 835.36,
+      "end": 839.48,
+      "en": "The normalized significance is 1.02.",
+      "zh": "這裡正規化後的有效數，字幕辨識為 1.02。"
+    },
+    {
+      "start": 839.48,
+      "end": 847.039,
+      "en": "So fraction is after the dot comes 0.01.",
+      "zh": "所以小數點後的 fraction 就是 0.01。"
+    },
+    {
+      "start": 847.039,
+      "end": 852.279,
+      "en": "So for fraction, we are using 23 bits.",
+      "zh": "我們用 23 bits 儲存 fraction。"
+    },
+    {
+      "start": 852.279,
+      "end": 854.399,
+      "en": "You can see that.",
+      "zh": "你們在這裡可以看到。"
+    },
+    {
+      "start": 854.399,
+      "end": 858.159,
+      "en": "But our fraction is just 0.01.",
+      "zh": "但這個例子的 fraction 只有 0.01。"
+    },
+    {
+      "start": 858.159,
+      "end": 862.84,
+      "en": "But in total, we need to describe this fraction with 23 bits.",
+      "zh": "儘管如此，仍然必須用完整的 23 bits 表示。"
+    },
+    {
+      "start": 862.84,
+      "end": 870.16,
+      "en": "So we are using 0.01 and 21 bits, 21.0 also.",
+      "zh": "所以寫入 0.01，後面再補上 21 個 0。"
+    },
+    {
+      "start": 870.16,
+      "end": 875.04,
+      "en": "OK, now we all get them together.",
+      "zh": "好，現在將它們組合起來。"
+    },
+    {
+      "start": 875.04,
+      "end": 881.879,
+      "en": "First sign 0, exponent 0.111.001.",
+      "zh": "首先 sign 是 0，指數則是這裡顯示的二進位欄位。"
+    },
+    {
+      "start": 881.879,
+      "end": 884.84,
+      "en": "And fraction 0.01.001.",
+      "zh": "fraction 也是這裡顯示的這串位元。"
+    },
+    {
+      "start": 884.84,
+      "end": 890.12,
+      "en": "In total, we are using 32 bits.",
+      "zh": "總共使用 32 bits。"
+    },
+    {
+      "start": 890.12,
+      "end": 898.519,
+      "en": "And for this, for the computer,",
+      "zh": "對電腦來說，"
+    },
+    {
+      "start": 898.519,
+      "end": 907.879,
+      "en": "that's a value like 0.001.001.001.001.",
+      "zh": "這就是由 0 和 1 組成的一串數值。"
+    },
+    {
+      "start": 907.879,
+      "end": 914.12,
+      "en": "OK, 0.15625 is this one.",
+      "zh": "好，0.15625 對應的就是這一串。"
+    },
+    {
+      "start": 914.12,
+      "end": 916.36,
+      "en": "In binary value.",
+      "zh": "這是它的二進位形式。"
+    },
+    {
+      "start": 916.36,
+      "end": 921.32,
+      "en": "OK, now on the computer, we are saving in this way.",
+      "zh": "電腦就是用這種方式儲存。"
+    },
+    {
+      "start": 921.32,
+      "end": 926.84,
+      "en": "So how to get back the real value from this binary version?",
+      "zh": "那要怎麼從二進位形式還原成實際數值？"
+    },
+    {
+      "start": 926.84,
+      "end": 928.6,
+      "en": "Let's see that.",
+      "zh": "我們來看一下。"
+    },
+    {
+      "start": 928.6,
+      "end": 935.12,
+      "en": "Time bit here, 0.001.001.001.001.",
+      "zh": "這裡的符號位元是 0，接著是這些位元。"
+    },
+    {
+      "start": 935.12,
+      "end": 940.2,
+      "en": "For that, we will use this equation here.",
+      "zh": "我們會使用這個方程式來還原。"
+    },
+    {
+      "start": 940.2,
+      "end": 946.879,
+      "en": "So minus 1 over 0 is 1.",
+      "zh": "負 1 的 0 次方是 1。"
+    },
+    {
+      "start": 946.879,
+      "end": 949.04,
+      "en": "This one is positive.",
+      "zh": "所以這個值是正的。"
+    },
+    {
+      "start": 949.04,
+      "end": 951.04,
+      "en": "And exponent bits is this one.",
+      "zh": "而指數位元就是這一串。"
+    },
+    {
+      "start": 951.04,
+      "end": 956.4,
+      "en": "So it is in real number with root 10.",
+      "zh": "以十進位實數來表示，"
+    },
+    {
+      "start": 956.4,
+      "end": 958.6,
+      "en": "It is 124.",
+      "zh": "它是 124。"
+    },
+    {
+      "start": 958.6,
+      "end": 960.84,
+      "en": "And it is exponent field.",
+      "zh": "這就是 exponent 欄位。"
+    },
+    {
+      "start": 960.84,
+      "end": 965,
+      "en": "So it is e minus bias.",
+      "zh": "還原時要使用 E 減去 bias。"
+    },
+    {
+      "start": 965,
+      "end": 969.8,
+      "en": "In that equation, you can see that here, 2 over exponent",
+      "zh": "在這個方程式裡可以看到，2 的次方是 exponent"
+    },
+    {
+      "start": 969.799,
+      "end": 970.639,
+      "en": "is minus bias.",
+      "zh": "減去 bias。"
+    },
+    {
+      "start": 970.639,
+      "end": 975.159,
+      "en": "So x1 124, bias 127.",
+      "zh": "所以 E 是 124，bias 是 127，"
+    },
+    {
+      "start": 975.159,
+      "end": 979.439,
+      "en": "So in this way, we get minus 3 here.",
+      "zh": "相減後就得到負 3。"
+    },
+    {
+      "start": 979.439,
+      "end": 983,
+      "en": "And fraction bits, it is 0.001.001.",
+      "zh": "fraction 位元則是這裡的 0、0、1 等位元，"
+    },
+    {
+      "start": 983,
+      "end": 983.959,
+      "en": "It goes like that.",
+      "zh": "像這樣一路排列。"
+    },
+    {
+      "start": 983.959,
+      "end": 989.559,
+      "en": "That's correspond to 0.01.",
+      "zh": "它對應到 0.01。"
+    },
+    {
+      "start": 989.559,
+      "end": 992.759,
+      "en": "Here, because it comes from the dot.",
+      "zh": "因為這些位元是接在小數點後面的。"
+    },
+    {
+      "start": 992.759,
+      "end": 994.439,
+      "en": "It's decimal.",
+      "zh": "它是一個小數。"
+    },
+    {
+      "start": 994.439,
+      "end": 996.679,
+      "en": "And it is 0.25.",
+      "zh": "轉成十進位之後是 0.25。"
+    },
+    {
+      "start": 996.679,
+      "end": 998.359,
+      "en": "How?",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 998.359,
+      "end": 1007.559,
+      "en": "Here, in binary version, 0.01 means 2 over minus 2.001.",
+      "zh": "二進位的 0.01，代表 2 的負 2 次方。"
+    },
+    {
+      "start": 1007.559,
+      "end": 1014.199,
+      "en": "So in root 10, it is 1 divided by 4.001.",
+      "zh": "因此換成十進位，就是 1 除以 4。"
+    },
+    {
+      "start": 1014.199,
+      "end": 1019.719,
+      "en": "So it is 0.25.",
+      "zh": "也就是 0.25。"
+    },
+    {
+      "start": 1019.719,
+      "end": 1022.879,
+      "en": "And significant, we also add 1 at the beginning.",
+      "zh": "有效數還需要在前面加上 1，"
+    },
+    {
+      "start": 1022.879,
+      "end": 1025.599,
+      "en": "So 1.25 is significant.",
+      "zh": "所以有效數就是 1.25。"
+    },
+    {
+      "start": 1027.68,
+      "end": 1031,
+      "en": "OK.",
+      "zh": "好。"
+    },
+    {
+      "start": 1031,
+      "end": 1032.72,
+      "en": "This is the sign positive.",
+      "zh": "正負號是正的。"
+    },
+    {
+      "start": 1032.72,
+      "end": 1037.519,
+      "en": "And in total, significant 1.25.",
+      "zh": "而有效數合計是 1.25。"
+    },
+    {
+      "start": 1037.519,
+      "end": 1043.92,
+      "en": "And 2 over minus 3 minus 3 here, this one.",
+      "zh": "再乘上這裡的 2 的負 3 次方。"
+    },
+    {
+      "start": 1043.92,
+      "end": 1050.24,
+      "en": "And 2 over minus 3 is here 1 divided by 8.",
+      "zh": "2 的負 3 次方，就是 1 除以 8，"
+    },
+    {
+      "start": 1051.12,
+      "end": 1055.68,
+      "en": "So you add 0.125.",
+      "zh": "因此是 0.125。"
+    },
+    {
+      "start": 1055.68,
+      "end": 1065.599,
+      "en": "And when we multiply them together, we get this same value, 0.15625.",
+      "zh": "把它們相乘，就得到相同的值：0.15625。"
+    },
+    {
+      "start": 1065.599,
+      "end": 1071.92,
+      "en": "OK, then I have to understand this is how we save a value",
+      "zh": "希望你們現在理解，這就是將數值"
+    },
+    {
+      "start": 1071.92,
+      "end": 1079.359,
+      "en": "in a binary version, which could be written and understand.",
+      "zh": "儲存成二進位、讓電腦能夠讀取與理解的方式。"
+    },
+    {
+      "start": 1079.359,
+      "end": 1085.439,
+      "en": "And in the similar way, float 16 and B float 16.",
+      "zh": "float16 和 bfloat16 也採用類似的方式。"
+    },
+    {
+      "start": 1085.439,
+      "end": 1093.119,
+      "en": "For float 16, we are using, again, one sign bits to describe its positive or negative number.",
+      "zh": "float16 一樣使用一個 sign 位元，表示正數或負數。"
+    },
+    {
+      "start": 1093.119,
+      "end": 1099.24,
+      "en": "Now, we are using 5 exponent bits, so 5 bits for exponent.",
+      "zh": "不過指數只使用 5 bits。"
+    },
+    {
+      "start": 1099.24,
+      "end": 1107.359,
+      "en": "And we are using different constant for piers, and it is 15 and 10 fraction bits.",
+      "zh": "bias 常數也不同，是 15；fraction 則是 10 bits。"
+    },
+    {
+      "start": 1107.359,
+      "end": 1113.959,
+      "en": "So when we compare it with float 302, it is a smaller exponent range.",
+      "zh": "所以和 float32 相比，它的指數範圍比較小。"
+    },
+    {
+      "start": 1113.959,
+      "end": 1118.719,
+      "en": "Exponent range guys, piers extreme values are expensive.",
+      "zh": "指數範圍影響能表示多極端的數值。"
+    },
+    {
+      "start": 1118.719,
+      "end": 1125.399,
+      "en": "So while we can describe very large values",
+      "zh": "使用 float32 時，可以表示很大的"
+    },
+    {
+      "start": 1125.399,
+      "end": 1135.839,
+      "en": "or very small extreme, small or extreme large values, with float 302, bit float 16.",
+      "zh": "或很小的極端數值；但 float16"
+    },
+    {
+      "start": 1135.839,
+      "end": 1140.879,
+      "en": "It's a more limited time float 32.",
+      "zh": "的範圍就比 float32 受限。"
+    },
+    {
+      "start": 1140.879,
+      "end": 1148.359,
+      "en": "And for fraction, float 32, we are using 23 fraction bits.",
+      "zh": "fraction 方面，float32 使用 23 bits，"
+    },
+    {
+      "start": 1148.359,
+      "end": 1151.799,
+      "en": "And here, we just use 10 fraction bits.",
+      "zh": "而這裡只有 10 bits。"
+    },
+    {
+      "start": 1151.799,
+      "end": 1155.399,
+      "en": "So fraction is about the precision.",
+      "zh": "所以 fraction 和精確度有關。"
+    },
+    {
+      "start": 1155.399,
+      "end": 1166.92,
+      "en": "So you can simply think that this exponent range decides how large or how small the values are.",
+      "zh": "可以簡單理解為，指數範圍決定能表示多大或多小的數字，"
+    },
+    {
+      "start": 1166.92,
+      "end": 1169.319,
+      "en": "But the precision, the fraction,",
+      "zh": "而精確度，也就是 fraction，"
+    },
+    {
+      "start": 1169.319,
+      "end": 1179.519,
+      "en": "is controls the how detailed you can that value, like decimals.",
+      "zh": "則決定能多細緻地表示這個值，例如小數部分。"
+    },
+    {
+      "start": 1179.519,
+      "end": 1190.36,
+      "en": "For example, for float 32, you can use,",
+      "zh": "例如使用 float32 時，"
+    },
+    {
+      "start": 1190.359,
+      "end": 1200.24,
+      "en": "like after dots, you can use many numbers, with 23 fractions.",
+      "zh": "因為有 23 個 fraction 位元，所以小數點後能保留更多數字。"
+    },
+    {
+      "start": 1200.24,
+      "end": 1210.279,
+      "en": "But for time fractions, you can use less digits after dots.",
+      "zh": "但只使用 10 個 fraction 位元時，小數點後能保留的位數就比較少。"
+    },
+    {
+      "start": 1210.279,
+      "end": 1215.559,
+      "en": "So for precision, also we reduce the precision.",
+      "zh": "因此精確度也會降低。"
+    },
+    {
+      "start": 1215.559,
+      "end": 1219.399,
+      "en": "For fraction bits, fraction bit numbers,",
+      "zh": "fraction 位元的數量，"
+    },
+    {
+      "start": 1219.399,
+      "end": 1227.879,
+      "en": "decide the precision, experiment bit numbers, decide the range.",
+      "zh": "決定精確度；exponent 位元的數量則決定範圍。"
+    },
+    {
+      "start": 1227.879,
+      "end": 1233.399,
+      "en": "So you can simply think that exponents range effects",
+      "zh": "所以可以簡單認為，指數範圍影響"
+    },
+    {
+      "start": 1233.399,
+      "end": 1240.919,
+      "en": "this part, fraction effects this part of the values.",
+      "zh": "數值的這個部分，fraction 則影響另外這個部分。"
+    },
+    {
+      "start": 1240.919,
+      "end": 1245.319,
+      "en": "And of course, OK, we lost many things here, obviously.",
+      "zh": "當然，很明顯我們在這裡犧牲了不少資訊。"
+    },
+    {
+      "start": 1245.319,
+      "end": 1248.879,
+      "en": "But what's the advantage of it?",
+      "zh": "但好處是什麼？"
+    },
+    {
+      "start": 1248.879,
+      "end": 1256.639,
+      "en": "Because we are using just 16 bits, we are using half to memory per parameter.",
+      "zh": "因為只使用 16 bits，所以每個參數只需要原本一半的記憶體。"
+    },
+    {
+      "start": 1256.639,
+      "end": 1266.399,
+      "en": "So if we normally use like billions of parameters, you can use 10 gigabytes with float 32, with float 16,",
+      "zh": "如果有幾十億個參數，原本用 float32 需要 10 GB，改用 float16，"
+    },
+    {
+      "start": 1266.399,
+      "end": 1269,
+      "en": "we will use 5 gigabytes.",
+      "zh": "就只要 5 GB。"
+    },
+    {
+      "start": 1269,
+      "end": 1273.96,
+      "en": "So we have advantage because of that we are using this.",
+      "zh": "這就是它的優點，也是我們會使用它的原因。"
+    },
+    {
+      "start": 1273.96,
+      "end": 1278.36,
+      "en": "For many neural networks, this is a sufficient to reentraining the inference and true underflow.",
+      "zh": "對許多神經網路而言，這樣的精確度已足以訓練與推論；不過下溢"
+    },
+    {
+      "start": 1278.36,
+      "end": 1282.039,
+      "en": "Overflow can be more frequent than with float 32.",
+      "zh": "與上溢，可能會比使用 float32 更常發生。"
+    },
+    {
+      "start": 1282.039,
+      "end": 1291.4,
+      "en": "But normally with neural networks, especially LLMs, we are using half float 16.",
+      "zh": "但一般神經網路，尤其是大型語言模型，通常使用 bfloat16。"
+    },
+    {
+      "start": 1291.4,
+      "end": 1294.16,
+      "en": "Again, it uses 16 bits.",
+      "zh": "它同樣使用 16 bits。"
+    },
+    {
+      "start": 1294.16,
+      "end": 1298.12,
+      "en": "But there is some difference between these parameters.",
+      "zh": "不過各個欄位的分配稍有不同。"
+    },
+    {
+      "start": 1298.119,
+      "end": 1304,
+      "en": "For direct float 16, one sign bit, again, we are using.",
+      "zh": "相較於一般 float16，它一樣使用一個符號位元。"
+    },
+    {
+      "start": 1304,
+      "end": 1314,
+      "en": "We have to use at least one sign for bits, one sign bit, to describe its posterior negative.",
+      "zh": "至少要有一個符號位元，才能表示正數或負數。"
+    },
+    {
+      "start": 1314,
+      "end": 1315.639,
+      "en": "We are using again.",
+      "zh": "這一點相同。"
+    },
+    {
+      "start": 1315.639,
+      "end": 1321.719,
+      "en": "But here, we are using more exponent bits, like 8 exponent bits.",
+      "zh": "但這裡會使用更多指數位元，也就是 8 bits。"
+    },
+    {
+      "start": 1321.719,
+      "end": 1325.079,
+      "en": "It's that direct float 16, we are using 5x1.",
+      "zh": "一般 float16 的指數只有 5 bits。"
+    },
+    {
+      "start": 1325.079,
+      "end": 1327.279,
+      "en": "Now you know that.",
+      "zh": "現在你們應該知道了。"
+    },
+    {
+      "start": 1327.279,
+      "end": 1331,
+      "en": "When we increase the exponent bits, what's the advantage of that?",
+      "zh": "增加指數位元數有什麼好處？"
+    },
+    {
+      "start": 1331,
+      "end": 1340.24,
+      "en": "We can use our range is larger than we use default.",
+      "zh": "能表示的範圍會比一般 float16 更大。"
+    },
+    {
+      "start": 1340.24,
+      "end": 1344.359,
+      "en": "So actually, it's the same bits float 32,",
+      "zh": "其實這一點與 float32 相同，"
+    },
+    {
+      "start": 1344.359,
+      "end": 1353.879,
+      "en": "because when we use 32, float 32, our exponent bits also 8.",
+      "zh": "因為 float32 的指數也使用 8 bits。"
+    },
+    {
+      "start": 1353.88,
+      "end": 1364.76,
+      "en": "So we are using the same bits, 10 number of bits, with float 32, then we use e float 16.",
+      "zh": "因此 bfloat16 與 float32 使用相同數量的指數位元，"
+    },
+    {
+      "start": 1364.76,
+      "end": 1371.48,
+      "en": "It means that we don't lose any range than we use e float 16.",
+      "zh": "也就是說，用 bfloat16 不會犧牲這個範圍。"
+    },
+    {
+      "start": 1371.48,
+      "end": 1376.88,
+      "en": "But here, of course, we need to have to lose from somewhere.",
+      "zh": "但當然，其他地方必須有所取捨。"
+    },
+    {
+      "start": 1376.88,
+      "end": 1380.68,
+      "en": "We just use seven fraction bits.",
+      "zh": "它只使用 7 個 fraction 位元。"
+    },
+    {
+      "start": 1380.68,
+      "end": 1385.24,
+      "en": "In float 32, we are using 23 bits.",
+      "zh": "float32 則使用 23 個。"
+    },
+    {
+      "start": 1385.24,
+      "end": 1393.36,
+      "en": "But now you know that, what fraction describe it is the precision, which details values.",
+      "zh": "你們現在知道，fraction 表示的是精確度，也就是數值的細緻程度。"
+    },
+    {
+      "start": 1393.36,
+      "end": 1396.279,
+      "en": "We are losing that.",
+      "zh": "這部分就會有所損失。"
+    },
+    {
+      "start": 1396.279,
+      "end": 1402.12,
+      "en": "But this keeps the same x1 range as float 32, but reduced precision.",
+      "zh": "它保留了與 float32 相同的指數範圍，但精確度降低了。"
+    },
+    {
+      "start": 1402.12,
+      "end": 1405.88,
+      "en": "But the trait of this is, given robustness, to very large small values.",
+      "zh": "這個取捨，帶來的是對極大、極小數值更好的穩定性。"
+    },
+    {
+      "start": 1405.88,
+      "end": 1415.16,
+      "en": "So we can describe the same large or small values, it's like as float 32, at lower precision,",
+      "zh": "因此仍能表示與 float32 類似的極大或極小數值，但有效數的"
+    },
+    {
+      "start": 1415.16,
+      "end": 1423.6,
+      "en": "in quantissa, then float 16, because our FLO 16, we are using 10 fraction bits.",
+      "zh": "精確度比 float16 低，因為 float16 有 10 個 fraction 位元。"
+    },
+    {
+      "start": 1426.6,
+      "end": 1436.16,
+      "en": "Because the relance often benefits more from a wide dynamic range, which exponent describe that range.",
+      "zh": "大型語言模型通常更需要寬廣的動態範圍，也就是指數所描述的範圍，"
+    },
+    {
+      "start": 1436.16,
+      "end": 1446.12,
+      "en": "Then from extremely fine precision, float 16 has become a popular compute format, activations and many intermediate results",
+      "zh": "而不一定需要極細的精確度。因此 bfloat16 成為常見的運算格式，啟動值和許多中間結果"
+    },
+    {
+      "start": 1446.12,
+      "end": 1456.44,
+      "en": "are stored in B-float 16, while weights maybe inflow 16 in even more compact quantized format.",
+      "zh": "會以 bfloat16 儲存，權重則可能使用 float16，甚至更精簡的量化格式。"
+    },
+    {
+      "start": 1456.44,
+      "end": 1460,
+      "en": "But you are so normally in relance, we are using B-float 16.",
+      "zh": "所以一般大型語言模型常使用 bfloat16。"
+    },
+    {
+      "start": 1460,
+      "end": 1467,
+      "en": "So each parameter takes two bytes, or 16 bits,",
+      "zh": "每個參數需要 16 bits，也就是 2 bytes，"
+    },
+    {
+      "start": 1467,
+      "end": 1474.119,
+      "en": "and two bytes size, while storing them.",
+      "zh": "儲存時就是這個大小。"
+    },
+    {
+      "start": 1474.119,
+      "end": 1478,
+      "en": "And now it's also large.",
+      "zh": "但這仍然很大，"
+    },
+    {
+      "start": 1478,
+      "end": 1483.319,
+      "en": "It takes a larger place from the RAM.",
+      "zh": "仍然會佔用不少 RAM。"
+    },
+    {
+      "start": 1483.319,
+      "end": 1485.279,
+      "en": "So how we reduce that?",
+      "zh": "那要怎麼縮減？"
+    },
+    {
+      "start": 1485.279,
+      "end": 1488.96,
+      "en": "We have another option.",
+      "zh": "我們還有另一個選擇。"
+    },
+    {
+      "start": 1488.96,
+      "end": 1496.24,
+      "en": "While we are storing that, we can quantize the parameters to orbit.",
+      "zh": "儲存時，可以把參數量化成 4 bits。"
+    },
+    {
+      "start": 1496.24,
+      "end": 1505.6,
+      "en": "So here, we are using orbit quantization, and in the code I showed before, we choose that parameter true.",
+      "zh": "這裡使用 4 bit 量化；前面程式碼中的那個參數，我們就設成 True。"
+    },
+    {
+      "start": 1505.6,
+      "end": 1509.2,
+      "en": "So then make it true, what's happening behind?",
+      "zh": "把它設為 True 之後，背後發生什麼事？"
+    },
+    {
+      "start": 1509.2,
+      "end": 1512.84,
+      "en": "So each parameter, normally if you don't do that,",
+      "zh": "原本如果不這樣做，每個參數"
+    },
+    {
+      "start": 1512.839,
+      "end": 1524.439,
+      "en": "normally each parameter takes 16 bits, plays, ties, we reduce it four times less, which forward.",
+      "zh": "通常佔 16 bits；現在把它縮小為四分之一，也就是 4 bits。"
+    },
+    {
+      "start": 1524.439,
+      "end": 1526.72,
+      "en": "So how we do that?",
+      "zh": "這是怎麼做到的？"
+    },
+    {
+      "start": 1526.72,
+      "end": 1538.439,
+      "en": "If floating performance store each parameter independently, but we can also compress groups of parameters, here we are compressing, making a group, by quantizing them to low with integers,",
+      "zh": "浮點格式會獨立儲存每個參數，但我們也能把一組參數一起壓縮，將它們量化成較低位元數的整數，"
+    },
+    {
+      "start": 1538.439,
+      "end": 1540.399,
+      "en": "storing a shared scale.",
+      "zh": "並儲存共用的縮放係數。"
+    },
+    {
+      "start": 1540.4,
+      "end": 1544.96,
+      "en": "Here we illustrate four bit symmetric quantization scale.",
+      "zh": "這裡示範的是 4 bit 對稱量化的縮放方式。"
+    },
+    {
+      "start": 1544.96,
+      "end": 1546.84,
+      "en": "Here again, we have an example.",
+      "zh": "一樣用一個例子說明。"
+    },
+    {
+      "start": 1546.84,
+      "end": 1552.28,
+      "en": "Let's assume we have five bytes here.",
+      "zh": "假設這裡有 5 個權重。"
+    },
+    {
+      "start": 1552.28,
+      "end": 1554.96,
+      "en": "In the previous video talk about how AI works, right?",
+      "zh": "上一支影片談過 AI 如何運作，對吧？"
+    },
+    {
+      "start": 1554.96,
+      "end": 1561.6,
+      "en": "So there now, you all know what's the weights.",
+      "zh": "所以你們現在都知道權重是什麼。"
+    },
+    {
+      "start": 1561.6,
+      "end": 1565.04,
+      "en": "So each connection actually is weights.",
+      "zh": "每一條連接其實都對應到一個權重。"
+    },
+    {
+      "start": 1565.04,
+      "end": 1569.28,
+      "en": "So if we have five weights, in neural networks,",
+      "zh": "如果神經網路有 5 個權重，"
+    },
+    {
+      "start": 1569.279,
+      "end": 1578.2,
+      "en": "we have five connections and five coefficients in that function.",
+      "zh": "就代表有 5 條連接，也就是函數中的 5 個係數。"
+    },
+    {
+      "start": 1578.2,
+      "end": 1587.759,
+      "en": "Now the problem is how we store these values, is each value with forward.",
+      "zh": "現在的問題是，怎麼讓這些值各自只使用 4 bits 儲存？"
+    },
+    {
+      "start": 1587.759,
+      "end": 1599.119,
+      "en": "So in forward guys, we can, how many of the varieties we have, how we know that, forward to find forward to over four, right?",
+      "zh": "4 bits 能表示多少種不同數值？就是 2 的 4 次方，對吧？"
+    },
+    {
+      "start": 1599.119,
+      "end": 1603.359,
+      "en": "But it is 16.",
+      "zh": "結果是 16。"
+    },
+    {
+      "start": 1603.359,
+      "end": 1615.439,
+      "en": "So in with forward, we can store 16 different values, 16 different values.",
+      "zh": "所以用 4 bits，就能儲存 16 種不同的值。"
+    },
+    {
+      "start": 1615.439,
+      "end": 1617.679,
+      "en": "So how we do that?",
+      "zh": "那要怎麼做？"
+    },
+    {
+      "start": 1617.679,
+      "end": 1627.759,
+      "en": "For example, that 16 values are minus 7 to plus 7 here.",
+      "zh": "例如這裡把這些值放在負 7 到正 7 的範圍。"
+    },
+    {
+      "start": 1627.759,
+      "end": 1636.039,
+      "en": "And how computer knows, for example, minus 7, we will describe the integer.",
+      "zh": "那電腦怎麼知道，例如負 7？我們會用整數代碼來表示。"
+    },
+    {
+      "start": 1636.039,
+      "end": 1639.119,
+      "en": "For example, the first integer is minus 7, right?",
+      "zh": "例如第一個整數是負 7，對吧？"
+    },
+    {
+      "start": 1639.119,
+      "end": 1641.319,
+      "en": "How we describe first integer?",
+      "zh": "要怎麼表示第一個整數？"
+    },
+    {
+      "start": 1641.319,
+      "end": 1643.96,
+      "en": "Like it is zero.",
+      "zh": "例如用 0 來表示。"
+    },
+    {
+      "start": 1643.96,
+      "end": 1648.92,
+      "en": "And with 16 bits, we have zero and one strike.",
+      "zh": "這些位元就是由 0 和 1 組成的，對吧？"
+    },
+    {
+      "start": 1648.92,
+      "end": 1654.279,
+      "en": "So if all of them zero, it gives us real value is zero.",
+      "zh": "所以如果全部都是 0，代表的代碼就是 0。"
+    },
+    {
+      "start": 1654.279,
+      "end": 1660.44,
+      "en": "So the zero integer is minus 7.",
+      "zh": "這個第 0 個整數值就對應到負 7。"
+    },
+    {
+      "start": 1660.44,
+      "end": 1663.96,
+      "en": "We get that.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 1663.96,
+      "end": 1666.319,
+      "en": "OK, these are the weights.",
+      "zh": "好，這些是原本的權重。"
+    },
+    {
+      "start": 1666.319,
+      "end": 1678.079,
+      "en": "And we have the approximate each weight here with forward integer code, with this minus 7 to 7.",
+      "zh": "我們會用負 7 到正 7 之間的 4 bit 整數代碼，近似每個權重。"
+    },
+    {
+      "start": 1678.079,
+      "end": 1681.92,
+      "en": "And a shared positive, this is just an example guys.",
+      "zh": "另外還有一個共用的正縮放係數。這只是示範用的例子，"
+    },
+    {
+      "start": 1681.92,
+      "end": 1683.88,
+      "en": "We can change that.",
+      "zh": "實際上可以改變這些設定。"
+    },
+    {
+      "start": 1683.88,
+      "end": 1684.68,
+      "en": "Change that.",
+      "zh": "都可以調整。"
+    },
+    {
+      "start": 1684.68,
+      "end": 1687.44,
+      "en": "But here you will understand the logic.",
+      "zh": "但這裡先讓你們理解邏輯。"
+    },
+    {
+      "start": 1687.44,
+      "end": 1693.4,
+      "en": "And the shared positive scale S, this is important.",
+      "zh": "共用的正縮放係數 S 很重要。"
+    },
+    {
+      "start": 1693.4,
+      "end": 1704.48,
+      "en": "So we can save all these weights with just by using 1 scale.",
+      "zh": "有了它，就能用一個縮放係數儲存這整組權重。"
+    },
+    {
+      "start": 1704.48,
+      "end": 1709.12,
+      "en": "It can be like flow 32, that scale value.",
+      "zh": "這個縮放係數本身可以用 float32 之類的格式。"
+    },
+    {
+      "start": 1709.119,
+      "end": 1713.799,
+      "en": "But we will keep each weight with forward.",
+      "zh": "但每個權重只用 4 bits 儲存。"
+    },
+    {
+      "start": 1716.879,
+      "end": 1722.799,
+      "en": "And later we will use that scale to take quantize weight.",
+      "zh": "之後就利用縮放係數，把權重反量化。"
+    },
+    {
+      "start": 1722.799,
+      "end": 1731.239,
+      "en": "We will use this equation as weight a queue will be state multiply with qi.",
+      "zh": "使用的方程式就是：還原後的權重等於縮放係數乘上 q_i。"
+    },
+    {
+      "start": 1731.239,
+      "end": 1734.719,
+      "en": "qi comes from here.",
+      "zh": "q_i 就是從這裡取得。"
+    },
+    {
+      "start": 1734.719,
+      "end": 1737.559,
+      "en": "So to find first, we need to calculate scale.",
+      "zh": "所以首先需要算出縮放係數。"
+    },
+    {
+      "start": 1737.559,
+      "end": 1739.039,
+      "en": "It is very simple.",
+      "zh": "非常簡單。"
+    },
+    {
+      "start": 1739.039,
+      "end": 1749.079,
+      "en": "We just multiply the highest weight, largest weight with largest q value here.",
+      "zh": "這裡用最大權重與最大的 q 值來計算縮放係數，講者口述為相乘。"
+    },
+    {
+      "start": 1749.079,
+      "end": 1750,
+      "en": "It is 7.",
+      "zh": "最大的 q 值是 7。"
+    },
+    {
+      "start": 1750,
+      "end": 1760.359,
+      "en": "The largest weight is 1.2, 1.20 here, and largest q value here 7.",
+      "zh": "最大的權重是 1.2，也就是這裡的 1.20，而最大的 q 是 7。"
+    },
+    {
+      "start": 1760.359,
+      "end": 1764.639,
+      "en": "So we get 0.1714.",
+      "zh": "因此得到 0.1714。"
+    },
+    {
+      "start": 1764.64,
+      "end": 1769.68,
+      "en": "It is our scale.",
+      "zh": "這就是縮放係數。"
+    },
+    {
+      "start": 1769.68,
+      "end": 1777.64,
+      "en": "Then we can keep these weights in this version.",
+      "zh": "接著就能用這種形式儲存這些權重，"
+    },
+    {
+      "start": 1777.64,
+      "end": 1781.88,
+      "en": "So with this indexes.",
+      "zh": "也就是這些索引值。"
+    },
+    {
+      "start": 1781.88,
+      "end": 1787.68,
+      "en": "So how we convert these weights into these values?",
+      "zh": "那要怎麼把權重轉成這些數值？"
+    },
+    {
+      "start": 1787.68,
+      "end": 1794.88,
+      "en": "We will divide these values with this scale.",
+      "zh": "把權重除以縮放係數。"
+    },
+    {
+      "start": 1794.88,
+      "end": 1799.56,
+      "en": "Here I showed you that, for example, first weight is minus 1.",
+      "zh": "例如這裡示範，第一個權重是負 1。"
+    },
+    {
+      "start": 1799.56,
+      "end": 1806.12,
+      "en": "Let me divide it with this scale value, we get minus 5.73.",
+      "zh": "除以這個縮放係數，就得到字幕中的負 5.73。"
+    },
+    {
+      "start": 1806.12,
+      "end": 1817.279,
+      "en": "But here the problem is the advantage of this forward quantization, we lose predation.",
+      "zh": "不過 4 bit 量化有個取捨，就是會失去部分精確度。"
+    },
+    {
+      "start": 1817.279,
+      "end": 1824.079,
+      "en": "In our list, here we don't have minus 5.83.",
+      "zh": "這個可用數值列表裡，沒有像負 5.83 這樣的數字。"
+    },
+    {
+      "start": 1824.079,
+      "end": 1827.879,
+      "en": "So we need to run this value of the closest one.",
+      "zh": "因此要將它捨入到最接近的值。"
+    },
+    {
+      "start": 1827.879,
+      "end": 1829.24,
+      "en": "So what is the closest one?",
+      "zh": "哪個值最接近呢？"
+    },
+    {
+      "start": 1829.24,
+      "end": 1833.16,
+      "en": "It goes like minus 7 minus 6 minus 5 like this.",
+      "zh": "這裡依序是負 7、負 6、負 5，像這樣。"
+    },
+    {
+      "start": 1833.16,
+      "end": 1835.519,
+      "en": "The closest one is minus 6.",
+      "zh": "最接近的是負 6。"
+    },
+    {
+      "start": 1835.519,
+      "end": 1841.279,
+      "en": "So we store this value as minus 6.",
+      "zh": "所以將它儲存成負 6。"
+    },
+    {
+      "start": 1841.279,
+      "end": 1845.2,
+      "en": "And the second weight minus 0.52.",
+      "zh": "第二個權重是負 0.52。"
+    },
+    {
+      "start": 1845.2,
+      "end": 1849.559,
+      "en": "And we are dividing it this one again minus 3.01.",
+      "zh": "再次除以縮放係數，得到負 3.01，"
+    },
+    {
+      "start": 1849.559,
+      "end": 1853,
+      "en": "And we are rounding it to minus 3.",
+      "zh": "然後捨入成負 3。"
+    },
+    {
+      "start": 1853,
+      "end": 1858.08,
+      "en": "Weight, let me do calculation 0.58.",
+      "zh": "接著再計算這個權重，得到 0.58。"
+    },
+    {
+      "start": 1858.08,
+      "end": 1860.84,
+      "en": "So the closest one is 1.",
+      "zh": "最接近的整數是 1，"
+    },
+    {
+      "start": 1860.84,
+      "end": 1862.84,
+      "en": "We are rounding it to 1.",
+      "zh": "因此捨入成 1。"
+    },
+    {
+      "start": 1862.84,
+      "end": 1866.68,
+      "en": "And the fourth one is the one and we are rounding it to 4.",
+      "zh": "第四個權重也用同樣方式，捨入成 4。"
+    },
+    {
+      "start": 1866.68,
+      "end": 1872.08,
+      "en": "And of course, the largest one we found the scale using this value.",
+      "zh": "至於最大的權重，因為我們用它來計算縮放係數，"
+    },
+    {
+      "start": 1872.079,
+      "end": 1878.639,
+      "en": "So we get exactly the same, same one for the largest weight here.",
+      "zh": "所以它會得到完全相同的還原值。"
+    },
+    {
+      "start": 1878.639,
+      "end": 1881.439,
+      "en": "And it is so.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 1881.439,
+      "end": 1884.919,
+      "en": "So how we, we are saving each parameters.",
+      "zh": "那每個參數到底怎麼儲存？"
+    },
+    {
+      "start": 1884.919,
+      "end": 1889.519,
+      "en": "For example, minus 6 is the second element, right?",
+      "zh": "例如負 6 是列表中的第二個元素，對吧？"
+    },
+    {
+      "start": 1889.519,
+      "end": 1892.319,
+      "en": "So the index of it is 1.",
+      "zh": "所以它的索引是 1。"
+    },
+    {
+      "start": 1892.319,
+      "end": 1899.199,
+      "en": "So how we describe 1 with binary?",
+      "zh": "那二進位要怎麼表示 1？"
+    },
+    {
+      "start": 1899.2,
+      "end": 1904.519,
+      "en": "It will be 0, 0, 0, 0, 0, 0, 1, 0 like this.",
+      "zh": "就是一串 0，再接著 1，像這樣。"
+    },
+    {
+      "start": 1904.519,
+      "end": 1906.24,
+      "en": "No, 0, 0, 0, 0, 0.",
+      "zh": "不對，前面是 0、0、0、0、0，"
+    },
+    {
+      "start": 1906.24,
+      "end": 1909.48,
+      "en": "The last one is 1.",
+      "zh": "最後一個才是 1。"
+    },
+    {
+      "start": 1909.48,
+      "end": 1910.92,
+      "en": "So it gave us 1.",
+      "zh": "所以這串位元代表 1。"
+    },
+    {
+      "start": 1910.92,
+      "end": 1913.24,
+      "en": "So that one described integer.",
+      "zh": "這個 1 就描述了整數代碼。"
+    },
+    {
+      "start": 1913.24,
+      "end": 1919.68,
+      "en": "So we find the integer in this one is minus 6.",
+      "zh": "透過這個代碼，就能找到整數值負 6。"
+    },
+    {
+      "start": 1919.68,
+      "end": 1922.319,
+      "en": "OK, now we store this one.",
+      "zh": "好，現在已經儲存好了。"
+    },
+    {
+      "start": 1922.319,
+      "end": 1926.759,
+      "en": "But later, how can we, the quantize these values?",
+      "zh": "但之後要怎麼將這些值反量化？"
+    },
+    {
+      "start": 1926.759,
+      "end": 1928.319,
+      "en": "It's simple.",
+      "zh": "很簡單。"
+    },
+    {
+      "start": 1928.319,
+      "end": 1937.24,
+      "en": "Now, we will multiply these values, the start values with the scale.",
+      "zh": "將儲存的這些值乘上縮放係數。"
+    },
+    {
+      "start": 1937.24,
+      "end": 1938.799,
+      "en": "The scale is same.",
+      "zh": "縮放係數是一樣的。"
+    },
+    {
+      "start": 1938.799,
+      "end": 1945.279,
+      "en": "So I've been multiplied with this one point 1, 7, 1, 4 with minus 6.",
+      "zh": "例如用 0.1714 乘上負 6，"
+    },
+    {
+      "start": 1945.279,
+      "end": 1946.72,
+      "en": "It is, we get this value.",
+      "zh": "就會得到這個值。"
+    },
+    {
+      "start": 1946.72,
+      "end": 1949.799,
+      "en": "And here I have a table.",
+      "zh": "我在這裡整理了一張表。"
+    },
+    {
+      "start": 1949.799,
+      "end": 1953.2,
+      "en": "The original weight was minus 1.",
+      "zh": "原始權重是負 1，"
+    },
+    {
+      "start": 1953.2,
+      "end": 1959.92,
+      "en": "But the quantized weight now minus 1.0 to 8.",
+      "zh": "但反量化後的權重變成負 1.028。"
+    },
+    {
+      "start": 1959.92,
+      "end": 1963.559,
+      "en": "The second weight is original is 0 minus 0.502.",
+      "zh": "第二個權重原本是負 0.502，"
+    },
+    {
+      "start": 1963.559,
+      "end": 1969.36,
+      "en": "Now, minus 0.514 was 0.10.",
+      "zh": "現在是負 0.514；下一個原本是 0.10，"
+    },
+    {
+      "start": 1969.36,
+      "end": 1974.16,
+      "en": "Now, it was 0.1, 0.1, 0.1.",
+      "zh": "現在則變成這裡顯示的近似值。"
+    },
+    {
+      "start": 1974.16,
+      "end": 1977.039,
+      "en": "As you can see, guys, it's not exactly the same.",
+      "zh": "如各位所見，它們不是完全相同的。"
+    },
+    {
+      "start": 1977.039,
+      "end": 1983.16,
+      "en": "Of course, the largest weight is same because we calculate the scale by using.",
+      "zh": "當然，最大權重會相同，因為計算縮放係數時使用的"
+    },
+    {
+      "start": 1983.72,
+      "end": 1986.48,
+      "en": "That's why you, but others are different.",
+      "zh": "就是那個值；但其他值會有差異。"
+    },
+    {
+      "start": 1986.48,
+      "end": 1990.8,
+      "en": "So here, because of that, we are losing the position a little.",
+      "zh": "所以我們會損失一點精確度。"
+    },
+    {
+      "start": 1990.8,
+      "end": 1997.84,
+      "en": "But we gain much more space because we are sizing.",
+      "zh": "但同時能節省更多空間，因為"
+    },
+    {
+      "start": 1997.84,
+      "end": 2003.32,
+      "en": "We are storing by using for each parameter.",
+      "zh": "每個參數只使用 4 bits 來儲存。"
+    },
+    {
+      "start": 2003.32,
+      "end": 2009.8,
+      "en": "So because of that, we are using it while storing the parameter.",
+      "zh": "這就是我們儲存參數時使用量化的原因。"
+    },
+    {
+      "start": 2009.799,
+      "end": 2015.839,
+      "en": "And just for inference, like asking questions.",
+      "zh": "例如只做推論、向模型提問時，就能使用它。"
+    },
+    {
+      "start": 2015.839,
+      "end": 2017.48,
+      "en": "I will understand calculation.",
+      "zh": "希望你們理解這個計算過程。"
+    },
+    {
+      "start": 2017.48,
+      "end": 2021.359,
+      "en": "Of course, by having a question, please estimate.",
+      "zh": "當然，有問題也請隨時問我。"
+    },
+    {
+      "start": 2021.359,
+      "end": 2025.44,
+      "en": "Here in a real alarm, the process happens for a large weight.",
+      "zh": "在真正的大型語言模型中，這個過程會套用到大型權重"
+    },
+    {
+      "start": 2025.44,
+      "end": 2030.799,
+      "en": "Sensors often with a separate scale per channel or per small blocks of weight.",
+      "zh": "張量，通常每個通道或每個小權重區塊，都有獨立的縮放係數。"
+    },
+    {
+      "start": 2030.799,
+      "end": 2034.759,
+      "en": "At inference time, the orbit codes and scales are stored in memory.",
+      "zh": "推論時，4 bit 代碼與縮放係數會儲存在記憶體中。"
+    },
+    {
+      "start": 2034.759,
+      "end": 2036.039,
+      "en": "And a layer is evaluated.",
+      "zh": "計算某一層時，"
+    },
+    {
+      "start": 2036.039,
+      "end": 2040.96,
+      "en": "The codes are decontized on the fly to floating point type.",
+      "zh": "代碼會即時反量化成浮點型別。"
+    },
+    {
+      "start": 2040.96,
+      "end": 2048.4,
+      "en": "So then we are calculating that to find the outputs with the even inputs,",
+      "zh": "也就是說，利用輸入計算輸出時，"
+    },
+    {
+      "start": 2048.4,
+      "end": 2054.279,
+      "en": "we need to make a multiplication and something there.",
+      "zh": "需要執行矩陣乘法等運算。"
+    },
+    {
+      "start": 2054.279,
+      "end": 2059.32,
+      "en": "While doing that, we are again decontized here.",
+      "zh": "進行這些運算時，會先將這裡的值反量化，"
+    },
+    {
+      "start": 2059.32,
+      "end": 2066,
+      "en": "We are doing that to values and using them in e-floats.",
+      "zh": "把它們轉成"
+    },
+    {
+      "start": 2066.039,
+      "end": 2072.32,
+      "en": "16 version and do using matrix multiplication.",
+      "zh": "bfloat16 格式，再執行矩陣乘法。"
+    },
+    {
+      "start": 2072.32,
+      "end": 2079.159,
+      "en": "And then again, when we store, we are orbit quantized.",
+      "zh": "而儲存時，仍然使用 4 bit 量化格式，"
+    },
+    {
+      "start": 2079.159,
+      "end": 2081.4,
+      "en": "Again.",
+      "zh": "再存回去。"
+    },
+    {
+      "start": 2081.4,
+      "end": 2086.559,
+      "en": "And here, guys, we are using, as you know, we are using 1.7 billion parameters model.",
+      "zh": "各位也知道，我們這裡使用的是有 17 億個參數的模型，"
+    },
+    {
+      "start": 2086.559,
+      "end": 2089.679,
+      "en": "Small alarm, 1.7 billion.",
+      "zh": "也就是 SmolLM，17 億個參數。"
+    },
+    {
+      "start": 2089.679,
+      "end": 2099.599,
+      "en": "So how much place it takes when we use different types here?",
+      "zh": "那使用不同型別時，會佔用多少空間？"
+    },
+    {
+      "start": 2099.599,
+      "end": 2101.279,
+      "en": "I showed you that.",
+      "zh": "我在這裡列出來了。"
+    },
+    {
+      "start": 2101.279,
+      "end": 2106.639,
+      "en": "For example, if you are using flow32, it means 1 parameter 32 bits.",
+      "zh": "例如使用 float32，就代表每個參數有 32 bits。"
+    },
+    {
+      "start": 2106.639,
+      "end": 2116.319,
+      "en": "And it is 1 bytes, 8 bit equals 1 byte, e-float 16 bits and 2 bytes.",
+      "zh": "8 bits 等於 1 byte；而 bfloat16 是 16 bits，也就是 2 bytes。"
+    },
+    {
+      "start": 2116.32,
+      "end": 2121.64,
+      "en": "And for bit quantization, for bit and it is 0.5 bytes for the code.",
+      "zh": "4 bit 量化則是每個代碼 4 bits，也就是 0.5 byte。"
+    },
+    {
+      "start": 2121.64,
+      "end": 2125.32,
+      "en": "And again, for scales, we also have place.",
+      "zh": "另外，縮放係數也會佔用空間。"
+    },
+    {
+      "start": 2125.32,
+      "end": 2129.36,
+      "en": "And you guys, we have billions weights, right?",
+      "zh": "我們有數十億個權重，對吧？"
+    },
+    {
+      "start": 2129.36,
+      "end": 2130.68,
+      "en": "We have some biases.",
+      "zh": "還有一些偏差值。"
+    },
+    {
+      "start": 2130.68,
+      "end": 2135.039,
+      "en": "But we are using a scale here.",
+      "zh": "而這裡會使用縮放係數，"
+    },
+    {
+      "start": 2135.039,
+      "end": 2140.36,
+      "en": "We don't use a scale for the all weights.",
+      "zh": "但不是全部權重共用同一個係數。"
+    },
+    {
+      "start": 2140.4,
+      "end": 2148.28,
+      "en": "We are using around one scale per 128 weights.",
+      "zh": "大約每 128 個權重使用一個縮放係數。"
+    },
+    {
+      "start": 2148.28,
+      "end": 2152.76,
+      "en": "So we are dividing it by batch.",
+      "zh": "也就是分批處理。"
+    },
+    {
+      "start": 2152.76,
+      "end": 2160,
+      "en": "So 0.5, the parameter takes a parameter.",
+      "zh": "因此每個參數本身需要"
+    },
+    {
+      "start": 2160,
+      "end": 2162.039,
+      "en": "It's 0.5 bytes.",
+      "zh": "0.5 byte。"
+    },
+    {
+      "start": 2162.039,
+      "end": 2169.559,
+      "en": "And we are using four bytes because we are using flow32.",
+      "zh": "縮放係數使用 4 bytes，因為它是 float32。"
+    },
+    {
+      "start": 2170.36,
+      "end": 2176.76,
+      "en": "So 32 bits is four bytes here.",
+      "zh": "32 bits 在這裡就是 4 bytes。"
+    },
+    {
+      "start": 2176.76,
+      "end": 2182.64,
+      "en": "And we are using one scale per 120 different parameters.",
+      "zh": "這裡口述為每 120 個不同參數使用一個縮放係數。"
+    },
+    {
+      "start": 2182.64,
+      "end": 2186.4,
+      "en": "So here we get 0.03 bytes.",
+      "zh": "因此算下來大約是 0.03 byte。"
+    },
+    {
+      "start": 2186.4,
+      "end": 2195.039,
+      "en": "So for each parameter, also we have 0.03 bytes.",
+      "zh": "也就是每個參數，另外分攤約 0.03 byte。"
+    },
+    {
+      "start": 2195.039,
+      "end": 2200.639,
+      "en": "So let me use for bit quantization.",
+      "zh": "所以使用 4 bit 量化時，"
+    },
+    {
+      "start": 2200.639,
+      "end": 2209,
+      "en": "Here per parameter, we roughly using 0.53 bytes.",
+      "zh": "每個參數大約佔 0.53 byte。"
+    },
+    {
+      "start": 2209,
+      "end": 2220.599,
+      "en": "Now just to simple calculation here, flow32, we are multiplying with four, with these 1.7 billions.",
+      "zh": "接著簡單算一下。float32 就是把這 17 億個參數乘以 4，"
+    },
+    {
+      "start": 2220.599,
+      "end": 2228.679,
+      "en": "And it's roughly gives us 6.7 gigabyte because you know that 8 bit is 1 byte.",
+      "zh": "大約得到 6.7 GB。因為你們知道，8 bits 是 1 byte，"
+    },
+    {
+      "start": 2228.679,
+      "end": 2232.679,
+      "en": "But 1,024 byte is 1 megabyte.",
+      "zh": "這裡口述為 1,024 bytes 等於 1 MB，"
+    },
+    {
+      "start": 2232.679,
+      "end": 2236.559,
+      "en": "And 1,024 megabyte is 1 gigabyte.",
+      "zh": "而 1,024 MB 等於 1 GB。"
+    },
+    {
+      "start": 2236.559,
+      "end": 2241.039,
+      "en": "So here we assume 1,025 is 1 megabyte.",
+      "zh": "這裡也先用近似方式計算，字幕數值辨識為 1,025 對應 1 MB，"
+    },
+    {
+      "start": 2241.039,
+      "end": 2244.759,
+      "en": "1,025 is 1 gigabyte.",
+      "zh": "以及 1,025 對應 1 GB。"
+    },
+    {
+      "start": 2244.759,
+      "end": 2249.839,
+      "en": "But they are roughly approximately the same.",
+      "zh": "不過這些只是大致相近的估算。"
+    },
+    {
+      "start": 2249.84,
+      "end": 2254.8,
+      "en": "And B flow 16, it will take 3.4 gigabyte.",
+      "zh": "bfloat16 則會使用 3.4 GB。"
+    },
+    {
+      "start": 2254.8,
+      "end": 2259.559,
+      "en": "But when we use for bit quantization here, it will take around 1 gigabyte.",
+      "zh": "但採用 4 bit 量化後，大約只需要 1 GB。"
+    },
+    {
+      "start": 2259.559,
+      "end": 2264.12,
+      "en": "So let me compare it with flow32.",
+      "zh": "因此與 float32 比較，"
+    },
+    {
+      "start": 2264.12,
+      "end": 2268.64,
+      "en": "It will like around 7 times less place.",
+      "zh": "佔用的空間大約少了 7 倍。"
+    },
+    {
+      "start": 2268.64,
+      "end": 2273.44,
+      "en": "So if we are talking about small models, it's not so important.",
+      "zh": "如果只是談比較小的模型，影響可能沒那麼大。"
+    },
+    {
+      "start": 2273.44,
+      "end": 2278.039,
+      "en": "But here, actually 1.7 billion parameters are also small.",
+      "zh": "但其實 17 億個參數也算小模型，"
+    },
+    {
+      "start": 2278.039,
+      "end": 2281.119,
+      "en": "Let me are talking about the elements.",
+      "zh": "尤其是在大型語言模型的範圍裡。"
+    },
+    {
+      "start": 2281.119,
+      "end": 2287.239,
+      "en": "So before we use 7 billion parameters, it's a remember with all of our models.",
+      "zh": "我們先前用過的 Ollama 模型，我記得有 70 億個參數。"
+    },
+    {
+      "start": 2287.239,
+      "end": 2293.84,
+      "en": "So when you consider them, the difference here, like 8 times, difference is really makes sense.",
+      "zh": "考慮那些模型時，像 8 倍這樣的空間差異，就非常有意義。"
+    },
+    {
+      "start": 2293.84,
+      "end": 2303.159,
+      "en": "So just by using this precision editor, this gain this large space, which makes sense",
+      "zh": "只要調整精確度，就能省下這麼多空間，"
+    },
+    {
+      "start": 2303.159,
+      "end": 2306.84,
+      "en": "when we are using larger and larger models.",
+      "zh": "對越來越大的模型來說尤其有幫助。"
+    },
+    {
+      "start": 2306.84,
+      "end": 2311.68,
+      "en": "So using this for bit quantization, it really makes sense.",
+      "zh": "因此使用 4 bit 量化，確實很有意義。"
+    },
+    {
+      "start": 2311.68,
+      "end": 2313.2,
+      "en": "So I hope you understand guys.",
+      "zh": "希望你們都理解了。"
+    },
+    {
+      "start": 2313.2,
+      "end": 2320.16,
+      "en": "So I also give this PDF as a resource.",
+      "zh": "我也會把這份 PDF 放在課程資源中，"
+    },
+    {
+      "start": 2320.16,
+      "end": 2321.44,
+      "en": "So you can download it.",
+      "zh": "你們可以下載，"
+    },
+    {
+      "start": 2321.44,
+      "end": 2324.76,
+      "en": "And later you can read it.",
+      "zh": "之後再閱讀。"
+    },
+    {
+      "start": 2324.76,
+      "end": 2327.96,
+      "en": "These are also, for example, this equation also.",
+      "zh": "例如這個方程式，"
+    },
+    {
+      "start": 2327.96,
+      "end": 2332.36,
+      "en": "And this example makes sense.",
+      "zh": "以及這個例子，都有整理在裡面。"
+    },
+    {
+      "start": 2332.36,
+      "end": 2334.88,
+      "en": "Later when you forget, you can check this PDF.",
+      "zh": "之後忘記時，可以再查看 PDF，"
+    },
+    {
+      "start": 2334.88,
+      "end": 2339.84,
+      "en": "And you can remember easily and quickly.",
+      "zh": "很快就能回想起來。"
+    },
+    {
+      "start": 2339.84,
+      "end": 2345.119,
+      "en": "If you have any questions, guys, if there is something, you don't understand, please ask me.",
+      "zh": "如果有任何問題，或有不懂的地方，請隨時問我。"
+    },
+    {
+      "start": 2345.119,
+      "end": 2350.16,
+      "en": "These are not, these are, this video is a little technical.",
+      "zh": "這支影片的內容稍微技術性一點，"
+    },
+    {
+      "start": 2350.16,
+      "end": 2355.32,
+      "en": "But I thought it's really important to understand.",
+      "zh": "但我認為理解它很重要，"
+    },
+    {
+      "start": 2355.32,
+      "end": 2360.28,
+      "en": "It's storing the data on the computer.",
+      "zh": "因為這就是資料如何儲存在電腦上的原理。"
+    },
+    {
+      "start": 2360.28,
+      "end": 2368.72,
+      "en": "Now I hope you understand how these parameters take larger place on the computer.",
+      "zh": "希望你們現在知道，為什麼這些參數會在電腦上佔這麼多空間。"
+    },
+    {
+      "start": 2368.72,
+      "end": 2378,
+      "en": "So now I hope that's very clear the relationship between a number of parameters and the place",
+      "zh": "也希望參數數量和佔用空間之間的關係已經很清楚，"
+    },
+    {
+      "start": 2378,
+      "end": 2382.559,
+      "en": "it gets on the computer on the RAM and VRAM if you are using GPU.",
+      "zh": "包含 RAM，以及使用 GPU 時的 VRAM。"
+    },
+    {
+      "start": 2382.559,
+      "end": 2385.16,
+      "en": "Okay, I see you in the next video.",
+      "zh": "好，下一支影片見。"
+    },
+    {
+      "start": 2385.16,
+      "end": 2385.68,
+      "en": "Bye-bye.",
+      "zh": "掰掰。"
+    }
+  ]
+}

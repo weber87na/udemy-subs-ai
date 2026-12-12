@@ -1,0 +1,337 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142187",
+  "title": "2 Use Ollama with Python",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "97757d8219866ba3b7d26e9050a00c88f29c027c4ab1398c0a254487b2a47f5b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.6,
+      "en": "Hello guys, welcome again in this video we will learn how can we use Olima in Python.",
+      "zh": "大家好，歡迎回來。這支影片要學習如何在 Python 中使用 Ollama。"
+    },
+    {
+      "start": 6.6,
+      "end": 9.64,
+      "en": "First we need to install that Olima library.",
+      "zh": "首先要安裝 ollama 程式庫。"
+    },
+    {
+      "start": 9.64,
+      "end": 14.28,
+      "en": "Here I will share this link, the GitHub link with you.",
+      "zh": "我會把這個 GitHub 連結分享給你們。"
+    },
+    {
+      "start": 14.28,
+      "end": 23.719,
+      "en": "Here you can see this Python code and we will use some of them and I will also add a resource",
+      "zh": "這裡有 Python 程式碼，我們會用到其中幾段，也會把這些"
+    },
+    {
+      "start": 23.719,
+      "end": 28.039,
+      "en": "into course that Python files.",
+      "zh": "Python 檔案附在課程資源中。"
+    },
+    {
+      "start": 28.039,
+      "end": 32.519,
+      "en": "Next we will use pip install Olima.",
+      "zh": "接著執行 pip install ollama。"
+    },
+    {
+      "start": 32.519,
+      "end": 43.399,
+      "en": "Here I already installed, so this requirement already satisfied and it will take a while because you didn't install.",
+      "zh": "我已經安裝，所以顯示 requirement already satisfied；如果尚未安裝，就需要等一下。"
+    },
+    {
+      "start": 43.399,
+      "end": 50.28,
+      "en": "Then we will go to Python, I am using Python if you use another editor.",
+      "zh": "接著到 Python 編輯器，我使用這個編輯器，你也可以使用其他的。"
+    },
+    {
+      "start": 50.28,
+      "end": 53.679,
+      "en": "Just type import Olima.",
+      "zh": "先輸入 import ollama。"
+    },
+    {
+      "start": 54.679,
+      "end": 58.679,
+      "en": "Just copy this one.",
+      "zh": "直接把這段複製下來。"
+    },
+    {
+      "start": 58.679,
+      "end": 67.68,
+      "en": "Import Olima and response here we will use chats Olima chats and first we will type model",
+      "zh": "匯入 ollama，然後將 ollama.chat 的結果存入 response；先指定 model，"
+    },
+    {
+      "start": 67.68,
+      "end": 70.68,
+      "en": "then message.",
+      "zh": "再指定 messages。"
+    },
+    {
+      "start": 70.68,
+      "end": 80.92,
+      "en": "And if you pull another model, we already pulled this Lama 2.1 and in that website, here",
+      "zh": "如果你下載的是其他模型，也可以替換；我們前面下載的是 Llama 3.1，而在這個網站上，"
+    },
+    {
+      "start": 80.92,
+      "end": 92.64,
+      "en": "if you pulled other models, for example this Gamer 2 and you install this model and first",
+      "zh": "例如這裡的 Gemma 2，只要你已經安裝，"
+    },
+    {
+      "start": 92.64,
+      "end": 101.32,
+      "en": "pulled that model and then if you want to use this one, just type this model into code",
+      "zh": "也就是先 pull 了那個模型，想使用時，就在程式碼中填入它的名稱，"
+    },
+    {
+      "start": 101.32,
+      "end": 105,
+      "en": "instead of Lama 2.1.",
+      "zh": "取代原本的 Llama 3.1。"
+    },
+    {
+      "start": 105,
+      "end": 114.12,
+      "en": "And here message, we are typing role user content while is the sky, and then if you print",
+      "zh": "messages 這裡指定 role 為 user，content 則是「天空為什麼是藍色的？」接著輸出"
+    },
+    {
+      "start": 114.12,
+      "end": 122.079,
+      "en": "response message content, let me run.",
+      "zh": "response 的 message、content。我執行看看。"
+    },
+    {
+      "start": 122.079,
+      "end": 129.52,
+      "en": "Before I used VPN because of that, that was, that gave error.",
+      "zh": "剛才使用了 VPN，因此發生錯誤。"
+    },
+    {
+      "start": 129.52,
+      "end": 138.96,
+      "en": "Here when I run the code, I get this answer.",
+      "zh": "現在執行程式碼，就取得這個回答。"
+    },
+    {
+      "start": 138.96,
+      "end": 146.28,
+      "en": "So when you change this content, this one, you will get different answers.",
+      "zh": "所以只要改變 content 的內容，就會得到不同的回答。"
+    },
+    {
+      "start": 146.28,
+      "end": 155.32,
+      "en": "So while we use message content here, let me show you just print response.",
+      "zh": "那為什麼要取 message、content 呢？我直接輸出整個 response 給你看。"
+    },
+    {
+      "start": 155.31900000000002,
+      "end": 171.91899999999998,
+      "en": "We do the return dictionary here and first we have a key here model and we can see which",
+      "zh": "這裡回傳的是字典，第一個鍵是 model，可以知道"
+    },
+    {
+      "start": 171.91899999999998,
+      "end": 180.359,
+      "en": "model we are using and create that is the place and message because of that, we are using",
+      "zh": "目前使用哪個模型；接著有建立時間，然後是 message，所以我們要取"
+    },
+    {
+      "start": 180.36,
+      "end": 187.76,
+      "en": "message here and in that message, the value of that message key is another dictionary.",
+      "zh": "message。而 message 這個鍵對應的值又是一個字典。"
+    },
+    {
+      "start": 187.76,
+      "end": 194.32,
+      "en": "Role here assistant and content is the answer because of that we are using message and",
+      "zh": "其中 role 是 assistant，content 才是回答，所以我們取 message 裡的"
+    },
+    {
+      "start": 194.32,
+      "end": 199.96,
+      "en": "content here that gives us the result here.",
+      "zh": "content，就能取得這裡的結果。"
+    },
+    {
+      "start": 199.96,
+      "end": 211.24,
+      "en": "Okay, this is the first way we get the answer from the model.",
+      "zh": "好，這是從模型取得回答的第一種方式。"
+    },
+    {
+      "start": 211.24,
+      "end": 214.92000000000002,
+      "en": "We also can stream the answer.",
+      "zh": "我們也可以用串流方式接收回答。"
+    },
+    {
+      "start": 214.92000000000002,
+      "end": 228.56,
+      "en": "What I mean, let me show you here, let's run this answer by this part.",
+      "zh": "這是什麼意思？我示範一下，執行這一段。"
+    },
+    {
+      "start": 228.56,
+      "end": 234.75900000000001,
+      "en": "Here actually we are using the similar and we have another parameters here, stream.",
+      "zh": "其實使用方式差不多，只是多了一個 stream 參數。"
+    },
+    {
+      "start": 234.75900000000001,
+      "end": 246.4,
+      "en": "When it's stream true, we can divide this stream, this variable into chunks and we can print each chunk here.",
+      "zh": "設為 stream=True 後，就能將這個串流變數逐塊讀取，並輸出每個區塊。"
+    },
+    {
+      "start": 246.4,
+      "end": 251.56,
+      "en": "So how it looks like, let me show you.",
+      "zh": "實際看起來如何呢？我示範給你看。"
+    },
+    {
+      "start": 251.56,
+      "end": 260.839,
+      "en": "Here as you can see, we can see while it is writing the answer.",
+      "zh": "如你所見，可以在模型撰寫回答的同時看到內容。"
+    },
+    {
+      "start": 260.839,
+      "end": 269.199,
+      "en": "If you want to get results in this way, you can use stream true and here for chunk in",
+      "zh": "如果想以這種方式取得結果，就設 stream=True，再用 for chunk in"
+    },
+    {
+      "start": 269.199,
+      "end": 277,
+      "en": "stream and print chunk message content.",
+      "zh": "stream，輸出 chunk 的 message、content。"
+    },
+    {
+      "start": 277,
+      "end": 282.879,
+      "en": "And in this way, we can chat with the model and also here we used Olima chat.",
+      "zh": "這樣就能與模型對話；剛才使用的是 ollama.chat。"
+    },
+    {
+      "start": 282.879,
+      "end": 288.36,
+      "en": "We also can use Olima generate, this generate function.",
+      "zh": "此外也能使用 ollama.generate 這個函式。"
+    },
+    {
+      "start": 288.36,
+      "end": 300.639,
+      "en": "Let's use this one.",
+      "zh": "來用用看。"
+    },
+    {
+      "start": 300.639,
+      "end": 309.959,
+      "en": "And I will share this Python file with you guys so you can run each of them in your computer.",
+      "zh": "我會分享這份 Python 檔案，你們可以在自己的電腦上執行各個範例。"
+    },
+    {
+      "start": 309.959,
+      "end": 317.839,
+      "en": "And then here Olima generate, let's use response again.",
+      "zh": "這裡呼叫 ollama.generate，同樣把結果存入 response。"
+    },
+    {
+      "start": 317.839,
+      "end": 335.879,
+      "en": "So first let's print here response.",
+      "zh": "先把 response 印出來。"
+    },
+    {
+      "start": 335.879,
+      "end": 343.839,
+      "en": "This is what we get again, it's a dictionary model, LAMA 3.1, create states and response here, this one.",
+      "zh": "這是取得的結果，同樣是一個字典，包含 model、Llama 3.1、建立時間，以及這裡的 response。"
+    },
+    {
+      "start": 343.839,
+      "end": 362.959,
+      "en": "So we just need to use response here and that's gives us here result.",
+      "zh": "所以這次只要取 response 這個鍵，就能得到回答。"
+    },
+    {
+      "start": 362.959,
+      "end": 372.56,
+      "en": "And by using generate function here, you can get the result and you just need to type model and prompt here.",
+      "zh": "使用 generate 函式時，指定 model 和 prompt 就能取得結果。"
+    },
+    {
+      "start": 372.56,
+      "end": 378.639,
+      "en": "If you change the prompt in your project, you can get different results.",
+      "zh": "在專案中改變 prompt，就能得到不同結果。"
+    },
+    {
+      "start": 378.639,
+      "end": 386.919,
+      "en": "Okay, I hope you understand how can we use this Olima in Python.",
+      "zh": "好，希望你們理解如何在 Python 裡使用 Ollama。"
+    },
+    {
+      "start": 386.919,
+      "end": 395.039,
+      "en": "But again, here we get result in prompt here on the terminal.",
+      "zh": "不過，現在的結果仍然顯示在這裡的終端機。"
+    },
+    {
+      "start": 395.039,
+      "end": 398.159,
+      "en": "Again, it doesn't look very well in the next video.",
+      "zh": "看起來還不夠理想，所以下支影片，"
+    },
+    {
+      "start": 398.15999999999997,
+      "end": 404.08,
+      "en": "I want to show you how can we use streamlit in the browser.",
+      "zh": "我想示範如何在瀏覽器中使用 Streamlit。"
+    },
+    {
+      "start": 404.08,
+      "end": 412.72,
+      "en": "So later I will show you how can we chat with these local models on a browser page.",
+      "zh": "之後再示範如何透過瀏覽器頁面與這些本機模型對話。"
+    },
+    {
+      "start": 412.72,
+      "end": 419.879,
+      "en": "So if you look more professional, after that you can make different projects.",
+      "zh": "這樣會比較專業，也能進一步製作不同專案。"
+    },
+    {
+      "start": 419.879,
+      "end": 424.76,
+      "en": "Okay, if you have any questions, please ask me, see you in the next video.",
+      "zh": "好，有問題請向我提問，我們下支影片見。"
+    },
+    {
+      "start": 424.76,
+      "end": 425.12,
+      "en": "Bye bye.",
+      "zh": "再見。"
+    }
+  ]
+}

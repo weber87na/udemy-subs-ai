@@ -1,0 +1,811 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45885715",
+  "title": "14 Chat with VIDEO using Ollama LLM and Whisper",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8c935dba836113a0cd2ec4a242498cc996825d608f43cd2085c287ec32fb1b38",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.799,
+      "en": "Hello guys welcome again in the previous video we learned how to ask questions for the PDF",
+      "zh": "大家好，歡迎回來。上一支影片學習針對 PDF 提問，"
+    },
+    {
+      "start": 7.799,
+      "end": 15.48,
+      "en": "and we will ask questions to LLM and LLM answer our question according to PDF.",
+      "zh": "把問題交給大型語言模型，再讓它依據 PDF 內容回答。"
+    },
+    {
+      "start": 15.48,
+      "end": 26.28,
+      "en": "In this video we will learn for example we have a video but not like the previous video.",
+      "zh": "這支影片則處理影片，不過和先前的例子不同。"
+    },
+    {
+      "start": 26.839,
+      "end": 34.799,
+      "en": "We learned for example if we have just a video without audio without speech.",
+      "zh": "之前討論的是沒有聲音、沒有說話內容的影片。"
+    },
+    {
+      "start": 34.799,
+      "end": 45.719,
+      "en": "What we are doing we are taking frames and with LLM we can learn what's going on in that frame, in that image.",
+      "zh": "做法是擷取影格，再透過模型了解每張影格、每張圖片中發生什麼事。"
+    },
+    {
+      "start": 45.719,
+      "end": 54,
+      "en": "But now we just consider we have a video and somebody is talking and teaching something.",
+      "zh": "現在假設影片裡有人說話、講解某個主題。"
+    },
+    {
+      "start": 54.719,
+      "end": 61.52,
+      "en": "So how can we ask a question with that video without watching whole video.",
+      "zh": "那麼，不看完整支影片，要如何針對它提問？"
+    },
+    {
+      "start": 61.52,
+      "end": 69.68,
+      "en": "As I know there is some tools we can ask questions to a YouTube video.",
+      "zh": "據我所知，有些工具可以讓我們針對 YouTube 影片提問。"
+    },
+    {
+      "start": 69.68,
+      "end": 83.2,
+      "en": "But as I know that tools just extract the subtitles from video and according to that",
+      "zh": "但這些工具通常只是先擷取影片字幕，再根據字幕"
+    },
+    {
+      "start": 83.439,
+      "end": 88,
+      "en": "we can answer that question.",
+      "zh": "回答問題。"
+    },
+    {
+      "start": 88.56,
+      "end": 93.439,
+      "en": "But now we don't we have a video without subtitles.",
+      "zh": "現在假設我們的影片沒有字幕。"
+    },
+    {
+      "start": 94.719,
+      "end": 102.15899999999999,
+      "en": "And when we upload first we will extract audio from the video then we will",
+      "zh": "上傳後，先從影片擷取音訊，接著"
+    },
+    {
+      "start": 103.119,
+      "end": 112.56,
+      "en": "convert that audio into text file, transcribe it, here you can see it and then when we ask a question",
+      "zh": "把音訊轉寫成文字。這裡可以看到，再依據這段文字提問。"
+    },
+    {
+      "start": 112.56,
+      "end": 121.439,
+      "en": "here I upload it at the third video in this course and I explain I introduced a streamlit library.",
+      "zh": "我上傳的是本課程第三支影片，也就是介紹 Streamlit 程式庫的那一支。"
+    },
+    {
+      "start": 122.4,
+      "end": 128.719,
+      "en": "Here as you can see I told many things but if you just want to learn what is streamlit",
+      "zh": "如你所見，我講了不少內容，但如果只想知道什麼是 Streamlit，"
+    },
+    {
+      "start": 129.439,
+      "end": 136.719,
+      "en": "I hasty1 and here is the answer according to the content streamlit is a library that allows you",
+      "zh": "就可以直接提問。回答是：「根據內容，Streamlit 是一個能讓你"
+    },
+    {
+      "start": 136.719,
+      "end": 141.68,
+      "en": "to create simple web based applications with Python. That's correct.",
+      "zh": "以 Python 建立簡單網頁應用程式的程式庫。」這是正確的。"
+    },
+    {
+      "start": 141.68,
+      "end": 145.439,
+      "en": "Particularly useful for creating interactive websites and dashboards.",
+      "zh": "「它特別適合建立互動式網站與儀表板。」"
+    },
+    {
+      "start": 146,
+      "end": 150.24,
+      "en": "The creator of the video describes it as really simple and useful.",
+      "zh": "「影片作者形容它非常簡單又實用。」"
+    },
+    {
+      "start": 150.24,
+      "end": 152.719,
+      "en": "I remember I said that.",
+      "zh": "我記得自己確實有這麼說。"
+    },
+    {
+      "start": 152.8,
+      "end": 159.439,
+      "en": "If you just know Python and want to do a website making it an attractive option for data scientists",
+      "zh": "「只要懂 Python 又想做網站，就能使用，所以對資料科學家"
+    },
+    {
+      "start": 159.84,
+      "end": 171.75900000000001,
+      "en": "and developers who want to visualize the work and create user friendly interface without needing extensive web development knowledge. I don't remember what I said exactly but",
+      "zh": "或開發者而言很有吸引力，能呈現工作成果、建立友善介面，而不需要深厚的網頁開發知識。」我不記得當時每一句話，"
+    },
+    {
+      "start": 173.599,
+      "end": 182.879,
+      "en": "based on the knowledge in the text this model answer my question and explain what streamlit is very well.",
+      "zh": "不過模型有依據文字內容回答問題，也把 Streamlit 解釋得很好。"
+    },
+    {
+      "start": 184.96,
+      "end": 192,
+      "en": "Instead of reading these text or watching video if you just want to learn what streamlit you can ask",
+      "zh": "不用讀完這些文字或看整支影片，如果只想知道 Streamlit 是什麼，就能在這裡"
+    },
+    {
+      "start": 192.64,
+      "end": 198.32,
+      "en": "here and you can learn it and you can do it for other videos.",
+      "zh": "提問並學習，也可以用同樣方式處理其他影片。"
+    },
+    {
+      "start": 200,
+      "end": 209.599,
+      "en": "I don't want to show you again as here I just for example let me show you.",
+      "zh": "我不再從頭示範一次，不過還是簡單展示一下。"
+    },
+    {
+      "start": 211.599,
+      "end": 222.239,
+      "en": "Here when we upload a video here we are using whisper to describe that audio and it will take",
+      "zh": "上傳影片後，會用 Whisper 轉寫音訊，而這需要"
+    },
+    {
+      "start": 222.32,
+      "end": 225.92000000000002,
+      "en": "time so I don't want to waste your time.",
+      "zh": "一些時間，我不想讓大家一直等待。"
+    },
+    {
+      "start": 228.8,
+      "end": 237.92000000000002,
+      "en": "But here in some like around one minute it will describe it and we can ask questions.",
+      "zh": "大約一分鐘左右就能轉寫完成，然後就可以提問。"
+    },
+    {
+      "start": 239.2,
+      "end": 244.24,
+      "en": "So let's see the quote here.",
+      "zh": "來看程式碼。"
+    },
+    {
+      "start": 244.96,
+      "end": 252.24,
+      "en": "We are using other libraries and streamlit OS and Olaoma we used before.",
+      "zh": "除了先前用過的 streamlit、os、ollama，還會使用其他程式庫。"
+    },
+    {
+      "start": 253.28,
+      "end": 257.439,
+      "en": "Now we will use whisper and it's created by OpenAI.",
+      "zh": "這次用的是 OpenAI 開發的 Whisper。"
+    },
+    {
+      "start": 258.16,
+      "end": 267.12,
+      "en": "Here while if you don't use didn't use before whisper you should install it by using OpenAI",
+      "zh": "如果以前沒有使用過，要先安裝，套件名稱是 openai-"
+    },
+    {
+      "start": 267.199,
+      "end": 271.36,
+      "en": "dash whisper. Pipe install OpenAI whisper you should write.",
+      "zh": "whisper，也就是執行 pip install openai-whisper。"
+    },
+    {
+      "start": 272.399,
+      "end": 279.28,
+      "en": "Time file. I say here I want to show you how to save. We are loading your file right.",
+      "zh": "還有 tempfile。這裡想示範另一種存檔方式，因為我們要上傳檔案，對吧？"
+    },
+    {
+      "start": 280.15999999999997,
+      "end": 286.15999999999997,
+      "en": "If you want to save that file as a temporary file here time comes from temporary.",
+      "zh": "如果想將檔案暫存，temp 就是 temporary 的縮寫，"
+    },
+    {
+      "start": 287.28,
+      "end": 292.399,
+      "en": "We can use time file library. I will show you how it works here.",
+      "zh": "可以使用 tempfile 程式庫，稍後會示範做法。"
+    },
+    {
+      "start": 293.199,
+      "end": 300,
+      "en": "And we are using cv2 actually it comes from OpenCvPitent so if we don't use before",
+      "zh": "另外使用 cv2，它來自 opencv-python；以前沒用過的話，"
+    },
+    {
+      "start": 301.039,
+      "end": 309.039,
+      "en": "we just install it. People install OpenCvDashPitent and we are using Nampai but",
+      "zh": "就先執行 pip install opencv-python。也需要 NumPy，"
+    },
+    {
+      "start": 311.039,
+      "end": 317.679,
+      "en": "first you just try to install Nampai like people install Nampai but you can have a",
+      "zh": "可以先試著執行 pip install numpy，但可能"
+    },
+    {
+      "start": 318.639,
+      "end": 329.04,
+      "en": "complete with other library like Numbai. So to fix that problem you should install",
+      "zh": "與其他程式庫，例如 Numba 發生衝突。為了解決這個問題，可以安裝"
+    },
+    {
+      "start": 329.84,
+      "end": 336.48,
+      "en": "1.22.0 version here I edit this one you can try this.",
+      "zh": "1.22.0 版本；我在這裡加上版本，你可以試試。"
+    },
+    {
+      "start": 338.24,
+      "end": 344.399,
+      "en": "And here we are using Hideup from Hideup we are importing audio.",
+      "zh": "還有 pydub，從中匯入 AudioSegment。"
+    },
+    {
+      "start": 344.399,
+      "end": 349.679,
+      "en": "Second I will show you where we are using them and we are using Olamma of course.",
+      "zh": "稍後會說明用在哪裡。當然也會使用 Ollama。"
+    },
+    {
+      "start": 351.039,
+      "end": 356.56,
+      "en": "And for whisper guys we are loading model and it's free and really successful.",
+      "zh": "至於 Whisper，這裡先載入模型，它免費，而且效果很好。"
+    },
+    {
+      "start": 357.759,
+      "end": 366.56,
+      "en": "I suggest you to use whisper here. We have five different models. Tiny is the smallest one.",
+      "zh": "我推薦使用 Whisper。這裡有五種不同模型，tiny 是最小的。"
+    },
+    {
+      "start": 367.439,
+      "end": 377.36,
+      "en": "For example if you use tiny it will transcribe a pasteur but the accuracy will be lower",
+      "zh": "例如使用 tiny，轉寫比較快，但準確度較低；"
+    },
+    {
+      "start": 378.56,
+      "end": 386.72,
+      "en": "and paste and the size of the model is also increasing. For example now I am using medium",
+      "zh": "再來有 base，模型大小會逐漸增加。我目前使用的是 medium，"
+    },
+    {
+      "start": 386.72,
+      "end": 393.04,
+      "en": "and the size of the medium model is 1.42 Gb.",
+      "zh": "大小是 1.42 GB。"
+    },
+    {
+      "start": 393.76,
+      "end": 408.56,
+      "en": "Before I used base, base was about 140 megabytes but with base model for example in that video",
+      "zh": "之前用 base，大約 140 MB。不過在這支影片中，"
+    },
+    {
+      "start": 410.32,
+      "end": 416.96,
+      "en": "I was using like streamlets but it couldn't understand streamlets. It was writing stream,",
+      "zh": "我提到 Streamlit 時，它聽不懂，會寫成 stream、"
+    },
+    {
+      "start": 417.919,
+      "end": 426.399,
+      "en": "K and IT. So this kind of special character, special words it couldn't understand very well.",
+      "zh": "k、it 之類的字。這類專有名詞辨識得不太好。"
+    },
+    {
+      "start": 427.519,
+      "end": 438.719,
+      "en": "I realized that this medium model better understand better but it works slower. For example with base",
+      "zh": "我發現 medium 辨識得比較好，但速度較慢。例如用 base，"
+    },
+    {
+      "start": 439.599,
+      "end": 446.56,
+      "en": "I can transcribe like 7 minutes video around like 5 to 10 seconds",
+      "zh": "轉寫七分鐘影片大概只需五到十秒，"
+    },
+    {
+      "start": 447.039,
+      "end": 459.759,
+      "en": "but with medium it exists 1 minutes. So if it is more important for you you should try time and",
+      "zh": "medium 卻需要約一分鐘。所以如果速度對你比較重要，可以試 tiny 或"
+    },
+    {
+      "start": 459.759,
+      "end": 466.799,
+      "en": "base but if accuracy is more important for you just try medium and large. I am not sure",
+      "zh": "base；如果準確度較重要，就試 medium、large。我不確定"
+    },
+    {
+      "start": 467.759,
+      "end": 476.4,
+      "en": "size of large but you can try. Okay this is how we load the whisper model.",
+      "zh": "large 的大小，不過你可以試試。這就是載入 Whisper 模型的方法。"
+    },
+    {
+      "start": 478.639,
+      "end": 486.56,
+      "en": "And then here we are saving the model and we have two functions here. First let's come here.",
+      "zh": "載入模型後，這裡有兩個函式，先從這裡看起。"
+    },
+    {
+      "start": 486.56,
+      "end": 492.96,
+      "en": "Again we have a title here video to text and question answer with a lamp here we are seeing it",
+      "zh": "同樣先設定標題：Video to Text and Question Answer with LLM，這裡看得到。"
+    },
+    {
+      "start": 493.12,
+      "end": 501.279,
+      "en": "and then we are putting uploader upload your video file and type will be np4 here we are seeing it",
+      "zh": "接著加入上傳元件，標籤是 Upload your video file，type 設為 mp4。"
+    },
+    {
+      "start": 502.56,
+      "end": 510.159,
+      "en": "and then and let me upload a video and background",
+      "zh": "我先上傳一支影片，讓它在背景"
+    },
+    {
+      "start": 513.279,
+      "end": 517.279,
+      "en": "just let him transcribe and later I will show you again.",
+      "zh": "進行轉寫，稍後再回來展示。"
+    },
+    {
+      "start": 517.679,
+      "end": 527.519,
+      "en": "Here we are checking if upload file is not none. It means that we uploaded a file we are entering",
+      "zh": "這裡判斷 uploaded_file is not None，代表已經上傳檔案，便進入"
+    },
+    {
+      "start": 527.519,
+      "end": 536,
+      "en": "here. First we are here audio file path save uploaded video. This is the name of the function",
+      "zh": "這個區塊。首先取得 audio_file_path，呼叫 save_uploaded_video，"
+    },
+    {
+      "start": 536,
+      "end": 544.399,
+      "en": "save uploaded video and we are giving this uploaded file the parameter and what's happening here.",
+      "zh": "把 uploaded_file 當成參數傳入。來看函式做了什麼。"
+    },
+    {
+      "start": 545.199,
+      "end": 553.6,
+      "en": "We are creating a path temperature at temporary video path is temp file here we import that's",
+      "zh": "我們先建立暫存路徑 temporary_video_path，使用剛才匯入的 tempfile，"
+    },
+    {
+      "start": 553.6,
+      "end": 564,
+      "en": "library name temporary file delete false suffix np4 because we are uploading np4 file and dot name",
+      "zh": "呼叫 NamedTemporaryFile，設定 delete=False、suffix='.mp4'，因為上傳的是 MP4，最後取 .name。"
+    },
+    {
+      "start": 564.72,
+      "end": 572.48,
+      "en": "here we create that path and then we are opening this temporary video path with wv",
+      "zh": "這樣得到路徑，再用 wb 模式開啟 temporary_video_path。"
+    },
+    {
+      "start": 573.44,
+      "end": 582.159,
+      "en": "this one we used before and here we are writing on this path uploaded file this is it comes here",
+      "zh": "這個做法之前用過，將傳入的 uploaded_file 寫到這個路徑，"
+    },
+    {
+      "start": 582.159,
+      "end": 591.759,
+      "en": "and we are using read method and then here we create a temporary file and here we are",
+      "zh": "透過 read 方法讀取內容，這樣就建立了暫存檔。接著"
+    },
+    {
+      "start": 591.84,
+      "end": 601.12,
+      "en": "extracting audio from this video by using pidup here we used from pidup import audio segment",
+      "zh": "使用 pydub 擷取影片音訊，先前匯入的是 from pydub import AudioSegment。"
+    },
+    {
+      "start": 602.48,
+      "end": 613.039,
+      "en": "and audio path will be here temp temporary video path we create here replace np4 to wow",
+      "zh": "audio_path 則把剛建立的暫存影片路徑中的 .mp4 換成 .wav。"
+    },
+    {
+      "start": 613.36,
+      "end": 618,
+      "en": "so that was we uploaded np4 video we are",
+      "zh": "也就是將上傳的 MP4 影片"
+    },
+    {
+      "start": 619.599,
+      "end": 630,
+      "en": "commuting np4 to wow file and then here video will be out segment audio segment here we are",
+      "zh": "轉成 WAV。這裡透過 AudioSegment.from_file 讀取，"
+    },
+    {
+      "start": 630.08,
+      "end": 642.159,
+      "en": "imported from file this and then we are using video export audio path we created format wow",
+      "zh": "再使用 video.export，輸出到 audio_path，format 設為 wav。"
+    },
+    {
+      "start": 643.759,
+      "end": 655.12,
+      "en": "and then return audio path this is when we run this code this audio path is the like path for audio",
+      "zh": "最後回傳 audio_path。執行完後，就取得音訊檔的"
+    },
+    {
+      "start": 655.2,
+      "end": 663.36,
+      "en": "file and then we come here again now we know that this audio file path is a path for audio file",
+      "zh": "路徑。回到這裡，現在 audio_file_path 就是音訊檔案的路徑。"
+    },
+    {
+      "start": 664.32,
+      "end": 672,
+      "en": "so whether we are using it here we have another function transcribe audio and we are giving this path",
+      "zh": "接著將它用在另一個函式 transcribe_audio，把這個路徑"
+    },
+    {
+      "start": 672.879,
+      "end": 679.44,
+      "en": "is a parameter here and let's look at this one transcribe audio audio path and results",
+      "zh": "當成參數傳入。來看看 transcribe_audio(audio_path)，結果是"
+    },
+    {
+      "start": 680.24,
+      "end": 687.2,
+      "en": "here model what was model we defined the model and load model for the first time for example if you",
+      "zh": "呼叫 model。model 是一開始定義、載入的 Whisper 模型。如果"
+    },
+    {
+      "start": 688,
+      "end": 696.4,
+      "en": "are loading a model first time you should wait while installing it but later you don't need to wait",
+      "zh": "第一次載入，需要等它下載安裝完成，之後則不用"
+    },
+    {
+      "start": 697.2,
+      "end": 707.92,
+      "en": "just you can use it automatically here model transcribe and then audio path",
+      "zh": "再等，直接呼叫 model.transcribe，傳入 audio_path。"
+    },
+    {
+      "start": 709.68,
+      "end": 723.76,
+      "en": "to get the result the text here we are returning result text now we know that this transcribe text is",
+      "zh": "要取得文字，就回傳 result['text']。所以現在 transcribed_text"
+    },
+    {
+      "start": 723.76,
+      "end": 735.36,
+      "en": "the text extract from the video after that we are adding sub header here transcribe text here we",
+      "zh": "就是從影片擷取的文字。接著加入 Transcribed Text 子標題，這裡"
+    },
+    {
+      "start": 735.36,
+      "end": 743.84,
+      "en": "are seeing it okay guys transcribe transcribe text here and then we are writing transcribe text",
+      "zh": "看得到，再把 transcribed_text 顯示出來。"
+    },
+    {
+      "start": 745.84,
+      "end": 754.56,
+      "en": "here you can see that and then we are adding the text area for prompt they will ask a question based",
+      "zh": "這裡就是全文。之後加入接收 prompt 的文字輸入區，標籤是根據"
+    },
+    {
+      "start": 754.639,
+      "end": 764.159,
+      "en": "on the transcribe text here you can see that and button get answer we have get answer button",
+      "zh": "轉寫文字提問，這裡看得到。再加入 Get Answer 按鈕。"
+    },
+    {
+      "start": 765.119,
+      "end": 774.799,
+      "en": "and then if button is true and if prompt is true let's make it true like again what is it",
+      "zh": "當 button 和 prompt 都為 True，就執行。我們再問一次，"
+    },
+    {
+      "start": 776.879,
+      "end": 780,
+      "en": "just as a general question what is it about",
+      "zh": "用個概括問題：「這段內容在講什麼？」"
+    },
+    {
+      "start": 784.639,
+      "end": 794.159,
+      "en": "okay one way is this question now bottom up time true and we have we are creating a combined prompt",
+      "zh": "好，就用這個問題。現在按鈕與輸入條件都成立，接著建立 combined_prompt。"
+    },
+    {
+      "start": 794.159,
+      "end": 801.599,
+      "en": "here based on the following content what's the following content is the text we get from the video",
+      "zh": "先寫「根據以下內容」，後面的內容就是從影片取得的文字，"
+    },
+    {
+      "start": 801.599,
+      "end": 813.759,
+      "en": "and it is transcribed text you we get that and then a question is the prompt we get from the text",
+      "zh": "也就是 transcribed_text。question 則是從文字輸入區取得的"
+    },
+    {
+      "start": 813.84,
+      "end": 823.679,
+      "en": "area and we are giving this prompt to a llama tree point one model as a prompt and then we are",
+      "zh": "prompt。將組合後的提示詞交給 Llama 3.1 模型，"
+    },
+    {
+      "start": 823.679,
+      "end": 830.72,
+      "en": "writing as a markdown by using response response and this part is same",
+      "zh": "再取 response 裡的 response，用 Markdown 顯示，這部分和先前相同。"
+    },
+    {
+      "start": 831.6,
+      "end": 846,
+      "en": "okay and guys I realize that when we use this medium larger model for whisper it also make",
+      "zh": "各位，我發現 Whisper 使用 medium 這類較大的模型時，"
+    },
+    {
+      "start": 846.879,
+      "end": 858.24,
+      "en": "this llama model also slower let me show you here as you can see it's already took around one",
+      "zh": "也會讓 Llama 的執行變慢。你看，這裡已經花了將近"
+    },
+    {
+      "start": 858.72,
+      "end": 865.12,
+      "en": "minutes maybe it should answer this question quicker",
+      "zh": "一分鐘，回答這個問題應該可以更快才對。"
+    },
+    {
+      "start": 870.48,
+      "end": 881.84,
+      "en": "okay let's wait it a while a later I will show you I already download this base model",
+      "zh": "好，再等一下。稍後我會改用已經下載的 base 模型，示範"
+    },
+    {
+      "start": 883.44,
+      "end": 885.36,
+      "en": "the speed changing",
+      "zh": "速度的差異。"
+    },
+    {
+      "start": 888.799,
+      "end": 898.32,
+      "en": "okay I house here when it finished I will continue again okay guys it answered",
+      "zh": "等這裡完成後再繼續。好，各位，現在回答了。"
+    },
+    {
+      "start": 898.96,
+      "end": 905.039,
+      "en": "the content appears to be a tutorial or instructional video on how to create a simple web application",
+      "zh": "「這份內容似乎是教學影片，介紹如何使用"
+    },
+    {
+      "start": 905.039,
+      "end": 911.36,
+      "en": "using stringed python library for building web applications and answer is really good",
+      "zh": "Python 的 Streamlit 程式庫建立簡單網頁應用程式。」回答很好。"
+    },
+    {
+      "start": 911.6,
+      "end": 921.44,
+      "en": "okay but you realize that it's so slow stop it can be annoying and let's use base model for this",
+      "zh": "不過你也注意到了，速度很慢，可能會令人不耐煩。這次改用 base。"
+    },
+    {
+      "start": 922.32,
+      "end": 931.2,
+      "en": "and other things are all same I will upload the same video the third video",
+      "zh": "其他地方都一樣，我會上傳同一支，也就是第三支影片。"
+    },
+    {
+      "start": 931.92,
+      "end": 947.28,
+      "en": "before transcribing is also taking around one minutes now it should be faster",
+      "zh": "剛才轉寫就花了將近一分鐘，現在應該更快。"
+    },
+    {
+      "start": 952.24,
+      "end": 958.56,
+      "en": "here as you can see around five to ten seconds but let me show you here",
+      "zh": "如你所見，大概只需要五到十秒。不過看看這裡，"
+    },
+    {
+      "start": 958.879,
+      "end": 967.279,
+      "en": "it couldn't understand three minutes it's writing stream needs again so",
+      "zh": "它又沒辨識出 Streamlit，寫成 stream needs。"
+    },
+    {
+      "start": 968.879,
+      "end": 974.879,
+      "en": "for example if you are a speaker the video you want to transcribe doesn't have this kind of",
+      "zh": "例如，如果要轉寫的影片裡沒有這類"
+    },
+    {
+      "start": 975.919,
+      "end": 987.359,
+      "en": "like specific words you can use this one but because other normal words it can understand very well",
+      "zh": "專有名詞，就可以用這個模型；一般詞語它辨識得很好。"
+    },
+    {
+      "start": 987.44,
+      "end": 999.279,
+      "en": "like hello guys welcome again in this video we will learn how to do a very simple stream lead project and the whole sentence is really good here we have a title",
+      "zh": "像是「大家好，歡迎回來，這支影片會教你製作簡單的 Streamlit 專案」，整句話大致都不錯。接著介紹標題，"
+    },
+    {
+      "start": 1000.8,
+      "end": 1009.68,
+      "en": "olemah here olemah is also a facial word so it couldn't understand that and we have a text earlier here",
+      "zh": "以及 Ollama；Ollama 也是專有名詞，所以它沒有聽懂。然後是文字輸入區"
+    },
+    {
+      "start": 1010.559,
+      "end": 1017.039,
+      "en": "and the button and we will have a level for example but generally it's better",
+      "zh": "和按鈕、顯示文字的區域。不過整體來說，效果還不錯。"
+    },
+    {
+      "start": 1018.799,
+      "end": 1030.879,
+      "en": "so let's ask the same question what is it about before answering question it is also taking",
+      "zh": "再問相同的問題：「這段內容在講什麼？」先前回答也需要"
+    },
+    {
+      "start": 1031.519,
+      "end": 1039.599,
+      "en": "around one minute now I realize that answer question is also",
+      "zh": "約一分鐘。現在我發現回答所花的時間也"
+    },
+    {
+      "start": 1039.759,
+      "end": 1049.759,
+      "en": "taking 40 times",
+      "zh": "縮短了；這裡原字幕提到的 40 倍所指不清。"
+    },
+    {
+      "start": 1057.279,
+      "end": 1063.759,
+      "en": "here again five to ten seconds this is about creating a simple application using our stream",
+      "zh": "這次同樣大約五到十秒。它說這是透過 Streamlit 建立簡單應用程式的內容。"
+    },
+    {
+      "start": 1064.72,
+      "end": 1077.119,
+      "en": "here with the answer is lama 2.1 model can understood from this stream needs to stream leads",
+      "zh": "而 Llama 3.1 能從 stream needs 這種誤辨文字，理解實際上是 Streamlit。"
+    },
+    {
+      "start": 1077.119,
+      "end": 1081.359,
+      "en": "that's really good using AI like sense in the way",
+      "zh": "這很好，AI 能這樣理解上下文。"
+    },
+    {
+      "start": 1082.4,
+      "end": 1089.759,
+      "en": "if a python library for building your applications the creator demonstrates how to create a title",
+      "zh": "「它是一個用來建立應用程式的 Python 程式庫。作者示範如何建立標題、"
+    },
+    {
+      "start": 1089.839,
+      "end": 1097.839,
+      "en": "text input field and button using stream leads syntax here est title est text input est button",
+      "zh": "文字輸入欄位與按鈕，使用 Streamlit 的 st.title、st.text_input、st.button，"
+    },
+    {
+      "start": 1097.839,
+      "end": 1106.64,
+      "en": "and shows how to integrate it with a machine learning model to display the output in real time",
+      "zh": "並展示如何整合機器學習模型，在使用者"
+    },
+    {
+      "start": 1106.64,
+      "end": 1115.68,
+      "en": "when the user interacts with the application yeah that's quite good guys here the model itself also",
+      "zh": "與應用程式互動時，即時顯示輸出。」很好，各位，模型本身也能"
+    },
+    {
+      "start": 1116.48,
+      "end": 1130.08,
+      "en": "correct these mistakes and because of that using smaller models for whisper library makes more sense",
+      "zh": "修正這些誤辨，所以使用較小的 Whisper 模型可能更有道理。"
+    },
+    {
+      "start": 1131.279,
+      "end": 1139.2,
+      "en": "okay but you can't try for others for example if accuracy is so critical for you just try larger",
+      "zh": "不過你也可以測試其他模型。如果準確度非常重要，就選擇較大的"
+    },
+    {
+      "start": 1139.759,
+      "end": 1148.16,
+      "en": "models like medium or large I didn't try large but if you use larger models it also",
+      "zh": "模型，例如 medium 或 large。我還沒試過 large，不過使用大模型時，"
+    },
+    {
+      "start": 1149.2,
+      "end": 1160.24,
+      "en": "needs higher like quality machines like if you have good GPU then you can try this larger model",
+      "zh": "也需要較高效能的電腦。例如 GPU 不錯，就能試試較大的模型，"
+    },
+    {
+      "start": 1160.24,
+      "end": 1167.759,
+      "en": "otherwise it can be take a longer time guys I hope you enjoyed and learned a lot from this",
+      "zh": "否則可能需要更久。各位，希望你們也喜歡這支影片並學到很多。"
+    },
+    {
+      "start": 1168.319,
+      "end": 1175.599,
+      "en": "video also I'm trying to teach the basics and I'm just trying to give you idea what can we do",
+      "zh": "我試著教基本原理，讓你知道使用"
+    },
+    {
+      "start": 1175.599,
+      "end": 1186.4,
+      "en": "with these local models of course you can improve this video for example you can add like upload",
+      "zh": "本機模型可以做什麼。當然也能改良這個範例，例如改成一次上傳"
+    },
+    {
+      "start": 1186.4,
+      "end": 1196.96,
+      "en": "these videos as a list and then you can put a for a while and excite all the text from video one by",
+      "zh": "多支影片，用迴圈逐一擷取影片中的文字，"
+    },
+    {
+      "start": 1197.759,
+      "end": 1207.12,
+      "en": "and you can get get them together and ask a question too like five or ten different videos so",
+      "zh": "再把它們合併，針對五支或十支影片一起提問。"
+    },
+    {
+      "start": 1207.92,
+      "end": 1214.48,
+      "en": "you can do whatever you want but I just want to show you we also can do such projects",
+      "zh": "你可以自由延伸；我主要想示範，我們也能製作這類專案。"
+    },
+    {
+      "start": 1215.6,
+      "end": 1221.2,
+      "en": "okay see you in the next video bye bye if you have any question guys please ask me bye bye",
+      "zh": "好，我們下支影片見，再見。有任何問題請向我提問，再見。"
+    }
+  ]
+}

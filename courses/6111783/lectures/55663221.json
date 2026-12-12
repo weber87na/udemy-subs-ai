@@ -1,0 +1,121 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55663221",
+  "title": "Do not Hesitate to Ask Questions",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0a43ccc8507472983e452f957987bd82f86ceabbf88c0c6e59093074a9b4a105",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.08,
+      "en": "Hello everyone, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3.08,
+      "end": 9.919,
+      "en": "In this video, I want to introduce question answer section of the course guys, because",
+      "zh": "這支影片想向各位介紹課程的問答區，因為"
+    },
+    {
+      "start": 9.919,
+      "end": 20.76,
+      "en": "as you know, this AI is hot topic now and because of that, the technology is updating quickly.",
+      "zh": "大家都知道，AI 現在非常熱門，技術也因此更新得很快。"
+    },
+    {
+      "start": 20.76,
+      "end": 30.079,
+      "en": "So maybe some of you will have some problems before some students head because some libraries are changing.",
+      "zh": "有些程式庫會改變，所以你可能遇到先前學員沒有碰過的問題。"
+    },
+    {
+      "start": 30.079,
+      "end": 36.679,
+      "en": "When you are watching video, everything works well with me, but you can have some problems.",
+      "zh": "影片中在我的電腦上運作正常，你卻可能遇到問題。"
+    },
+    {
+      "start": 36.679,
+      "end": 46.32,
+      "en": "If you face this kind of issues guys, I want you to come here, we will see all of you and question answer section.",
+      "zh": "如果碰到這類狀況，請到這裡的問答區，各位都看得到。"
+    },
+    {
+      "start": 46.32,
+      "end": 54.6,
+      "en": "And then here you can see the questions which other students already asked before.",
+      "zh": "你可以查看其他學員先前提出的問題。"
+    },
+    {
+      "start": 54.6,
+      "end": 63.32,
+      "en": "If you face the same problem with them, you can click on that question and check my answer.",
+      "zh": "如果遇到相同問題，就點開該問題，看看我的回答。"
+    },
+    {
+      "start": 63.32,
+      "end": 72.719,
+      "en": "Maybe you face the same problem and the solution is already here, so you can apply that solution to solve your problem.",
+      "zh": "也許解法已經在這裡，你可以直接套用來解決問題。"
+    },
+    {
+      "start": 72.719,
+      "end": 82.68,
+      "en": "If not, you can come here asking new question and you can choose course content and continue",
+      "zh": "如果沒有，就選擇提出新問題，再選課程內容，然後繼續，"
+    },
+    {
+      "start": 82.76,
+      "end": 86.88,
+      "en": "and just type your questions here guys and publish it.",
+      "zh": "把問題輸入在這裡並發布。"
+    },
+    {
+      "start": 86.88,
+      "end": 91.76,
+      "en": "And I'm checking the questions every day and I will answer your question.",
+      "zh": "我每天都會查看問題，也會回答你的提問。"
+    },
+    {
+      "start": 91.76,
+      "end": 98.68,
+      "en": "So in this way, you will solve the problem you face because especially in hugging face",
+      "zh": "這樣就能解決遇到的狀況，尤其是在 Hugging Face"
+    },
+    {
+      "start": 98.68,
+      "end": 106.24000000000001,
+      "en": "section, we are using the models and those models are using Kuda.",
+      "zh": "章節，我們用到的模型會使用 CUDA。"
+    },
+    {
+      "start": 106.24000000000001,
+      "end": 110.52000000000001,
+      "en": "Probably you will face some problems, but don't worry about that.",
+      "zh": "你很可能遇到一些問題，不過不用擔心。"
+    },
+    {
+      "start": 110.519,
+      "end": 116.399,
+      "en": "We just come question answer section and ask questions here and I will do my best to solve your problem.",
+      "zh": "到問答區提出問題，我會盡力協助解決。"
+    },
+    {
+      "start": 116.399,
+      "end": 118.84,
+      "en": "Okay, I see you in the next video.",
+      "zh": "好，我們下支影片見。"
+    },
+    {
+      "start": 118.84,
+      "end": 119.119,
+      "en": "Bye bye.",
+      "zh": "再見。"
+    }
+  ]
+}

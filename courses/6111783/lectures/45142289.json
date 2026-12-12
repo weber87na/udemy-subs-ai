@@ -1,0 +1,433 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142289",
+  "title": "3 Use Streamlit",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bacbb78a2d37fdbfb47df81288bb415ae5836b639591489164937092fdf3194f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.48,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.48,
+      "end": 7.719,
+      "en": "In this video, we will learn how to do a very simple stream knit project.",
+      "zh": "這支影片會教你製作一個非常簡單的 Streamlit 專案。"
+    },
+    {
+      "start": 7.719,
+      "end": 16.719,
+      "en": "Here we have a title, Olamah, and we have a text earlier here, and a button, and we will have a label.",
+      "zh": "這裡有 Ollama 標題、一個文字輸入區、一個按鈕，還會有一個顯示文字的區域。"
+    },
+    {
+      "start": 16.719,
+      "end": 23.92,
+      "en": "For example, when I type Hello here, and then press on OK button, here I will see what I type here.",
+      "zh": "例如在這裡輸入 Hello，再按 OK，就會在下方看到輸入的內容。"
+    },
+    {
+      "start": 23.92,
+      "end": 27.28,
+      "en": "Like, how are you?",
+      "zh": "例如「你好嗎？」"
+    },
+    {
+      "start": 27.28,
+      "end": 36.799,
+      "en": "And when I press OK, here I will say, later when we enter and integrate this model, here we will type our prompt.",
+      "zh": "按 OK 後就會顯示；等到之後整合模型時，這裡就用來輸入提示詞。"
+    },
+    {
+      "start": 36.799,
+      "end": 41.48,
+      "en": "And here we will see the answer comes from the model.",
+      "zh": "而下方會顯示模型的回答。"
+    },
+    {
+      "start": 41.48,
+      "end": 50.24,
+      "en": "But first, let's learn how can we do this simple project with stream knit, and if you look more professional.",
+      "zh": "不過，先來學習如何用 Streamlit 做出這個簡單、看起來更專業的專案。"
+    },
+    {
+      "start": 50.24,
+      "end": 51.439,
+      "en": "And this is our code.",
+      "zh": "這就是程式碼。"
+    },
+    {
+      "start": 51.439,
+      "end": 55,
+      "en": "Actually, stream knit is really simple and useful.",
+      "zh": "其實 Streamlit 非常簡單又實用。"
+    },
+    {
+      "start": 55,
+      "end": 62.759,
+      "en": "If you just know Python, and if you want to do a website, you can use stream knit.",
+      "zh": "只要會 Python，想做網站就可以使用 Streamlit。"
+    },
+    {
+      "start": 62.759,
+      "end": 68.439,
+      "en": "Here, first we need to install stream knit library.",
+      "zh": "首先要安裝 streamlit 程式庫。"
+    },
+    {
+      "start": 68.439,
+      "end": 76.15899999999999,
+      "en": "So to do that, you can type like pip install stream knit.",
+      "zh": "執行 pip install streamlit 即可。"
+    },
+    {
+      "start": 76.15899999999999,
+      "end": 79.48,
+      "en": "And I already installed it.",
+      "zh": "我已經安裝過了。"
+    },
+    {
+      "start": 79.56,
+      "end": 86.6,
+      "en": "And then, I'm here in port stream knit is st.",
+      "zh": "接著使用 import streamlit as st。"
+    },
+    {
+      "start": 86.6,
+      "end": 91.12,
+      "en": "So to create a title, we are using st title.",
+      "zh": "要建立標題，就呼叫 st.title。"
+    },
+    {
+      "start": 91.12,
+      "end": 95.68,
+      "en": "And here you can type what you want.",
+      "zh": "這裡可以填入想顯示的文字。"
+    },
+    {
+      "start": 95.68,
+      "end": 102.03999999999999,
+      "en": "So I type Hello because of that here I am seeing Hello.",
+      "zh": "我填的是 Hello，所以畫面就會顯示 Hello。"
+    },
+    {
+      "start": 102.03999999999999,
+      "end": 108.68,
+      "en": "And then I created a text earlier here, st text earlier.",
+      "zh": "接著建立文字輸入區，使用 st.text_area。"
+    },
+    {
+      "start": 108.68,
+      "end": 112.12,
+      "en": "Here we have a parameter level, right your prompt.",
+      "zh": "這裡的 label 參數是 Write your prompt。"
+    },
+    {
+      "start": 112.12,
+      "end": 116.16,
+      "en": "So if you change this one, here you can see right your prompt.",
+      "zh": "所以修改這個值，就能改變這裡顯示的 Write your prompt。"
+    },
+    {
+      "start": 116.16,
+      "end": 120.28,
+      "en": "So you can write more creative things.",
+      "zh": "你可以寫得更有創意。"
+    },
+    {
+      "start": 120.28,
+      "end": 131.12,
+      "en": "And then, to create a button, we are using st button here, st button OK.",
+      "zh": "要建立按鈕，使用 st.button，這裡按鈕文字是 OK。"
+    },
+    {
+      "start": 131.12,
+      "end": 135.08,
+      "en": "And if st button OK, maybe it's a little confusing.",
+      "zh": "直接寫 if st.button('OK')，可能有點讓人困惑。"
+    },
+    {
+      "start": 135.08,
+      "end": 136.719,
+      "en": "So it's the short way, better way.",
+      "zh": "這是一種比較簡短的寫法。"
+    },
+    {
+      "start": 136.719,
+      "end": 146.84,
+      "en": "But to understand better, maybe you don't use before this stream knit.",
+      "zh": "不過，為了方便理解，也許你以前沒有用過 Streamlit，"
+    },
+    {
+      "start": 146.84,
+      "end": 153.8,
+      "en": "As prompt, we can create a button like this button, st button OK.",
+      "zh": "我們可以像 prompt 一樣，先建立 button 變數，接住 st.button('OK')。"
+    },
+    {
+      "start": 153.8,
+      "end": 156.88,
+      "en": "So we just don't run this one.",
+      "zh": "所以先不執行原本這一行。"
+    },
+    {
+      "start": 156.879,
+      "end": 166.24,
+      "en": "So if you do like this, we also can have OK button here,",
+      "zh": "改成這種寫法，也會有 OK 按鈕。"
+    },
+    {
+      "start": 166.24,
+      "end": 169.159,
+      "en": "sign I type.",
+      "zh": "我在這裡輸入一些內容。"
+    },
+    {
+      "start": 169.159,
+      "end": 175.4,
+      "en": "When I press on OK button, nothing happened because in the code, I change it.",
+      "zh": "按下 OK 卻沒有任何反應，因為我剛修改了程式碼。"
+    },
+    {
+      "start": 175.4,
+      "end": 177.719,
+      "en": "Here, I create a button.",
+      "zh": "這裡只是建立按鈕。"
+    },
+    {
+      "start": 177.719,
+      "end": 183.359,
+      "en": "So this button returns true false.",
+      "zh": "按鈕的回傳值是 True 或 False。"
+    },
+    {
+      "start": 183.36,
+      "end": 189.08,
+      "en": "When I press on this button, it will return true.",
+      "zh": "按下按鈕時，它就會回傳 True。"
+    },
+    {
+      "start": 189.08,
+      "end": 195.28,
+      "en": "And here, actually I am doing if this button passed.",
+      "zh": "所以這裡其實就是判斷按鈕的回傳值。"
+    },
+    {
+      "start": 195.28,
+      "end": 206.52,
+      "en": "So it means if this button true, I'm also doing, I also can do this in this way.",
+      "zh": "也就是說，如果 button 為 True，就執行後續內容；也可以寫成這種形式。"
+    },
+    {
+      "start": 206.52,
+      "end": 211.88,
+      "en": "And if prompt true here, if there is anything in the prompt,",
+      "zh": "接著判斷 prompt 是否為真，也就是裡面有沒有內容。"
+    },
+    {
+      "start": 211.879,
+      "end": 214.519,
+      "en": "and prompt will be what I write here.",
+      "zh": "prompt 的值就是我在這裡輸入的文字。"
+    },
+    {
+      "start": 214.519,
+      "end": 220.159,
+      "en": "Now prompt is st as here.",
+      "zh": "現在 prompt 來自這裡的文字輸入區。"
+    },
+    {
+      "start": 220.159,
+      "end": 227.719,
+      "en": "And then I am typing as a markdown here, st markdown prompt.",
+      "zh": "然後使用 st.markdown(prompt)，將它顯示為 Markdown。"
+    },
+    {
+      "start": 227.719,
+      "end": 235.12,
+      "en": "So in this way, when I press OK, here I can see what I type.",
+      "zh": "這樣按 OK 後，就能看到剛才輸入的內容。"
+    },
+    {
+      "start": 235.12,
+      "end": 237.24,
+      "en": "Like what?",
+      "zh": "例如輸入 what。"
+    },
+    {
+      "start": 237.24,
+      "end": 239.079,
+      "en": "It can be what.",
+      "zh": "顯示的內容就是 what。"
+    },
+    {
+      "start": 239.07999999999998,
+      "end": 244.48,
+      "en": "So I forgot to show you how can we run this model?",
+      "zh": "我忘了示範，要怎麼執行這個程式呢？"
+    },
+    {
+      "start": 248,
+      "end": 250.6,
+      "en": "To run the model, let me close it.",
+      "zh": "先把這個頁面關掉。"
+    },
+    {
+      "start": 250.6,
+      "end": 257.28,
+      "en": "We just don't run this streamlit as like run this Python file.",
+      "zh": "Streamlit 不是像一般 Python 檔案那樣直接按執行。"
+    },
+    {
+      "start": 257.28,
+      "end": 259.52,
+      "en": "We don't do that.",
+      "zh": "我們不這樣做。"
+    },
+    {
+      "start": 259.52,
+      "end": 263,
+      "en": "To run that, we are using here.",
+      "zh": "要啟動它，使用這裡的指令。"
+    },
+    {
+      "start": 263,
+      "end": 264.48,
+      "en": "I hope you can see that.",
+      "zh": "希望你能看清楚。"
+    },
+    {
+      "start": 264.48,
+      "end": 269.439,
+      "en": "Streamlit run is Python file.",
+      "zh": "輸入 streamlit run，再加上 Python 檔案。"
+    },
+    {
+      "start": 269.439,
+      "end": 273.92,
+      "en": "It is open form folder, open form slash check online.",
+      "zh": "這裡是在對應的資料夾內執行；字幕中的檔案路徑辨識不清。"
+    },
+    {
+      "start": 273.92,
+      "end": 278.68,
+      "en": "So just type the name of the Python file.",
+      "zh": "只要填入 Python 檔案名稱即可。"
+    },
+    {
+      "start": 278.68,
+      "end": 283.08,
+      "en": "Streamlit run the name of the Python file.",
+      "zh": "也就是 streamlit run 加上 Python 檔名。"
+    },
+    {
+      "start": 283.08,
+      "end": 290.92,
+      "en": "So when you press enter, here there is a new page open.",
+      "zh": "按 Enter 後，就會開啟新的頁面。"
+    },
+    {
+      "start": 291,
+      "end": 298.12,
+      "en": "Also, here you will see local URL.",
+      "zh": "這裡也會顯示 Local URL。"
+    },
+    {
+      "start": 298.12,
+      "end": 302.64,
+      "en": "So when you click on this link, you will go to that page.",
+      "zh": "點這個連結，就會前往該頁面。"
+    },
+    {
+      "start": 302.64,
+      "end": 310.8,
+      "en": "If you close it here, for example, I close it here, I close it.",
+      "zh": "假設你把頁面關掉，例如我現在關掉它，"
+    },
+    {
+      "start": 310.8,
+      "end": 317.84,
+      "en": "And when I press on, I click on that link, here I open again.",
+      "zh": "再按這個連結，就能重新開啟。"
+    },
+    {
+      "start": 317.839,
+      "end": 320.519,
+      "en": "So I type hello.",
+      "zh": "我輸入 hello。"
+    },
+    {
+      "start": 320.519,
+      "end": 322.879,
+      "en": "OK, here I can see that.",
+      "zh": "按 OK，就能在這裡看到了。"
+    },
+    {
+      "start": 322.879,
+      "end": 326.759,
+      "en": "OK, as this is, how can we use streamlit?",
+      "zh": "這就是使用 Streamlit 的方式。"
+    },
+    {
+      "start": 326.759,
+      "end": 328.56,
+      "en": "It's really useful.",
+      "zh": "它非常實用。"
+    },
+    {
+      "start": 328.56,
+      "end": 333.719,
+      "en": "You can use it as a website.",
+      "zh": "你可以將它用作網站介面。"
+    },
+    {
+      "start": 333.719,
+      "end": 336.639,
+      "en": "You also can do your own website with streamlit.",
+      "zh": "也可以用 Streamlit 建立自己的網站。"
+    },
+    {
+      "start": 336.639,
+      "end": 339.279,
+      "en": "I did myself.",
+      "zh": "我自己就這麼做過。"
+    },
+    {
+      "start": 339.279,
+      "end": 342.039,
+      "en": "OK, if you have any questions, guys, please ask me.",
+      "zh": "好，各位，如果有任何問題，請向我提問。"
+    },
+    {
+      "start": 342.039,
+      "end": 347.759,
+      "en": "In the next video, we will integrate that model into this one.",
+      "zh": "下支影片會把模型整合進這個介面。"
+    },
+    {
+      "start": 347.759,
+      "end": 351.279,
+      "en": "So here, just we will change this part.",
+      "zh": "所以到時只需要修改這一段。"
+    },
+    {
+      "start": 351.279,
+      "end": 352.599,
+      "en": "See you in the next video.",
+      "zh": "我們下支影片見。"
+    },
+    {
+      "start": 352.599,
+      "end": 353.599,
+      "en": "Bye.",
+      "zh": "再見。"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55548657",
+  "title": "50. Easily fix errors.",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "57e25526e3e1c3314be5dea2f83f173f38f0ad2b8c577d4b7fda361bf3601c17",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.12,
+      "en": "Hello guys welcome again in this video let's see other feature for example we",
+      "zh": "大家好，歡迎回來。這支影片來看另一個功能，例如這裡"
+    },
+    {
+      "start": 6.12,
+      "end": 15.14,
+      "en": "have a mistake here now this code is not don't keep any result right let me run",
+      "zh": "有一個錯誤。現在這段程式碼不會產生結果，對吧？執行看看。"
+    },
+    {
+      "start": 15.14,
+      "end": 23.9,
+      "en": "of course let me change guys don't forget to save when AI make the change we",
+      "zh": "當然，先改一下。各位別忘記儲存。AI 修改程式時，"
+    },
+    {
+      "start": 23.9,
+      "end": 29.28,
+      "en": "don't need to save but let me write the code by ourselves we need to save that",
+      "zh": "我們不必自行儲存；但自己寫程式碼時，就必須儲存"
+    },
+    {
+      "start": 29.28,
+      "end": 39.719,
+      "en": "file otherwise we let the two auto save but it will start annoying because you",
+      "zh": "檔案。否則也能讓工具自動儲存，但那會很惱人，因為"
+    },
+    {
+      "start": 39.719,
+      "end": 45,
+      "en": "know extremely it's refresh many times than whenever we do something so you",
+      "zh": "Streamlit 每次操作都會重新整理很多次，"
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "en": "can't write anything if it keeps saving all the time so I just saw that problem",
+      "zh": "如果不斷自動存檔，就無法好好輸入，所以我用這個"
+    },
+    {
+      "start": 54,
+      "end": 61.539,
+      "en": "just using button here and now we saved it and here you will see say but now",
+      "zh": "按鈕解決。現在存好了，這裡會顯示儲存狀態。"
+    },
+    {
+      "start": 61.539,
+      "end": 67.18,
+      "en": "it's already saved so no change to save let me run guys you will we will have",
+      "zh": "目前已經存檔，沒有新的變更可儲存。執行後會看到"
+    },
+    {
+      "start": 67.18,
+      "end": 76.96000000000001,
+      "en": "here syntax error and let me have that normally what we are doing in the tools",
+      "zh": "SyntaxError。平常遇到這種錯誤時，我們在這類工具裡"
+    },
+    {
+      "start": 76.959,
+      "end": 85.299,
+      "en": "this kind of tools we are just copying this part or selecting and like it to text",
+      "zh": "通常會複製或選取這段訊息，再把它加入文字，"
+    },
+    {
+      "start": 85.299,
+      "end": 94.339,
+      "en": "like it to chat we click on it and here again we are asking the AI to solve the",
+      "zh": "加入對話，然後請 AI 解決"
+    },
+    {
+      "start": 94.339,
+      "end": 98.919,
+      "en": "problem we have this error and fix it like something like that but in this",
+      "zh": "問題，例如「這裡有錯誤，請修正」。但在這個"
+    },
+    {
+      "start": 98.92,
+      "end": 106.97999999999999,
+      "en": "little guys we don't need to do that just click on here we have a fix button",
+      "zh": "工具裡不必如此，只要點這裡的 Fix Error 按鈕。"
+    },
+    {
+      "start": 106.97999999999999,
+      "end": 120.74,
+      "en": "button then we have error it's it's clickable if we don't have let me try hello again",
+      "zh": "有錯誤時才能點；沒有錯誤時，讓我改回 hello，"
+    },
+    {
+      "start": 121.239,
+      "end": 129.939,
+      "en": "run the code we have result right now I can't click on fix error whenever I have",
+      "zh": "執行後會有結果，現在就無法按 Fix Error。只要執行後出現"
+    },
+    {
+      "start": 131.939,
+      "end": 139.699,
+      "en": "error after running it will be clickable it will activate it and then click on it",
+      "zh": "錯誤，按鈕就會啟用，接著按下去。"
+    },
+    {
+      "start": 139.699,
+      "end": 151.5,
+      "en": "here guys it will write automatic play the problem and then AI behind right",
+      "zh": "這裡會自動填入問題，再由背後的 AI"
+    },
+    {
+      "start": 151.5,
+      "end": 160.219,
+      "en": "to correct one and here guys how we compare that for this for explanation for",
+      "zh": "寫出正確版本。這裡如何比較程式碼？這個功能、剛才的說明功能，"
+    },
+    {
+      "start": 160.219,
+      "end": 170.91899999999998,
+      "en": "this and for to save the secret shot we are using JavaScript on three minutes",
+      "zh": "以及稍後保存程式碼片段的功能，都在 Streamlit 裡使用 JavaScript。"
+    },
+    {
+      "start": 170.91899999999998,
+      "end": 178.41899999999998,
+      "en": "similar it doesn't don't have this kind of functions but here I I think all of",
+      "zh": "Streamlit 本身沒有這類功能。不過這個畫面我想"
+    },
+    {
+      "start": 178.41899999999998,
+      "end": 188.78,
+      "en": "you will like it how it looks I also wonder your opinion the left side guys are",
+      "zh": "大家都會喜歡，我也想聽聽你們的意見。左邊是"
+    },
+    {
+      "start": 188.78,
+      "end": 198.5,
+      "en": "all the version right side is the new code the AI gave us the code which has",
+      "zh": "舊版本，右邊是 AI 給我們的新程式碼。"
+    },
+    {
+      "start": 198.5,
+      "end": 206.139,
+      "en": "error is this one right and on the left side you can see it AI right print",
+      "zh": "原本有錯誤的是這段；這裡可以看到 AI 寫了 print"
+    },
+    {
+      "start": 206.139,
+      "end": 212.84,
+      "en": "hello and we can see print hello here and we have two buttons here apply a",
+      "zh": "hello，也能在這裡看到。我們有兩個按鈕：Apply Merged Changes"
+    },
+    {
+      "start": 212.84,
+      "end": 218.599,
+      "en": "merged chains and a cancel if you don't want this code this new code you can",
+      "zh": "與 Cancel。如果不想使用這份新程式碼，"
+    },
+    {
+      "start": 218.599,
+      "end": 225.48,
+      "en": "click on cancel if you want to use the code on the right side this is a new code",
+      "zh": "就按 Cancel；如果想用右側的新版本，"
+    },
+    {
+      "start": 225.48,
+      "end": 234.4,
+      "en": "just apply merged chains when we click on it here you will see print hello so",
+      "zh": "就按 Apply Merged Changes。按下後，這裡就會變成 print hello。"
+    },
+    {
+      "start": 234.4,
+      "end": 240.4,
+      "en": "when we run again the problem is solved so when we have a face this kind of",
+      "zh": "再次執行，問題就解決了。所以遇到"
+    },
+    {
+      "start": 240.4,
+      "end": 248.24,
+      "en": "classic errors like syntax error or other kind of errors you will have this",
+      "zh": "SyntaxError 之類常見錯誤，或者其他錯誤時，"
+    },
+    {
+      "start": 248.24,
+      "end": 255.52,
+      "en": "fix error button activated and you just click on it that error will go to",
+      "zh": "Fix Error 按鈕就會啟用，只要按一下，錯誤會送給"
+    },
+    {
+      "start": 255.52,
+      "end": 262.439,
+      "en": "lm and lm fix it and you will see the new code on the right side and old",
+      "zh": "LLM，由 LLM 修正。右邊會顯示新程式碼，"
+    },
+    {
+      "start": 262.439,
+      "end": 272.36,
+      "en": "code on the left side you just can compare all of them later after three",
+      "zh": "左邊顯示舊程式碼，可以逐一比較。再過幾支"
+    },
+    {
+      "start": 272.36,
+      "end": 278.6,
+      "en": "videos guys maybe in the next video also we can start because to show you",
+      "zh": "影片，或許下一支就會開始，為了介紹"
+    },
+    {
+      "start": 278.6,
+      "end": 285.68,
+      "en": "other features we can do a little a small project like a sinec game we try to do",
+      "zh": "其他功能，我們會做一個小專案，例如貪食蛇遊戲。"
+    },
+    {
+      "start": 285.68,
+      "end": 293.68,
+      "en": "sinec game and when we have like several hundred scots it will look much",
+      "zh": "嘗試製作貪食蛇，有幾百行程式碼時，這個畫面"
+    },
+    {
+      "start": 293.68,
+      "end": 302.36,
+      "en": "better you can clearly see that comparison okay this is how we can fix small",
+      "zh": "會更清楚，也能更明確比較差異。好，這就是修正小"
+    },
+    {
+      "start": 302.36,
+      "end": 309,
+      "en": "errors because the syntax error is kind of it's not kind of bug it's a like",
+      "zh": "錯誤的方法。SyntaxError 比較不是邏輯上的 bug，而像是"
+    },
+    {
+      "start": 309,
+      "end": 315.24,
+      "en": "grammar error encoding so we can easily fix this kind of errors in the code",
+      "zh": "程式語法上的錯誤，所以這類錯誤很容易修正。"
+    },
+    {
+      "start": 315.24,
+      "end": 323.28,
+      "en": "just let me face it we just click on fix error and the lm itself will fix it",
+      "zh": "只要遇到錯誤，按 Fix Error，LLM 就會幫忙修正。"
+    },
+    {
+      "start": 323.28,
+      "end": 333.6,
+      "en": "okay as you know this part is just tools and this right parts features but the",
+      "zh": "好，如各位所知，剛才這一區是工具本身的功能，右側"
+    },
+    {
+      "start": 333.6,
+      "end": 341.36,
+      "en": "main AI the AI features are on the left side guys we talked about the right",
+      "zh": "的功能。但主要的 AI 功能在左側。我們已經談過右側"
+    },
+    {
+      "start": 341.36,
+      "end": 347.24,
+      "en": "side this part I hope you understand what's going here on this file selection we",
+      "zh": "這一區，希望大家了解。File Selection 用來"
+    },
+    {
+      "start": 347.24,
+      "end": 354.6,
+      "en": "are just selecting the file which we want to work on later when we write make",
+      "zh": "選擇要處理的檔案。稍後請 AI 撰寫程式碼時，"
+    },
+    {
+      "start": 354.6,
+      "end": 361.639,
+      "en": "the AI write a code it will write the code on this selected python file it is",
+      "zh": "它會寫入目前選取的 Python 檔案，現在是"
+    },
+    {
+      "start": 361.639,
+      "end": 369.28,
+      "en": "new.py for now and if you want a new python file we just can create a new",
+      "zh": "new.py。如果想用新的 Python 檔案，也能直接建立，"
+    },
+    {
+      "start": 369.279,
+      "end": 377.279,
+      "en": "python file and we just write make AI making these elements write a code on that",
+      "zh": "再讓 AI、讓這些模型把程式碼寫進該"
+    },
+    {
+      "start": 377.279,
+      "end": 388.279,
+      "en": "file okay guys I hope you understand and if you have any question please ask me see you in the next video bye bye",
+      "zh": "檔案。希望大家理解，有任何問題請問我。下支影片見，拜拜。"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54991647",
+  "title": "37 Introduction to Unsloth",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ee8a4b14dbacdbdfa77a4d76bff9308e4daaf3e194b723ac9a4706b97d41d7d2",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.2,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3.2,
+      "end": 7.04,
+      "en": "In this section we will learn how to find Tune and LLAM.",
+      "zh": "這一章我們要學習如何微調大型語言模型。"
+    },
+    {
+      "start": 7.04,
+      "end": 13.28,
+      "en": "For this guys we will use one of the most popular tool to find Tune, these LLAMs.",
+      "zh": "為此，我們會使用目前最受歡迎的 LLM 微調工具之一。"
+    },
+    {
+      "start": 13.28,
+      "end": 18.48,
+      "en": "It is unslought maybe some of you heard it or used it before.",
+      "zh": "它叫做 Unsloth，你們有些人可能聽過，或曾經用過。"
+    },
+    {
+      "start": 18.48,
+      "end": 22,
+      "en": "And I will share the link of this unslought.",
+      "zh": "我會提供 Unsloth 的連結。"
+    },
+    {
+      "start": 22,
+      "end": 24,
+      "en": "It's the GitHub project.",
+      "zh": "這是它的 GitHub 專案。"
+    },
+    {
+      "start": 24.8,
+      "end": 29.12,
+      "en": "It's a resource and you can click that to reach this one.",
+      "zh": "連結會放在資源中，點選就能開啟這個頁面。"
+    },
+    {
+      "start": 29.12,
+      "end": 33.92,
+      "en": "Or you just simply can search unslought on Google and you can reach this one.",
+      "zh": "或者直接在 Google 搜尋 Unsloth，也能找到它。"
+    },
+    {
+      "start": 35.039,
+      "end": 43.439,
+      "en": "Hey guys, we also can simply use, for example, if you want to find Tune any models like LLAM 2.1.",
+      "zh": "我們也可以直接使用它提供的範例，例如想微調 Llama 2.1 這類模型。"
+    },
+    {
+      "start": 43.439,
+      "end": 49.84,
+      "en": "You can click here to open Google call up.",
+      "zh": "可以點這裡開啟 Google Colab。"
+    },
+    {
+      "start": 49.92,
+      "end": 54.96,
+      "en": "Here I already opened that in another section.",
+      "zh": "我已經在另一個分頁開啟了。"
+    },
+    {
+      "start": 56.88,
+      "end": 64.079,
+      "en": "Here when you run all of them guys, these codes are running without any problem because they prepare it.",
+      "zh": "執行這些程式碼時通常不會有問題，因為他們都已經準備好了。"
+    },
+    {
+      "start": 64.079,
+      "end": 73.12,
+      "en": "But for this course we did everything locally because of that I want to show you how to find Tune",
+      "zh": "不過，這門課目前都是在本機操作，所以我想示範如何"
+    },
+    {
+      "start": 73.12,
+      "end": 77.2,
+      "en": "locally on our computers because this call up has advantages.",
+      "zh": "在自己的電腦上進行微調。Colab 確實有它的優點。"
+    },
+    {
+      "start": 77.84,
+      "end": 89.35900000000001,
+      "en": "For example, when you are installing libraries or other things you won't have any problem like CUDA issues and other issues we face locally.",
+      "zh": "例如安裝套件或其他東西時，不太會遇到我們在本機碰到的 CUDA 等問題。"
+    },
+    {
+      "start": 89.35900000000001,
+      "end": 92.56,
+      "en": "On call up you don't face any these kind of issues.",
+      "zh": "在 Colab 上通常不會遇到這些狀況。"
+    },
+    {
+      "start": 93.75999999999999,
+      "end": 103.6,
+      "en": "But the problem is if when you try to use larger models, you have limited ramp here",
+      "zh": "但問題是，想用比較大的模型時，這裡可用的記憶體有限，"
+    },
+    {
+      "start": 103.919,
+      "end": 106.07900000000001,
+      "en": "on Google call up if you don't pay any money.",
+      "zh": "尤其是沒有付費的 Google Colab。"
+    },
+    {
+      "start": 107.59899999999999,
+      "end": 119.679,
+      "en": "So another issue is this section is restart after half an hour as I remember if you don't use it.",
+      "zh": "另一個問題是，印象中如果閒置不用，這個工作階段半小時後就會重啟。"
+    },
+    {
+      "start": 119.679,
+      "end": 126.319,
+      "en": "So it's not very convenient. Maybe at first try something you can use Google call up.",
+      "zh": "所以不是很方便。剛開始想試一些東西時，可以使用 Google Colab。"
+    },
+    {
+      "start": 126.879,
+      "end": 128.56,
+      "en": "Maybe some of you already used that.",
+      "zh": "有些人可能已經用過了。"
+    },
+    {
+      "start": 129.12,
+      "end": 137.199,
+      "en": "But for this course and pointing I don't want to use this one but I wanted to show you there is also",
+      "zh": "不過這門課的微調部分，我不打算使用它；只是想讓你們知道"
+    },
+    {
+      "start": 137.199,
+      "end": 144.24,
+      "en": "this option. And here also it's directly start to find in the model here.",
+      "zh": "也有這個選項。而這裡的範例會直接開始微調模型。"
+    },
+    {
+      "start": 144.879,
+      "end": 154.8,
+      "en": "But first in this section actually let me tell you a roadmap what will we do in this section",
+      "zh": "但在開始之前，先說明一下這一章的學習路線，看看我們會做什麼。"
+    },
+    {
+      "start": 155.36,
+      "end": 162.07999999999998,
+      "en": "because we are pointing in means we will change weights and biases of the model.",
+      "zh": "因為微調代表我們要改變模型的權重與偏差。"
+    },
+    {
+      "start": 163.12,
+      "end": 172.07999999999998,
+      "en": "So to do that I want you to know understand what is AI, how AI works and how these",
+      "zh": "所以在實作之前，我希望你們先了解什麼是 AI、AI 如何運作，以及"
+    },
+    {
+      "start": 172.07999999999998,
+      "end": 178,
+      "en": "elements works after that. We are writing something and we are getting attacks.",
+      "zh": "這些大型語言模型是怎麼運作的。我們輸入一些文字，然後得到文字回應。"
+    },
+    {
+      "start": 178.56,
+      "end": 184.479,
+      "en": "So what's happening behind I want to explain them in very detail.",
+      "zh": "背後究竟發生什麼事，我想仔細說明。"
+    },
+    {
+      "start": 185.28,
+      "end": 191.68,
+      "en": "So when you finish this section guys you will really clearly know what's happening behind.",
+      "zh": "這樣你們學完這一章，就能清楚理解背後的過程。"
+    },
+    {
+      "start": 192.879,
+      "end": 197.28,
+      "en": "Similar things will happen like it takes to be your other elements.",
+      "zh": "其他模型，例如文字相關的其他模型，背後也會有類似的過程。"
+    },
+    {
+      "start": 198.56,
+      "end": 205.52,
+      "en": "So in this video I just wanted to do this just show the roadmap.",
+      "zh": "所以這支影片主要是先介紹整體學習路線。"
+    },
+    {
+      "start": 206.24,
+      "end": 210,
+      "en": "And here I will show you also this Python project.",
+      "zh": "另外也會帶你們看看這個 Python 專案。"
+    },
+    {
+      "start": 210,
+      "end": 216.48,
+      "en": "In this project guys first we will learn how to download a model with",
+      "zh": "在這個專案裡，我們首先會學習如何用"
+    },
+    {
+      "start": 217.92000000000002,
+      "end": 225.04,
+      "en": "onslaught library we will install that and we will just use that element not fine tune firstly.",
+      "zh": "Unsloth 套件下載模型，先安裝套件並使用模型，還不會立刻微調。"
+    },
+    {
+      "start": 225.92000000000002,
+      "end": 230.96,
+      "en": "Here I checked and I found small lm.",
+      "zh": "我查了一下，選中了 SmolLM2。"
+    },
+    {
+      "start": 231.92000000000002,
+      "end": 238.8,
+      "en": "2 it has 1.7 billion parameters and I checked this model guys",
+      "zh": "它有 17 億個參數。我查過這個模型，"
+    },
+    {
+      "start": 239.76,
+      "end": 244.48,
+      "en": "is has best performance while it has lower parameters.",
+      "zh": "它在參數量較少的情況下，效能表現相當好。"
+    },
+    {
+      "start": 246.08,
+      "end": 250,
+      "en": "So it's a good option for us to find you.",
+      "zh": "所以很適合拿來讓我們練習微調。"
+    },
+    {
+      "start": 250.719,
+      "end": 255.439,
+      "en": "And here I have a prompt what is the result of notification of 7 and 8.",
+      "zh": "這裡的提示詞是：「7 乘以 8 的結果是多少？」"
+    },
+    {
+      "start": 256.399,
+      "end": 261.36,
+      "en": "Let me write here you will see we get a result.",
+      "zh": "我在這裡輸入，你們就能看到結果。"
+    },
+    {
+      "start": 266,
+      "end": 267.759,
+      "en": "And in this section I also explain",
+      "zh": "而且這一章我也會解釋"
+    },
+    {
+      "start": 270.319,
+      "end": 273.199,
+      "en": "to match or what's happening behind that.",
+      "zh": "相關的數學，以及背後究竟發生什麼事。"
+    },
+    {
+      "start": 273.199,
+      "end": 275.199,
+      "en": "For example load in for bit.",
+      "zh": "例如 load_in_4bit。"
+    },
+    {
+      "start": 275.199,
+      "end": 279.92,
+      "en": "This is another parameter here but what does here for bit.",
+      "zh": "這裡有這個參數，但 4 bit 到底是什麼意思？"
+    },
+    {
+      "start": 280.72,
+      "end": 292,
+      "en": "I want to explain that because until here we experience that we always have to check the parameter numbers like 1.7 billion parameters.",
+      "zh": "我想把它解釋清楚。因為一路操作到這裡，我們總是要確認模型有多少參數，例如 17 億個參數。"
+    },
+    {
+      "start": 292,
+      "end": 295.28,
+      "en": "It's important for us if it is larger.",
+      "zh": "參數量很重要，如果模型更大，"
+    },
+    {
+      "start": 296.96,
+      "end": 303.12,
+      "en": "We have a problem our computer can't run it or it will be very slow.",
+      "zh": "我們的電腦可能就跑不動，或執行得非常慢。"
+    },
+    {
+      "start": 304.079,
+      "end": 310.079,
+      "en": "So what is the relationship between these parameter numbers and the size of the model",
+      "zh": "所以參數數量與模型大小之間，到底有什麼關係？"
+    },
+    {
+      "start": 310.959,
+      "end": 322.399,
+      "en": "I will show you show it to you guys to get the result what is the result of notification of 7 and 8 and the result is here 56 and the model get understand the math.",
+      "zh": "我會帶你們了解。現在來看「7 乘以 8 是多少」的結果，這裡是 56，表示模型理解了這個數學問題。"
+    },
+    {
+      "start": 325.519,
+      "end": 331.28,
+      "en": "Okay, so in the next video let's dive deeply what is the parameter.",
+      "zh": "好，下一支影片我們會深入了解什麼是參數。"
+    },
+    {
+      "start": 331.599,
+      "end": 342.879,
+      "en": "Now I want you to think about that what you imagine what's imagine in your mind than you hear parameter.",
+      "zh": "現在先想想看，聽到「參數」時，你們腦中會想到什麼？"
+    },
+    {
+      "start": 343.439,
+      "end": 355.119,
+      "en": "In the next video guys you will understand what is the parameter and I also explain what is AI how AI learning these relationships with with numbers",
+      "zh": "下一支影片會讓你們了解參數是什麼，我也會解釋 AI 是什麼，以及 AI 如何學習這些數字之間的關係，"
+    },
+    {
+      "start": 355.679,
+      "end": 357.279,
+      "en": "actually here and between words.",
+      "zh": "還有詞語之間的關係。"
+    },
+    {
+      "start": 358.079,
+      "end": 360,
+      "en": "And if you have any questions guys please ask me.",
+      "zh": "有任何問題，請隨時問我。"
+    },
+    {
+      "start": 360.559,
+      "end": 364.719,
+      "en": "You can run this additionally let me explain to you.",
+      "zh": "另外再補充說明一下，你們可以執行這個程式碼。"
+    },
+    {
+      "start": 365.519,
+      "end": 370.479,
+      "en": "When you run this code guys you will have probably have some issues here.",
+      "zh": "但執行時，很可能會在這裡遇到一些問題。"
+    },
+    {
+      "start": 371.119,
+      "end": 375.279,
+      "en": "I got these errors like model torch has no attribute into one.",
+      "zh": "例如我遇過這個錯誤：torch 模組沒有某個屬性，字幕辨識為 into one。"
+    },
+    {
+      "start": 375.839,
+      "end": 381.759,
+      "en": "So to handle that you can run this one keep install for three install.",
+      "zh": "要處理這個問題，可以執行這裡的 pip install，強制重新安裝。"
+    },
+    {
+      "start": 381.839,
+      "end": 390.879,
+      "en": "Even need to reinstall this CUDA and this onslaught using 128 CUDA.",
+      "zh": "甚至需要重新安裝 CUDA，以及使用 CUDA 12.8 的 Unsloth。"
+    },
+    {
+      "start": 391.599,
+      "end": 400.8,
+      "en": "So I solved in this way but if you did this and again face any problem please ask with question",
+      "zh": "我就是這樣解決的。如果照做之後還是遇到問題，請到課程的"
+    },
+    {
+      "start": 400.8,
+      "end": 404.159,
+      "en": "ask question and answer section of the course.",
+      "zh": "問答區提問。"
+    },
+    {
+      "start": 405.12,
+      "end": 411.92,
+      "en": "And other problem is if you have a NAMPA issue this onslaught also using NAMPAI",
+      "zh": "另一個可能的問題與 NumPy 有關。Unsloth 也會使用 NumPy，"
+    },
+    {
+      "start": 412.88,
+      "end": 420.56,
+      "en": "which older than second version so just use this one if install NAMPAI smaller than true.",
+      "zh": "而且需要 2 版以前的版本，所以可以執行這個指令，安裝小於 2 的 NumPy。"
+    },
+    {
+      "start": 421.28,
+      "end": 427.68,
+      "en": "And also you can have another error normal to names TFKeras to solve it.",
+      "zh": "你也可能遇到另一個錯誤：沒有名為 tf_keras 的模組。要解決它，"
+    },
+    {
+      "start": 428.4,
+      "end": 433.76,
+      "en": "You just need to install TFKeras here if install TFKeras.",
+      "zh": "只需要在這裡用 pip install 安裝 tf-keras。"
+    },
+    {
+      "start": 434.32,
+      "end": 437.28,
+      "en": "So I got these errors and I solved with this way.",
+      "zh": "這些就是我遇過的錯誤，以及採用的解決方法。"
+    },
+    {
+      "start": 437.28,
+      "end": 444.24,
+      "en": "If you have any other error please ask me I can if I can find I want to help you that.",
+      "zh": "如果你們遇到其他錯誤，也請告訴我。只要我能找到原因，就會盡量幫忙。"
+    },
+    {
+      "start": 446.48,
+      "end": 464,
+      "en": "Okay see you in the next video bye bye.",
+      "zh": "好，下一支影片見，掰掰。"
+    }
+  ]
+}

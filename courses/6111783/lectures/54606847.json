@@ -1,0 +1,1981 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54606847",
+  "title": "32 Understand the critical parameters of the models (temperature, top_k, top_p)",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7a8e952f51fe6d9f4b45593fe365634d8f0942f45f2224d4e0f9a41d7564f69c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.359,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3.359,
+      "end": 9.599,
+      "en": "In this video, we will talk about very important parameters which we are using.",
+      "zh": "這支影片要談一些非常重要的參數。"
+    },
+    {
+      "start": 9.599,
+      "end": 13.2,
+      "en": "Actually, until now in this course, we didn't use them.",
+      "zh": "其實，在目前這門課的內容裡，我們還沒用過它們。"
+    },
+    {
+      "start": 13.2,
+      "end": 18.24,
+      "en": "Maybe maximum token numbers we could use.",
+      "zh": "也許有用過最大詞元數，"
+    },
+    {
+      "start": 18.24,
+      "end": 20.32,
+      "en": "I don't remember actually.",
+      "zh": "我不太記得了。"
+    },
+    {
+      "start": 20.32,
+      "end": 25.719,
+      "en": "Other parameters we didn't use and temperature results are common, parameter.",
+      "zh": "其他參數沒用過，而 temperature 也是很常見的參數。"
+    },
+    {
+      "start": 25.719,
+      "end": 36.92,
+      "en": "But with this simple logic, I will show you how can we show these models probabilistic.",
+      "zh": "不過，我會透過簡單的邏輯，示範如何讓模型表現出機率性。"
+    },
+    {
+      "start": 36.92,
+      "end": 45.879,
+      "en": "Actually, what I mean is that while we are using GPDs, you can think all of them like local",
+      "zh": "我的意思是，使用 GPT 時，不管是本機"
+    },
+    {
+      "start": 45.879,
+      "end": 55.039,
+      "en": "models or GPD and Gemini other models, what we see that when they are entering the",
+      "zh": "模型，或 GPT、Gemini 等其他模型，我們會看到，對同樣的"
+    },
+    {
+      "start": 55.039,
+      "end": 59.64,
+      "en": "same problems, they will get different answers, right?",
+      "zh": "問題，模型會給不同答案，對吧？"
+    },
+    {
+      "start": 59.64,
+      "end": 62.96,
+      "en": "So here there is a simple trick.",
+      "zh": "這裡其實有個簡單的技巧。"
+    },
+    {
+      "start": 62.96,
+      "end": 64.76,
+      "en": "Why?",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 64.76,
+      "end": 75,
+      "en": "This simple trick makes us think that these models are probabilistic, not deterministic.",
+      "zh": "這個技巧讓我們覺得模型具有機率性，而不是確定性。"
+    },
+    {
+      "start": 75,
+      "end": 78.35900000000001,
+      "en": "So what they are mean?",
+      "zh": "這些詞是什麼意思？"
+    },
+    {
+      "start": 78.35900000000001,
+      "end": 79.84,
+      "en": "Determine the guys.",
+      "zh": "先談確定性。"
+    },
+    {
+      "start": 79.84,
+      "end": 87.12,
+      "en": "Actually, in any condition, all these models are deterministic.",
+      "zh": "其實，在任何情況下，這些模型本身都是確定性的。"
+    },
+    {
+      "start": 87.12,
+      "end": 91,
+      "en": "Determine what I mean with that.",
+      "zh": "我說的確定性是什麼意思？"
+    },
+    {
+      "start": 91,
+      "end": 95,
+      "en": "These models guys are just functions.",
+      "zh": "這些模型就是函數，"
+    },
+    {
+      "start": 95,
+      "end": 99.6,
+      "en": "Just simply, you can consider them like a simple equation.",
+      "zh": "可以簡單把它們想成一個方程式，"
+    },
+    {
+      "start": 99.6,
+      "end": 102.4,
+      "en": "5x equals y.",
+      "zh": "例如 5x = y。"
+    },
+    {
+      "start": 103.24000000000001,
+      "end": 107.12,
+      "en": "Here, what does it mean?",
+      "zh": "這代表什麼？"
+    },
+    {
+      "start": 107.12,
+      "end": 114.47999999999999,
+      "en": "When x is increasing or changing one unit, y will change 5 unit, right?",
+      "zh": "當 x 增加或變動一個單位，y 就會改變五個單位，對吧？"
+    },
+    {
+      "start": 114.47999999999999,
+      "end": 118.24000000000001,
+      "en": "So here, weight of x is 5.",
+      "zh": "所以，x 的權重是五，"
+    },
+    {
+      "start": 118.24000000000001,
+      "end": 120.52,
+      "en": "You just simply consider that.",
+      "zh": "可以先這樣簡單理解。"
+    },
+    {
+      "start": 120.52,
+      "end": 127.719,
+      "en": "All these neural networks, the functionality of the neural networks, same.",
+      "zh": "所有神經網路的功能都是類似的。"
+    },
+    {
+      "start": 127.719,
+      "end": 136.52,
+      "en": "So in that simple equation, when x is same, y is always same, right?",
+      "zh": "在這個簡單方程式裡，x 相同時，y 一定相同，對吧？"
+    },
+    {
+      "start": 136.52,
+      "end": 144.4,
+      "en": "For example, when x is 1, 5 y will always 5.",
+      "zh": "例如，x 等於一，y 就永遠等於五。"
+    },
+    {
+      "start": 144.4,
+      "end": 152.31900000000002,
+      "en": "With simple neural networks, we are seeing that, seeing that easily, but with these transformers,",
+      "zh": "簡單的神經網路很容易看出這點，不過使用 Transformer"
+    },
+    {
+      "start": 152.31900000000002,
+      "end": 157.68,
+      "en": "architecture and these models, they are using a simple,",
+      "zh": "架構及這些模型時，背後加入了一個"
+    },
+    {
+      "start": 157.68,
+      "end": 166.439,
+      "en": "simple trick behind and makes us think these models are much more complicated.",
+      "zh": "簡單技巧，讓我們覺得模型複雜得多。"
+    },
+    {
+      "start": 166.439,
+      "end": 175.52,
+      "en": "Actually, they are, but that's not because the neural networks, this architecture behind",
+      "zh": "它們確實比較複雜，但並不是因為神經網路本身或背後架構"
+    },
+    {
+      "start": 175.52,
+      "end": 176.52,
+      "en": "is probabilistic.",
+      "zh": "具有機率性，"
+    },
+    {
+      "start": 176.52,
+      "end": 179.879,
+      "en": "It is still deterministic.",
+      "zh": "它依然具有確定性。"
+    },
+    {
+      "start": 179.879,
+      "end": 187.68,
+      "en": "So when we enter the same prompt, we get different answers.",
+      "zh": "所以，輸入同樣提示詞卻得到不同答案，"
+    },
+    {
+      "start": 187.68,
+      "end": 194.359,
+      "en": "Also there is a way to get the same answer.",
+      "zh": "也就表示其實有方法讓它輸出相同答案。"
+    },
+    {
+      "start": 194.359,
+      "end": 200.75900000000001,
+      "en": "Here in this video, I will show you how we make this model probabilistic.",
+      "zh": "這支影片會示範，如何讓模型表現出機率性，"
+    },
+    {
+      "start": 200.75900000000001,
+      "end": 204.75900000000001,
+      "en": "So the model answer differently each time.",
+      "zh": "讓它每次回答不同。"
+    },
+    {
+      "start": 205.75900000000001,
+      "end": 209.199,
+      "en": "For that, we are using these parameters.",
+      "zh": "為此，就需要使用這些參數。"
+    },
+    {
+      "start": 209.199,
+      "end": 213.84,
+      "en": "Actually, the first parameter is maximum new tokens.",
+      "zh": "首先是 max_new_tokens，最大新增詞元數。"
+    },
+    {
+      "start": 213.84,
+      "end": 224.359,
+      "en": "If you don't use this one, some models, like local models behind that, it will be so less, so your answer is up at half.",
+      "zh": "如果不設定，有些本機模型背後預設值很低，答案就會到一半停止。"
+    },
+    {
+      "start": 224.359,
+      "end": 227.079,
+      "en": "So you can increase this token.",
+      "zh": "所以可以增加詞元數。"
+    },
+    {
+      "start": 227.07999999999998,
+      "end": 239.16,
+      "en": "So you can easily consider that like 1000 tokens, a queue to 200, 200, 200 words.",
+      "zh": "可以先簡單想成，一千個詞元大約對應兩百個字詞。"
+    },
+    {
+      "start": 239.16,
+      "end": 241.12,
+      "en": "You can simply consider that.",
+      "zh": "先這樣理解就可以。"
+    },
+    {
+      "start": 241.12,
+      "end": 249.12,
+      "en": "And each token, for example, regenerates words like here, gen, probabilistic one token,",
+      "zh": "每個詞元，例如 generates 這個字，這裡的 gen 可能是一個詞元，"
+    },
+    {
+      "start": 249.12,
+      "end": 255.24,
+      "en": "error is another token, e is another token.",
+      "zh": "中間和結尾又是其他詞元。"
+    },
+    {
+      "start": 256.24,
+      "end": 268.24,
+      "en": "OK, so here we are considering, like determining how much, how long the text will be.",
+      "zh": "好，所以這裡是在決定產生的文字有多少、多長。"
+    },
+    {
+      "start": 268.24,
+      "end": 272.24,
+      "en": "And this parameter is important.",
+      "zh": "這個參數很重要。"
+    },
+    {
+      "start": 272.24,
+      "end": 281.24,
+      "en": "Two sample, if the sample true, we are making the model probabilistic.",
+      "zh": "do_sample 若設為 True，就讓模型具有機率性。"
+    },
+    {
+      "start": 281.24,
+      "end": 287.72,
+      "en": "Actually, here, let's simply talk about how we get these answers.",
+      "zh": "先簡單談談回答是怎麼產生的。"
+    },
+    {
+      "start": 287.72,
+      "end": 291,
+      "en": "We give a prompt, right?",
+      "zh": "我們提供提示詞，對吧？"
+    },
+    {
+      "start": 291,
+      "end": 295.56,
+      "en": "Then the answer is coming.",
+      "zh": "接著會產生答案。"
+    },
+    {
+      "start": 295.56,
+      "end": 304.72,
+      "en": "Maybe some of you still remember throughout the second video of the course, when we use",
+      "zh": "也許有人還記得，課程第二支影片使用"
+    },
+    {
+      "start": 304.72,
+      "end": 310.08,
+      "en": "the Olima, we also have a streaming function, streaming parameter.",
+      "zh": "Ollama 時，有串流功能，也就是 streaming 參數。"
+    },
+    {
+      "start": 310.08,
+      "end": 317.48,
+      "en": "With that streaming parameter, we are seeing the text is one by one token by token, right?",
+      "zh": "啟用後，會看到文字逐一出現，一個詞元接著一個詞元，對吧？"
+    },
+    {
+      "start": 317.48,
+      "end": 320.92,
+      "en": "So what's happening there?",
+      "zh": "那裡究竟發生了什麼？"
+    },
+    {
+      "start": 320.92,
+      "end": 326.24,
+      "en": "For example, like we ask a question, like where are we going?",
+      "zh": "例如，我們問：「要去哪裡？」"
+    },
+    {
+      "start": 326.24,
+      "end": 329.72,
+      "en": "The answer will be like, I'm going to SQL.",
+      "zh": "答案可能是：「我要去學校。」"
+    },
+    {
+      "start": 329.72,
+      "end": 332.8,
+      "en": "Here, when it's writing, I'm going to SQL.",
+      "zh": "寫下「我要去學校」時，"
+    },
+    {
+      "start": 332.8,
+      "end": 342.48,
+      "en": "Each token is, first, the text to more to a vector.",
+      "zh": "每個詞元會先從文字轉成向量。"
+    },
+    {
+      "start": 342.48,
+      "end": 347.44,
+      "en": "I don't want to enter, so, detail, but just try to understand the logic guys, because",
+      "zh": "我不想講得太細，只要先理解邏輯，因為"
+    },
+    {
+      "start": 347.44,
+      "end": 356.76,
+      "en": "if you understand this, you will look at these GPs, all these models, differently, and",
+      "zh": "懂了之後，各位看待 GPT 與這些模型的方式就會不同，"
+    },
+    {
+      "start": 356.759,
+      "end": 360.199,
+      "en": "you will enlighten.",
+      "zh": "也會豁然開朗。"
+    },
+    {
+      "start": 360.199,
+      "end": 363.039,
+      "en": "And then each token is a vector.",
+      "zh": "每個詞元都是一個向量。"
+    },
+    {
+      "start": 363.039,
+      "end": 373.159,
+      "en": "So it depends on these models, so they can use these different tokenization.",
+      "zh": "不同模型可能使用不同的詞元化方式。"
+    },
+    {
+      "start": 373.159,
+      "end": 383.24,
+      "en": "And as I know, like OpenAI, the marketing one token into more than 1000 dimensional.",
+      "zh": "據我所知，像 OpenAI 會把一個詞元映射到一千多個維度。"
+    },
+    {
+      "start": 383.24,
+      "end": 393.379,
+      "en": "So for that, for example, for these models, these gen, if it is one token, it kills like",
+      "zh": "因此，例如對這些模型來說，gen 如果是一個詞元，就可能對應"
+    },
+    {
+      "start": 393.379,
+      "end": 395.139,
+      "en": "1000 numbers.",
+      "zh": "一千個數字。"
+    },
+    {
+      "start": 395.139,
+      "end": 399.15999999999997,
+      "en": "You can consider this a vector, one column.",
+      "zh": "可以把它想成一個向量，也就是一個欄。"
+    },
+    {
+      "start": 399.15999999999997,
+      "end": 409.759,
+      "en": "And then if it is like generates, is a matrix with three columns, the three vectors.",
+      "zh": "如果 generates 由三個詞元組成，就會是有三欄、三個向量的矩陣。"
+    },
+    {
+      "start": 409.759,
+      "end": 416.279,
+      "en": "So the model understands these words like that.",
+      "zh": "模型就是用這種方式理解字詞。"
+    },
+    {
+      "start": 416.279,
+      "end": 423.579,
+      "en": "So these numbers are updating, changing while they are trading.",
+      "zh": "這些數字在訓練時會更新、改變。"
+    },
+    {
+      "start": 423.579,
+      "end": 426.48,
+      "en": "How they are changing?",
+      "zh": "怎麼改變？"
+    },
+    {
+      "start": 426.48,
+      "end": 432.199,
+      "en": "For example, after generates, for example, here, up is most likely right.",
+      "zh": "例如，在 generates 後面，up 可能是最有可能的選項。"
+    },
+    {
+      "start": 432.199,
+      "end": 433.839,
+      "en": "So up is a vector.",
+      "zh": "up 也是一個向量。"
+    },
+    {
+      "start": 433.839,
+      "end": 444.719,
+      "en": "So we are giving these matrix to the model, and the model gives us the options.",
+      "zh": "我們把這些矩陣交給模型，模型就會提供一些選項，"
+    },
+    {
+      "start": 444.719,
+      "end": 446.759,
+      "en": "They are tokens.",
+      "zh": "也就是詞元。"
+    },
+    {
+      "start": 446.759,
+      "end": 457.919,
+      "en": "We simply consider now, they are words from most likely to less likely.",
+      "zh": "現在先簡單把它們當成字詞，由最有可能排到最不可能。"
+    },
+    {
+      "start": 457.92,
+      "end": 467.15999999999997,
+      "en": "For example, if up is most likely here, like just take two hours, I am going to school right.",
+      "zh": "例如，如果 up 最有可能……換個例子，「我要去學校」。"
+    },
+    {
+      "start": 467.15999999999997,
+      "end": 471.48,
+      "en": "Consider the model right, I am going to.",
+      "zh": "假設模型已經寫了「我要去」，"
+    },
+    {
+      "start": 471.48,
+      "end": 480.36,
+      "en": "After that, we can have many different words, like school, bank, and it also can be less",
+      "zh": "後面可能接很多不同字詞，例如學校、銀行，也可能接比較"
+    },
+    {
+      "start": 480.36,
+      "end": 486.92,
+      "en": "related to words like P, maybe coffee, something like that.",
+      "zh": "不相關的詞，像茶，也許咖啡之類。"
+    },
+    {
+      "start": 486.92,
+      "end": 498.24,
+      "en": "We know that like T can't be, but for the model, T is also an option, but it's far behind.",
+      "zh": "我們知道茶不適合出現在這裡，但對模型來說，茶也是選項，只是排名很後面。"
+    },
+    {
+      "start": 498.24,
+      "end": 509.319,
+      "en": "So we will end list of words, your list of tokens from most likely to less likely.",
+      "zh": "因此，就有一份由最可能到最不可能的字詞、詞元清單。"
+    },
+    {
+      "start": 509.319,
+      "end": 519.559,
+      "en": "If we make the model always choose the best, the most likely words, the answer will",
+      "zh": "如果讓模型永遠選擇最佳、最有可能的詞，回答就會"
+    },
+    {
+      "start": 519.559,
+      "end": 520.96,
+      "en": "be same.",
+      "zh": "相同，"
+    },
+    {
+      "start": 520.96,
+      "end": 526.24,
+      "en": "Always, if our prompt is same, answer will be same.",
+      "zh": "只要提示詞相同，答案就永遠相同。"
+    },
+    {
+      "start": 526.24,
+      "end": 532.439,
+      "en": "Because behind all these neural networks, all these weights are same.",
+      "zh": "因為背後的神經網路、所有權重都一樣，"
+    },
+    {
+      "start": 532.439,
+      "end": 534.439,
+      "en": "Our function is not changing.",
+      "zh": "函數沒有改變。"
+    },
+    {
+      "start": 535.44,
+      "end": 543.72,
+      "en": "If our prompt is same, it means our variable, like 5x equals y, our x is always same.",
+      "zh": "提示詞相同，就像 5x = y 裡的 x 一樣，輸入固定，"
+    },
+    {
+      "start": 543.72,
+      "end": 546.04,
+      "en": "And y will be same.",
+      "zh": "y 就會相同。"
+    },
+    {
+      "start": 546.04,
+      "end": 551.36,
+      "en": "The same logic we can apply here.",
+      "zh": "相同邏輯也能套用在這裡。"
+    },
+    {
+      "start": 551.36,
+      "end": 563.76,
+      "en": "But what we are doing with these parameters, sometimes we are not choosing the most probable",
+      "zh": "但透過這些參數，我們有時不選最有可能的"
+    },
+    {
+      "start": 563.759,
+      "end": 574.12,
+      "en": "token, most likely token, or the token we have the highest probability, we select others.",
+      "zh": "詞元，也就是機率最高的那個，而選擇其他選項。"
+    },
+    {
+      "start": 574.12,
+      "end": 577.759,
+      "en": "And you can see this bunch of the tree.",
+      "zh": "可以把它看成樹的分支。"
+    },
+    {
+      "start": 577.759,
+      "end": 585.279,
+      "en": "If you, even one time, you select different bunch, your way will totally different, right?",
+      "zh": "即使只有一次選了不同分支，接下來的路徑也會完全不同，對吧？"
+    },
+    {
+      "start": 585.279,
+      "end": 592.919,
+      "en": "So because of that, we are seeing different answers.",
+      "zh": "因此，我們才會看到不同答案。"
+    },
+    {
+      "start": 592.919,
+      "end": 606.159,
+      "en": "But if we change these parameters to select always, as option, always best token, when",
+      "zh": "但如果調整參數，讓每次都選最佳詞元，"
+    },
+    {
+      "start": 606.159,
+      "end": 610.599,
+      "en": "our prompt is same, the answer will be same.",
+      "zh": "同樣的提示詞就會得到同樣的答案。"
+    },
+    {
+      "start": 610.599,
+      "end": 616.12,
+      "en": "So what I mean is that these models behind are deterministic.",
+      "zh": "所以，我想表達的是，這些模型的底層具有確定性，"
+    },
+    {
+      "start": 616.12,
+      "end": 620.919,
+      "en": "Actually, they are, and to give the same answer.",
+      "zh": "原本就會給出相同答案。"
+    },
+    {
+      "start": 620.919,
+      "end": 633.24,
+      "en": "But with simple trick, we are sometimes selecting other options, like not the best, but still",
+      "zh": "不過，透過簡單技巧，偶爾選擇其他選項，不是最佳，卻仍是"
+    },
+    {
+      "start": 633.24,
+      "end": 637.32,
+      "en": "correct answers token.",
+      "zh": "合理的回答詞元，"
+    },
+    {
+      "start": 637.32,
+      "end": 642.039,
+      "en": "And we are just creating different answers.",
+      "zh": "就能產生不同的答案，"
+    },
+    {
+      "start": 642.039,
+      "end": 645.279,
+      "en": "And we call it creativity.",
+      "zh": "我們稱之為創意。"
+    },
+    {
+      "start": 645.279,
+      "end": 653.48,
+      "en": "And when they are choosing unrelated tokens, we are calling it hallucination.",
+      "zh": "當它們選了不相關詞元，就稱為幻覺。"
+    },
+    {
+      "start": 653.48,
+      "end": 662.559,
+      "en": "So these adjectives just like for humans.",
+      "zh": "這些形容詞原本是用來形容人的。"
+    },
+    {
+      "start": 662.559,
+      "end": 670.279,
+      "en": "And when we are using these adjectives to this model, this machine, actually we are humanizing them.",
+      "zh": "當我們把它們用在模型、機器上，其實就是在將模型擬人化。"
+    },
+    {
+      "start": 670.279,
+      "end": 679.519,
+      "en": "So, sign this part, you will simply understand that behind there is a simple map.",
+      "zh": "理解這部分，就會知道背後其實是簡單的數學，"
+    },
+    {
+      "start": 679.519,
+      "end": 688.12,
+      "en": "And with that simple map, we are really doing great things here.",
+      "zh": "而我們靠這些數學，做出了很棒的事情。"
+    },
+    {
+      "start": 688.12,
+      "end": 694.039,
+      "en": "Okay, now I hope you understand the structure, guys.",
+      "zh": "好，現在希望各位理解整個結構。"
+    },
+    {
+      "start": 694.039,
+      "end": 697.879,
+      "en": "Here token number is simple.",
+      "zh": "這裡的詞元數很簡單。"
+    },
+    {
+      "start": 697.879,
+      "end": 707.199,
+      "en": "To sample, guys, if to sample true, we are selecting other options.",
+      "zh": "do_sample 若為 True，就會選擇其他選項。"
+    },
+    {
+      "start": 707.199,
+      "end": 718.12,
+      "en": "If to sample is false, the simplest way to make this model deterministic, make this to sample false.",
+      "zh": "如果 do_sample 是 False，就是讓模型具有確定性最簡單的方法。"
+    },
+    {
+      "start": 718.12,
+      "end": 728.6,
+      "en": "If you do that, you can't use other parameters here because other parameters is all about selecting less likely options tokens.",
+      "zh": "這樣就不能再使用其他這些參數，因為它們都是用來選擇機率較低的詞元。"
+    },
+    {
+      "start": 728.6,
+      "end": 733.039,
+      "en": "So, just a little here.",
+      "zh": "所以，先把這些部分拿掉。"
+    },
+    {
+      "start": 733.039,
+      "end": 743.72,
+      "en": "For example, my question was, what is the sonic boom in aviation, like we did in detailed",
+      "zh": "例如，我問的是：「航空領域的音爆是什麼？」就像之前詳細"
+    },
+    {
+      "start": 743.72,
+      "end": 744.72,
+      "en": "question?",
+      "zh": "提問時的問題。"
+    },
+    {
+      "start": 744.72,
+      "end": 748.079,
+      "en": "Let's check the answer.",
+      "zh": "來檢查答案。"
+    },
+    {
+      "start": 748.08,
+      "end": 757.28,
+      "en": "Because the sample is false here, what we will see is that ends where we will be safe.",
+      "zh": "因為這裡 do_sample 是 False，預期每次得到的答案都會相同，"
+    },
+    {
+      "start": 757.28,
+      "end": 763.4,
+      "en": "Again and again, because our problem is safe.",
+      "zh": "因為提示詞相同。"
+    },
+    {
+      "start": 763.4,
+      "end": 771.52,
+      "en": "Here, we get an answer.",
+      "zh": "這裡得到答案了，"
+    },
+    {
+      "start": 771.519,
+      "end": 782.639,
+      "en": "This is the first time that we have to sample the sonic boom in aviation, refers to sudden load shockwave generated by an aircraft travels.",
+      "zh": "「航空領域的音爆，是飛機飛行時產生的突然、響亮的震波……」"
+    },
+    {
+      "start": 782.639,
+      "end": 790.48,
+      "en": "Like, copy this one, come here, later we compare them.",
+      "zh": "把這段複製下來，放到這裡，待會比較。"
+    },
+    {
+      "start": 790.48,
+      "end": 792.48,
+      "en": "Run again.",
+      "zh": "再執行一次。"
+    },
+    {
+      "start": 793.48,
+      "end": 799.48,
+      "en": "What we expected, the samples will be exactly the same with this one.",
+      "zh": "我們預期，這次答案會與這個完全相同。"
+    },
+    {
+      "start": 799.48,
+      "end": 823.24,
+      "en": "Here, the sonic boom, same in aviation, same refers to sudden load shockwave generated",
+      "zh": "這裡一樣是「航空領域的音爆，是突然、響亮的震波，當"
+    },
+    {
+      "start": 823.24,
+      "end": 828.32,
+      "en": "when an aircraft travels faster than speed of sound.",
+      "zh": "飛機以超過音速的速度飛行時產生」。"
+    },
+    {
+      "start": 828.32,
+      "end": 832.64,
+      "en": "The answer is the same, exactly the same.",
+      "zh": "答案完全相同。"
+    },
+    {
+      "start": 832.64,
+      "end": 843.64,
+      "en": "If I could monitor the previous one, just keep saying.",
+      "zh": "如果保留上一個結果，就會看到它們一樣。"
+    },
+    {
+      "start": 843.64,
+      "end": 844.64,
+      "en": "But...",
+      "zh": "不過……"
+    },
+    {
+      "start": 858.32,
+      "end": 865.32,
+      "en": "Again, copy it.",
+      "zh": "再把它複製下來，"
+    },
+    {
+      "start": 865.32,
+      "end": 872.72,
+      "en": "For the sentence, here.",
+      "zh": "把這個句子放在這裡。"
+    },
+    {
+      "start": 872.72,
+      "end": 880.44,
+      "en": "Now, we are changing the sample true.",
+      "zh": "現在將 do_sample 改成 True，"
+    },
+    {
+      "start": 880.44,
+      "end": 884.44,
+      "en": "And here we are adding temperature, top K and top P values.",
+      "zh": "再加入 temperature、top_k、top_p 的值。"
+    },
+    {
+      "start": 884.44,
+      "end": 885.44,
+      "en": "I will explain.",
+      "zh": "我會解釋"
+    },
+    {
+      "start": 885.44,
+      "end": 889.48,
+      "en": "They are meanings and run again.",
+      "zh": "它們的意思，先再執行一次。"
+    },
+    {
+      "start": 889.48,
+      "end": 900.88,
+      "en": "But here, what we expected, just simply using these parameters, we are making this deterministic model, probabilistic.",
+      "zh": "現在預期的是，單純使用這些參數，就讓這個確定性模型具有機率性。"
+    },
+    {
+      "start": 900.88,
+      "end": 907.44,
+      "en": "What I mean is that, with the same prompt, we will get different answers each time.",
+      "zh": "意思是，即使提示詞相同，每次也會得到不同答案。"
+    },
+    {
+      "start": 907.44,
+      "end": 911.64,
+      "en": "Let's run the code.",
+      "zh": "來執行程式。"
+    },
+    {
+      "start": 911.639,
+      "end": 921.639,
+      "en": "This was our previous answer, percent of the previous sentence, but the answer.",
+      "zh": "這是之前的答案，也就是剛才那個句子，"
+    },
+    {
+      "start": 921.639,
+      "end": 928.639,
+      "en": "Here, thinking.",
+      "zh": "這裡正在思考。"
+    },
+    {
+      "start": 928.639,
+      "end": 951.6,
+      "en": "When thinking has very long time, the answer is different.",
+      "zh": "這次思考了很久，答案也不同。"
+    },
+    {
+      "start": 951.6,
+      "end": 958.6,
+      "en": "Even guys, you can see that, but the number of tokens is not enough, like 5,000.",
+      "zh": "各位甚至可以看到，詞元數不夠，例如這裡設五千，"
+    },
+    {
+      "start": 958.6,
+      "end": 961.6,
+      "en": "See the answer.",
+      "zh": "看看這個答案。"
+    },
+    {
+      "start": 961.6,
+      "end": 972.6,
+      "en": "As you can see, if your token number is not enough, the answer is stopped at half, so it's better to make it bigger.",
+      "zh": "詞元數不足時，回答會在中途停止，因此最好設大一點。"
+    },
+    {
+      "start": 981.6,
+      "end": 994.159,
+      "en": "Okay, and here is finished here, and our answer, the sonic boom in aviation, is part of",
+      "zh": "好，這裡結束了，答案「航空領域的音爆」這一部分"
+    },
+    {
+      "start": 994.159,
+      "end": 996.159,
+      "en": "the difference.",
+      "zh": "就不同了。"
+    },
+    {
+      "start": 996.159,
+      "end": 1010.9590000000001,
+      "en": "First, the sudden loud noise produced here, when aircraft travels, here it used shock wave,",
+      "zh": "首先，這裡說「產生的突然巨響」，先前用了「震波」，"
+    },
+    {
+      "start": 1010.9590000000001,
+      "end": 1023.319,
+      "en": "but here guys sudden loud noise produced when aircraft travels faster than speed of sounds,",
+      "zh": "這裡則寫「飛機以超過音速的速度飛行時產生的突然巨響，"
+    },
+    {
+      "start": 1023.32,
+      "end": 1029.32,
+      "en": "relative to air, but here it didn't use, relative to the air.",
+      "zh": "相對於空氣而言」，上一份回答則沒有「相對於空氣」。"
+    },
+    {
+      "start": 1029.32,
+      "end": 1040.32,
+      "en": "The answer is similar, but not the same, because while writing this answer, the model didn't",
+      "zh": "兩個答案相似，卻不相同，因為模型在寫這個回答時，"
+    },
+    {
+      "start": 1040.32,
+      "end": 1050.32,
+      "en": "choose the most likely token always, it choose different options.",
+      "zh": "沒有始終選最有可能的詞元，而選了其他選項。"
+    },
+    {
+      "start": 1051.319,
+      "end": 1060.319,
+      "en": "Now, let's see how we decide what kind of tokens the model can choose, we can control",
+      "zh": "現在來看，如何決定模型可以選哪些詞元，我們能控制"
+    },
+    {
+      "start": 1060.319,
+      "end": 1066.319,
+      "en": "that, this is the powerful side of this card.",
+      "zh": "這件事，這就是這段程式很強大的地方。"
+    },
+    {
+      "start": 1066.319,
+      "end": 1075.319,
+      "en": "Okay, as this temperature, maybe you could use this parameter, for example, if you are",
+      "zh": "好，temperature 這個參數，也許各位已經用過。例如，"
+    },
+    {
+      "start": 1075.319,
+      "end": 1082.319,
+      "en": "using like open AI's playground part, also there, as I remember, you can select temperature,",
+      "zh": "如果使用 OpenAI 的 Playground，我記得也能選擇 temperature，"
+    },
+    {
+      "start": 1082.319,
+      "end": 1089.319,
+      "en": "but here you will understand what does it mean, total.",
+      "zh": "不過在這裡，各位會徹底理解它的意思。"
+    },
+    {
+      "start": 1089.319,
+      "end": 1101.799,
+      "en": "This number guys is changing from 0 to 1, and it shows if it is 1, it is 100 persons, it",
+      "zh": "這個數值介於零和一之間，代表如果是一，就是百分之百"
+    },
+    {
+      "start": 1101.799,
+      "end": 1108.799,
+      "en": "can select other words, other tokens, not the most related ones.",
+      "zh": "有機會選其他字詞、其他詞元，而不是最相關的那個。"
+    },
+    {
+      "start": 1108.799,
+      "end": 1115.799,
+      "en": "So, if it is 0, if you will be 0 persons, so if the sample is wild sample true, you can",
+      "zh": "如果是零，就是百分之零。不過，do_sample=True 時，"
+    },
+    {
+      "start": 1115.799,
+      "end": 1123.799,
+      "en": "select temperature 0, because you will get error, so if you want to use your temperature,",
+      "zh": "不能把 temperature 設為零，否則會出錯。所以若希望 temperature 為零，"
+    },
+    {
+      "start": 1123.799,
+      "end": 1128.799,
+      "en": "just change two samples, pause and don't use these parameters.",
+      "zh": "直接改成 do_sample=False，不要用這些參數即可。"
+    },
+    {
+      "start": 1129.799,
+      "end": 1136.799,
+      "en": "For example, if it is 0.7, it means that, if the person, chance with 70 persons, chance",
+      "zh": "例如，若設成 0.7，表示有百分之七十的機會，"
+    },
+    {
+      "start": 1136.799,
+      "end": 1153.799,
+      "en": "be wild model writing the answer, if the person, chance, it don't select the most likely token,",
+      "zh": "模型寫回答時不選最可能的詞元，"
+    },
+    {
+      "start": 1154.799,
+      "end": 1165.799,
+      "en": "it will select other tokens, so it is the highest chance, so, backer, we can simply say",
+      "zh": "而選其他詞元。因此這個機會越高，簡單來說，"
+    },
+    {
+      "start": 1165.799,
+      "end": 1173.799,
+      "en": "that, while we increase this temperature, we are increasing creativity.",
+      "zh": "就表示提高 temperature 會增加創意。"
+    },
+    {
+      "start": 1174.799,
+      "end": 1185.799,
+      "en": "Why, when temperature is higher, the answer is most likely will be different, but if you",
+      "zh": "為什麼？temperature 較高時，答案比較可能不同；但如果"
+    },
+    {
+      "start": 1185.799,
+      "end": 1197.799,
+      "en": "select it like 0.1, just like 10 persons, if 10 persons chance, it will select others, other",
+      "zh": "選 0.1，就像百分之十，有百分之十的機會選其他"
+    },
+    {
+      "start": 1197.799,
+      "end": 1208.799,
+      "en": "ones, token, otherwise it will keep selecting the best one, so, the answer again can be different, but less likely.",
+      "zh": "詞元，否則繼續選最佳的。答案仍可能不同，但機率較低。"
+    },
+    {
+      "start": 1208.799,
+      "end": 1217.799,
+      "en": "Okay, the other parameters guys are related to with this temperature, actually.",
+      "zh": "其他參數其實也與這個 temperature 有關。"
+    },
+    {
+      "start": 1218.799,
+      "end": 1226.799,
+      "en": "Here, if it is 0.7, it is 70 persons chance, select different, right?",
+      "zh": "這裡設 0.7，就是百分之七十的機會選不同選項，對吧？"
+    },
+    {
+      "start": 1226.799,
+      "end": 1235.799,
+      "en": "Here, top K is 50, means that, they are just limited to option.",
+      "zh": "top_k=50，表示限制選項數量。"
+    },
+    {
+      "start": 1235.799,
+      "end": 1242.799,
+      "en": "Okay, with 70 persons chance, it will select different, not the best one, right?",
+      "zh": "好，有百分之七十的機會不選最佳，而改選其他選項，"
+    },
+    {
+      "start": 1242.799,
+      "end": 1253.799,
+      "en": "But which others, because there are tons of tokens, and there are least list of, like,",
+      "zh": "但究竟是哪些？因為詞元非常多，清單裡例如"
+    },
+    {
+      "start": 1253.799,
+      "end": 1265.799,
+      "en": "if it choose, I am going to T, it is not a correct example, so, we don't want to create such a wrong",
+      "zh": "如果選成「我要去茶」，這個例子就不正確。我們不希望形成這種錯誤"
+    },
+    {
+      "start": 1266.799,
+      "end": 1277.799,
+      "en": "center, so, we need to limit this word, like, you 50 means, the first 50 words, because",
+      "zh": "句子，因此必須限制選項。這裡的五十代表前五十個詞，因為"
+    },
+    {
+      "start": 1277.799,
+      "end": 1283.799,
+      "en": "they are ordered from most likely to, least likely.",
+      "zh": "它們已經按機率由高到低排序。"
+    },
+    {
+      "start": 1284.799,
+      "end": 1295.799,
+      "en": "So, if you increase this 50, you can increase the creativity, because you are just creating",
+      "zh": "如果增加五十這個數字，就能提高創意，因為相當於建立"
+    },
+    {
+      "start": 1295.799,
+      "end": 1305.799,
+      "en": "a list, and in that list, you will have many different options, so, 70 persons chance, you",
+      "zh": "一份有許多不同選項的清單。以百分之七十的機會，"
+    },
+    {
+      "start": 1306.799,
+      "end": 1317.799,
+      "en": "will select from that list, but you have a risk, if they are, if there are some, like,",
+      "zh": "從清單裡挑選，不過也有風險：如果裡面有"
+    },
+    {
+      "start": 1317.799,
+      "end": 1321.799,
+      "en": "not related words, you also can select that.",
+      "zh": "不相關的字詞，也可能選到它們。"
+    },
+    {
+      "start": 1321.799,
+      "end": 1333.799,
+      "en": "So, with 50 guys, with top K, it is kind of, you are creating a pool, so, the model can choose from that pool.",
+      "zh": "因此，top_k=50 就像建立一個候選池，讓模型從中挑選。"
+    },
+    {
+      "start": 1333.799,
+      "end": 1342.799,
+      "en": "But if that pool is large, you can create any different answers to the same front.",
+      "zh": "候選池越大，同樣的提示詞就能產生更多不同答案。"
+    },
+    {
+      "start": 1342.799,
+      "end": 1353.799,
+      "en": "Okay, now we understand temperature, giving us a probability chance, top K is 50, it is a pool,",
+      "zh": "好，現在知道 temperature 提供機率，top_k=50 則像候選池，"
+    },
+    {
+      "start": 1353.799,
+      "end": 1355.799,
+      "en": "like size of the pool.",
+      "zh": "也就是候選池的大小。"
+    },
+    {
+      "start": 1356.799,
+      "end": 1365.799,
+      "en": "So, if you guys tap P, it is the, actually, most important thing, most of our parameters here.",
+      "zh": "接著是 top_p，它其實是這些參數中非常重要的一個。"
+    },
+    {
+      "start": 1365.799,
+      "end": 1380.799,
+      "en": "Until here, what is the problem, the heavy risk, still heavy risk, if it is 50, what is the risk, guys, we call it hallucination.",
+      "zh": "到這裡仍有什麼問題？仍有風險，即使設五十也一樣。這個風險稱為幻覺。"
+    },
+    {
+      "start": 1380.799,
+      "end": 1387.799,
+      "en": "What is the hallucination, actually, for AI, it is giving the wrong answer, right?",
+      "zh": "什麼是幻覺？對 AI 來說，就是給出錯誤答案，對吧？"
+    },
+    {
+      "start": 1387.799,
+      "end": 1391.799,
+      "en": "Not related answer, but it is still giving the answer.",
+      "zh": "回答不相關，卻仍然給了答案。"
+    },
+    {
+      "start": 1391.799,
+      "end": 1397.799,
+      "en": "So, for these models, there is no correct or true.",
+      "zh": "對這些模型而言，其實沒有正確或真實的概念。"
+    },
+    {
+      "start": 1397.799,
+      "end": 1402.799,
+      "en": "So, they don't know their answer is true or false.",
+      "zh": "它們不知道自己的答案是真還是假。"
+    },
+    {
+      "start": 1403.799,
+      "end": 1420.799,
+      "en": "They are just, what they know that, they have tokens and we tokens, they have, like, part of the sentence, part of sentence, for this model, model, guys, it is a kind of matrix.",
+      "zh": "它們只知道詞元，以及目前已有的部分句子。對模型而言，這其實是一個矩陣。"
+    },
+    {
+      "start": 1420.799,
+      "end": 1423.799,
+      "en": "So, in that matrix, there are numbers.",
+      "zh": "矩陣裡有許多數字，"
+    },
+    {
+      "start": 1423.799,
+      "end": 1434.799,
+      "en": "So, according to that matrix, they are just creating, they are just choosing a new vector, a new vector means a token.",
+      "zh": "它們依照這個矩陣，選擇新的向量，而新向量就是新詞元。"
+    },
+    {
+      "start": 1434.799,
+      "end": 1450.799,
+      "en": "So, they don't know and they don't actually, they didn't know that the later that token is correct or not, they just know the probability of those tokens.",
+      "zh": "所以它們其實不知道下一個詞元是否正確，只知道各詞元的機率。"
+    },
+    {
+      "start": 1451.799,
+      "end": 1462.799,
+      "en": "How they know that, they are, while they are training, I think all of you know that, they are training all the text from this on the internet, right?",
+      "zh": "怎麼知道的？訓練時，我想各位都知道，模型會學習網路上的文字，"
+    },
+    {
+      "start": 1462.799,
+      "end": 1465.799,
+      "en": "The books, the news, everything.",
+      "zh": "包括書籍、新聞等所有內容。"
+    },
+    {
+      "start": 1465.799,
+      "end": 1475.799,
+      "en": "So, while training that, the model learns, which words, after which word comes, which words?",
+      "zh": "訓練過程中，就學會哪個字詞後面會接哪些字詞。"
+    },
+    {
+      "start": 1475.799,
+      "end": 1486.799,
+      "en": "As I said before, for example, the sentence I am going to, maybe, like, the model of this kind of sentence, maybe one million times.",
+      "zh": "像前面提過的「我要去」，模型可能看過這類句子一百萬次。"
+    },
+    {
+      "start": 1486.799,
+      "end": 1501.799,
+      "en": "And, for example, SQL, most likely, come, right, maybe like thousands of times, the model C, the cool comes after this sentence, how sentence, like, I'm going to SQL.",
+      "zh": "例如，「學校」很可能接在後面，也許有幾千次，模型看到「學校」接在「我要去」"
+    },
+    {
+      "start": 1501.799,
+      "end": 1515.799,
+      "en": "And maybe bank, another, like, thousand times, but the model didn't see T. But in that while training, T is also another parameter in the model.",
+      "zh": "後面。銀行也可能出現幾千次，但模型沒有看過接「茶」。不過訓練時，茶也是模型裡的一個參數，"
+    },
+    {
+      "start": 1515.799,
+      "end": 1528.799,
+      "en": "So, we are seeing that T, but maybe probability of that T, where T token is like 0.001, like, maybe 10,000 ones.",
+      "zh": "所以仍能看到茶，但這個詞元的機率可能只有 0.001，也許萬中一次之類。"
+    },
+    {
+      "start": 1529.799,
+      "end": 1552.799,
+      "en": "So, here, if we keep top K, like 50, we have a, this kind of list that, you just consider a situation in that situation guys, we have a token strike, like 50 tokens.",
+      "zh": "如果把 top_k 保持在五十，就會有這種清單。想像某個情況下，我們有五十個詞元，"
+    },
+    {
+      "start": 1552.799,
+      "end": 1567.799,
+      "en": "And maybe, in that condition, the first five tokens are correct, but other tokens, like 45 tokens, are wrong.",
+      "zh": "其中前五個是正確的，其他四十五個則是錯的。"
+    },
+    {
+      "start": 1568.799,
+      "end": 1577.799,
+      "en": "But if they choose them, kind of like three bunch of trees, and it will enter the wrong way.",
+      "zh": "如果選了後面的，就像走到樹的另一條分支，進入錯誤路徑。"
+    },
+    {
+      "start": 1577.799,
+      "end": 1583.799,
+      "en": "When, when once entering the wrong way, the answer will be totally wrong.",
+      "zh": "一旦走錯，整個答案就可能完全錯誤，"
+    },
+    {
+      "start": 1583.799,
+      "end": 1593.799,
+      "en": "And because after that token, this inputs will be totally different, and it will go to that wrong direction.",
+      "zh": "因為選了那個詞元後，後續輸入已經完全不同，會繼續往錯誤方向走。"
+    },
+    {
+      "start": 1593.799,
+      "end": 1598.799,
+      "en": "So, we also can simply call it hallucination.",
+      "zh": "這也可以簡單稱為幻覺。"
+    },
+    {
+      "start": 1598.799,
+      "end": 1609.799,
+      "en": "So, how to fix it? You can simply think that, okay, if our pool is 50 words, and five is the best one, others are bullshit.",
+      "zh": "如何改善？可能會想，候選池有五十個字，只有五個最好，其他都不好，"
+    },
+    {
+      "start": 1609.799,
+      "end": 1622.799,
+      "en": "We can limit this top K with five, but it is also another risk to limit creativity, maybe in other condition, not just the first words.",
+      "zh": "那就把 top_k 限制為五。但這也有另一個風險，會限制創意；在其他情況，不只是第一個字，"
+    },
+    {
+      "start": 1623.799,
+      "end": 1631.799,
+      "en": "Like 50, all of them are very useful tokens, and you also want to select all of them.",
+      "zh": "也許五十個詞元都非常有用，我們也想保留所有選項。"
+    },
+    {
+      "start": 1631.799,
+      "end": 1635.799,
+      "en": "So, we have a big problem here.",
+      "zh": "所以就出現一個大問題。"
+    },
+    {
+      "start": 1635.799,
+      "end": 1640.799,
+      "en": "Some conditions, maybe just a few of them are reliable.",
+      "zh": "某些情況下，可能只有幾個選項可靠，"
+    },
+    {
+      "start": 1640.799,
+      "end": 1646.799,
+      "en": "In some condition, maybe 50 of them is very reliable.",
+      "zh": "另外一些情況，可能五十個都很可靠。"
+    },
+    {
+      "start": 1646.799,
+      "end": 1657.799,
+      "en": "So, how can we make the model always choose the reliable ones, not the best reverse option?",
+      "zh": "如何讓模型總是選可靠選項，而不只固定選最佳選項？"
+    },
+    {
+      "start": 1657.799,
+      "end": 1663.799,
+      "en": "To do that, guys, we are just using different parameter here, top P.",
+      "zh": "為此，使用另一個參數 top_p。"
+    },
+    {
+      "start": 1663.799,
+      "end": 1668.799,
+      "en": "It is 0.5. You can change these numbers, guys.",
+      "zh": "這裡是 0.5，這些數字都能調整。"
+    },
+    {
+      "start": 1668.799,
+      "end": 1670.799,
+      "en": "I hope you understand the logic.",
+      "zh": "希望各位理解其中邏輯。"
+    },
+    {
+      "start": 1670.799,
+      "end": 1673.799,
+      "en": "If you understand the logic, you can play with them.",
+      "zh": "理解後，就能自行嘗試不同設定。"
+    },
+    {
+      "start": 1673.799,
+      "end": 1679.799,
+      "en": "0.5 means that 50% what is it doing that?",
+      "zh": "0.5 代表百分之五十，它是怎麼做的？"
+    },
+    {
+      "start": 1679.799,
+      "end": 1683.799,
+      "en": "We select 50, right?",
+      "zh": "我們先選了五十個詞元，對吧？"
+    },
+    {
+      "start": 1683.799,
+      "end": 1688.799,
+      "en": "It is not choosing any of them.",
+      "zh": "但不是任意從中挑一個，"
+    },
+    {
+      "start": 1688.799,
+      "end": 1691.799,
+      "en": "We are creating a sublist.",
+      "zh": "而是再建立一個子清單。"
+    },
+    {
+      "start": 1691.799,
+      "end": 1706.799,
+      "en": "It is a 50 tokens, we have a list like a pool, and we are selecting the best one from that, using top P, 0.5.",
+      "zh": "原本有五十個詞元的候選池，再用 top_p=0.5 從中挑選較好的部分。"
+    },
+    {
+      "start": 1706.799,
+      "end": 1714.799,
+      "en": "But we are then here, we are summing the probability of this token from the best one.",
+      "zh": "這裡會從最好的詞元開始，把它們的機率加總。"
+    },
+    {
+      "start": 1714.799,
+      "end": 1725.799,
+      "en": "For example, the best token is 0.2, like 20%, 10%, 10%, it goes like that.",
+      "zh": "例如，最佳詞元機率是 0.2，也就是百分之二十，再來百分之十、百分之十，依此類推。"
+    },
+    {
+      "start": 1725.799,
+      "end": 1743.799,
+      "en": "When we are starting to sum them, according to order, when the sum of the probability of these tokens reach or exceed this value 50%,",
+      "zh": "依序加總後，當這些詞元的累積機率達到或超過這個百分之五十，"
+    },
+    {
+      "start": 1743.799,
+      "end": 1747.799,
+      "en": "then we stop, and we are creating that small list.",
+      "zh": "就停止，形成一個較小的清單。"
+    },
+    {
+      "start": 1747.799,
+      "end": 1754.799,
+      "en": "For example, in that condition, like the risk condition, what was that?",
+      "zh": "例如，剛才風險較高的情況是什麼？"
+    },
+    {
+      "start": 1754.799,
+      "end": 1760.799,
+      "en": "First five words are very valuable, they are correct, and others are not correct.",
+      "zh": "前五個詞元有價值、是正確的，其餘不正確。"
+    },
+    {
+      "start": 1760.799,
+      "end": 1770.799,
+      "en": "It means that the first five words, probability is higher, like maybe 0.2, 0.2,",
+      "zh": "這表示前五個的機率較高，例如 0.2、0.2，"
+    },
+    {
+      "start": 1770.799,
+      "end": 1781.799,
+      "en": "and other incorrect tokens, probability is so small, maybe 1% or 1,000 to 1.",
+      "zh": "其他不正確詞元的機率很小，可能只有百分之一或千分之一。"
+    },
+    {
+      "start": 1781.799,
+      "end": 1794.799,
+      "en": "So, in that condition, the sum of the first three or four tokens, will already exceed 0.5.",
+      "zh": "在這種情況下，前三、四個詞元的機率加總，就已經超過 0.5，"
+    },
+    {
+      "start": 1795.799,
+      "end": 1804.799,
+      "en": "In that condition, we are just selecting, we are just using the first three or four tokens.",
+      "zh": "所以只會從前三、四個詞元中選擇。"
+    },
+    {
+      "start": 1804.799,
+      "end": 1812.799,
+      "en": "But in other condition, maybe, we have again 50 tokens.",
+      "zh": "但換個情況，同樣有五十個詞元，"
+    },
+    {
+      "start": 1812.799,
+      "end": 1821.799,
+      "en": "But in that condition, each token can be used, and of them has any problem.",
+      "zh": "而每一個都可以使用，都沒有問題。"
+    },
+    {
+      "start": 1822.799,
+      "end": 1828.799,
+      "en": "If it is the situation, what they expect that, the probability are so small.",
+      "zh": "在這種情況下，預期每個機率會比較小。"
+    },
+    {
+      "start": 1828.799,
+      "end": 1837.799,
+      "en": "For example, each of them, maybe 2%, 2%, 1.1%, 5%, it goes like that.",
+      "zh": "例如各自是百分之二、百分之二、百分之一點一、百分之五，依此類推。"
+    },
+    {
+      "start": 1837.799,
+      "end": 1848.799,
+      "en": "So, to reach this 0.5, maybe we need to use 50 or 25 of them.",
+      "zh": "要達到 0.5，可能就必須使用二十五個，甚至五十個選項。"
+    },
+    {
+      "start": 1849.799,
+      "end": 1865.799,
+      "en": "So, when we sum the probability of 25 or 30 tokens, we are reaching 0.5, like 50% probability.",
+      "zh": "加總二十五或三十個詞元的機率後，才達到 0.5，也就是百分之五十。"
+    },
+    {
+      "start": 1866.799,
+      "end": 1877.799,
+      "en": "So, just using a simple logic, we are making the model safer for each condition.",
+      "zh": "藉由這種簡單邏輯，就能讓模型在各種情況更可靠，"
+    },
+    {
+      "start": 1877.799,
+      "end": 1884.799,
+      "en": "We keep the model safe and keep creativity.",
+      "zh": "同時維持可靠性與創意。"
+    },
+    {
+      "start": 1885.799,
+      "end": 1888.799,
+      "en": "Again, our pool is not changing, keep it.",
+      "zh": "原來的候選池仍然保留，沒有改變。"
+    },
+    {
+      "start": 1888.799,
+      "end": 1902.799,
+      "en": "And the top here, we make sure we always choose the correct tokens, not unrelated tokens.",
+      "zh": "透過 top_p，確保盡量選擇正確詞元，而不是不相關的詞元。"
+    },
+    {
+      "start": 1903.799,
+      "end": 1909.799,
+      "en": "If you are still really important, I hope I do not confuse you.",
+      "zh": "這部分真的很重要，希望沒有讓各位更困惑。"
+    },
+    {
+      "start": 1909.799,
+      "end": 1912.799,
+      "en": "If you do not understand, please ask me question guys.",
+      "zh": "若不理解，請隨時提問。"
+    },
+    {
+      "start": 1912.799,
+      "end": 1924.799,
+      "en": "If you understand this part, you will understand this logic of these models, LLM.",
+      "zh": "理解這部分，就能了解這些大型語言模型的邏輯。"
+    },
+    {
+      "start": 1925.799,
+      "end": 1931.799,
+      "en": "And it also affects how we use that, because behind, there is just a map.",
+      "zh": "也會影響我們如何使用，因為背後其實是數學，"
+    },
+    {
+      "start": 1931.799,
+      "end": 1939.799,
+      "en": "And here you can see that, with a simple map, I hope all of you understand this.",
+      "zh": "各位可以看到，只靠簡單數學就能做到，希望大家都理解。"
+    },
+    {
+      "start": 1939.799,
+      "end": 1945.799,
+      "en": "Actually, what is going on behind is very simple, according to a map.",
+      "zh": "其實背後的運作，就是依照數學做的，"
+    },
+    {
+      "start": 1945.799,
+      "end": 1952.799,
+      "en": "And with a simple map, what we are doing is really amazing.",
+      "zh": "而用這些簡單數學，竟能做到這麼驚人的事情。"
+    },
+    {
+      "start": 1955.799,
+      "end": 1959.799,
+      "en": "Again, if you are questioning, please ask me.",
+      "zh": "再提醒，有問題都可以問我。"
+    },
+    {
+      "start": 1959.799,
+      "end": 1962.799,
+      "en": "It is very important to understand this one.",
+      "zh": "理解這個部分非常重要。"
+    },
+    {
+      "start": 1962.799,
+      "end": 1969.799,
+      "en": "Now, let's analyze this output here.",
+      "zh": "現在分析這裡的輸出。"
+    },
+    {
+      "start": 1969.799,
+      "end": 1983.799,
+      "en": "We are entering many parts to see that, just to what we always sprint outputs.",
+      "zh": "為了取得輸出，我們一路取用了許多層。先直接印出 outputs 看看。"
+    },
+    {
+      "start": 1984.799,
+      "end": 2002.799,
+      "en": "First, it is a list guys.",
+      "zh": "首先，它是一個串列，"
+    },
+    {
+      "start": 2002.799,
+      "end": 2009.799,
+      "en": "And in that list, we are entering the first item.",
+      "zh": "在這個串列中，要進入第一個項目。"
+    },
+    {
+      "start": 2009.799,
+      "end": 2018.799,
+      "en": "Here, you can see that it is a list.",
+      "zh": "各位可以看到，這是串列，"
+    },
+    {
+      "start": 2018.799,
+      "end": 2023.799,
+      "en": "And in that list, we have dictionaries.",
+      "zh": "裡面有字典。"
+    },
+    {
+      "start": 2023.799,
+      "end": 2030.799,
+      "en": "So, the first, we are entering the first item with 0 index here.",
+      "zh": "所以先用索引零，取出第一個項目。"
+    },
+    {
+      "start": 2030.799,
+      "end": 2033.799,
+      "en": "And that, it is a dictionary.",
+      "zh": "那個項目是字典，"
+    },
+    {
+      "start": 2033.799,
+      "end": 2039.799,
+      "en": "And we are entering this generated text key.",
+      "zh": "接著取出 generated_text 這個索引鍵。"
+    },
+    {
+      "start": 2039.799,
+      "end": 2043.799,
+      "en": "You are using generated text key, here as you can see.",
+      "zh": "用 generated_text，各位可以在這裡看到，"
+    },
+    {
+      "start": 2043.799,
+      "end": 2048.8,
+      "en": "And the value of the generated text key is another list.",
+      "zh": "而 generated_text 的值又是另一個串列。"
+    },
+    {
+      "start": 2048.8,
+      "end": 2051.8,
+      "en": "Here, you can see that.",
+      "zh": "這裡可以看到。"
+    },
+    {
+      "start": 2051.8,
+      "end": 2057.8,
+      "en": "And then, in that list, we still have dictionaries.",
+      "zh": "接著，這個串列裡仍然是字典。"
+    },
+    {
+      "start": 2057.8,
+      "end": 2063.8,
+      "en": "In the first dictionary, we have our prompt and role.",
+      "zh": "第一個字典包含我們的提示詞和 role，"
+    },
+    {
+      "start": 2063.8,
+      "end": 2065.8,
+      "en": "Role user content.",
+      "zh": "role 是 user，content 是："
+    },
+    {
+      "start": 2065.8,
+      "end": 2067.8,
+      "en": "What is the sonic boom innovation?",
+      "zh": "「航空領域的音爆是什麼？」"
+    },
+    {
+      "start": 2067.8,
+      "end": 2068.8,
+      "en": "We don't need this one.",
+      "zh": "這一項不需要，"
+    },
+    {
+      "start": 2068.8,
+      "end": 2070.8,
+      "en": "You already know it.",
+      "zh": "因為我們已經知道提問內容。"
+    },
+    {
+      "start": 2070.8,
+      "end": 2077.8,
+      "en": "But the second item of the list is another dictionary.",
+      "zh": "但串列第二項是另一個字典，"
+    },
+    {
+      "start": 2077.8,
+      "end": 2080.8,
+      "en": "And in that dictionary, we have what we want.",
+      "zh": "裡面有我們要的東西。"
+    },
+    {
+      "start": 2080.8,
+      "end": 2084.8,
+      "en": "The first key is role.",
+      "zh": "第一個索引鍵是 role，"
+    },
+    {
+      "start": 2084.8,
+      "end": 2089.8,
+      "en": "And it's assistant module answer our question as assistant.",
+      "zh": "值是 assistant，代表模型以助理身分回答問題。"
+    },
+    {
+      "start": 2089.8,
+      "end": 2093.8,
+      "en": "And with content, we have the answer in content.",
+      "zh": "content 裡則有答案。"
+    },
+    {
+      "start": 2093.8,
+      "end": 2098.8,
+      "en": "So, get the second item we are using, the second one.",
+      "zh": "因此，要取得第二個項目，就使用索引一。"
+    },
+    {
+      "start": 2098.8,
+      "end": 2101.8,
+      "en": "And that, it is a dictionary here.",
+      "zh": "那裡是這個字典，"
+    },
+    {
+      "start": 2101.8,
+      "end": 2106.8,
+      "en": "So, to get the answer, we are using contents here.",
+      "zh": "要取得答案，再取 content。"
+    },
+    {
+      "start": 2106.8,
+      "end": 2112.8,
+      "en": "So, in this way, we are getting this answer.",
+      "zh": "透過這種方式，就能取得這個回答。"
+    },
+    {
+      "start": 2112.8,
+      "end": 2119.8,
+      "en": "And here, as you can see, guys, we are printing thinking.",
+      "zh": "各位可以看到，目前也印出了思考內容，"
+    },
+    {
+      "start": 2119.8,
+      "end": 2124.8,
+      "en": "So, we don't want to see thinking part behind.",
+      "zh": "我們不想顯示背後思考的部分。"
+    },
+    {
+      "start": 2124.8,
+      "end": 2129.8,
+      "en": "Because if you want, you can use it in this way.",
+      "zh": "如果想顯示，當然可以維持這種方式，"
+    },
+    {
+      "start": 2129.8,
+      "end": 2134.8,
+      "en": "But we simply get rid of that.",
+      "zh": "不過也能簡單把它去掉。"
+    },
+    {
+      "start": 2134.8,
+      "end": 2141.8,
+      "en": "You know, we can simply...",
+      "zh": "各位知道，我們可以簡單地……"
+    },
+    {
+      "start": 2141.8,
+      "end": 2147.8,
+      "en": "This text by using this thing station.",
+      "zh": "利用這個思考結束標記來切分文字。"
+    },
+    {
+      "start": 2147.8,
+      "end": 2151.8,
+      "en": "So, while doing this, this is a string, right?",
+      "zh": "處理時，這原本是一個字串，對吧？"
+    },
+    {
+      "start": 2151.8,
+      "end": 2156.8,
+      "en": "Now, we convert this string into a list.",
+      "zh": "現在把字串轉成串列，"
+    },
+    {
+      "start": 2156.8,
+      "end": 2160.8,
+      "en": "And in that list, we have two items.",
+      "zh": "裡面有兩個項目。"
+    },
+    {
+      "start": 2160.8,
+      "end": 2163.8,
+      "en": "The first item is the thinking part.",
+      "zh": "第一項是思考內容，"
+    },
+    {
+      "start": 2163.8,
+      "end": 2166.8,
+      "en": "The second item is the answer.",
+      "zh": "第二項才是答案。"
+    },
+    {
+      "start": 2166.8,
+      "end": 2174.8,
+      "en": "So, we will just print the second item by using index one.",
+      "zh": "所以只要用索引一，印出第二個項目。"
+    },
+    {
+      "start": 2174.8,
+      "end": 2182.8,
+      "en": "So, when we run this, it simply prints the final answer.",
+      "zh": "執行後，就只會印出最終答案。"
+    },
+    {
+      "start": 2190.8,
+      "end": 2202.8,
+      "en": "So, if you want to print the second item, you can use it in this way.",
+      "zh": "如果想印出第二項，就可以用這種方法。"
+    },
+    {
+      "start": 2202.8,
+      "end": 2212.8,
+      "en": "So, if you want to print the second item, you can use it in this way.",
+      "zh": "如果想印出第二項，就可以用這種方法。"
+    },
+    {
+      "start": 2212.8,
+      "end": 2217.8,
+      "en": "So, we are using this thing station.",
+      "zh": "這裡就是使用這個思考結束標記。"
+    },
+    {
+      "start": 2217.8,
+      "end": 2222.8,
+      "en": "And, once I want to teach you how to...",
+      "zh": "接著，我想教各位如何做"
+    },
+    {
+      "start": 2222.8,
+      "end": 2225.8,
+      "en": "text the image or text the speech.",
+      "zh": "文字轉圖片或文字轉語音，"
+    },
+    {
+      "start": 2225.8,
+      "end": 2227.8,
+      "en": "In the next video, you will see that.",
+      "zh": "下一支影片就會看到。"
+    },
+    {
+      "start": 2227.8,
+      "end": 2232.8,
+      "en": "I don't want to create a web website with string.",
+      "zh": "我不想再用 Streamlit 建立網頁，"
+    },
+    {
+      "start": 2232.8,
+      "end": 2236.8,
+      "en": "Because I got a critic about that.",
+      "zh": "因為曾有人對這點提出批評，"
+    },
+    {
+      "start": 2236.8,
+      "end": 2241.8,
+      "en": "Actually, he is kind of right.",
+      "zh": "其實他說得有些道理。"
+    },
+    {
+      "start": 2241.8,
+      "end": 2245.8,
+      "en": "Of course, he is about to teach how to use LLM.",
+      "zh": "這門課主要是教如何使用大型語言模型，"
+    },
+    {
+      "start": 2245.8,
+      "end": 2251.8,
+      "en": "Maybe the other thing for some of you is wasting time.",
+      "zh": "其他事情對部分學員可能是在浪費時間，"
+    },
+    {
+      "start": 2251.8,
+      "end": 2255.8,
+      "en": "Because it's not about LLM.",
+      "zh": "因為與 LLM 本身無關。"
+    },
+    {
+      "start": 2255.8,
+      "end": 2259.8,
+      "en": "For hugging face guys, I don't want to use this string.",
+      "zh": "因此在 Hugging Face 這個章節，我不想使用 Streamlit"
+    },
+    {
+      "start": 2259.8,
+      "end": 2263.8,
+      "en": "Library to show these answers on the web page.",
+      "zh": "函式庫把回答顯示在網頁上，"
+    },
+    {
+      "start": 2263.8,
+      "end": 2268.8,
+      "en": "Because I hope all of you already know how to use string.",
+      "zh": "因為我希望各位已經知道如何使用 Streamlit。"
+    },
+    {
+      "start": 2268.8,
+      "end": 2275.8,
+      "en": "You can easily update this code to show these here.",
+      "zh": "可以很容易修改這段程式，把這些內容顯示出來。"
+    },
+    {
+      "start": 2275.8,
+      "end": 2278.8,
+      "en": "This is our answer, right?",
+      "zh": "這就是答案，對吧？"
+    },
+    {
+      "start": 2278.8,
+      "end": 2283.8,
+      "en": "You can show this on the web page with string.",
+      "zh": "能透過 Streamlit 顯示在網頁上，"
+    },
+    {
+      "start": 2283.8,
+      "end": 2286.8,
+      "en": "And you also can get...",
+      "zh": "也可以取得……"
+    },
+    {
+      "start": 2286.8,
+      "end": 2292.8,
+      "en": "You also know how to get this prompt with string.",
+      "zh": "各位也知道，如何透過 Streamlit 取得提示詞。"
+    },
+    {
+      "start": 2292.8,
+      "end": 2298.8,
+      "en": "So, I don't want to do that with this section.",
+      "zh": "所以這個章節就不再做這些。"
+    },
+    {
+      "start": 2298.8,
+      "end": 2301.8,
+      "en": "But, after finishing this section, guys, I want to...",
+      "zh": "不過，這章完成後，我想"
+    },
+    {
+      "start": 2301.8,
+      "end": 2304.8,
+      "en": "First, I want to teach you how to...",
+      "zh": "先教各位如何"
+    },
+    {
+      "start": 2304.8,
+      "end": 2309.8,
+      "en": "Pintin, these models, how to train over them.",
+      "zh": "微調這些模型，如何在原模型上繼續訓練。"
+    },
+    {
+      "start": 2309.8,
+      "end": 2313.8,
+      "en": "These local models, I think, that's also very important.",
+      "zh": "我認為本機模型的微調也很重要，"
+    },
+    {
+      "start": 2313.8,
+      "end": 2320.8,
+      "en": "And, while doing that, we will more deeply understand how these transformers models work in behind.",
+      "zh": "在實作的同時，我們會更深入了解 Transformer 模型背後的運作。"
+    },
+    {
+      "start": 2320.8,
+      "end": 2326.8,
+      "en": "Later, my plan is to create very big projects.",
+      "zh": "之後，我計畫做非常大的專案，"
+    },
+    {
+      "start": 2326.8,
+      "end": 2332.8,
+      "en": "While doing them, I want to use string because it will be very useful.",
+      "zh": "那時就會用 Streamlit，因為它會很有幫助。"
+    },
+    {
+      "start": 2332.8,
+      "end": 2341.8,
+      "en": "So, until that time, I will just show how to work, how this code is working.",
+      "zh": "在那之前，我只會示範如何使用，以及程式碼如何運作。"
+    },
+    {
+      "start": 2341.8,
+      "end": 2346.8,
+      "en": "And, by the way, here also, I explained these parameters, guys.",
+      "zh": "順帶一提，這裡也寫了這些參數的說明，"
+    },
+    {
+      "start": 2346.8,
+      "end": 2349.8,
+      "en": "So, you can visit them.",
+      "zh": "各位可以自行閱讀。"
+    },
+    {
+      "start": 2349.8,
+      "end": 2353.8,
+      "en": "I explained, I think I explained clearly, so I hope you understand that.",
+      "zh": "我想已經解釋得很清楚，希望大家都理解。"
+    },
+    {
+      "start": 2353.8,
+      "end": 2356.8,
+      "en": "If you have any questions, please ask me.",
+      "zh": "有任何問題都可以問我。"
+    },
+    {
+      "start": 2356.8,
+      "end": 2358.8,
+      "en": "See you in the next video, guys.",
+      "zh": "各位，下支影片見。"
+    },
+    {
+      "start": 2358.8,
+      "end": 2359.8,
+      "en": "Bye-bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}

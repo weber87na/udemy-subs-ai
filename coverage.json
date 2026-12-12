@@ -80,10 +80,18 @@
       "cues": 15173,
       "durationSeconds": 72938.58299999996,
       "pending": []
+    },
+    {
+      "courseId": "6111783",
+      "title": "Ollama & Local LLMs: Fine-Tune, Deploy, Build Python AI Apps",
+      "videos": 60,
+      "translated": 60,
+      "articles": 0,
+      "cues": 8001
     }
   ],
-  "videos": 907,
-  "cues": 112685,
+  "videos": 967,
+  "cues": 120686,
   "translator": "Codex",
   "translationApiUsed": false
 }

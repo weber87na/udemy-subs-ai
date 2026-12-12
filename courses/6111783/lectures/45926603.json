@@ -1,0 +1,205 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45926603",
+  "title": "16 Use PromptTemplate and LLMChain",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "af25c61464ec04f09033a7f4e1004fd50c61e4dccb6b965bf9bed3ad21d472d0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.24,
+      "en": "Hello guys, welcome again. In this video we will learn how to use prompt template. We are",
+      "zh": "大家好，歡迎回來。這支影片要學習如何使用 PromptTemplate。"
+    },
+    {
+      "start": 7.24,
+      "end": 16.359,
+      "en": "creating prompt by using prompt template. And then to use this prompt which is model because",
+      "zh": "我們會用 PromptTemplate 建立提示詞，再把提示詞交給模型，因為"
+    },
+    {
+      "start": 16.359,
+      "end": 22.92,
+      "en": "we need to give our prompt to the model as a parameter to get the answer. To do that",
+      "zh": "要取得回答，就得將提示詞當作參數傳給模型。為了"
+    },
+    {
+      "start": 22.92,
+      "end": 32,
+      "en": "to combine model and prompt we will use this chain, LLAM chain. Let's see the code. Here",
+      "zh": "把模型與提示詞結合起來，我們會使用 LLMChain。來看看程式碼。"
+    },
+    {
+      "start": 32,
+      "end": 42.76,
+      "en": "again we have title and prompt for prompt we have text area and button. So here it looks",
+      "zh": "這裡一樣有標題，prompt 則有文字輸入區和按鈕，畫面上"
+    },
+    {
+      "start": 42.759,
+      "end": 56.32,
+      "en": "same. If button and prompt we are creating model here LLAM and OLLAMA model LLAMA 3.1. But",
+      "zh": "看起來相同。當 button 和 prompt 都成立時，在這裡建立 llm，使用 Ollama 的 Llama 3.1 模型。不過，"
+    },
+    {
+      "start": 56.32,
+      "end": 64.159,
+      "en": "here for prompt we are creating templates with a string here. We are writing like we are",
+      "zh": "這次的提示詞是透過字串範本建立的。我們在這裡寫下："
+    },
+    {
+      "start": 64.159,
+      "end": 71.879,
+      "en": "a helpful assistant. You have been as the following question. Here question we have. Please",
+      "zh": "「你是一位樂於助人的助理。有人向你提出以下問題。」這裡放 question。"
+    },
+    {
+      "start": 71.879,
+      "end": 79.879,
+      "en": "provide a detailed and thoughtful response. So you can detail this part. But here we just have",
+      "zh": "「請提供詳盡、經過思考的回答。」這一段可以自行寫得更詳細，不過目前"
+    },
+    {
+      "start": 79.879,
+      "end": 88.439,
+      "en": "one variable and it is question. Here we are creating prompt templates by using prompt template. Here",
+      "zh": "我們只有一個變數，就是 question。這裡用 PromptTemplate 建立提示詞範本。"
+    },
+    {
+      "start": 88.439,
+      "end": 95.87899999999999,
+      "en": "we imported it from blank chain prompt and we are importing LLAMA from blank chain",
+      "zh": "我們從 langchain.prompts 匯入它，並從 langchain.chains"
+    },
+    {
+      "start": 95.87899999999999,
+      "end": 106.78,
+      "en": "chains. After creating this template we are here it's a string and we are creating",
+      "zh": "匯入 LLMChain。建立完這個字串範本後，"
+    },
+    {
+      "start": 106.78,
+      "end": 115.15899999999999,
+      "en": "prompt template and we are giving two parameters. Template is this template and we have input",
+      "zh": "用它建立 PromptTemplate，並傳入兩個參數。template 就是這段範本，還有"
+    },
+    {
+      "start": 115.15899999999999,
+      "end": 123.64,
+      "en": "variables here and we just have one input variable. In the next video guys let's make another",
+      "zh": "input_variables，目前只有一個輸入變數。下一支影片，我們來做另一個"
+    },
+    {
+      "start": 123.64,
+      "end": 131.8,
+      "en": "small project which has more than one input variables. Here we just have one variable and it is",
+      "zh": "有多個輸入變數的小專案。這裡只有 question 這個變數，"
+    },
+    {
+      "start": 131.8,
+      "end": 141.879,
+      "en": "question and we wrote in the list. And now we have a one prompt template here and we have a model",
+      "zh": "我們把它放進串列裡。現在有一個提示詞範本，也有一個模型，"
+    },
+    {
+      "start": 141.96,
+      "end": 152.599,
+      "en": "here. So two, combine these two like two parts model ends this prompt we are using LLAM chain.",
+      "zh": "接著用 LLMChain 將模型與提示詞這兩個部分結合起來。"
+    },
+    {
+      "start": 153.56,
+      "end": 162.039,
+      "en": "So we are giving LLAM, the parameter here LLAM prompt is prompt template here.",
+      "zh": "傳入 llm 參數，也就是這裡的 llm；prompt 則使用這個 prompt_template。"
+    },
+    {
+      "start": 162.679,
+      "end": 172.75900000000001,
+      "en": "Now we are getting response from this chain now. Response will be chain run prompt.",
+      "zh": "現在透過這個 chain 取得回答，response 就是 chain.run(prompt) 的結果。"
+    },
+    {
+      "start": 174.75900000000001,
+      "end": 183.719,
+      "en": "And this prompt we are giving into that and this prompt first go to this question part",
+      "zh": "這裡傳入的 prompt 會先填到範本中的 question 位置，"
+    },
+    {
+      "start": 184.12,
+      "end": 192.599,
+      "en": "and then as a prompt we are giving this part into this model and this model answer",
+      "zh": "接著把這整段提示詞交給模型，模型會依照"
+    },
+    {
+      "start": 192.599,
+      "end": 201.4,
+      "en": "or prompt according to this one and response will be the result the answer. And we are writing",
+      "zh": "這個範本回答問題，response 就是最後的回答。我們再用 markdown"
+    },
+    {
+      "start": 201.4,
+      "end": 212.75900000000001,
+      "en": "this response with markdown. Let's see let's ask a question for example what is a shock wave.",
+      "zh": "將它顯示出來。試著問個問題，例如「什麼是震波？」"
+    },
+    {
+      "start": 222.12,
+      "end": 229.639,
+      "en": "Here as you can see we have detailed answer but what's the advantage of using this template?",
+      "zh": "各位可以看到，這裡有很詳盡的回答。不過，使用範本有什麼好處？"
+    },
+    {
+      "start": 229.639,
+      "end": 239.879,
+      "en": "For example you can change this part. You are a happy assistant. You have a extra following question. Please provide an detailed and thoughtful response.",
+      "zh": "例如，我們可以修改這段：「你是一位樂於助人的助理。有人向你提出以下問題，請提供詳盡、經過思考的回答。」"
+    },
+    {
+      "start": 241.399,
+      "end": 254.679,
+      "en": "For example response as a list list like with short items. For example I",
+      "zh": "再加上「請以串列形式作答，每個項目簡短一些」。例如，"
+    },
+    {
+      "start": 255.47899999999998,
+      "end": 262.92,
+      "en": "but wherever I ask I always want this answer will be list with short items. This is what I want.",
+      "zh": "無論問什麼，我都希望答案是每個項目簡短的串列，這就是我的需求。"
+    },
+    {
+      "start": 263,
+      "end": 283.08,
+      "en": "So I just write like this and then write the same what is a shock wave. Let's see the result.",
+      "zh": "所以只要這樣寫，再輸入同一個問題：「什麼是震波？」看看結果。"
+    },
+    {
+      "start": 284.039,
+      "end": 293.319,
+      "en": "Here as you can see now the result is different. So whatever I ask now answers always will be",
+      "zh": "各位可以看到，現在結果不同了。接下來不管我問什麼，回答都會是"
+    },
+    {
+      "start": 294.12,
+      "end": 305.719,
+      "en": "a list with these short items. Okay in the next video guys let's learn what happens",
+      "zh": "這種每個項目簡短的串列。下一支影片，我們來看看"
+    },
+    {
+      "start": 306.36,
+      "end": 314.44,
+      "en": "when we use several variables like this so we can make it more complex and useful.",
+      "zh": "使用多個變數時會怎樣，讓它變得更複雜、也更實用。"
+    },
+    {
+      "start": 314.92,
+      "end": 325.56,
+      "en": "If you have any questions please ask me see you in the next video. Bye bye.",
+      "zh": "有任何問題都可以問我，下支影片見，拜拜。"
+    }
+  ]
+}

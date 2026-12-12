@@ -1,0 +1,841 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55661637",
+  "title": "58 Language Practice App",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b183e6468f81fd35d26ef4c583bdb52f4319cbadf16d24137b8216d8916d9ff7",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.28,
+      "en": "Hello guys, welcome again. In this video guys, I want to introduce you one app which I created",
+      "zh": "大家好，歡迎回來。這支影片想介紹我製作的一個應用程式，"
+    },
+    {
+      "start": 6.28,
+      "end": 13.32,
+      "en": "to solve my own problem and I think it will be useful for you to first let me show you",
+      "zh": "用來解決自己的問題，我想對你們也會有用。先讓我說明"
+    },
+    {
+      "start": 13.32,
+      "end": 22.4,
+      "en": "the problem because now in this way you will understand you also can solve your own problem",
+      "zh": "問題，這樣你們也能理解，可以用 AI 解決自己的問題，"
+    },
+    {
+      "start": 22.4,
+      "end": 29.44,
+      "en": "by using AI and you can create your own tool and I will show you how I did it.",
+      "zh": "打造自己的工具。我會示範如何做到。"
+    },
+    {
+      "start": 29.44,
+      "end": 34.679,
+      "en": "You guys I am seeing this is the name of the course as you know and I can check reviews",
+      "zh": "各位，這裡是大家熟悉的課程名稱，我可以查看"
+    },
+    {
+      "start": 34.679,
+      "end": 42,
+      "en": "on the video that I am checking every day and to see your opinions about the course.",
+      "zh": "課程評論。我每天都看，了解大家的想法。"
+    },
+    {
+      "start": 42,
+      "end": 46.68,
+      "en": "And as you can see guys most of the reviews are good and for example very clear is to",
+      "zh": "可以看到，大部分評價都很好，例如「非常清楚，容易"
+    },
+    {
+      "start": 46.68,
+      "end": 54.76,
+      "en": "understand and as I understand guys most of you understood what I am teaching clearly",
+      "zh": "理解」。看起來多數人都能理解我教的內容，"
+    },
+    {
+      "start": 54.839,
+      "end": 63.199,
+      "en": "so you don't have any problem with understanding but I got a review from Alissa. He said many",
+      "zh": "沒有理解上的問題。不過我收到 Alissa 的一則評論，提到了"
+    },
+    {
+      "start": 63.199,
+      "end": 73.159,
+      "en": "things here first it's very constructive, critic and review so first I am taking him.",
+      "zh": "很多事情。首先這是很有建設性的批評與評論，我先謝謝他。"
+    },
+    {
+      "start": 73.159,
+      "end": 78.759,
+      "en": "He said very critical problem here for example chapter the video for chapter 50 is broken",
+      "zh": "他指出了一個很重要的問題，例如第 50 節的影片壞掉了，"
+    },
+    {
+      "start": 78.76,
+      "end": 85.76,
+      "en": "and I directly fixed it but the important thing is guys here the communication needs improvement.",
+      "zh": "我立即修好。但重點是這裡說「溝通需要改善」。"
+    },
+    {
+      "start": 85.76,
+      "end": 100,
+      "en": "Even if most of you understood me very clearly I really take this review seriously because",
+      "zh": "即使大部分人都聽得懂，我仍認真看待這個意見，因為"
+    },
+    {
+      "start": 100,
+      "end": 104.96000000000001,
+      "en": "now I am kind of have two different jobs one is Eudemia and one is Akademia I am doing",
+      "zh": "目前算是有兩份工作：一份是 Udemy，一份是學術研究。我正在讀"
+    },
+    {
+      "start": 104.959,
+      "end": 112.87899999999999,
+      "en": "PhD and communication for both of them very important because okay I can know many things",
+      "zh": "博士，兩者都很重視溝通。即使知道很多事情，"
+    },
+    {
+      "start": 112.87899999999999,
+      "end": 122.599,
+      "en": "but if I can't explain it very clearly what I know doesn't have any meaning so I need",
+      "zh": "若無法清楚解釋，這些知識也沒有意義，所以必須"
+    },
+    {
+      "start": 122.599,
+      "end": 129.12,
+      "en": "to improve it and but other also for example this is important because this is my directly",
+      "zh": "改善。這點特別重要，因為直接與我本身有關。"
+    },
+    {
+      "start": 129.12,
+      "end": 137.92000000000002,
+      "en": "with me and other reviews for example it's as I understand he also didn't like the structure",
+      "zh": "其他意見，例如我理解他也不喜歡課程的"
+    },
+    {
+      "start": 137.92000000000002,
+      "end": 148.599,
+      "en": "of the course because we are doing applications but I don't agree at that point with him because",
+      "zh": "結構，因為我們採用實作應用程式的方式，但這一點我不同意，"
+    },
+    {
+      "start": 148.599,
+      "end": 158.959,
+      "en": "most of you really like we are learning these libraries and how to use AI by doing applications",
+      "zh": "因為多數人很喜歡藉由製作應用程式學習程式庫與 AI。"
+    },
+    {
+      "start": 158.959,
+      "end": 167.75900000000001,
+      "en": "I think this is the core of the course and I also think this is the best way to learn so I",
+      "zh": "我認為這是課程核心，也是最好的學習方法。"
+    },
+    {
+      "start": 167.75900000000001,
+      "end": 178.48,
+      "en": "don't agree with the structure of the course but I agree I need to improve my communication skills which is English I am speaking right now.",
+      "zh": "所以對課程結構的看法不同，但同意需要改善溝通能力，也就是現在使用的英語。"
+    },
+    {
+      "start": 178.48,
+      "end": 183.92,
+      "en": "Later guys I thought how can I do it?",
+      "zh": "接著我想，該怎麼做？"
+    },
+    {
+      "start": 183.92,
+      "end": 194.76,
+      "en": "Can I create an app to improve my communication which is make me speak English more fluently?",
+      "zh": "能否建立一個應用程式，改善溝通，讓英語更流利？"
+    },
+    {
+      "start": 194.76,
+      "end": 201.36,
+      "en": "This is the problem and this is my target I will create an app and when I use that app",
+      "zh": "這就是問題，也是目標：建立一個應用程式，使用它後，"
+    },
+    {
+      "start": 201.36,
+      "end": 209.88,
+      "en": "my speaking English will be fluently and it also increases my vocabulary.",
+      "zh": "英語口說會更流利，也能增加字彙量。"
+    },
+    {
+      "start": 209.88,
+      "end": 218.72,
+      "en": "This is a tool guys I created here firstly you can choose the target language I hope you",
+      "zh": "這裡就是我做的工具。首先選目標語言，希望大家"
+    },
+    {
+      "start": 218.72,
+      "end": 226.72,
+      "en": "can see it make me make it bigger and I select many languages here if you are studying",
+      "zh": "看得到。我放大一點，加入了很多語言。如果你正在學"
+    },
+    {
+      "start": 226.719,
+      "end": 236.159,
+      "en": "other languages you can add and first guys let me show you here the code you can run",
+      "zh": "其他語言，也能新增。先看看程式碼，可以"
+    },
+    {
+      "start": 236.159,
+      "end": 243.159,
+      "en": "this code run this file guys with our tool now I hope all of you can run this tool on",
+      "zh": "使用我們的工具執行這個檔案。希望大家現在都能在"
+    },
+    {
+      "start": 243.159,
+      "end": 251.159,
+      "en": "your computer and this is the code and the file is file name is language practice stream",
+      "zh": "自己的電腦上執行工具。這就是程式碼，檔案名稱是 language_practice_streamlit.py。"
+    },
+    {
+      "start": 251.159,
+      "end": 258.159,
+      "en": "minutes.py and I will add this Python file as a resource you just copy this one and come",
+      "zh": "我會把 Python 檔案附作資源，複製這個指令，來到"
+    },
+    {
+      "start": 258.159,
+      "end": 269.199,
+      "en": "here and run it will open any stream page like this and guys I'm not also explaining",
+      "zh": "這裡執行，就會開啟像這樣的 Streamlit 頁面。現在也不逐一說明"
+    },
+    {
+      "start": 269.199,
+      "end": 276.04,
+      "en": "what's going on behind in the code now as you know in the code just select it and explain",
+      "zh": "程式碼背後的細節，因為大家知道，只要選取再按 Explain，"
+    },
+    {
+      "start": 276.04,
+      "end": 281.64,
+      "en": "you can learn what's going on and I'm sure all of you easily can understand because",
+      "zh": "就能學習它的運作。我相信你們很容易理解，"
+    },
+    {
+      "start": 281.64,
+      "end": 289.56,
+      "en": "nothing complex complicated things happening here all these libraries are building libraries",
+      "zh": "因為沒有很複雜的東西，使用的都是常見程式庫，"
+    },
+    {
+      "start": 289.56,
+      "end": 297.32,
+      "en": "maybe most of you already used in your projects in other projects and these are the libraries",
+      "zh": "也許多數人已在其他專案使用過。這些就是所用的程式庫，"
+    },
+    {
+      "start": 297.32,
+      "end": 302.96,
+      "en": "we are using you already know stream it and speech recognition as you can understand",
+      "zh": "大家已經知道 Streamlit。speech_recognition 從名稱就能理解，"
+    },
+    {
+      "start": 302.959,
+      "end": 309.399,
+      "en": "from the name when we are speaking it will understand and sound device we will you are we",
+      "zh": "我們說話時，它會辨識內容。sounddevice 用來"
+    },
+    {
+      "start": 309.399,
+      "end": 315.719,
+      "en": "are using it to play our sound I will show you request I'm sure all of you use it and",
+      "zh": "處理、播放聲音，稍後示範。requests 我想大家都用過。"
+    },
+    {
+      "start": 315.719,
+      "end": 328.879,
+      "en": "py tts guys here tts comes from text to speech so we will use it to create to listen the",
+      "zh": "這裡還有 pyttsx，TTS 代表 text-to-speech，"
+    },
+    {
+      "start": 328.879,
+      "end": 334.48,
+      "en": "sentence and we are using nampai here and you easily can understand what's going on",
+      "zh": "用來產生、聆聽句子的語音。另外也用到 NumPy，應該很容易理解。"
+    },
+    {
+      "start": 334.48,
+      "end": 342.079,
+      "en": "then let me show you let me introduce the application and you can add new features if you have",
+      "zh": "接著介紹應用程式。如果你也有這類問題，還能加入"
+    },
+    {
+      "start": 342.079,
+      "end": 351.12,
+      "en": "this kind of problem guys here we are choosing target language let me make it bigger again and we",
+      "zh": "新功能。這裡選目標語言，我再放大一點，"
+    },
+    {
+      "start": 351.12,
+      "end": 356.719,
+      "en": "also choose mother tongue for example here I choose Turkish and you can choose other languages here",
+      "zh": "也會選母語。例如我選土耳其語，你可以選其他語言。"
+    },
+    {
+      "start": 356.96,
+      "end": 366.24,
+      "en": "and when we choose guys and the app start you it will start with hell and here you will see the",
+      "zh": "選好後應用程式開始，會先從 Hello 開始，這裡會看到"
+    },
+    {
+      "start": 366.24,
+      "end": 373.68,
+      "en": "meaning of this sentence it will be sentence later the meaning of it's in your mother tongue it's",
+      "zh": "句子的母語意思，稍後會變成完整句子。"
+    },
+    {
+      "start": 373.68,
+      "end": 385.2,
+      "en": "merhaba in Turkish okay and here guys we will select the voice for example for each language",
+      "zh": "土耳其語是 merhaba。這裡也能選聲音，例如每種語言"
+    },
+    {
+      "start": 385.279,
+      "end": 398.24,
+      "en": "over there we have htt s like speaking voice here you can select one and here guys first let me",
+      "zh": "都有 TTS 朗讀聲音，可以從這裡選。先示範"
+    },
+    {
+      "start": 399.759,
+      "end": 407.199,
+      "en": "show you how it works here we will see it's sentence it will start with hello then we listen",
+      "zh": "如何使用。這裡顯示句子，開始是 Hello，接著聆聽。"
+    },
+    {
+      "start": 407.439,
+      "end": 419.439,
+      "en": "hello when we click on this listen button guys we are listening it and let me select this end",
+      "zh": "Hello。按 Listen 就會播放。我選另一個，"
+    },
+    {
+      "start": 419.439,
+      "end": 433.599,
+      "en": "view you can change the speaker hello hello and here we will listen this one and the main idea",
+      "zh": "可以更換朗讀者。Hello，Hello，這裡就能聽。主要想法是："
+    },
+    {
+      "start": 433.6,
+      "end": 441.2,
+      "en": "here speak it speak the sentence here and make the AI here we are using whisper and google",
+      "zh": "說出這裡的句子，讓 AI 辨識。這裡使用 Whisper 與 Google"
+    },
+    {
+      "start": 442,
+      "end": 451.68,
+      "en": "here speech recognition and I select whisper let me show it we are clicking on speak then it will",
+      "zh": "語音辨識，我選 Whisper。示範一下，按 Speak 後，"
+    },
+    {
+      "start": 451.68,
+      "end": 460.8,
+      "en": "change to stop and when we click on it we will start to speak when we finish we click on it again like this one hello",
+      "zh": "按鈕會變成 Stop。按下後開始說，說完再按一次，例如 Hello。"
+    },
+    {
+      "start": 467.28,
+      "end": 477.84000000000003,
+      "en": "here guys you can see and behind that we are using space library to find the similarity you all know",
+      "zh": "這裡能看到結果，背後用 spaCy 找相似度。大家都知道"
+    },
+    {
+      "start": 477.84000000000003,
+      "end": 487.439,
+      "en": "how we find that cosine similarity guys here we studied right later for example you also need to",
+      "zh": "如何計算餘弦相似度，前面學過。接著也需要"
+    },
+    {
+      "start": 487.439,
+      "end": 497.04,
+      "en": "memorize it like we are reading it while looking at the sentence but you also can try without seeing",
+      "zh": "記住句子。可以看著念，也能嘗試不看"
+    },
+    {
+      "start": 497.04,
+      "end": 505.759,
+      "en": "the sentence like when you click on hide it will we don't see that and click on speak again hello",
+      "zh": "句子，按 Hide 就會隱藏，再按 Speak：Hello。"
+    },
+    {
+      "start": 505.92,
+      "end": 520.24,
+      "en": "hello hello you guys you are saying because we are using whisper it's recognizing very quickly",
+      "zh": "Hello，Hello。可以看到，使用 Whisper 時辨識速度很快。"
+    },
+    {
+      "start": 521.279,
+      "end": 530.319,
+      "en": "let me show you how are you you guys as you can say hello this is the idea but the good thing is",
+      "zh": "再示範：How are you？各位可以看到 Hello。這就是基本概念，不過優點是"
+    },
+    {
+      "start": 530.8,
+      "end": 543.6,
+      "en": "behind we have 10 levels okay it starts with hello because everyone know hello here let me show you",
+      "zh": "背後有十個等級。從 Hello 開始，因為大家都認識它。這裡可以看到，"
+    },
+    {
+      "start": 543.6,
+      "end": 550.96,
+      "en": "now the level is one and simplest and 10 is the hardest one so how we change it first let's",
+      "zh": "目前等級一最簡單，十最難。如何切換？先"
+    },
+    {
+      "start": 551.04,
+      "end": 559.84,
+      "en": "we studied hello later guys we have three levels here three buttons if we want to keep",
+      "zh": "學過 Hello 之後，這裡有三個按鈕。如果要維持"
+    },
+    {
+      "start": 559.84,
+      "end": 570.56,
+      "en": "with this level which is one we are using same because we can't be easier then we click on same guys",
+      "zh": "第一級，就選 Same，因為已經不能更簡單。按 Same 後，"
+    },
+    {
+      "start": 571.519,
+      "end": 582.559,
+      "en": "behind we are using again Qn 3.5 and 9 billion parameter which is we are using we used before",
+      "zh": "背景仍然使用之前用過、講者所說的 Qwen 3.5、90 億參數模型。"
+    },
+    {
+      "start": 583.279,
+      "end": 589.039,
+      "en": "here guys as you can see in the level one we all the sentence are like greetings like good morning",
+      "zh": "可以看到，第一級的句子都是問候，例如 Good morning。"
+    },
+    {
+      "start": 589.36,
+      "end": 601.199,
+      "en": "let me click on same again how are you please a cup of tea nice to meet you",
+      "zh": "再按 Same：How are you、Please、A cup of tea、Nice to meet you，"
+    },
+    {
+      "start": 603.679,
+      "end": 611.759,
+      "en": "just this kind of sentence guys later and also I'm living in China guys I'm also study Chinese",
+      "zh": "都是這類句子。我住在中國，也正在學中文，"
+    },
+    {
+      "start": 611.759,
+      "end": 620.799,
+      "en": "and I did a different thing for Chinese maybe some of you know Chinese in Chinese guys we have",
+      "zh": "所以為中文做了一個不同設計。有些人可能知道，中文有"
+    },
+    {
+      "start": 620.799,
+      "end": 627.2,
+      "en": "opinions we have characters so without opinion if you are a foreigner you can't know how to read that",
+      "zh": "拼音與漢字。如果是外國人，沒有拼音就不知道怎麼念。"
+    },
+    {
+      "start": 627.919,
+      "end": 634.879,
+      "en": "so I use another library to which is pipe in you will see in the code with that's",
+      "zh": "因此我使用另一個程式庫 pypinyin，程式裡可以看到。"
+    },
+    {
+      "start": 635.759,
+      "end": 645.36,
+      "en": "library I'm showing the opinion over the characters here Ni Hao let me speak it Ni Hao",
+      "zh": "透過它，在漢字上方顯示拼音。例如你好，讓我說：你好。"
+    },
+    {
+      "start": 647.679,
+      "end": 657.12,
+      "en": "here as you can see it's a hundred percent okay let's keep with English guys and here as you can see",
+      "zh": "這裡可以看到是百分之百。好，繼續看英文，這裡也會"
+    },
+    {
+      "start": 657.12,
+      "end": 664.24,
+      "en": "we are also saving the sentences we studied like nice to meet you and say when I create a new",
+      "zh": "保存已經練習過的句子，例如 Nice to meet you。再產生新"
+    },
+    {
+      "start": 664.24,
+      "end": 672.56,
+      "en": "sentence I'm hungry and here this is the first level let me show you the second level in the",
+      "zh": "句子：I'm hungry。這是第一級。來看看第二級，"
+    },
+    {
+      "start": 672.56,
+      "end": 678.24,
+      "en": "second level guys the words and the grammar and the number of words in the sentence will be",
+      "zh": "第二級的用字、文法，以及句子裡的字數，"
+    },
+    {
+      "start": 679.6,
+      "end": 686.48,
+      "en": "like increase the number of words will increase and the difficulty of vocabulary is also",
+      "zh": "字數會增加，字彙的難度也會"
+    },
+    {
+      "start": 686.639,
+      "end": 696.159,
+      "en": "step by step and level two sentences like this like there is a bird on the tree then first we are",
+      "zh": "逐步提高。第二級像是 There is a bird on the tree。先"
+    },
+    {
+      "start": 696.159,
+      "end": 704.08,
+      "en": "listening it learn the bird on the tree after pronounce it and click on speak there is a bird on the tree",
+      "zh": "聽句子，學習 bird on the tree，再發音。按 Speak：There is a bird on the tree。"
+    },
+    {
+      "start": 704.4,
+      "end": 711.04,
+      "en": "here as you can see that's whisper direct understand us",
+      "zh": "可以看到，Whisper 直接理解了。"
+    },
+    {
+      "start": 713.68,
+      "end": 721.04,
+      "en": "Asia I mean you also can put rules if you want to make this like convert this app",
+      "zh": "你也可以加入規則。如果想把這個應用程式改成"
+    },
+    {
+      "start": 722.8,
+      "end": 730.64,
+      "en": "to earn money guys you also can improve it I just put it on the course you can for example",
+      "zh": "營利產品，也能改進。我只是先放在課程裡，例如"
+    },
+    {
+      "start": 731.279,
+      "end": 737.919,
+      "en": "instead of local model you can use a paid model and you can run it on cloud and you can",
+      "zh": "可以把本機模型換成付費模型，部署到雲端，"
+    },
+    {
+      "start": 737.919,
+      "end": 744,
+      "en": "see this kind of app I think it's very useful but you can you you need to add new features for",
+      "zh": "販售這類應用。我認為很實用，但需要加入新功能。"
+    },
+    {
+      "start": 744,
+      "end": 751.12,
+      "en": "example while adding these number of sentence because I don't want to cheat myself so I won't",
+      "zh": "例如這個已學句數，我不想欺騙自己，"
+    },
+    {
+      "start": 751.12,
+      "end": 759.84,
+      "en": "cheat myself so when I find gets similarity around a hundred I will create a new sentence and in",
+      "zh": "所以相似度接近百分之百後，才產生新句子，"
+    },
+    {
+      "start": 759.92,
+      "end": 767.759,
+      "en": "this way the number of sentence studied it will increase in my control but if you make a",
+      "zh": "讓已學數量增加，目前由我自己控制。但如果想做"
+    },
+    {
+      "start": 768.72,
+      "end": 779.2,
+      "en": "like score table you can put a condition in the code which when similarity is higher than",
+      "zh": "排行榜，也能在程式加一個條件：相似度高於"
+    },
+    {
+      "start": 779.2,
+      "end": 787.2,
+      "en": "9.2 or 9.5 this number is increased something like that you can find different ideas yes this is",
+      "zh": "講者所說的 9.2 或 9.5 時，數量才增加。可以想不同做法。"
+    },
+    {
+      "start": 787.2,
+      "end": 798.4,
+      "en": "the second level and let me create same and let me show you the harder levels guys this is the",
+      "zh": "這是第二級，再選 Same。接著示範較難的等級，這是"
+    },
+    {
+      "start": 798.4,
+      "end": 810.96,
+      "en": "third level I'm creating same again now it is the fourth level guys as you can see the words",
+      "zh": "第三級。再繼續，現在是第四級。可以看到詞彙"
+    },
+    {
+      "start": 811.68,
+      "end": 822.8,
+      "en": "are getting harder and the sentence getting longer here it was the fifth level",
+      "zh": "越來越難，句子也更長。剛才是第五級，"
+    },
+    {
+      "start": 823.279,
+      "end": 833.759,
+      "en": "6th level and this is the seventh level",
+      "zh": "第六級，現在是第七級，"
+    },
+    {
+      "start": 833.759,
+      "end": 839.12,
+      "en": "8th level",
+      "zh": "第八級，"
+    },
+    {
+      "start": 843.12,
+      "end": 844.319,
+      "en": "here 9th",
+      "zh": "這裡第九級，"
+    },
+    {
+      "start": 850.159,
+      "end": 850.639,
+      "en": "show",
+      "zh": "顯示，"
+    },
+    {
+      "start": 853.2,
+      "end": 853.679,
+      "en": "harder",
+      "zh": "再難一點。"
+    },
+    {
+      "start": 855.6,
+      "end": 860.72,
+      "en": "this is the hardest level guys and the good thing is because we are using local",
+      "zh": "這是最高難度。優點在於我們用的是本機"
+    },
+    {
+      "start": 860.879,
+      "end": 870.879,
+      "en": "era lab we can create new sentences infinitely so if you actually you also can use this one to",
+      "zh": "LLM，可以無限產生新句子。因此其實也能用來"
+    },
+    {
+      "start": 870.879,
+      "end": 877.759,
+      "en": "learn a new language from start because it will start with hello and new simple greetings so",
+      "zh": "從頭學一種新語言，從 Hello 與簡單問候開始，"
+    },
+    {
+      "start": 878.48,
+      "end": 886.639,
+      "en": "just stay level one longer time to understand and learn everything which greeting and",
+      "zh": "在第一級多待一段時間，理解並學會各種問候，"
+    },
+    {
+      "start": 886.72,
+      "end": 894.879,
+      "en": "increase level one level and study there around one or two months later increase it again and again",
+      "zh": "再升一級，在那裡練習一、兩個月後，再逐步升級。"
+    },
+    {
+      "start": 895.519,
+      "end": 902.399,
+      "en": "and in English guys here if you easily understand this kind of sentences here also I have some words",
+      "zh": "英文方面，如果能輕鬆理解這類句子，而這裡我也有"
+    },
+    {
+      "start": 902.399,
+      "end": 914.96,
+      "en": "which I don't know so my idea is just the idea of the tool is we need to then we click on speak",
+      "zh": "不認識的單字。工具的概念是：按 Speak 後，"
+    },
+    {
+      "start": 916.799,
+      "end": 931.279,
+      "en": "I will read this sentence and let AI understand every word clearly so the idea here if this AI",
+      "zh": "我要念出句子，讓 AI 清楚聽懂每個字。如果這個 AI"
+    },
+    {
+      "start": 932.48,
+      "end": 939.679,
+      "en": "switch recognition is really not not high quality even this AI tool can understand me we also",
+      "zh": "語音辨識並非品質非常高，連它都聽得懂，"
+    },
+    {
+      "start": 939.679,
+      "end": 951.439,
+      "en": "use this for here anybody can understand me so this is the logic first let's make AI understand us",
+      "zh": "那任何人應該也能聽懂我。所以先讓 AI 理解我們，"
+    },
+    {
+      "start": 951.439,
+      "end": 964.079,
+      "en": "if I can understand that clearly while saying these longer sentences other people can easily understand",
+      "zh": "如果念這些長句時 AI 能清楚理解，別人也會更容易"
+    },
+    {
+      "start": 964.72,
+      "end": 974.08,
+      "en": "me this is the idea I got guys and I make that I use that idea to create this application",
+      "zh": "聽懂。這是我的構想，並以此建立這個應用程式。"
+    },
+    {
+      "start": 974.96,
+      "end": 982.32,
+      "en": "I think it's useful so you can use this app to learn many different languages here as you can see",
+      "zh": "我認為很實用，可以用它學很多不同語言。"
+    },
+    {
+      "start": 982.32,
+      "end": 990.16,
+      "en": "you also can add new languages behind it we are using to know this forget this language",
+      "zh": "也能新增語言。背後要得知這些語言、取得翻譯，"
+    },
+    {
+      "start": 990.24,
+      "end": 997.439,
+      "en": "guys I've used again the same library we used before in the like subtitle",
+      "zh": "使用的是前面用過的同一個程式庫，像是字幕"
+    },
+    {
+      "start": 1001.6,
+      "end": 1011.12,
+      "en": "subtitle project in the previous video did that right yeah so from that library you can choose",
+      "zh": "專案，上一支影片不是做過了嗎？對，所以可以從那個程式庫選"
+    },
+    {
+      "start": 1011.2,
+      "end": 1018,
+      "en": "another languages if your target language is not here or mother tongue is not here",
+      "zh": "其他語言，如果這裡沒有你的目標語言或母語。"
+    },
+    {
+      "start": 1020.32,
+      "end": 1027.119,
+      "en": "I hope you like this I did just did this tool to myself and I decided to show the video to",
+      "zh": "希望大家喜歡。這原本只是為自己做的工具，後來決定錄影"
+    },
+    {
+      "start": 1027.119,
+      "end": 1038.319,
+      "en": "introduce to you I hear the logic is I want to show you here we are now we are in a new era so with AI",
+      "zh": "介紹。我想表達的是，現在進入新時代，有了 AI，"
+    },
+    {
+      "start": 1038.319,
+      "end": 1048.159,
+      "en": "we can solve our problems by ourselves so before for example if you want to learn English if you",
+      "zh": "可以自行解決問題。以前如果想學英文、"
+    },
+    {
+      "start": 1048.159,
+      "end": 1054.24,
+      "en": "want to improve English or other languages what we were doing we we are going to like play store or",
+      "zh": "改善英文或其他語言，我們會到 Play 商店，"
+    },
+    {
+      "start": 1055.039,
+      "end": 1062.639,
+      "en": "on the internet we are searching if there is any tool which suits me to improve my language or",
+      "zh": "或在網路上找適合自己的工具，改善語言能力，"
+    },
+    {
+      "start": 1063.2,
+      "end": 1072.32,
+      "en": "teach me what I want but now we don't have to do that we can create our own tool to solve our own",
+      "zh": "學習想學的內容。現在不必如此，可以製作自己的工具，解決自己的"
+    },
+    {
+      "start": 1072.32,
+      "end": 1080.88,
+      "en": "problem so to give you that idea guys I just shoot this video and I will share the code",
+      "zh": "問題。為了傳達這個概念才錄這支影片，也會分享程式碼。"
+    },
+    {
+      "start": 1082.4,
+      "end": 1089.2,
+      "en": "you can study on it and I think you easily understand what's going on here because",
+      "zh": "你們可以研究，應該很容易理解，"
+    },
+    {
+      "start": 1089.6,
+      "end": 1099.279,
+      "en": "all these codes we get with these similar things the logic is same guys just new code lines we have",
+      "zh": "因為這些程式碼的概念都和前面類似，只是新的程式碼。"
+    },
+    {
+      "start": 1099.279,
+      "end": 1112.24,
+      "en": "and in total we just have 1300 lines here and to study it just select lines here and click on",
+      "zh": "這裡總共大約 1,300 行，想研究就選取一些行，按"
+    },
+    {
+      "start": 1112.319,
+      "end": 1121.839,
+      "en": "explain and you will understand what's going on there here before we talked about how to use",
+      "zh": "Explain，便能理解。前面已經介紹過工具，"
+    },
+    {
+      "start": 1121.839,
+      "end": 1131.839,
+      "en": "tool guys so you can study in this way let me close it",
+      "zh": "可以這樣學習。先把它關掉。"
+    },
+    {
+      "start": 1132.399,
+      "end": 1145.279,
+      "en": "okay that's it and also guys I'm saving all these everything all these parameters behind",
+      "zh": "好，就是這樣。另外，背後也會保存所有"
+    },
+    {
+      "start": 1145.279,
+      "end": 1154.959,
+      "en": "for example English Turkish we studied 18 sentences right and now we are at a temp level of course",
+      "zh": "參數。例如英文、土耳其語這組，目前學過 18 句，現在是第十級。當然"
+    },
+    {
+      "start": 1154.96,
+      "end": 1162.319,
+      "en": "we will study we will use this app every day and for example let me close it here and let me close",
+      "zh": "每天都會繼續用這個應用程式。例如先關掉，"
+    },
+    {
+      "start": 1163.519,
+      "end": 1168.88,
+      "en": "stop it here also and now run it again",
+      "zh": "這裡也停止，再重新執行。"
+    },
+    {
+      "start": 1173.039,
+      "end": 1184.079,
+      "en": "it will remember when we choose target language English and mother tongue is Turkish for each couple guys we are saving this data here as you can see when I make it English Turkish",
+      "zh": "選擇目標語言英文、母語土耳其語時，它會記得；每組語言都會保存資料。"
+    },
+    {
+      "start": 1184.96,
+      "end": 1197.84,
+      "en": "now I am seeing the same sentence we studied before and here 18 and this speaker is also changed",
+      "zh": "這裡看到相同的舊句子，以及 18 這個數字，朗讀者也跟著變回"
+    },
+    {
+      "start": 1197.84,
+      "end": 1208.079,
+      "en": "because which we select different speaker and I just keep studying and when we go to next sentence",
+      "zh": "之前選擇的聲音。繼續練習，換下一句，"
+    },
+    {
+      "start": 1208.079,
+      "end": 1216.48,
+      "en": "everything saved again let me exit the app and tomorrow enter again we are starting what we state",
+      "zh": "所有內容又會保存。離開應用程式，明天再進來，就能從上次狀態開始。"
+    },
+    {
+      "start": 1218.799,
+      "end": 1227.039,
+      "en": "okay guys I hope you like it you like the idea and I wanted to show you now you are able to solve",
+      "zh": "希望大家喜歡這個工具與構想。我想讓你們看到，現在能夠"
+    },
+    {
+      "start": 1227.039,
+      "end": 1240.48,
+      "en": "your own problem by using AI by creating new tools okay maybe I probably will shoot new videos",
+      "zh": "用 AI 建立新工具，解決自己的問題。之後我可能會再錄新影片，"
+    },
+    {
+      "start": 1241.2,
+      "end": 1247.599,
+      "en": "when I'm changing and when I'm updating the course guys see you in the next video bye bye",
+      "zh": "在修改或更新課程時介紹。下支影片見，拜拜。"
+    }
+  ]
+}

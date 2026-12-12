@@ -1,0 +1,745 @@
+{
+  "courseId": "6111783",
+  "lectureId": "46051697",
+  "title": "24 Create Virtual Environment on Power Shell",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e3e4a6e78887cb78c0971267d822b8641f0b6389d566f7fe7014d3d9cb23ab5d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3,
+      "end": 7.08,
+      "en": "In this video, we will start to learn how to use Crayi.",
+      "zh": "這支影片開始學習如何使用 CrewAI，"
+    },
+    {
+      "start": 7.08,
+      "end": 14.16,
+      "en": "But before that, I want to show you how can we create virtual environment?",
+      "zh": "不過在此之前，我想先示範如何建立虛擬環境。"
+    },
+    {
+      "start": 14.16,
+      "end": 20.24,
+      "en": "First let me explain why we need virtual environment, because maybe you realize that when we",
+      "zh": "先說明為什麼需要虛擬環境。也許各位注意到，使用"
+    },
+    {
+      "start": 20.24,
+      "end": 28.92,
+      "en": "are installing with pip install library, we are installing many different packages.",
+      "zh": "pip install 安裝函式庫時，會一併安裝許多不同的套件。"
+    },
+    {
+      "start": 28.92,
+      "end": 37.48,
+      "en": "And after a while, if you install many different libraries, inside those libraries, they are",
+      "zh": "一段時間後，安裝了許多函式庫，它們可能"
+    },
+    {
+      "start": 37.48,
+      "end": 45.04,
+      "en": "using same package, but they are using different versions of the same package.",
+      "zh": "使用相同套件，卻要求該套件的不同版本。"
+    },
+    {
+      "start": 45.04,
+      "end": 51.48,
+      "en": "And because of that, these different packages, different versions, complete.",
+      "zh": "因此，這些不同版本就會互相衝突，"
+    },
+    {
+      "start": 51.48,
+      "end": 53.2,
+      "en": "And you will get error.",
+      "zh": "讓程式發生錯誤，"
+    },
+    {
+      "start": 53.2,
+      "end": 55.439,
+      "en": "And that's really annoying.",
+      "zh": "這真的很惱人。"
+    },
+    {
+      "start": 55.439,
+      "end": 64.799,
+      "en": "Because of that, if you are using like specifically with AI tools, because they need many packages,",
+      "zh": "所以，尤其在使用 AI 工具時，因為需要許多套件，"
+    },
+    {
+      "start": 64.799,
+      "end": 66.799,
+      "en": "you will face this kind of problem.",
+      "zh": "就可能碰到這類問題。"
+    },
+    {
+      "start": 66.799,
+      "end": 77.959,
+      "en": "I suggest you create a virtual environment and then install the necessary libraries into",
+      "zh": "我建議先建立虛擬環境，再把所需的函式庫"
+    },
+    {
+      "start": 77.959,
+      "end": 78.959,
+      "en": "that virtual environment.",
+      "zh": "安裝到該虛擬環境中。"
+    },
+    {
+      "start": 78.959,
+      "end": 80.64,
+      "en": "This is the logic.",
+      "zh": "這就是基本概念，"
+    },
+    {
+      "start": 80.64,
+      "end": 83.28,
+      "en": "And in this video, I will show you.",
+      "zh": "這支影片會示範給各位看。"
+    },
+    {
+      "start": 83.28,
+      "end": 85.76,
+      "en": "You know, I am using PyCharm.",
+      "zh": "各位知道，我使用 PyCharm。"
+    },
+    {
+      "start": 85.76,
+      "end": 89.76,
+      "en": "In PyCharm, you can see the folder here, the pad.",
+      "zh": "在 PyCharm 中，可以看到這裡的資料夾路徑。"
+    },
+    {
+      "start": 89.76,
+      "end": 100.47999999999999,
+      "en": "For example, my Python file inside C users after I want desktop X-Fail, and my Python file, itfail.py.",
+      "zh": "例如，我的 Python 檔案位於 C 槽使用者的桌面下，X-Foil 資料夾裡，檔案叫 xfoil.py。"
+    },
+    {
+      "start": 100.47999999999999,
+      "end": 103.719,
+      "en": "And the final folder is X-Fail.",
+      "zh": "最後一層資料夾是 X-Foil。"
+    },
+    {
+      "start": 103.719,
+      "end": 110.59899999999999,
+      "en": "And when I go there and click right, here I can see open in.",
+      "zh": "我到那裡按右鍵，就能看到 Open In，"
+    },
+    {
+      "start": 110.59899999999999,
+      "end": 115.959,
+      "en": "And then, here I can see open in terminal.",
+      "zh": "裡面有 Open in Terminal。"
+    },
+    {
+      "start": 115.959,
+      "end": 124.719,
+      "en": "When I click on it, I am opening a terminal here, local tool, and I can close other one.",
+      "zh": "點擊後，就會在這裡開啟一個本機終端機，另一個可以關閉。"
+    },
+    {
+      "start": 124.719,
+      "end": 130.919,
+      "en": "Here you can see ps.ps comes from PowerShell.",
+      "zh": "這裡看到的 PS 代表 PowerShell，"
+    },
+    {
+      "start": 130.919,
+      "end": 134.079,
+      "en": "And here I can see the pad.",
+      "zh": "這裡則顯示路徑。"
+    },
+    {
+      "start": 134.079,
+      "end": 140.079,
+      "en": "I created a file here.",
+      "zh": "我在這裡建立了一個檔案，"
+    },
+    {
+      "start": 140.07999999999998,
+      "end": 143.36,
+      "en": "I will share this file with you.",
+      "zh": "會分享給各位。"
+    },
+    {
+      "start": 143.36,
+      "end": 153.88,
+      "en": "First, to create a virtual environment, we are using this line, python.ms, here we is virtual, env environment.",
+      "zh": "首先，用這行建立虛擬環境：python -m venv。venv 就是 virtual environment 的縮寫。"
+    },
+    {
+      "start": 153.88,
+      "end": 157.32,
+      "en": "And my env is the name of the environment.",
+      "zh": "my_env 是環境的名稱，"
+    },
+    {
+      "start": 157.32,
+      "end": 159.07999999999998,
+      "en": "You can change this one.",
+      "zh": "這個部分可以自行修改，"
+    },
+    {
+      "start": 159.07999999999998,
+      "end": 161.48,
+      "en": "Like you also can say it hello.",
+      "zh": "例如也可以叫 hello，"
+    },
+    {
+      "start": 161.48,
+      "end": 166.84,
+      "en": "But the other part should be same.",
+      "zh": "但其他部分應該保持相同。"
+    },
+    {
+      "start": 166.84,
+      "end": 170.439,
+      "en": "And this is how we create a virtual environment.",
+      "zh": "這就是建立虛擬環境的方法。"
+    },
+    {
+      "start": 170.439,
+      "end": 179.159,
+      "en": "Then, if you are using PowerShell, if you are seeing this ps here, I faced a problem.",
+      "zh": "如果使用 PowerShell，像這裡顯示 PS，我曾遇到一個問題，"
+    },
+    {
+      "start": 179.159,
+      "end": 183.879,
+      "en": "So I found how to solve this problem.",
+      "zh": "後來找到了解法。"
+    },
+    {
+      "start": 183.879,
+      "end": 190.8,
+      "en": "You should copy this line and run it here.",
+      "zh": "需要把這一行複製下來，在這裡執行。"
+    },
+    {
+      "start": 190.8,
+      "end": 198,
+      "en": "After that, to activate the environment, we are using this line.",
+      "zh": "接著再用這一行啟用環境。"
+    },
+    {
+      "start": 198,
+      "end": 203.48,
+      "en": "I already created my environment and run this line.",
+      "zh": "我已經建立好 my_env，也執行過這一行。"
+    },
+    {
+      "start": 203.48,
+      "end": 206.84,
+      "en": "Without running this line, I face a problem.",
+      "zh": "如果不先執行它，我會遇到問題。"
+    },
+    {
+      "start": 206.84,
+      "end": 216.64,
+      "en": "You can try it without running this one, if you face any problem, just run this line.",
+      "zh": "各位也可以先不執行這行試試，如果遇到問題，再執行它。"
+    },
+    {
+      "start": 216.64,
+      "end": 220.36,
+      "en": "And then to activate it, let me just copy here.",
+      "zh": "接著來啟用環境，我先複製這裡。"
+    },
+    {
+      "start": 220.36,
+      "end": 228.48,
+      "en": "Because I am just seeing ps, I already have that my env, virtual environment.",
+      "zh": "目前只看到 PS，但其實已經建立好 my_env 虛擬環境。"
+    },
+    {
+      "start": 228.48,
+      "end": 230.16,
+      "en": "How can I see that?",
+      "zh": "怎麼知道呢？"
+    },
+    {
+      "start": 230.16,
+      "end": 234.88,
+      "en": "For example, here, the pet is this one, right, in x file.",
+      "zh": "例如，這裡的路徑位於 X-Foil，對吧？"
+    },
+    {
+      "start": 234.88,
+      "end": 242.88,
+      "en": "So when I go to x file folder, here, I can see my en folder.",
+      "zh": "所以進到 X-Foil 資料夾，就能看到 my_env 資料夾，"
+    },
+    {
+      "start": 242.88,
+      "end": 249.76,
+      "en": "And inside that, I have libraries, necessary libraries, which I installed before.",
+      "zh": "裡面有之前安裝過的必要函式庫。"
+    },
+    {
+      "start": 249.75900000000001,
+      "end": 258.759,
+      "en": "So after you run this first line, you will see my en folder.",
+      "zh": "執行第一行後，就會出現 my_env 資料夾。"
+    },
+    {
+      "start": 258.759,
+      "end": 269.36,
+      "en": "Okay, now, to activate it, we are using this third line.",
+      "zh": "好，現在用第三行啟用它。"
+    },
+    {
+      "start": 269.36,
+      "end": 271.8,
+      "en": "I copied it.",
+      "zh": "我複製下來，"
+    },
+    {
+      "start": 271.8,
+      "end": 277.48,
+      "en": "When I press enter, here, I hope you can see it clearly.",
+      "zh": "按 Enter 後，希望各位看得清楚，"
+    },
+    {
+      "start": 277.52,
+      "end": 281.6,
+      "en": "Now, I am seeing in green color, my enn.",
+      "zh": "現在可以看到綠色的 my_env，"
+    },
+    {
+      "start": 281.6,
+      "end": 287.759,
+      "en": "It means that now, we are inside that virtual environment.",
+      "zh": "表示目前已經進入這個虛擬環境。"
+    },
+    {
+      "start": 287.759,
+      "end": 292.56,
+      "en": "At this point, we don't have any library here.",
+      "zh": "此時環境裡還沒有任何函式庫。"
+    },
+    {
+      "start": 292.56,
+      "end": 297.439,
+      "en": "So in the next video, I will show you this project.",
+      "zh": "下一支影片，我會介紹這個專案，"
+    },
+    {
+      "start": 297.439,
+      "end": 303.879,
+      "en": "It's a simple project, which we use, and we are using local.",
+      "zh": "它是個簡單的專案，會透過"
+    },
+    {
+      "start": 303.92,
+      "end": 306.319,
+      "en": "All of my alarm, true, grew AI.",
+      "zh": "CrewAI 使用本機 Ollama 大型語言模型。"
+    },
+    {
+      "start": 306.319,
+      "end": 313.519,
+      "en": "So to use it, I suggest you in this video, just install these libraries here.",
+      "zh": "因此我建議這支影片先安裝這些函式庫。"
+    },
+    {
+      "start": 313.519,
+      "end": 316.04,
+      "en": "Pip install, stream it.",
+      "zh": "pip install streamlit，"
+    },
+    {
+      "start": 316.04,
+      "end": 317.079,
+      "en": "We are using stream it.",
+      "zh": "我們會使用 Streamlit，"
+    },
+    {
+      "start": 317.079,
+      "end": 319.199,
+      "en": "So you need to install it again.",
+      "zh": "所以需要重新安裝。"
+    },
+    {
+      "start": 319.199,
+      "end": 322.68,
+      "en": "Through AI, the chain community.",
+      "zh": "還有 crewai、langchain-community，"
+    },
+    {
+      "start": 322.68,
+      "end": 325.639,
+      "en": "We are using all of them.",
+      "zh": "這些都會用到。"
+    },
+    {
+      "start": 325.639,
+      "end": 330,
+      "en": "I also just copied this one and come here.",
+      "zh": "我也先把這一行複製下來，到這裡，"
+    },
+    {
+      "start": 330.04,
+      "end": 331.6,
+      "en": "Pip install packages.",
+      "zh": "用 pip install 安裝套件。"
+    },
+    {
+      "start": 331.6,
+      "end": 336.04,
+      "en": "And let's see, write this one here.",
+      "zh": "來看看，在這裡輸入這一行，"
+    },
+    {
+      "start": 336.04,
+      "end": 340.04,
+      "en": "Just copy from here and come.",
+      "zh": "直接從這裡複製過來，"
+    },
+    {
+      "start": 340.04,
+      "end": 340.959,
+      "en": "Press enter.",
+      "zh": "再按 Enter。"
+    },
+    {
+      "start": 342.959,
+      "end": 345.839,
+      "en": "Here, you can see I already installed all of them.",
+      "zh": "這裡可以看到，我已經安裝過所有套件，"
+    },
+    {
+      "start": 345.839,
+      "end": 348.6,
+      "en": "It will take a while.",
+      "zh": "安裝可能要花一點時間。"
+    },
+    {
+      "start": 348.6,
+      "end": 351.879,
+      "en": "Oh, I didn't install.",
+      "zh": "喔，原來還沒安裝。"
+    },
+    {
+      "start": 351.879,
+      "end": 353,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 353,
+      "end": 355.279,
+      "en": "But already it's working well for me.",
+      "zh": "不過，我這裡原本已經可以正常執行。"
+    },
+    {
+      "start": 355.279,
+      "end": 368.159,
+      "en": "After that, after we installed these libraries, necessary libraries, we are just running this",
+      "zh": "安裝好這些必要函式庫後，就用"
+    },
+    {
+      "start": 368.159,
+      "end": 373.559,
+      "en": "Python file by using streamit run file.py.",
+      "zh": "streamlit run file.py 執行 Python 檔。"
+    },
+    {
+      "start": 373.559,
+      "end": 376.479,
+      "en": "This is the Python file you are working on.",
+      "zh": "這個就是各位正在使用的 Python 檔案。"
+    },
+    {
+      "start": 386.279,
+      "end": 391.399,
+      "en": "Okay, it can take a while, but I already installed.",
+      "zh": "好，可能要花一點時間，不過我已經安裝過，"
+    },
+    {
+      "start": 391.399,
+      "end": 397.959,
+      "en": "So with control C, you can stop installing.",
+      "zh": "所以可以按 Ctrl+C 中止安裝。"
+    },
+    {
+      "start": 397.959,
+      "end": 403.159,
+      "en": "Now we are again inside the virtual environment.",
+      "zh": "現在一樣還在虛擬環境中，"
+    },
+    {
+      "start": 403.159,
+      "end": 409.319,
+      "en": "And now I want to open this streamit page.",
+      "zh": "我想開啟 Streamlit 頁面。"
+    },
+    {
+      "start": 409.319,
+      "end": 414.319,
+      "en": "So to do that, streamit run.",
+      "zh": "做法是輸入 streamlit run，"
+    },
+    {
+      "start": 414.319,
+      "end": 419.319,
+      "en": "Here for you.py.",
+      "zh": "再加上這裡的 Python 檔名，"
+    },
+    {
+      "start": 419.319,
+      "end": 422.319,
+      "en": "And press enter.",
+      "zh": "然後按 Enter。"
+    },
+    {
+      "start": 431.319,
+      "end": 436.319,
+      "en": "Here, for example, what is.",
+      "zh": "這裡，例如「什麼是……」"
+    },
+    {
+      "start": 436.319,
+      "end": 438.879,
+      "en": "Okay, we have a question.",
+      "zh": "好，我們有一個問題。"
+    },
+    {
+      "start": 438.879,
+      "end": 442.519,
+      "en": "In the next video, you will talk about it in detail.",
+      "zh": "下一支影片會詳細介紹，"
+    },
+    {
+      "start": 442.519,
+      "end": 445.839,
+      "en": "And we will get answer.",
+      "zh": "接著就會取得答案，"
+    },
+    {
+      "start": 445.839,
+      "end": 449.6,
+      "en": "Here as you can see.",
+      "zh": "各位可以在這裡看到。"
+    },
+    {
+      "start": 449.6,
+      "end": 453.839,
+      "en": "And that means these libraries installed very well.",
+      "zh": "這表示函式庫已經正確安裝。"
+    },
+    {
+      "start": 453.839,
+      "end": 461.199,
+      "en": "And to go out of this streamit page, again, we can use control C and stopping.",
+      "zh": "要離開 Streamlit 頁面，同樣可以用 Ctrl+C 停止。"
+    },
+    {
+      "start": 461.199,
+      "end": 464.399,
+      "en": "Now we still again.",
+      "zh": "現在仍然一樣，"
+    },
+    {
+      "start": 464.399,
+      "end": 467.399,
+      "en": "Now we have a virtual environment.",
+      "zh": "我們處於虛擬環境中。"
+    },
+    {
+      "start": 467.399,
+      "end": 476.399,
+      "en": "Now you want to, by the act to it, this virtual environment go outside of this virtual environment.",
+      "zh": "如果想停用這個虛擬環境，離開它，"
+    },
+    {
+      "start": 476.399,
+      "end": 480.399,
+      "en": "For example, you want to work with other virtual environments.",
+      "zh": "例如想改用其他虛擬環境，"
+    },
+    {
+      "start": 480.399,
+      "end": 483.399,
+      "en": "You can have as many as you want.",
+      "zh": "也可以建立任意多個環境。"
+    },
+    {
+      "start": 483.399,
+      "end": 484.399,
+      "en": "How to do that?",
+      "zh": "要怎麼做？"
+    },
+    {
+      "start": 484.399,
+      "end": 489.399,
+      "en": "Again, here I put that the act to it.",
+      "zh": "這裡也列出了 deactivate，"
+    },
+    {
+      "start": 489.399,
+      "end": 493.399,
+      "en": "We just use.",
+      "zh": "只要使用這個指令，"
+    },
+    {
+      "start": 493.399,
+      "end": 494.399,
+      "en": "Enter.",
+      "zh": "按 Enter。"
+    },
+    {
+      "start": 494.399,
+      "end": 497.399,
+      "en": "Here you can see now we are not using.",
+      "zh": "各位可以看到，現在沒有在使用，"
+    },
+    {
+      "start": 497.399,
+      "end": 500.399,
+      "en": "We are not seeing.",
+      "zh": "也看不到"
+    },
+    {
+      "start": 500.399,
+      "end": 501.399,
+      "en": "My end.",
+      "zh": "my_env"
+    },
+    {
+      "start": 501.399,
+      "end": 503.399,
+      "en": "We in green color.",
+      "zh": "這個綠色文字了，"
+    },
+    {
+      "start": 503.399,
+      "end": 505.399,
+      "en": "We are just seeing.",
+      "zh": "只看到"
+    },
+    {
+      "start": 505.399,
+      "end": 507.399,
+      "en": "PS PowerShell.",
+      "zh": "PS，也就是 PowerShell。"
+    },
+    {
+      "start": 507.399,
+      "end": 511.399,
+      "en": "Okay, so this is how can we create virtual environment.",
+      "zh": "好，這就是如何建立虛擬環境，"
+    },
+    {
+      "start": 511.399,
+      "end": 518.399,
+      "en": "And then how can we install a libraries in that virtual environment.",
+      "zh": "以及如何在該環境安裝函式庫，"
+    },
+    {
+      "start": 519.399,
+      "end": 523.399,
+      "en": "And how can we run the streamit in the virtual environment again.",
+      "zh": "如何在虛擬環境內執行 Streamlit，"
+    },
+    {
+      "start": 523.399,
+      "end": 525.399,
+      "en": "And how can we deactivate it?",
+      "zh": "還有如何停用環境。"
+    },
+    {
+      "start": 525.399,
+      "end": 527.399,
+      "en": "In this video we learn it.",
+      "zh": "這支影片學到的就是這些。"
+    },
+    {
+      "start": 527.399,
+      "end": 536.399,
+      "en": "I suggest you if you are working with big projects in which you need to use many different libraries.",
+      "zh": "我建議各位，如果在大型專案中需要使用許多不同的函式庫，"
+    },
+    {
+      "start": 536.399,
+      "end": 541.399,
+      "en": "It's better to use this virtual environment.",
+      "zh": "最好使用虛擬環境。"
+    },
+    {
+      "start": 541.399,
+      "end": 547.399,
+      "en": "Otherwise, it can be annoying because you need to add a new library.",
+      "zh": "否則，新增函式庫時很容易讓人煩惱，"
+    },
+    {
+      "start": 547.399,
+      "end": 549.399,
+      "en": "They will complete.",
+      "zh": "因為可能會產生衝突。"
+    },
+    {
+      "start": 549.399,
+      "end": 554.399,
+      "en": "For example, you use a library maybe six months ago.",
+      "zh": "例如，某個函式庫是六個月前使用的，"
+    },
+    {
+      "start": 554.399,
+      "end": 561.399,
+      "en": "So the new library is one package, complete six months before that's library is one package.",
+      "zh": "新函式庫的一個套件，可能與六個月前那個函式庫的套件互相衝突，"
+    },
+    {
+      "start": 561.399,
+      "end": 565.399,
+      "en": "So you will try to fix it again.",
+      "zh": "又得重新嘗試修復，"
+    },
+    {
+      "start": 565.399,
+      "end": 568.399,
+      "en": "It's really annoying.",
+      "zh": "真的很惱人。"
+    },
+    {
+      "start": 568.399,
+      "end": 570.399,
+      "en": "It's simplest way to solve this problem.",
+      "zh": "解決這個問題最簡單的方法，"
+    },
+    {
+      "start": 570.399,
+      "end": 574.399,
+      "en": "Just use using virtual environments.",
+      "zh": "就是使用虛擬環境。"
+    },
+    {
+      "start": 574.399,
+      "end": 576.399,
+      "en": "If you have any questions, please ask me.",
+      "zh": "有任何問題都可以問我。"
+    },
+    {
+      "start": 576.399,
+      "end": 577.399,
+      "en": "See you in the next video.",
+      "zh": "下支影片見。"
+    },
+    {
+      "start": 577.399,
+      "end": 578.399,
+      "en": "All right.",
+      "zh": "好。"
+    }
+  ]
+}

@@ -1,0 +1,6787 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55567849",
+  "title": "56 Create a Subtitle Generator Using the Local LLM-Assisted Coding Tool",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "68a6d8eff54cde07bf331086073f0146a40788e3de32f8878da2c4a2817a73eb",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.679,
+      "en": "Hello guys welcome again in this video guys we will use our tool to create an app which",
+      "zh": "大家好，歡迎回來。這支影片會用我們的工具建立一個應用程式，"
+    },
+    {
+      "start": 7.679,
+      "end": 14.839,
+      "en": "saw a real problem and we will it will solve one of my problem guys here let me show",
+      "zh": "解決實際問題，也就是我自己的問題。先示範給大家看。"
+    },
+    {
+      "start": 14.839,
+      "end": 20.32,
+      "en": "you first on new them guys when you are watching maybe some of you already using it you can",
+      "zh": "在 Udemy 看課時，可能有些人已經在使用，"
+    },
+    {
+      "start": 20.32,
+      "end": 28.359,
+      "en": "use captions here my core my this course has three captions here as you can see english",
+      "zh": "這裡可以開字幕。這門課目前有三種字幕，可以看到英文、"
+    },
+    {
+      "start": 28.359,
+      "end": 40.399,
+      "en": "Korean and Spanish but they are created automatically by UDME they are not high quality and as you can see",
+      "zh": "韓文與西班牙文，但都是 Udemy 自動產生，品質不高。"
+    },
+    {
+      "start": 40.399,
+      "end": 49.84,
+      "en": "we just have three but english is not my mother tongue and I am Turkish and I have Turkish",
+      "zh": "而且只有三種。英語不是我的母語，我是土耳其人，帶有土耳其"
+    },
+    {
+      "start": 49.84,
+      "end": 60.72,
+      "en": "accent so I think maybe some of you can't understand me clearly and easily and maybe somewhere",
+      "zh": "口音，所以有些人可能無法輕鬆聽懂我。另外也可能有人"
+    },
+    {
+      "start": 60.72,
+      "end": 68.96000000000001,
+      "en": "there are people and they are interested in this topic but they there is a language barrier",
+      "zh": "對主題有興趣，卻受到語言障礙影響。"
+    },
+    {
+      "start": 68.96000000000001,
+      "end": 77.68,
+      "en": "for example they are like Spanish and their English is not good and they because my course",
+      "zh": "例如西班牙人英文不太好，而課程"
+    },
+    {
+      "start": 77.68,
+      "end": 86.24,
+      "en": "doesn't have here it's Spanish for example it's his Italian so we don't have that language here",
+      "zh": "沒有他的語言。西班牙文有了，換個例子，例如義大利文就沒有。"
+    },
+    {
+      "start": 86.24,
+      "end": 96.84,
+      "en": "so because of that maybe some some of them don't buy this course so if I add most popular",
+      "zh": "因此他們可能不買這門課。如果加入常用"
+    },
+    {
+      "start": 96.84,
+      "end": 106,
+      "en": "language as subtitles guys it will increase the popularity of my course so this is one one real",
+      "zh": "語言的字幕，就能提高課程受歡迎的程度。這是一個實際"
+    },
+    {
+      "start": 106,
+      "end": 115.68,
+      "en": "problem so we will try to create an app which solve this problem and on UDME also we can easily",
+      "zh": "問題，我們會嘗試建立應用程式解決。在 Udemy 也能輕鬆"
+    },
+    {
+      "start": 115.68,
+      "end": 123.519,
+      "en": "for example if I create like Turkish subtitles just come here for if I have a subtitle",
+      "zh": "上傳，例如建立土耳其語字幕後，來到這裡。如果已經有這支影片的字幕，"
+    },
+    {
+      "start": 123.519,
+      "end": 134.4,
+      "en": "work for this video I just click here and choose that subtitle video so if I have Turkish subtitles",
+      "zh": "只要按這裡選擇字幕檔。所以如果課程每支影片都有土耳其語字幕，"
+    },
+    {
+      "start": 134.4,
+      "end": 142.159,
+      "en": "for each video in the course I easily just in a few minutes I can upload that so this is the",
+      "zh": "幾分鐘內就能全部上傳。這就是"
+    },
+    {
+      "start": 143.12,
+      "end": 154.879,
+      "en": "problem so how can I solve that what I want guys I will have a videos folder here at first I have",
+      "zh": "問題，要如何解決？我希望這裡有一個 videos 資料夾。"
+    },
+    {
+      "start": 154.879,
+      "end": 164.079,
+      "en": "two but we will start with this one for example in the course I thought I have more than 50 videos I",
+      "zh": "目前先放兩支影片，先從這支開始。例如課程有五十多支影片，"
+    },
+    {
+      "start": 164.079,
+      "end": 172,
+      "en": "will put all the videos here I'm talking about the last final version of the application we will create",
+      "zh": "會全部放在這裡。我現在描述的是最後要完成的應用程式。"
+    },
+    {
+      "start": 172.4,
+      "end": 182.079,
+      "en": "I hope you can achieve it I didn't do that before when we run the code once it will take",
+      "zh": "希望能做到，我之前還沒做過。執行一次程式，"
+    },
+    {
+      "start": 183.84,
+      "end": 195.68,
+      "en": "it will create subtitles for each of these videos and because we are using Python we can choose",
+      "zh": "就會替所有影片建立字幕。而且使用 Python，可以選擇"
+    },
+    {
+      "start": 195.68,
+      "end": 200.719,
+      "en": "most popular for the languages maybe 40 I think 40 is okay",
+      "zh": "最常用的語言，也許四十種，我覺得四十種可以。"
+    },
+    {
+      "start": 204.8,
+      "end": 215.439,
+      "en": "and this app also creates you will create another folder here like subtitles folder",
+      "zh": "應用程式會再建立一個資料夾，例如 subtitles，"
+    },
+    {
+      "start": 215.439,
+      "end": 222.07999999999998,
+      "en": "in subtitles folder we will have another for the folders their names will be languages like",
+      "zh": "subtitles 裡再依各種語言建立資料夾，"
+    },
+    {
+      "start": 222.16,
+      "end": 230.24,
+      "en": "English Spanish Italian it goes like this and for example in that English folder we will have",
+      "zh": "像英文、西班牙文、義大利文。英文資料夾裡會有"
+    },
+    {
+      "start": 231.6,
+      "end": 239.36,
+      "en": "subtitles for all videos English subtitles and in Turkish folder we will have all the Turkish",
+      "zh": "全部影片的英文字幕，土耳其語資料夾裡則有全部土耳其語"
+    },
+    {
+      "start": 241.04,
+      "end": 248.96,
+      "en": "subtitles so this is what we want guys this is our target so let's now let's talk about how we",
+      "zh": "字幕。這就是目標。現在來談如何"
+    },
+    {
+      "start": 249.04,
+      "end": 256.72,
+      "en": "solve it here it's our tool guys we will use whisper before we use this library I hope all of you",
+      "zh": "解決。這裡是我們的工具，會使用 Whisper。之前用過這個程式庫，希望大家"
+    },
+    {
+      "start": 256.72,
+      "end": 262.24,
+      "en": "still remember that when we are chatting with a video we use this one with this program we can",
+      "zh": "還記得。與影片對話時用過它，它能"
+    },
+    {
+      "start": 263.199,
+      "end": 272.96,
+      "en": "get transcript from the transcript of the video at the same time we also can create subtitles",
+      "zh": "取得影片逐字稿，同時也能"
+    },
+    {
+      "start": 272.959,
+      "end": 283.439,
+      "en": "by using this library and with base model guys one or two years before I use this one to create",
+      "zh": "用來產生字幕。一、兩年前，我曾用 base 模型"
+    },
+    {
+      "start": 283.439,
+      "end": 292.799,
+      "en": "subtitles of the video and with base model in each like we are it's created subtitles sentence by",
+      "zh": "製作影片字幕。它會逐句產生字幕，"
+    },
+    {
+      "start": 292.8,
+      "end": 302.879,
+      "en": "sentence in each time stamp we will just have one sentence why it's important we can easily",
+      "zh": "每個時間區段只有一句話。為什麼重要？因為能輕鬆"
+    },
+    {
+      "start": 304.16,
+      "end": 316.4,
+      "en": "discard that get those sentences one by one and in the main subtitles they will be English because",
+      "zh": "逐句取出內容。原始字幕會是英文，因為"
+    },
+    {
+      "start": 316.399,
+      "end": 325.519,
+      "en": "video is in English and we will translate those English sentences into target sentences for that",
+      "zh": "影片使用英語，再把英文句子翻成目標語言。為此，"
+    },
+    {
+      "start": 325.519,
+      "end": 334.879,
+      "en": "guys I created another second Python file here 2.py and first we will solve the translation here and",
+      "zh": "我建立了第二個 Python 檔案 2.py。先在這裡解決翻譯，"
+    },
+    {
+      "start": 334.879,
+      "end": 345.359,
+      "en": "we will use deep translator library before I did another app to teach English like learning language",
+      "zh": "使用 deep-translator。之前我做過另一個英文教學、語言學習應用程式，"
+    },
+    {
+      "start": 346.319,
+      "end": 351.84000000000003,
+      "en": "and at that time I tried many different libraries for dictionary guys and this is the best one I",
+      "zh": "當時試了很多字典類程式庫，這個最好，"
+    },
+    {
+      "start": 353.04,
+      "end": 361.439,
+      "en": "really suggest you to use this one so we will use it because online there are many different",
+      "zh": "非常推薦，所以會使用它。網路上雖然有很多"
+    },
+    {
+      "start": 362.24,
+      "end": 368.56,
+      "en": "dictionaries like libraries dictionary libraries but most of them are useless and they are not",
+      "zh": "字典、翻譯程式庫，但多數不太好用，"
+    },
+    {
+      "start": 368.56,
+      "end": 379.04,
+      "en": "working very well this one is pretty good first let's complete the first one just first",
+      "zh": "運作也不好，這個相當不錯。先完成第一部分，"
+    },
+    {
+      "start": 379.04,
+      "end": 392.639,
+      "en": "achieve to create English subtitles completely later understand how we can get most popular",
+      "zh": "成功產出完整英文字幕，再了解如何取得常用"
+    },
+    {
+      "start": 393.12,
+      "end": 410.159,
+      "en": "for most popular 50 or 40 languages and translate one sentence into 40 languages this is my plan",
+      "zh": "的五十種或四十種語言，把一句話翻成四十種語言。這是計畫，"
+    },
+    {
+      "start": 410.159,
+      "end": 422.479,
+      "en": "guys I hope you understand it now just let's try to use our tool to create that one so we will",
+      "zh": "希望大家理解。現在試著用我們的工具建立，"
+    },
+    {
+      "start": 422.48,
+      "end": 431.52,
+      "en": "start from simplest to hardest one first guys here we have a I have a video the first video of the",
+      "zh": "從簡單做到複雜。首先有一支影片，是課程第一支，"
+    },
+    {
+      "start": 432.24,
+      "end": 440.64,
+      "en": "course it is in that video I showed how we download allama to our computer so the name of the",
+      "zh": "裡面示範如何把 Ollama 下載到電腦，所以檔名是"
+    },
+    {
+      "start": 440.64,
+      "end": 450.64,
+      "en": "file is one download and use allama and here I clear chat guys and here these are",
+      "zh": "1 Download and Use Ollama。我先清空聊天紀錄，這兩行"
+    },
+    {
+      "start": 451.519,
+      "end": 462.399,
+      "en": "these two lines I have I have a video",
+      "zh": "提示詞是：「我有一支影片，"
+    },
+    {
+      "start": 462.399,
+      "end": 491.919,
+      "en": "you dot mp4 I want you to use whisper library and base model to create subtitles for",
+      "zh": "副檔名為 .mp4，請使用 Whisper 程式庫的 base 模型，"
+    },
+    {
+      "start": 493.12,
+      "end": 509.679,
+      "en": "this video I hope you can see it guys here it is a problem I have a video one download and use",
+      "zh": "替影片建立字幕。」希望大家看得清楚。這就是問題，有一支影片 1 Download and Use"
+    },
+    {
+      "start": 509.679,
+      "end": 520.24,
+      "en": "allama dot mp4 I want you to use whisper library and space model to create subtitles for this video",
+      "zh": "Ollama.mp4，請用 Whisper 與 base 模型替它產生字幕。"
+    },
+    {
+      "start": 520.32,
+      "end": 528.799,
+      "en": "and I'm directly sending it okay let's see if we have any problem or not",
+      "zh": "直接送出，看看有沒有問題。"
+    },
+    {
+      "start": 536.08,
+      "end": 546.159,
+      "en": "okay I just like it we are still using base model whisper and path to find the path",
+      "zh": "好，我先套用。仍然使用 Whisper base 模型，並使用 Path 找路徑。"
+    },
+    {
+      "start": 546.48,
+      "end": 562.799,
+      "en": "here we are checking if this file we have this video or not transcribe and description here we have",
+      "zh": "這裡檢查檔案是否存在，再做 transcribe，產生逐字稿。這裡還有"
+    },
+    {
+      "start": 562.879,
+      "end": 570.479,
+      "en": "4 more seconds okay let's see it working",
+      "zh": "四秒左右，看看能否執行。"
+    },
+    {
+      "start": 577.679,
+      "end": 584.24,
+      "en": "and it will be saved as output file where we define output",
+      "zh": "輸出會保存到我們定義的 output 檔案。"
+    },
+    {
+      "start": 592.9590000000001,
+      "end": 596.559,
+      "en": "oh we create",
+      "zh": "喔，已經建立了"
+    },
+    {
+      "start": 599.439,
+      "end": 607.519,
+      "en": "transcriptions here subtitles okay you guys as you can see we create subtitles",
+      "zh": "逐字稿，這裡是字幕。各位可以看到字幕已經產生，"
+    },
+    {
+      "start": 609.039,
+      "end": 619.12,
+      "en": "and it looks good hello guys welcome again in this video I will show you how can we download",
+      "zh": "看起來不錯。「大家好，歡迎回來，這支影片會示範如何下載"
+    },
+    {
+      "start": 619.519,
+      "end": 626.799,
+      "en": "allama here guys because it's a base model so it could understand allama but let's consider",
+      "zh": "Ollama。」雖然只是 base 模型，也辨識到了這個名稱。再比較"
+    },
+    {
+      "start": 627.519,
+      "end": 632.32,
+      "en": "compare with the current model in",
+      "zh": "目前 Udemy 上的字幕。"
+    },
+    {
+      "start": 636.72,
+      "end": 645.279,
+      "en": "you deme because you deme auto generate sub title so we can download here you can see guys",
+      "zh": "Udemy 會自動產生字幕，這裡可以下載。"
+    },
+    {
+      "start": 645.439,
+      "end": 657.6,
+      "en": "hello guys welcome again and here you can see after welcome again it's 2 seconds",
+      "zh": "可以看到「大家好，歡迎回來」，welcome again 後大約是兩秒，"
+    },
+    {
+      "start": 659.039,
+      "end": 668.319,
+      "en": "2.66 what about ours 2.85 and like times are also correct",
+      "zh": "2.66。我們的是 2.85，所以時間也正確。"
+    },
+    {
+      "start": 668.64,
+      "end": 674.4,
+      "en": "in this video I will show you how can we download",
+      "zh": "「這支影片會示範如何下載"
+    },
+    {
+      "start": 675.6,
+      "end": 685.44,
+      "en": "ee lamah here as you can see guys the ai uh with deme itself using is also not good",
+      "zh": "Ollama。」這裡能看到，Udemy 自己使用的 AI 也不太能"
+    },
+    {
+      "start": 686.64,
+      "end": 692.32,
+      "en": "to understand that allama because it says special word here and how can we use it",
+      "zh": "正確辨識 Ollama，因為是特殊詞彙。接著是「如何使用它」。"
+    },
+    {
+      "start": 692.32,
+      "end": 701.2,
+      "en": "here you can see guys here it just understood every time I'm saying allama here it understood",
+      "zh": "可以看到，我每次說 Ollama，這裡會辨識成"
+    },
+    {
+      "start": 701.2,
+      "end": 711.28,
+      "en": "lamah e lamah and here allama and here it should be allama.com and it's alarm.com it's",
+      "zh": "Llama、其他拼法，還有這裡。應該是 ollama.com，卻變成 alarm.com，"
+    },
+    {
+      "start": 712.079,
+      "end": 723.199,
+      "en": "meaningless and but here in our model we download allama it understood as allama",
+      "zh": "沒有意義。但我們的模型則把「下載 Ollama」辨識得較一致。"
+    },
+    {
+      "start": 725.36,
+      "end": 733.679,
+      "en": "how can we use it first just go to google and type here allama download and here you will see",
+      "zh": "「如何使用呢？先到 Google，輸入 Ollama download，就會看到"
+    },
+    {
+      "start": 734.159,
+      "end": 742.719,
+      "en": "allama.com okay guys allama is not correct but as you can see we have consistency so even if I just",
+      "zh": "ollama.com。」好，辨識結果仍不是完全正確，但至少比較一致。"
+    },
+    {
+      "start": 743.679,
+      "end": 752.9590000000001,
+      "en": "use these english subtitles on the you deme it will be better I will have better subtitles",
+      "zh": "即使只把這份英文字幕放到 Udemy，字幕品質"
+    },
+    {
+      "start": 752.9590000000001,
+      "end": 760,
+      "en": "on you deme and the most important thing guys as you can see here we have sentence",
+      "zh": "也會更好。更重要的是，每個區段都是一句一句的，"
+    },
+    {
+      "start": 760.639,
+      "end": 768.96,
+      "en": "sentence so we can easily get these sentences and translate them into the",
+      "zh": "所以能輕鬆取出句子，再翻譯成"
+    },
+    {
+      "start": 769.28,
+      "end": 785.92,
+      "en": "targets language and it is working very well but now it's also writing here transcription",
+      "zh": "目標語言。運作很好。但現在也會把逐字稿"
+    },
+    {
+      "start": 786.48,
+      "end": 794.24,
+      "en": "on output as a result but we don't want to see this so we don't need that one",
+      "zh": "列印到執行結果，而我們不需要看到，所以可以拿掉。"
+    },
+    {
+      "start": 794.48,
+      "end": 805.279,
+      "en": "now actually here let me",
+      "zh": "現在讓我"
+    },
+    {
+      "start": 806.079,
+      "end": 814.319,
+      "en": "what obstacles file is good",
+      "zh": "輸入：輸出的字幕檔很好，"
+    },
+    {
+      "start": 814.32,
+      "end": 828.52,
+      "en": "However, we are also printing transcription.",
+      "zh": "不過也列印了逐字稿，"
+    },
+    {
+      "start": 828.519,
+      "end": 846.519,
+      "en": "We don't need to print it.",
+      "zh": "不必印出來，"
+    },
+    {
+      "start": 846.519,
+      "end": 853.519,
+      "en": "Just create subtitles.",
+      "zh": "只需建立字幕。"
+    },
+    {
+      "start": 854.519,
+      "end": 867.519,
+      "en": "We don't need to print it because we will improve the application.",
+      "zh": "因為接下來還要改善應用程式，不需要印出逐字稿。"
+    },
+    {
+      "start": 867.519,
+      "end": 874.519,
+      "en": "As you can see, we are actually very useful to learn.",
+      "zh": "可以看到，這個工具也很適合學習。"
+    },
+    {
+      "start": 875.519,
+      "end": 882.519,
+      "en": "Here you easily can understand with this part, here you can see the print result text.",
+      "zh": "這一部分很容易理解，這裡是 print result text。"
+    },
+    {
+      "start": 882.519,
+      "end": 885.519,
+      "en": "Here we are printing the transcription.",
+      "zh": "就是這裡在列印逐字稿，"
+    },
+    {
+      "start": 885.519,
+      "end": 892.519,
+      "en": "And we are discarding it.",
+      "zh": "把它移除。"
+    },
+    {
+      "start": 892.519,
+      "end": 895.519,
+      "en": "Apply, more change.",
+      "zh": "按 Apply Merged Changes。"
+    },
+    {
+      "start": 895.519,
+      "end": 898.519,
+      "en": "Let's run.",
+      "zh": "執行。"
+    },
+    {
+      "start": 905.519,
+      "end": 918.519,
+      "en": "Here, subtitles save to subtitles as RT.",
+      "zh": "這裡顯示字幕保存到 subtitles.srt。"
+    },
+    {
+      "start": 919.519,
+      "end": 925.519,
+      "en": "Let's try.",
+      "zh": "試試看。"
+    },
+    {
+      "start": 925.519,
+      "end": 936.519,
+      "en": "Here we have WebVT on subtitles from UDME.",
+      "zh": "Udemy 原有字幕是 WebVTT。"
+    },
+    {
+      "start": 937.519,
+      "end": 951.519,
+      "en": "Let's see, can we upload this SRT?",
+      "zh": "看看能不能上傳這個 SRT。"
+    },
+    {
+      "start": 951.519,
+      "end": 962.519,
+      "en": "Oh, we can see it.",
+      "zh": "喔，看到了。"
+    },
+    {
+      "start": 962.519,
+      "end": 969.519,
+      "en": "Why is that?",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 969.519,
+      "end": 980.519,
+      "en": "It seems we can upload a SRT file to UDME.",
+      "zh": "看起來可以把 SRT 上傳到 Udemy。"
+    },
+    {
+      "start": 980.519,
+      "end": 982.519,
+      "en": "Let me check it again.",
+      "zh": "再檢查一次。"
+    },
+    {
+      "start": 982.519,
+      "end": 985.519,
+      "en": "We are in the same folder here.",
+      "zh": "目前位於相同資料夾。"
+    },
+    {
+      "start": 985.519,
+      "end": 988.519,
+      "en": "No.",
+      "zh": "不行。"
+    },
+    {
+      "start": 988.519,
+      "end": 994.519,
+      "en": "What kind of file we need?",
+      "zh": "需要哪種檔案？"
+    },
+    {
+      "start": 994.519,
+      "end": 999.519,
+      "en": "It seems it's a VTT file.",
+      "zh": "看起來需要 VTT 檔，"
+    },
+    {
+      "start": 999.519,
+      "end": 1005.519,
+      "en": "WebVTT.",
+      "zh": "WebVTT。"
+    },
+    {
+      "start": 1005.519,
+      "end": 1008.519,
+      "en": "That comes from there.",
+      "zh": "這個名稱就是這樣來的。"
+    },
+    {
+      "start": 1008.519,
+      "end": 1017.519,
+      "en": "Try to make a VTT file.",
+      "zh": "試著建立 VTT 檔。"
+    },
+    {
+      "start": 1017.519,
+      "end": 1037.519,
+      "en": "Can you change the type of subtitle file to VTT file?",
+      "zh": "「可以把字幕檔類型改成 VTT 嗎？」"
+    },
+    {
+      "start": 1037.519,
+      "end": 1057.519,
+      "en": "Where we are changing it, SRT, VTT formats.",
+      "zh": "這裡把 SRT 改為 VTT 格式，"
+    },
+    {
+      "start": 1057.519,
+      "end": 1058.519,
+      "en": "WebVTT.",
+      "zh": "WebVTT。"
+    },
+    {
+      "start": 1058.519,
+      "end": 1068.519,
+      "en": "We also have another type of VTT file.",
+      "zh": "我們還有另一種 VTT 類型。"
+    },
+    {
+      "start": 1068.519,
+      "end": 1073.519,
+      "en": "Let's apply it and run the code.",
+      "zh": "套用，再執行程式。"
+    },
+    {
+      "start": 1073.519,
+      "end": 1089.519,
+      "en": "And just delete this one.",
+      "zh": "先把這個刪除。"
+    },
+    {
+      "start": 1089.519,
+      "end": 1096.519,
+      "en": "Okay, subtitles with it here.",
+      "zh": "好，這裡有字幕 VTT，"
+    },
+    {
+      "start": 1096.519,
+      "end": 1106.519,
+      "en": "We have it not bad.",
+      "zh": "已經有了，不錯。"
+    },
+    {
+      "start": 1106.519,
+      "end": 1111.519,
+      "en": "WebVTT kind of captions.",
+      "zh": "WebVTT 類型的字幕。"
+    },
+    {
+      "start": 1111.519,
+      "end": 1113.519,
+      "en": "Okay, here as you can see.",
+      "zh": "這裡可以看到，"
+    },
+    {
+      "start": 1113.519,
+      "end": 1115.519,
+      "en": "Now we have WebVTT.",
+      "zh": "現在有 WebVTT。"
+    },
+    {
+      "start": 1115.519,
+      "end": 1116.519,
+      "en": "Hello guys, welcome again.",
+      "zh": "「大家好，歡迎回來。」"
+    },
+    {
+      "start": 1116.519,
+      "end": 1118.519,
+      "en": "It goes like this.",
+      "zh": "就像這樣。"
+    },
+    {
+      "start": 1118.519,
+      "end": 1129.519,
+      "en": "And now we try to upload.",
+      "zh": "現在再試著上傳。"
+    },
+    {
+      "start": 1129.519,
+      "end": 1131.519,
+      "en": "Okay, here you guys.",
+      "zh": "好，各位，這裡。"
+    },
+    {
+      "start": 1131.519,
+      "end": 1134.519,
+      "en": "I hope now you can see it extra large.",
+      "zh": "希望現在放大後看得清楚。"
+    },
+    {
+      "start": 1134.519,
+      "end": 1139.519,
+      "en": "Now we are seeing subtitles with it here.",
+      "zh": "已經看到這個字幕 VTT，"
+    },
+    {
+      "start": 1139.519,
+      "end": 1143.519,
+      "en": "Now we can easily upload it.",
+      "zh": "可以輕鬆上傳。"
+    },
+    {
+      "start": 1143.519,
+      "end": 1148.519,
+      "en": "Okay, it's working.",
+      "zh": "好，能用了。"
+    },
+    {
+      "start": 1148.519,
+      "end": 1156.519,
+      "en": "So now we will create all the subtitles in VTT format.",
+      "zh": "所以之後全部字幕都建立成 VTT 格式。"
+    },
+    {
+      "start": 1156.519,
+      "end": 1161.519,
+      "en": "Now we achieve the most basic thing.",
+      "zh": "現在完成了最基本的一步，"
+    },
+    {
+      "start": 1161.519,
+      "end": 1168.519,
+      "en": "Let's make it a further.",
+      "zh": "再進一步。"
+    },
+    {
+      "start": 1169.519,
+      "end": 1178.519,
+      "en": "Hey guys, as you can see, when we create a subtitle,",
+      "zh": "各位，現在建立字幕時，"
+    },
+    {
+      "start": 1178.519,
+      "end": 1182.519,
+      "en": "we are saving that subtitle in the same folder.",
+      "zh": "會把字幕保存在相同資料夾，"
+    },
+    {
+      "start": 1182.519,
+      "end": 1183.519,
+      "en": "So it's not acceptable.",
+      "zh": "這樣不太適合。"
+    },
+    {
+      "start": 1183.519,
+      "end": 1188.519,
+      "en": "We need to create two like folder trees.",
+      "zh": "需要建立兩層資料夾結構。"
+    },
+    {
+      "start": 1188.519,
+      "end": 1190.519,
+      "en": "First one is subtitles.",
+      "zh": "首先是 subtitles，"
+    },
+    {
+      "start": 1190.519,
+      "end": 1197.519,
+      "en": "And then it will be English folder there.",
+      "zh": "裡面再放 English 資料夾。"
+    },
+    {
+      "start": 1197.519,
+      "end": 1203.519,
+      "en": "So we also can make the model guys.",
+      "zh": "也可以讓模型來做，"
+    },
+    {
+      "start": 1203.519,
+      "end": 1207.519,
+      "en": "With Python code, we can create folders.",
+      "zh": "Python 程式能建立資料夾，"
+    },
+    {
+      "start": 1207.519,
+      "end": 1211.519,
+      "en": "But it will make the code much more complicated.",
+      "zh": "但程式碼會更複雜。"
+    },
+    {
+      "start": 1211.519,
+      "end": 1218.519,
+      "en": "So let's do it by ourselves.",
+      "zh": "所以不如自己做。"
+    },
+    {
+      "start": 1218.519,
+      "end": 1224.519,
+      "en": "But here also our target is to evaluate the tool, right?",
+      "zh": "不過這裡的目標也是評估工具能力，對吧？"
+    },
+    {
+      "start": 1224.519,
+      "end": 1228.519,
+      "en": "So let's make the model do that.",
+      "zh": "因此還是讓模型完成，"
+    },
+    {
+      "start": 1228.519,
+      "end": 1233.519,
+      "en": "Otherwise, it doesn't have any meaning.",
+      "zh": "否則就失去測試意義。"
+    },
+    {
+      "start": 1233.519,
+      "end": 1238.519,
+      "en": "Okay, we will have a tool and that tool will be very useful for me.",
+      "zh": "好，我們想做出對我很實用的工具，"
+    },
+    {
+      "start": 1238.519,
+      "end": 1246.519,
+      "en": "But here actually for this course, we are evaluating the capability of this tool.",
+      "zh": "但這門課這一部分，實際上是在評估工具的能力。"
+    },
+    {
+      "start": 1246.519,
+      "end": 1251.519,
+      "en": "So what we want, then we create this subtitle's VTT file.",
+      "zh": "所以建立字幕 VTT 檔案時，"
+    },
+    {
+      "start": 1251.519,
+      "end": 1258.519,
+      "en": "We don't want to just save it on the same directory with this Python file.",
+      "zh": "不要和這個 Python 檔直接放在相同目錄，"
+    },
+    {
+      "start": 1258.519,
+      "end": 1270.519,
+      "en": "Into subtitles folder and in that subtitle's folder, we will have that English folder.",
+      "zh": "而是放到 subtitles，裡面再有 English 資料夾。"
+    },
+    {
+      "start": 1270.519,
+      "end": 1280.519,
+      "en": "But before that, let's change the name of the file.",
+      "zh": "但在那之前，先改檔名。"
+    },
+    {
+      "start": 1280.519,
+      "end": 1285.519,
+      "en": "Because subtitles.vTT is not clear.",
+      "zh": "因為 subtitles.vtt 不夠清楚，"
+    },
+    {
+      "start": 1285.519,
+      "end": 1297.519,
+      "en": "Just name the file width, name of the video file,",
+      "zh": "用影片檔名稱命名，"
+    },
+    {
+      "start": 1297.519,
+      "end": 1303.519,
+      "en": "plus a tray, and the language.",
+      "zh": "加上一個連字號，再加語言。"
+    },
+    {
+      "start": 1303.519,
+      "end": 1308.519,
+      "en": "And here it will be English.",
+      "zh": "這裡就是 English。"
+    },
+    {
+      "start": 1308.519,
+      "end": 1329.519,
+      "en": "And now we are saving subtitles file as let me copy from here.",
+      "zh": "現在要把字幕存成這樣，我從這裡複製。"
+    },
+    {
+      "start": 1329.519,
+      "end": 1335.519,
+      "en": "But it is not clear.",
+      "zh": "但這樣不夠清楚。"
+    },
+    {
+      "start": 1335.519,
+      "end": 1353.519,
+      "en": "I want you to name it as a name of the video,",
+      "zh": "我希望用影片名稱，"
+    },
+    {
+      "start": 1353.519,
+      "end": 1368.519,
+      "en": "your symmetry and English.",
+      "zh": "接一個連字號和 English，"
+    },
+    {
+      "start": 1368.519,
+      "end": 1376.519,
+      "en": "So VTT.",
+      "zh": "再加 .vtt。"
+    },
+    {
+      "start": 1376.519,
+      "end": 1380.519,
+      "en": "Okay, so I clearly told the tool.",
+      "zh": "好，已經清楚告訴工具。"
+    },
+    {
+      "start": 1380.519,
+      "end": 1385.519,
+      "en": "Now we are saving subtitles as subtitles with it.",
+      "zh": "現在字幕原本存成 subtitles.vtt，"
+    },
+    {
+      "start": 1385.519,
+      "end": 1390.519,
+      "en": "Just change it to here.",
+      "zh": "改成這裡的形式。"
+    },
+    {
+      "start": 1390.519,
+      "end": 1392.519,
+      "en": "It's changing.",
+      "zh": "它正在修改。"
+    },
+    {
+      "start": 1392.519,
+      "end": 1394.519,
+      "en": "Oops, don't run.",
+      "zh": "哎呀，先別執行，"
+    },
+    {
+      "start": 1394.519,
+      "end": 1398.519,
+      "en": "I forgot to merge it.",
+      "zh": "忘記套用合併了。"
+    },
+    {
+      "start": 1398.519,
+      "end": 1418.519,
+      "en": "Let me tell you.",
+      "zh": "示範一下。"
+    },
+    {
+      "start": 1418.519,
+      "end": 1422.519,
+      "en": "Okay, subtitles saved to one download.",
+      "zh": "好，字幕保存為 1 Download"
+    },
+    {
+      "start": 1422.519,
+      "end": 1424.519,
+      "en": "And use all of my guys.",
+      "zh": "and Use Ollama，"
+    },
+    {
+      "start": 1424.519,
+      "end": 1426.519,
+      "en": "It is the name of the video.",
+      "zh": "也就是影片名稱，"
+    },
+    {
+      "start": 1426.519,
+      "end": 1429.519,
+      "en": "And symmetry, English.vTT.",
+      "zh": "加上連字號與 English.vtt。"
+    },
+    {
+      "start": 1429.519,
+      "end": 1432.519,
+      "en": "Let's see if we have that.",
+      "zh": "看看有沒有這個檔案。"
+    },
+    {
+      "start": 1432.519,
+      "end": 1435.519,
+      "en": "You guys, we have that file.",
+      "zh": "各位，檔案已經有了，"
+    },
+    {
+      "start": 1435.519,
+      "end": 1439.519,
+      "en": "It's same.",
+      "zh": "內容相同。"
+    },
+    {
+      "start": 1439.519,
+      "end": 1453.519,
+      "en": "Okay, now...",
+      "zh": "好，接著，"
+    },
+    {
+      "start": 1454.519,
+      "end": 1456.519,
+      "en": "Just go step by step guys.",
+      "zh": "一步一步來。"
+    },
+    {
+      "start": 1456.519,
+      "end": 1466.519,
+      "en": "First, let the model create a subtitles folder and in that folder,",
+      "zh": "先讓模型建立 subtitles 資料夾，把這個"
+    },
+    {
+      "start": 1466.519,
+      "end": 1471.519,
+      "en": "we are putting this file.",
+      "zh": "檔案放進去。"
+    },
+    {
+      "start": 1472.519,
+      "end": 1489.519,
+      "en": "Now we are saving the file in the same like folder we can use.",
+      "zh": "目前檔案保存在相同資料夾，我們可以說，"
+    },
+    {
+      "start": 1490.519,
+      "end": 1504.519,
+      "en": "I want you to save the title file into...",
+      "zh": "「請把字幕檔保存到"
+    },
+    {
+      "start": 1504.519,
+      "end": 1509.519,
+      "en": "But we can name it subtitles.",
+      "zh": "名為 subtitles 的"
+    },
+    {
+      "start": 1509.519,
+      "end": 1513.519,
+      "en": "Titles folder.",
+      "zh": "資料夾。"
+    },
+    {
+      "start": 1513.519,
+      "end": 1524.519,
+      "en": "If there is no folder, you create one.",
+      "zh": "如果資料夾不存在，就建立。」"
+    },
+    {
+      "start": 1524.519,
+      "end": 1525.519,
+      "en": "Okay, so with Python.",
+      "zh": "好，透過 Python"
+    },
+    {
+      "start": 1525.519,
+      "end": 1527.519,
+      "en": "We can create folder also.",
+      "zh": "也能建立資料夾。"
+    },
+    {
+      "start": 1527.519,
+      "end": 1536.519,
+      "en": "So here, just to test the limit, of course we can easily create a folder and just write it here.",
+      "zh": "這裡是在測試極限，當然可以輕鬆自己建一個，再把路徑寫進去，"
+    },
+    {
+      "start": 1536.519,
+      "end": 1538.519,
+      "en": "It is easier.",
+      "zh": "那樣更容易。"
+    },
+    {
+      "start": 1538.519,
+      "end": 1550.519,
+      "en": "But here, let's see, without any error, can it successfully achieve that?",
+      "zh": "但這裡想看看，模型能否不出錯地完成。"
+    },
+    {
+      "start": 1550.519,
+      "end": 1551.519,
+      "en": "Let's send it.",
+      "zh": "送出。"
+    },
+    {
+      "start": 1551.519,
+      "end": 1557.519,
+      "en": "Now we are saving the file in the folder.",
+      "zh": "現在要把檔案存在資料夾裡，"
+    },
+    {
+      "start": 1557.519,
+      "end": 1560.519,
+      "en": "How we are changing it?",
+      "zh": "它如何修改呢？"
+    },
+    {
+      "start": 1560.519,
+      "end": 1563.519,
+      "en": "What would folder?",
+      "zh": "output folder。"
+    },
+    {
+      "start": 1563.519,
+      "end": 1568.519,
+      "en": "Okay guys.",
+      "zh": "好，各位，"
+    },
+    {
+      "start": 1568.519,
+      "end": 1572.519,
+      "en": "As you can tell, it's important to go step by step.",
+      "zh": "可以看出一步一步操作很重要。"
+    },
+    {
+      "start": 1572.519,
+      "end": 1577.519,
+      "en": "And here also, you also can understand.",
+      "zh": "這裡也能學習，"
+    },
+    {
+      "start": 1577.519,
+      "end": 1580.519,
+      "en": "For example, that part changed to create folder.",
+      "zh": "例如這一段改成建立資料夾。"
+    },
+    {
+      "start": 1580.519,
+      "end": 1587.519,
+      "en": "So if you really want to learn how to create folders, that part you easily can understand.",
+      "zh": "如果真想學如何建立資料夾，看這部分很容易理解，"
+    },
+    {
+      "start": 1587.519,
+      "end": 1590.519,
+      "en": "Which part is adding, which part is removing?",
+      "zh": "哪些是新增，哪些是刪除。"
+    },
+    {
+      "start": 1590.519,
+      "end": 1599.519,
+      "en": "So it's to learn Python also, the tool is really useful.",
+      "zh": "所以用工具學 Python 也很有幫助。"
+    },
+    {
+      "start": 1599.519,
+      "end": 1600.519,
+      "en": "Let's run.",
+      "zh": "執行。"
+    },
+    {
+      "start": 1600.519,
+      "end": 1605.519,
+      "en": "Now we don't have subtitles folder guys.",
+      "zh": "目前沒有 subtitles 資料夾，"
+    },
+    {
+      "start": 1605.519,
+      "end": 1618.519,
+      "en": "Let's see if you will have.",
+      "zh": "看看會不會建立。"
+    },
+    {
+      "start": 1618.519,
+      "end": 1621.519,
+      "en": "Here, subtitles save to subtitles.",
+      "zh": "這裡顯示字幕存到 subtitles，"
+    },
+    {
+      "start": 1621.519,
+      "end": 1629.519,
+      "en": "In that folder, one download and use the word, let's see if we have any.",
+      "zh": "裡面是 1 Download and Use Ollama。看看是否有了。"
+    },
+    {
+      "start": 1629.519,
+      "end": 1632.519,
+      "en": "Okay guys, here I hope you can see it.",
+      "zh": "好，希望各位看得到，"
+    },
+    {
+      "start": 1632.519,
+      "end": 1634.519,
+      "en": "We have subtitles folder.",
+      "zh": "已經有 subtitles 資料夾。"
+    },
+    {
+      "start": 1634.519,
+      "end": 1635.519,
+      "en": "And then we open it.",
+      "zh": "打開它，"
+    },
+    {
+      "start": 1635.519,
+      "end": 1638.519,
+      "en": "Here we have, let me make it bigger.",
+      "zh": "這裡有，我放大一點，"
+    },
+    {
+      "start": 1638.519,
+      "end": 1641.519,
+      "en": "We have, we to file.",
+      "zh": "有 VTT 檔。"
+    },
+    {
+      "start": 1641.519,
+      "end": 1645.519,
+      "en": "And when I open it, again, everything is perfect.",
+      "zh": "開啟後，一切仍然正常。"
+    },
+    {
+      "start": 1646.519,
+      "end": 1650.519,
+      "en": "Now, that's really good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 1650.519,
+      "end": 1656.519,
+      "en": "Okay, but here also we will have many subtitles in, maybe many different languages, right?",
+      "zh": "不過之後會有很多字幕，可能使用很多不同語言，對吧？"
+    },
+    {
+      "start": 1656.519,
+      "end": 1664.519,
+      "en": "So we need to have another folder for each language.",
+      "zh": "所以每種語言還需要各自的資料夾。"
+    },
+    {
+      "start": 1664.519,
+      "end": 1674.519,
+      "en": "So let's create, make the model here again.",
+      "zh": "再讓模型"
+    },
+    {
+      "start": 1674.519,
+      "end": 1681.519,
+      "en": "Create another folder in that subtitles folder, right?",
+      "zh": "在 subtitles 內建立另一個資料夾。"
+    },
+    {
+      "start": 1689.519,
+      "end": 1702.519,
+      "en": "Because the subtitle is in English,",
+      "zh": "因為字幕是英文，"
+    },
+    {
+      "start": 1702.519,
+      "end": 1721.519,
+      "en": "we need to save it in, again, like English folder,",
+      "zh": "需要保存到 English 資料夾，"
+    },
+    {
+      "start": 1722.519,
+      "end": 1730.519,
+      "en": "in the subtitles that we copied here,",
+      "zh": "位於 subtitles 裡。我把這個名稱複製過來，"
+    },
+    {
+      "start": 1730.519,
+      "end": 1738.519,
+      "en": "not to make spell mistake,",
+      "zh": "避免拼字"
+    },
+    {
+      "start": 1738.519,
+      "end": 1743.519,
+      "en": "spell mistake folder.",
+      "zh": "錯誤，這個資料夾。"
+    },
+    {
+      "start": 1743.519,
+      "end": 1748.519,
+      "en": "Because subtitles in English,",
+      "zh": "「因為字幕是英文，"
+    },
+    {
+      "start": 1748.519,
+      "end": 1757.519,
+      "en": "we need to save it in English folder in subtitles folder.",
+      "zh": "請將它保存在 subtitles 裡的 English 資料夾。」"
+    },
+    {
+      "start": 1757.519,
+      "end": 1762.519,
+      "en": "Let's type again, if we don't have,",
+      "zh": "再補上：「如果沒有，"
+    },
+    {
+      "start": 1762.519,
+      "end": 1774.519,
+      "en": "if we do not have English folder,",
+      "zh": "如果 English 資料夾不存在，"
+    },
+    {
+      "start": 1774.519,
+      "end": 1780.519,
+      "en": "create one.",
+      "zh": "就建立一個。」"
+    },
+    {
+      "start": 1780.519,
+      "end": 1789.519,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 1789.519,
+      "end": 1801.519,
+      "en": "Now, you guys, they are creating,",
+      "zh": "現在它正在建立，"
+    },
+    {
+      "start": 1801.519,
+      "end": 1813.519,
+      "en": "as you can see, English folder",
+      "zh": "可以看到 English 資料夾，"
+    },
+    {
+      "start": 1813.519,
+      "end": 1816.519,
+      "en": "and just apply it,",
+      "zh": "套用變更，"
+    },
+    {
+      "start": 1816.519,
+      "end": 1838.519,
+      "en": "and run the code.",
+      "zh": "再執行。"
+    },
+    {
+      "start": 1838.519,
+      "end": 1843.519,
+      "en": "Okay, now in the subtitles, English folder, we have this one.",
+      "zh": "好，現在 subtitles 的 English 資料夾內有這個檔案。"
+    },
+    {
+      "start": 1843.519,
+      "end": 1845.519,
+      "en": "Wow, great.",
+      "zh": "哇，很棒。"
+    },
+    {
+      "start": 1845.519,
+      "end": 1854.519,
+      "en": "You guys, we have subtitles folder and English folder, and in that folder, we have a widget file,",
+      "zh": "可以看到 subtitles 裡有 English，裡面有 VTT 檔。"
+    },
+    {
+      "start": 1854.519,
+      "end": 1859.519,
+      "en": "when I open it, it's the same file.",
+      "zh": "打開後是相同內容，"
+    },
+    {
+      "start": 1859.519,
+      "end": 1862.519,
+      "en": "That's great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 1862.519,
+      "end": 1870.519,
+      "en": "Now, it seems, guys, later when we merge this Python file with another Google Translate file,",
+      "zh": "看來之後把這個 Python 檔與另一個 Google Translate 檔合併時，"
+    },
+    {
+      "start": 1870.519,
+      "end": 1877.519,
+      "en": "there also we will improve that Python file.",
+      "zh": "也能進一步改善。"
+    },
+    {
+      "start": 1877.519,
+      "end": 1888.519,
+      "en": "It seems that we can easily create another folder for another languages and save the related subtitles",
+      "zh": "應該可以輕鬆替其他語言建立資料夾，把對應字幕"
+    },
+    {
+      "start": 1888.519,
+      "end": 1893.519,
+      "en": "into related folder.",
+      "zh": "存進對應資料夾。"
+    },
+    {
+      "start": 1893.519,
+      "end": 1897.519,
+      "en": "That part, the output part, is almost solved.",
+      "zh": "輸出這一部分幾乎解決了，"
+    },
+    {
+      "start": 1897.519,
+      "end": 1902.519,
+      "en": "Of course, we can face some problems when we are merging them.",
+      "zh": "當然，合併時還可能遇到問題。"
+    },
+    {
+      "start": 1902.519,
+      "end": 1910.519,
+      "en": "But now, we are giving the video in the same directory, in the same folder.",
+      "zh": "但目前是把影片直接放在同一個目錄、同一個資料夾。"
+    },
+    {
+      "start": 1910.519,
+      "end": 1918.519,
+      "en": "But, for example, if I put 50 videos here, it will be crowded.",
+      "zh": "如果放五十支影片，就會很擁擠，"
+    },
+    {
+      "start": 1918.519,
+      "end": 1923.519,
+      "en": "And it also, maybe it can be difficult to get all of them.",
+      "zh": "也可能不容易全部取得。"
+    },
+    {
+      "start": 1923.519,
+      "end": 1927.519,
+      "en": "So, we should make it clean.",
+      "zh": "所以應該整理乾淨。"
+    },
+    {
+      "start": 1927.519,
+      "end": 1932.519,
+      "en": "I create a video folder, guys, here.",
+      "zh": "我在這裡建立 videos 資料夾，"
+    },
+    {
+      "start": 1932.519,
+      "end": 1933.519,
+      "en": "And I put two videos.",
+      "zh": "放入兩支影片。"
+    },
+    {
+      "start": 1933.519,
+      "end": 1935.519,
+      "en": "First video is same.",
+      "zh": "第一支相同，"
+    },
+    {
+      "start": 1935.519,
+      "end": 1941.519,
+      "en": "One, download and use, and second one is use, Olamovit Python.",
+      "zh": "1 Download and Use，第二支是 Use Ollama with Python，"
+    },
+    {
+      "start": 1941.519,
+      "end": 1945.519,
+      "en": "And first and second videos of the first section.",
+      "zh": "就是第一章的第一、第二支影片。"
+    },
+    {
+      "start": 1945.519,
+      "end": 1954.519,
+      "en": "Here, guys, the final version of the application will be,",
+      "zh": "最後的應用程式應該是這樣："
+    },
+    {
+      "start": 1954.519,
+      "end": 1958.519,
+      "en": "we are just putting so much videos.",
+      "zh": "只要放入很多影片，"
+    },
+    {
+      "start": 1958.519,
+      "end": 1961.519,
+      "en": "Like, for different courses also can be.",
+      "zh": "也可以來自不同課程。"
+    },
+    {
+      "start": 1961.519,
+      "end": 1965.519,
+      "en": "I want to create this such a tool, guys.",
+      "zh": "我想建立這樣一個工具，"
+    },
+    {
+      "start": 1965.519,
+      "end": 1971.519,
+      "en": "I can use that tool for any course, any English videos.",
+      "zh": "能用於任何課程、任何英語影片，"
+    },
+    {
+      "start": 1971.519,
+      "end": 1977.519,
+      "en": "Like, it can be for YouTube also or any other platforms.",
+      "zh": "例如 YouTube 或其他平台。"
+    },
+    {
+      "start": 1978.519,
+      "end": 1982.519,
+      "en": "And I just want to put, like, several videos here.",
+      "zh": "只要把幾支影片放進這裡，"
+    },
+    {
+      "start": 1982.519,
+      "end": 1985.519,
+      "en": "I have 10 videos, which I speak English.",
+      "zh": "例如十支我用英語講解的影片，"
+    },
+    {
+      "start": 1985.519,
+      "end": 1990.519,
+      "en": "And I just want to create four subtitles for them.",
+      "zh": "想替它們建立各種字幕，"
+    },
+    {
+      "start": 1990.519,
+      "end": 1995.519,
+      "en": "And I choose from somewhere else and copy those videos here and run the code.",
+      "zh": "就從其他地方選取影片、複製到這裡，然後執行程式，"
+    },
+    {
+      "start": 1995.519,
+      "end": 1996.519,
+      "en": "That's all.",
+      "zh": "就這樣。"
+    },
+    {
+      "start": 1996.519,
+      "end": 2006.519,
+      "en": "So, because of that, the model, the code in the code, we need to get the name of these files.",
+      "zh": "因此程式需要自行取得這些檔案的名稱。"
+    },
+    {
+      "start": 2006.519,
+      "end": 2011.519,
+      "en": "Now, in the code, we are giving the name of the video, guys.",
+      "zh": "現在是由我們在程式碼中指定影片名稱，"
+    },
+    {
+      "start": 2011.519,
+      "end": 2012.519,
+      "en": "Here, as you can see.",
+      "zh": "這裡可以看到。"
+    },
+    {
+      "start": 2012.519,
+      "end": 2015.519,
+      "en": "But we can't do it again and again.",
+      "zh": "但不能一直手動修改，"
+    },
+    {
+      "start": 2015.519,
+      "end": 2021.519,
+      "en": "We have many videos and it's tiring and it's not practical.",
+      "zh": "影片很多，這很累，也不實用。"
+    },
+    {
+      "start": 2021.519,
+      "end": 2023.519,
+      "en": "So,",
+      "zh": "所以，"
+    },
+    {
+      "start": 2027.519,
+      "end": 2030.519,
+      "en": "we need to write it clearly.",
+      "zh": "需要把要求寫清楚。"
+    },
+    {
+      "start": 2031.519,
+      "end": 2041.519,
+      "en": "Now, like, you can start until now,",
+      "zh": "現在，例如可以先說：「到目前為止，"
+    },
+    {
+      "start": 2041.519,
+      "end": 2054.519,
+      "en": "we create a subtitle file for the video.",
+      "zh": "我們已經替這支影片建立字幕檔。」"
+    },
+    {
+      "start": 2054.519,
+      "end": 2057.519,
+      "en": "This one.",
+      "zh": "就是這支。"
+    },
+    {
+      "start": 2061.519,
+      "end": 2072.519,
+      "en": "But now, I want, but now instead of,",
+      "zh": "「但現在，我希望不要只使用"
+    },
+    {
+      "start": 2072.519,
+      "end": 2084.519,
+      "en": "instead of that video, I want you to get,",
+      "zh": "這支影片，而是取得"
+    },
+    {
+      "start": 2085.519,
+      "end": 2096.519,
+      "en": "get videos, like, again, MP4 videos",
+      "zh": "MP4 影片，"
+    },
+    {
+      "start": 2096.519,
+      "end": 2105.519,
+      "en": "in the",
+      "zh": "位於"
+    },
+    {
+      "start": 2108.519,
+      "end": 2120.519,
+      "en": "videos folder and create subtitles",
+      "zh": "videos 資料夾，並替資料夾裡"
+    },
+    {
+      "start": 2120.519,
+      "end": 2134.519,
+      "en": "for each video in that folder in the same way.",
+      "zh": "每支影片，用相同方式建立字幕。」"
+    },
+    {
+      "start": 2134.519,
+      "end": 2141.519,
+      "en": "I'm not also saying we just have two videos, guys, because if I just say two videos,",
+      "zh": "我也不會說現在只有兩支影片，因為若指定兩支，"
+    },
+    {
+      "start": 2141.519,
+      "end": 2148.519,
+      "en": "maybe it will make a loop with just using two index.",
+      "zh": "它可能只寫出使用兩個索引的迴圈，"
+    },
+    {
+      "start": 2148.519,
+      "end": 2152.519,
+      "en": "So, it will add a limitation there.",
+      "zh": "就限制住了。"
+    },
+    {
+      "start": 2152.519,
+      "end": 2154.519,
+      "en": "So now, it is no.",
+      "zh": "現在不要這個限制。"
+    },
+    {
+      "start": 2154.519,
+      "end": 2163.519,
+      "en": "So, it should know by itself how many videos we have and it should get the names of the files there.",
+      "zh": "應該自行知道有幾支影片，並取得檔名。"
+    },
+    {
+      "start": 2163.519,
+      "end": 2170.519,
+      "en": "But I just type MP4 because I'm shooting MP4 files always.",
+      "zh": "我只指定 MP4，因為平常都錄製 MP4。"
+    },
+    {
+      "start": 2172.519,
+      "end": 2176.519,
+      "en": "Let's read again because it's important.",
+      "zh": "再讀一次，因為很重要。"
+    },
+    {
+      "start": 2176.519,
+      "end": 2186.519,
+      "en": "Until now, we create a subtitle file for the video, like, one download and use Olamo4",
+      "zh": "「到目前為止，已經替 1 Download and Use Ollama.mp4 建立字幕，"
+    },
+    {
+      "start": 2186.519,
+      "end": 2190.519,
+      "en": "in the same folder we also can add.",
+      "zh": "也可以補上，影片位於同一資料夾。"
+    },
+    {
+      "start": 2190.519,
+      "end": 2199.519,
+      "en": "But now, instead of that video, I want to get,",
+      "zh": "但現在，不要只使用這支影片，請取得"
+    },
+    {
+      "start": 2199.519,
+      "end": 2205.519,
+      "en": "that here, I want to get MP4.",
+      "zh": "這裡，我希望取得 MP4，"
+    },
+    {
+      "start": 2205.519,
+      "end": 2208.519,
+      "en": "No, we have mistake here.",
+      "zh": "不對，這裡打錯。"
+    },
+    {
+      "start": 2208.519,
+      "end": 2220.519,
+      "en": "That video, I want you to get MP4 videos in the videos folder and create subtitles for each video",
+      "zh": "不要只使用該影片，請取得 videos 資料夾裡的 MP4，為其中每支影片建立字幕，"
+    },
+    {
+      "start": 2220.519,
+      "end": 2223.519,
+      "en": "in that folder in the same way.",
+      "zh": "使用同樣方式。」"
+    },
+    {
+      "start": 2223.519,
+      "end": 2226.519,
+      "en": "Okay, it's clear.",
+      "zh": "好，很清楚。"
+    },
+    {
+      "start": 2226.519,
+      "end": 2233.519,
+      "en": "Here, you can see the front guys.",
+      "zh": "這裡能看到提示詞。"
+    },
+    {
+      "start": 2233.519,
+      "end": 2242.519,
+      "en": "Now, here, as you can see, guys,",
+      "zh": "現在可以看到，"
+    },
+    {
+      "start": 2242.519,
+      "end": 2246.519,
+      "en": "it's a discarding that video name.",
+      "zh": "它刪除了原本的影片檔名，"
+    },
+    {
+      "start": 2246.519,
+      "end": 2253.519,
+      "en": "So, because we don't use it.",
+      "zh": "因為不再使用。"
+    },
+    {
+      "start": 2253.519,
+      "end": 2256.519,
+      "en": "Okay, it adds here.",
+      "zh": "好，在這裡新增了。"
+    },
+    {
+      "start": 2256.519,
+      "end": 2265.519,
+      "en": "Let's apply and run.",
+      "zh": "套用並執行。"
+    },
+    {
+      "start": 2265.519,
+      "end": 2271.519,
+      "en": "Resolved.",
+      "zh": "看看結果。"
+    },
+    {
+      "start": 2271.519,
+      "end": 2274.519,
+      "en": "We have an error.",
+      "zh": "有錯誤。"
+    },
+    {
+      "start": 2274.519,
+      "end": 2277.519,
+      "en": "Until now, we did good.",
+      "zh": "目前為止都做得很好，"
+    },
+    {
+      "start": 2277.519,
+      "end": 2282.519,
+      "en": "Let's see, guys, can we fix it?",
+      "zh": "看看能不能修正。"
+    },
+    {
+      "start": 2283.519,
+      "end": 2298.519,
+      "en": "We are running.",
+      "zh": "正在執行。"
+    },
+    {
+      "start": 2313.519,
+      "end": 2322.519,
+      "en": "If we don't have a problem here,",
+      "zh": "如果這裡沒有問題，"
+    },
+    {
+      "start": 2322.519,
+      "end": 2326.519,
+      "en": "it means that we solved the RDespart.",
+      "zh": "就代表解決了最難的部分。"
+    },
+    {
+      "start": 2326.519,
+      "end": 2331.519,
+      "en": "Okay, let's hope the total video is processed too.",
+      "zh": "好，希望這兩支影片都能處理。"
+    },
+    {
+      "start": 2331.519,
+      "end": 2333.519,
+      "en": "Yeah, yeah, that's great.",
+      "zh": "對，太好了。"
+    },
+    {
+      "start": 2333.519,
+      "end": 2342.519,
+      "en": "Processing one download and use Olamo4 saved subtitles in English one download and English with it.",
+      "zh": "正在處理 1 Download and Use Ollama.mp4，字幕保存到 English 裡對應的英文 VTT。"
+    },
+    {
+      "start": 2342.519,
+      "end": 2347.519,
+      "en": "Second video, two use Olamo with Python.",
+      "zh": "第二支影片是 2 Use Ollama with Python.mp4，"
+    },
+    {
+      "start": 2347.519,
+      "end": 2352.519,
+      "en": "MP4 saved subtitles English two use Olamo with it.",
+      "zh": "字幕也保存到 English，檔名包含影片名稱、"
+    },
+    {
+      "start": 2352.519,
+      "end": 2355.519,
+      "en": "And English again, that's great.",
+      "zh": "English，太好了。"
+    },
+    {
+      "start": 2355.519,
+      "end": 2359.519,
+      "en": "Let's see.",
+      "zh": "看看。"
+    },
+    {
+      "start": 2359.519,
+      "end": 2364.519,
+      "en": "Let's use subtitles here in English, guys.",
+      "zh": "到 subtitles 裡的 English。"
+    },
+    {
+      "start": 2364.519,
+      "end": 2366.519,
+      "en": "Okay, that's great.",
+      "zh": "好，很棒，"
+    },
+    {
+      "start": 2366.519,
+      "end": 2369.519,
+      "en": "We have two subtitles.",
+      "zh": "有兩份字幕。"
+    },
+    {
+      "start": 2369.519,
+      "end": 2372.519,
+      "en": "First one for the first video here.",
+      "zh": "第一份對應第一支影片，這裡："
+    },
+    {
+      "start": 2372.519,
+      "end": 2373.519,
+      "en": "Hello, guys.",
+      "zh": "「大家好，"
+    },
+    {
+      "start": 2373.519,
+      "end": 2374.519,
+      "en": "Welcome again.",
+      "zh": "歡迎回來。」"
+    },
+    {
+      "start": 2374.519,
+      "end": 2375.519,
+      "en": "We know that.",
+      "zh": "這個已經知道。"
+    },
+    {
+      "start": 2375.519,
+      "end": 2380.519,
+      "en": "Let's open the second one.",
+      "zh": "再開第二份。"
+    },
+    {
+      "start": 2380.519,
+      "end": 2381.519,
+      "en": "Hey, guys.",
+      "zh": "各位，"
+    },
+    {
+      "start": 2381.519,
+      "end": 2382.519,
+      "en": "Hello, guys.",
+      "zh": "「大家好，"
+    },
+    {
+      "start": 2382.519,
+      "end": 2383.519,
+      "en": "Welcome again.",
+      "zh": "歡迎回來。"
+    },
+    {
+      "start": 2383.519,
+      "end": 2388.519,
+      "en": "In this video, we will learn how can we use Olamo?",
+      "zh": "這支影片會學如何使用 Ollama，"
+    },
+    {
+      "start": 2388.519,
+      "end": 2391.519,
+      "en": "Like, it means Olamo here in Python.",
+      "zh": "也就是在 Python 裡使用 Ollama。"
+    },
+    {
+      "start": 2391.519,
+      "end": 2397.519,
+      "en": "First, we need to install that Olamo library.",
+      "zh": "首先必須安裝 Ollama 程式庫。」"
+    },
+    {
+      "start": 2397.519,
+      "end": 2399.519,
+      "en": "And I used GitHub.",
+      "zh": "我還提到了 GitHub，"
+    },
+    {
+      "start": 2399.519,
+      "end": 2401.519,
+      "en": "It understood GitHub correctly.",
+      "zh": "它正確辨識 GitHub，"
+    },
+    {
+      "start": 2401.519,
+      "end": 2405.519,
+      "en": "But Olamo is a special name.",
+      "zh": "但 Ollama 是特殊名稱。"
+    },
+    {
+      "start": 2405.519,
+      "end": 2406.519,
+      "en": "Okay, guys.",
+      "zh": "好，各位，"
+    },
+    {
+      "start": 2406.519,
+      "end": 2413.519,
+      "en": "As you can see, now we can create English subtitles.",
+      "zh": "可以看到，現在已經能產生英文字幕。"
+    },
+    {
+      "start": 2413.519,
+      "end": 2421.519,
+      "en": "Actually, now we solved a problem with the first phase of the problem.",
+      "zh": "其實解決了問題的第一階段。"
+    },
+    {
+      "start": 2421.519,
+      "end": 2426.519,
+      "en": "For example, if you want to just create English subtitles,",
+      "zh": "例如你只想建立英文字幕，"
+    },
+    {
+      "start": 2426.519,
+      "end": 2434.519,
+      "en": "if you want to create English subtitles, it's ready.",
+      "zh": "這個功能已經準備好了。"
+    },
+    {
+      "start": 2434.519,
+      "end": 2441.519,
+      "en": "Because you just, for example, you have 100 videos.",
+      "zh": "就算有一百支影片，"
+    },
+    {
+      "start": 2441.519,
+      "end": 2449.519,
+      "en": "Just copy your video and say them into this video folder.",
+      "zh": "只要複製影片，放進 videos 資料夾，"
+    },
+    {
+      "start": 2449.519,
+      "end": 2458.519,
+      "en": "Let's go to come here, run the code, and in these subtitles folder,",
+      "zh": "來到這裡執行程式，subtitles 裡的"
+    },
+    {
+      "start": 2458.519,
+      "end": 2465.519,
+      "en": "in subtitles, in English folder, guys, all the subtitles will be ready here.",
+      "zh": "English 資料夾就會準備好全部字幕，"
+    },
+    {
+      "start": 2465.519,
+      "end": 2469.519,
+      "en": "And you can use those English subtitles.",
+      "zh": "可以直接使用。"
+    },
+    {
+      "start": 2469.519,
+      "end": 2470.519,
+      "en": "That's really good.",
+      "zh": "真的很好。"
+    },
+    {
+      "start": 2470.519,
+      "end": 2475.519,
+      "en": "I sure we are doing better than I expected.",
+      "zh": "我覺得進度比預期還好，"
+    },
+    {
+      "start": 2475.519,
+      "end": 2478.519,
+      "en": "And the tool is really useful, guys.",
+      "zh": "這個工具很實用，"
+    },
+    {
+      "start": 2478.519,
+      "end": 2481.519,
+      "en": "I really like it.",
+      "zh": "我很喜歡。"
+    },
+    {
+      "start": 2481.519,
+      "end": 2490.519,
+      "en": "Okay, now, this part, just keep this part in this way, guys.",
+      "zh": "好，這一部分先保持這樣，"
+    },
+    {
+      "start": 2490.519,
+      "end": 2494.519,
+      "en": "We achieved to create subtitles.",
+      "zh": "已經成功建立字幕。"
+    },
+    {
+      "start": 2494.519,
+      "end": 2500.519,
+      "en": "Now, we need to solve the translating part.",
+      "zh": "接下來要解決翻譯。"
+    },
+    {
+      "start": 2500.519,
+      "end": 2503.519,
+      "en": "Now, I just opened the 2.py.",
+      "zh": "我開啟 2.py，"
+    },
+    {
+      "start": 2503.519,
+      "end": 2511.519,
+      "en": "Here we will use the translator.",
+      "zh": "這裡會使用翻譯器。"
+    },
+    {
+      "start": 2511.519,
+      "end": 2517.519,
+      "en": "And here, let's translate one sentence.",
+      "zh": "先翻譯一句話，"
+    },
+    {
+      "start": 2517.519,
+      "end": 2527.519,
+      "en": "For example, let's type, I want you to use",
+      "zh": "例如輸入：「請使用"
+    },
+    {
+      "start": 2527.519,
+      "end": 2549.519,
+      "en": "deep translator later to translate one English sentence to Turkish.",
+      "zh": "deep-translator，把一句英文翻成土耳其語。」"
+    },
+    {
+      "start": 2549.519,
+      "end": 2560.519,
+      "en": "First, let's write a simple code to translate from English to Turkish.",
+      "zh": "先寫簡單的英文轉土耳其語程式。"
+    },
+    {
+      "start": 2560.519,
+      "end": 2568.519,
+      "en": "Hey, guys, we will use Google Translate translator, source N and target TR, Turkish.",
+      "zh": "各位，會使用 GoogleTranslator，source 是 en，target 是 tr，土耳其語。"
+    },
+    {
+      "start": 2568.519,
+      "end": 2570.519,
+      "en": "Sentence, hello, how are you?",
+      "zh": "句子是 Hello, how are you？"
+    },
+    {
+      "start": 2570.519,
+      "end": 2576.519,
+      "en": "Translated translator translates sentence.",
+      "zh": "translated 使用 translator.translate(sentence)，"
+    },
+    {
+      "start": 2576.519,
+      "end": 2579.519,
+      "en": "And you put in original and Turkish.",
+      "zh": "再輸出原文與土耳其語。"
+    },
+    {
+      "start": 2579.519,
+      "end": 2582.519,
+      "en": "Let's...",
+      "zh": "來，"
+    },
+    {
+      "start": 2582.519,
+      "end": 2594.519,
+      "en": "It's already saved and run.",
+      "zh": "已經保存，執行。"
+    },
+    {
+      "start": 2594.519,
+      "end": 2597.519,
+      "en": "Hello, how are you?",
+      "zh": "Hello, how are you？"
+    },
+    {
+      "start": 2597.519,
+      "end": 2600.519,
+      "en": "Why?",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 2607.519,
+      "end": 2618.519,
+      "en": "Let's copy this one.",
+      "zh": "複製這個看看。"
+    },
+    {
+      "start": 2618.519,
+      "end": 2629.519,
+      "en": "Oh, we have...",
+      "zh": "喔，我們有，"
+    },
+    {
+      "start": 2629.519,
+      "end": 2638.519,
+      "en": "Okay, in Turkish, guys, to show Turkish letters, we need to use UTF because of that.",
+      "zh": "好，要顯示土耳其語字母，需要使用 UTF，所以"
+    },
+    {
+      "start": 2638.519,
+      "end": 2644.519,
+      "en": "We couldn't print here as I understand.",
+      "zh": "我理解是這裡無法正確列印。"
+    },
+    {
+      "start": 2644.519,
+      "end": 2656.519,
+      "en": "Oh, again, it looks bad.",
+      "zh": "喔，還是顯示不好。"
+    },
+    {
+      "start": 2656.519,
+      "end": 2658.519,
+      "en": "I forgot to solve that.",
+      "zh": "忘記先解決。"
+    },
+    {
+      "start": 2658.519,
+      "end": 2663.519,
+      "en": "To handle Turkish characters, but it couldn't handle them.",
+      "zh": "雖然嘗試處理土耳其語字元，但沒有成功。"
+    },
+    {
+      "start": 2663.519,
+      "end": 2667.519,
+      "en": "Why it is important if we...",
+      "zh": "為什麼重要？如果"
+    },
+    {
+      "start": 2667.519,
+      "end": 2673.519,
+      "en": "When we create Turkish subtitles, and if we keep using this kind of letters, it's a big problem.",
+      "zh": "建立土耳其語字幕時也一直用這種亂碼，就有大問題。"
+    },
+    {
+      "start": 2674.519,
+      "end": 2683.519,
+      "en": "Let's...",
+      "zh": "來，"
+    },
+    {
+      "start": 2683.519,
+      "end": 2698.519,
+      "en": "Some Turkish letters are not clear.",
+      "zh": "「某些土耳其語字母顯示不清楚，"
+    },
+    {
+      "start": 2698.519,
+      "end": 2703.519,
+      "en": "Can you fix it?",
+      "zh": "可以修正嗎？」"
+    },
+    {
+      "start": 2713.519,
+      "end": 2720.519,
+      "en": "I will change something.",
+      "zh": "我改點東西。"
+    },
+    {
+      "start": 2720.519,
+      "end": 2729.519,
+      "en": "It seems...",
+      "zh": "看來，"
+    },
+    {
+      "start": 2729.519,
+      "end": 2733.519,
+      "en": "Seems everything is saying...",
+      "zh": "看起來都一樣，"
+    },
+    {
+      "start": 2733.519,
+      "end": 2738.519,
+      "en": "Yeah.",
+      "zh": "對，"
+    },
+    {
+      "start": 2738.519,
+      "end": 2760.519,
+      "en": "Nothing changed.",
+      "zh": "沒有改變。"
+    },
+    {
+      "start": 2760.519,
+      "end": 2763.519,
+      "en": "Is it about...",
+      "zh": "是不是與這個有關？"
+    },
+    {
+      "start": 2763.519,
+      "end": 2771.519,
+      "en": "For these two guys...",
+      "zh": "對於這個工具，"
+    },
+    {
+      "start": 2771.519,
+      "end": 2784.519,
+      "en": "I can't retest it.",
+      "zh": "這裡還不能重新測出正確結果，"
+    },
+    {
+      "start": 2784.519,
+      "end": 2793.519,
+      "en": "I'm worried about...",
+      "zh": "我有點擔心。"
+    },
+    {
+      "start": 2793.519,
+      "end": 2802.519,
+      "en": "I want you to save these sentences.",
+      "zh": "請把這些句子保存，"
+    },
+    {
+      "start": 2802.519,
+      "end": 2815.519,
+      "en": "Let's save these output sentences in a text file.",
+      "zh": "把輸出句子存到文字檔，"
+    },
+    {
+      "start": 2815.519,
+      "end": 2821.519,
+      "en": "Let's make them create a text file to save it.",
+      "zh": "讓它建立文字檔來保存。"
+    },
+    {
+      "start": 2821.519,
+      "end": 2824.519,
+      "en": "Let's see in the text file.",
+      "zh": "看看文字檔裡，"
+    },
+    {
+      "start": 2824.519,
+      "end": 2833.519,
+      "en": "We are also seeing those letters in that way.",
+      "zh": "這些字母是不是也這樣顯示。"
+    },
+    {
+      "start": 2833.519,
+      "end": 2837.519,
+      "en": "Apply it and run.",
+      "zh": "套用再執行。"
+    },
+    {
+      "start": 2837.519,
+      "end": 2844.519,
+      "en": "Translation output text.",
+      "zh": "translation_output.txt。"
+    },
+    {
+      "start": 2844.519,
+      "end": 2851.519,
+      "en": "Okay guys, here we don't have a problem.",
+      "zh": "好，各位，這裡沒有問題，"
+    },
+    {
+      "start": 2851.519,
+      "end": 2854.519,
+      "en": "Turkish Mahaba is not a problem.",
+      "zh": "土耳其語 Merhaba 沒有問題，"
+    },
+    {
+      "start": 2854.519,
+      "end": 2860.519,
+      "en": "It looks good.",
+      "zh": "看起來正常。"
+    },
+    {
+      "start": 2860.519,
+      "end": 2863.519,
+      "en": "Yeah.",
+      "zh": "對，"
+    },
+    {
+      "start": 2863.519,
+      "end": 2873.519,
+      "en": "I think when we create a subtitle for Turkish, it looks in this way.",
+      "zh": "我想建立土耳其語字幕時，應該也會這樣，"
+    },
+    {
+      "start": 2873.519,
+      "end": 2875.519,
+      "en": "Without any problem.",
+      "zh": "沒有問題。"
+    },
+    {
+      "start": 2875.519,
+      "end": 2884.519,
+      "en": "We are seeing these letters because of this limitation in the output.",
+      "zh": "這裡出現那些字元，是輸出顯示的限制，"
+    },
+    {
+      "start": 2884.519,
+      "end": 2888.519,
+      "en": "Maybe the limitation of this is extremely itself.",
+      "zh": "也許是 Streamlit 本身的限制。"
+    },
+    {
+      "start": 2888.519,
+      "end": 2894.519,
+      "en": "I have a take note guys.",
+      "zh": "我記一下，"
+    },
+    {
+      "start": 2894.519,
+      "end": 2900.519,
+      "en": "Actually we are doing this tool to this application to evaluate the tool.",
+      "zh": "畢竟建立這個應用程式是為了評估工具，"
+    },
+    {
+      "start": 2900.519,
+      "end": 2903.519,
+      "en": "This is the limitation.",
+      "zh": "現在發現了一個限制，"
+    },
+    {
+      "start": 2903.519,
+      "end": 2909.519,
+      "en": "We need to fix that.",
+      "zh": "需要修正。"
+    },
+    {
+      "start": 2909.519,
+      "end": 2913.519,
+      "en": "Let me keep here.",
+      "zh": "先記在這裡，"
+    },
+    {
+      "start": 2913.519,
+      "end": 2926.519,
+      "en": "Let's copy.",
+      "zh": "複製一下。"
+    },
+    {
+      "start": 2926.519,
+      "end": 2930.519,
+      "en": "Okay, I saved this screenshot later.",
+      "zh": "好，保存了截圖，之後"
+    },
+    {
+      "start": 2930.519,
+      "end": 2934.519,
+      "en": "I will fix that problem guys.",
+      "zh": "會修正這個問題。"
+    },
+    {
+      "start": 2934.519,
+      "end": 2947.519,
+      "en": "I will update the code and share the update code with video resources.",
+      "zh": "我會更新程式碼，把新版附在影片資源裡。"
+    },
+    {
+      "start": 2947.519,
+      "end": 2950.519,
+      "en": "Okay, let's try other languages.",
+      "zh": "好，再試其他語言，"
+    },
+    {
+      "start": 2950.519,
+      "end": 2952.519,
+      "en": "For example, Chinese.",
+      "zh": "例如中文。"
+    },
+    {
+      "start": 2952.519,
+      "end": 2955.519,
+      "en": "You know Chinese has characters.",
+      "zh": "大家知道中文使用漢字，"
+    },
+    {
+      "start": 2955.519,
+      "end": 2962.519,
+      "en": "I also wonder how it works.",
+      "zh": "我也想看看效果。"
+    },
+    {
+      "start": 2962.519,
+      "end": 2987.519,
+      "en": "Now I can view translates the sentence into Chinese.",
+      "zh": "現在可以把這句話翻成中文嗎？"
+    },
+    {
+      "start": 2987.519,
+      "end": 2992.519,
+      "en": "Fli, Run.",
+      "zh": "套用、執行。"
+    },
+    {
+      "start": 2992.519,
+      "end": 2996.519,
+      "en": "Why we have F?",
+      "zh": "為什麼出現這個錯誤？"
+    },
+    {
+      "start": 2996.519,
+      "end": 3001.519,
+      "en": "Oh, because Chinese is not...",
+      "zh": "喔，因為中文不是，"
+    },
+    {
+      "start": 3001.519,
+      "end": 3005.519,
+      "en": "For Chinese guys, we don't use the H here.",
+      "zh": "中文這裡不能只用 zh，"
+    },
+    {
+      "start": 3005.519,
+      "end": 3008.519,
+      "en": "We have many different languages here.",
+      "zh": "有很多不同語言代碼，"
+    },
+    {
+      "start": 3008.519,
+      "end": 3013.519,
+      "en": "We are using the H-C-N.",
+      "zh": "這裡使用 zh-CN。"
+    },
+    {
+      "start": 3013.519,
+      "end": 3020.519,
+      "en": "Let me copy this.",
+      "zh": "我複製這個。"
+    },
+    {
+      "start": 3020.519,
+      "end": 3027.519,
+      "en": "We also...",
+      "zh": "也可以，"
+    },
+    {
+      "start": 3027.519,
+      "end": 3035.519,
+      "en": "We can use two different Chinese simplified.",
+      "zh": "用兩種不同寫法，Chinese simplified，"
+    },
+    {
+      "start": 3035.519,
+      "end": 3045.519,
+      "en": "Also we can use and the H-C-N also we can use.",
+      "zh": "或者使用 zh-CN。"
+    },
+    {
+      "start": 3045.519,
+      "end": 3053.519,
+      "en": "Now let's use them save.",
+      "zh": "現在套用並保存。"
+    },
+    {
+      "start": 3053.519,
+      "end": 3062.519,
+      "en": "Okay guys, here as you can see, we can see Chinese but we translated it into text file.",
+      "zh": "好，這裡可以看到中文，也已經把翻譯寫到文字檔，"
+    },
+    {
+      "start": 3062.519,
+      "end": 3065.519,
+      "en": "So let's see here.",
+      "zh": "所以看看檔案，"
+    },
+    {
+      "start": 3065.519,
+      "end": 3068.519,
+      "en": "See you guys.",
+      "zh": "各位看，"
+    },
+    {
+      "start": 3068.519,
+      "end": 3073.519,
+      "en": "Hello, how are you today?",
+      "zh": "「你好，你今天好嗎？」"
+    },
+    {
+      "start": 3073.519,
+      "end": 3075.519,
+      "en": "It can translate correctly.",
+      "zh": "可以正確翻譯，"
+    },
+    {
+      "start": 3075.519,
+      "end": 3080.519,
+      "en": "But here we can see it.",
+      "zh": "這裡也能看到。"
+    },
+    {
+      "start": 3080.519,
+      "end": 3083.519,
+      "en": "We find out one limitation of the tool.",
+      "zh": "找到了工具的一個限制，"
+    },
+    {
+      "start": 3083.519,
+      "end": 3086.519,
+      "en": "That's a good thing.",
+      "zh": "這是好事。"
+    },
+    {
+      "start": 3086.519,
+      "end": 3096.519,
+      "en": "Now guys, as you can see there, let me make that mistake again.",
+      "zh": "現在再故意製造一次剛才的錯誤，"
+    },
+    {
+      "start": 3096.519,
+      "end": 3099.519,
+      "en": "Save.",
+      "zh": "保存，"
+    },
+    {
+      "start": 3099.519,
+      "end": 3101.519,
+      "en": "Run.",
+      "zh": "執行。"
+    },
+    {
+      "start": 3101.519,
+      "end": 3112.519,
+      "en": "Here we have many languages like African, Albanian, it goes to maybe more than 100.",
+      "zh": "這裡有很多語言，南非語、阿爾巴尼亞語，一路可能超過一百種。"
+    },
+    {
+      "start": 3112.519,
+      "end": 3118.519,
+      "en": "But it's better to choose the best...",
+      "zh": "不過最好選擇最好的，"
+    },
+    {
+      "start": 3118.519,
+      "end": 3125.519,
+      "en": "Not best, most popular 40 languages.",
+      "zh": "不是最好，是最常用的四十種。"
+    },
+    {
+      "start": 3137.519,
+      "end": 3146.519,
+      "en": "Okay, so...",
+      "zh": "好，所以，"
+    },
+    {
+      "start": 3146.519,
+      "end": 3151.519,
+      "en": "Just make this...",
+      "zh": "把這裡，"
+    },
+    {
+      "start": 3151.519,
+      "end": 3158.519,
+      "en": "Update code to Pyrene's all the languages we can use.",
+      "zh": "更新程式碼，列印出我們能使用的全部語言。"
+    },
+    {
+      "start": 3158.519,
+      "end": 3161.519,
+      "en": "Can you...",
+      "zh": "「可以"
+    },
+    {
+      "start": 3161.519,
+      "end": 3179.519,
+      "en": "Use all the languages we can use this translator.",
+      "zh": "列出這個翻譯器支援的全部語言嗎？」"
+    },
+    {
+      "start": 3179.519,
+      "end": 3190.519,
+      "en": "So it's not clear to check in the Zeyn.",
+      "zh": "現在這樣不容易檢查，"
+    },
+    {
+      "start": 3190.519,
+      "end": 3193.519,
+      "en": "Oh, itself.",
+      "zh": "喔，它自己，"
+    },
+    {
+      "start": 3193.519,
+      "end": 3195.519,
+      "en": "With.",
+      "zh": "使用了，"
+    },
+    {
+      "start": 3195.519,
+      "end": 3197.519,
+      "en": "But you made a mistake.",
+      "zh": "但你弄錯了，"
+    },
+    {
+      "start": 3197.519,
+      "end": 3200.519,
+      "en": "It's not correct.",
+      "zh": "這不正確。"
+    },
+    {
+      "start": 3200.519,
+      "end": 3210.519,
+      "en": "Hmm.",
+      "zh": "嗯，"
+    },
+    {
+      "start": 3210.519,
+      "end": 3212.519,
+      "en": "Good name sorted.",
+      "zh": "依名稱排序。"
+    },
+    {
+      "start": 3212.519,
+      "end": 3214.519,
+      "en": "Hey guys.",
+      "zh": "各位，"
+    },
+    {
+      "start": 3214.519,
+      "end": 3217.519,
+      "en": "You wrote supported languages.",
+      "zh": "它直接寫了 supported languages，"
+    },
+    {
+      "start": 3218.519,
+      "end": 3222.519,
+      "en": "I remember there is a function of this library.",
+      "zh": "我記得這個程式庫有一個函式，"
+    },
+    {
+      "start": 3222.519,
+      "end": 3226.519,
+      "en": "There we can get all these libraries.",
+      "zh": "可以取得所有支援語言，"
+    },
+    {
+      "start": 3226.519,
+      "end": 3236.519,
+      "en": "But here, as you can see, he just wrote these languages and just writes these short versions.",
+      "zh": "但現在可以看到，它只是自行列出語言名稱與縮寫。"
+    },
+    {
+      "start": 3236.519,
+      "end": 3242.519,
+      "en": "But what we experienced that, for example,",
+      "zh": "不過剛才已經遇到，例如，"
+    },
+    {
+      "start": 3242.519,
+      "end": 3253.519,
+      "en": "here for Chinese, where is that?",
+      "zh": "中文在哪裡？"
+    },
+    {
+      "start": 3253.519,
+      "end": 3257.519,
+      "en": "For Chinese guys, ZH is not correct.",
+      "zh": "中文的 zh 就不正確，"
+    },
+    {
+      "start": 3257.519,
+      "end": 3267.519,
+      "en": "So we just cancel this.",
+      "zh": "所以取消這個修改。"
+    },
+    {
+      "start": 3268.519,
+      "end": 3277.519,
+      "en": "And go to JetApple.",
+      "zh": "再回到聊天。"
+    },
+    {
+      "start": 3277.519,
+      "end": 3281.519,
+      "en": "Can you print all the languages we can use this translator?",
+      "zh": "「可以列印這個翻譯器支援的全部語言嗎？"
+    },
+    {
+      "start": 3281.519,
+      "end": 3294.519,
+      "en": "And use the function of the library.",
+      "zh": "請使用程式庫提供的函式。」"
+    },
+    {
+      "start": 3294.519,
+      "end": 3298.519,
+      "en": "Yeah.",
+      "zh": "對。"
+    },
+    {
+      "start": 3298.519,
+      "end": 3305.519,
+      "en": "You guys, I also suggest you to just check what's going on here.",
+      "zh": "各位，我也建議看看這裡發生什麼，"
+    },
+    {
+      "start": 3305.519,
+      "end": 3309.519,
+      "en": "Because if you feel there is a mistake, so you just cancel it.",
+      "zh": "如果覺得有錯，就直接取消。"
+    },
+    {
+      "start": 3309.519,
+      "end": 3316.519,
+      "en": "Because if you accept it and if you broke the code, it's really difficult to fix everything.",
+      "zh": "因為接受後把程式弄壞，要全部修回來很困難。"
+    },
+    {
+      "start": 3316.519,
+      "end": 3321.519,
+      "en": "So if you feel something going to a really wrong way.",
+      "zh": "所以如果感覺方向真的不對，就先取消。"
+    },
+    {
+      "start": 3322.519,
+      "end": 3327.519,
+      "en": "But here, as you can see, we are using Google translator.",
+      "zh": "這裡可以看到使用 GoogleTranslator，"
+    },
+    {
+      "start": 3327.519,
+      "end": 3330.519,
+      "en": "Get supported languages.",
+      "zh": "get_supported_languages，"
+    },
+    {
+      "start": 3330.519,
+      "end": 3331.519,
+      "en": "Yeah.",
+      "zh": "對。"
+    },
+    {
+      "start": 3331.519,
+      "end": 3339.519,
+      "en": "And then it used for loop to print all these languages.",
+      "zh": "接著使用 for 迴圈印出全部語言。"
+    },
+    {
+      "start": 3339.519,
+      "end": 3345.519,
+      "en": "Apply it.",
+      "zh": "套用。"
+    },
+    {
+      "start": 3345.519,
+      "end": 3348.519,
+      "en": "How was that?",
+      "zh": "剛才是怎麼寫？"
+    },
+    {
+      "start": 3348.519,
+      "end": 3350.519,
+      "en": "It was like this, right?",
+      "zh": "是這樣，對吧？"
+    },
+    {
+      "start": 3350.519,
+      "end": 3355.519,
+      "en": "And don't get error from that part.",
+      "zh": "避免那一部分又出錯。"
+    },
+    {
+      "start": 3355.519,
+      "end": 3362.519,
+      "en": "Save.",
+      "zh": "保存。"
+    },
+    {
+      "start": 3362.519,
+      "end": 3365.519,
+      "en": "Okay, we can see Chinese emphasis clearly.",
+      "zh": "好，中文這部分能看清楚。"
+    },
+    {
+      "start": 3365.519,
+      "end": 3375.519,
+      "en": "Hey, guys, available languages for Google translator, Africans, Albanian, it goes like this.",
+      "zh": "各位，GoogleTranslator 可用語言包括 Afrikaans、Albanian，依序列出。"
+    },
+    {
+      "start": 3375.519,
+      "end": 3380.519,
+      "en": "And guys, here we used N and ZHCN, right?",
+      "zh": "剛才使用 en 與 zh-CN，對吧？"
+    },
+    {
+      "start": 3380.519,
+      "end": 3384.519,
+      "en": "And so we also can use English.",
+      "zh": "其實也可以使用 English。"
+    },
+    {
+      "start": 3384.519,
+      "end": 3388.519,
+      "en": "Where is that?",
+      "zh": "在哪裡？"
+    },
+    {
+      "start": 3388.519,
+      "end": 3393.519,
+      "en": "Chinese simplifies.",
+      "zh": "Chinese simplified，"
+    },
+    {
+      "start": 3393.519,
+      "end": 3395.519,
+      "en": "There.",
+      "zh": "在那裡，"
+    },
+    {
+      "start": 3395.519,
+      "end": 3401.519,
+      "en": "And English.",
+      "zh": "還有 English。"
+    },
+    {
+      "start": 3401.519,
+      "end": 3408.519,
+      "en": "Okay, we can write English.",
+      "zh": "好，可以直接寫 English，"
+    },
+    {
+      "start": 3408.519,
+      "end": 3411.519,
+      "en": "And save.",
+      "zh": "再保存。"
+    },
+    {
+      "start": 3411.519,
+      "end": 3415.519,
+      "en": "And it will work, guys, here.",
+      "zh": "這樣也能運作，"
+    },
+    {
+      "start": 3415.519,
+      "end": 3418.519,
+      "en": "You can see we saved it.",
+      "zh": "這裡已經存好了，"
+    },
+    {
+      "start": 3418.519,
+      "end": 3425.519,
+      "en": "Now, when we run, it's working.",
+      "zh": "現在執行，正常運作。"
+    },
+    {
+      "start": 3425.519,
+      "end": 3434.519,
+      "en": "So instead of using short version of these languages, just use the long versions here, Africans.",
+      "zh": "所以不必使用語言縮寫，可以用這裡的完整名稱，例如 Afrikaans。"
+    },
+    {
+      "start": 3434.519,
+      "end": 3438.519,
+      "en": "And how many languages we have?",
+      "zh": "共有幾種語言？"
+    },
+    {
+      "start": 3438.519,
+      "end": 3443.519,
+      "en": "Okay, it's around 133.",
+      "zh": "好，大約 133 種。"
+    },
+    {
+      "start": 3443.519,
+      "end": 3455.519,
+      "en": "Okay, guys, are we?",
+      "zh": "好，各位，我們，"
+    },
+    {
+      "start": 3455.519,
+      "end": 3460.519,
+      "en": "I just wonder.",
+      "zh": "我突然想到，"
+    },
+    {
+      "start": 3460.519,
+      "end": 3469.519,
+      "en": "It sounds funny, but let's create subtitles for all of them.",
+      "zh": "雖然聽起來很好玩，不如替全部語言建立字幕，"
+    },
+    {
+      "start": 3469.519,
+      "end": 3470.519,
+      "en": "133.",
+      "zh": "133 種。"
+    },
+    {
+      "start": 3470.519,
+      "end": 3482.519,
+      "en": "Because on Yidemi, also we have many languages here.",
+      "zh": "因為 Udemy 這裡也提供很多語言，"
+    },
+    {
+      "start": 3482.519,
+      "end": 3494.519,
+      "en": "As you can see, for example, last language is Zulu Yiddish Xhosa Welch.",
+      "zh": "例如最後有祖魯語、意第緒語、科薩語、威爾斯語。"
+    },
+    {
+      "start": 3494.519,
+      "end": 3500.519,
+      "en": "Let's check here.",
+      "zh": "這裡檢查一下，"
+    },
+    {
+      "start": 3500.519,
+      "end": 3505.519,
+      "en": "Zulu Yiddish Welch Xhosa also.",
+      "zh": "祖魯語、意第緒語、威爾斯語，也有科薩語。"
+    },
+    {
+      "start": 3505.519,
+      "end": 3511.519,
+      "en": "For example, Yoruba Yidemi don't have Yoruba.",
+      "zh": "例如約魯巴語，Udemy 就沒有。"
+    },
+    {
+      "start": 3511.519,
+      "end": 3516.519,
+      "en": "But this four, after that we had Nymis.",
+      "zh": "這四種之後，還有一種名稱辨識不清的語言。"
+    },
+    {
+      "start": 3516.519,
+      "end": 3526.519,
+      "en": "Yeah, then Uzbek, Uyghur, Urdu.",
+      "zh": "對，再來是烏茲別克語、維吾爾語、烏爾都語。"
+    },
+    {
+      "start": 3526.519,
+      "end": 3529.519,
+      "en": "Yidemi also doesn't support Uyghur.",
+      "zh": "Udemy 也不支援維吾爾語，"
+    },
+    {
+      "start": 3529.519,
+      "end": 3534.519,
+      "en": "He supports Urdu.",
+      "zh": "但支援烏爾都語。"
+    },
+    {
+      "start": 3534.519,
+      "end": 3539.519,
+      "en": "Then Ukrainian.",
+      "zh": "接著是烏克蘭語，"
+    },
+    {
+      "start": 3539.519,
+      "end": 3544.519,
+      "en": "Yeah, Ukrainian.",
+      "zh": "對，烏克蘭語，"
+    },
+    {
+      "start": 3544.519,
+      "end": 3549.519,
+      "en": "TV, Turkmen.",
+      "zh": "Twi、土庫曼語。"
+    },
+    {
+      "start": 3549.519,
+      "end": 3557.519,
+      "en": "It looks traditional Chinese here, but we have traditional Chinese somewhere else, above.",
+      "zh": "這裡顯示繁體中文，但繁體中文也在上方其他位置。"
+    },
+    {
+      "start": 3557.519,
+      "end": 3568.519,
+      "en": "It means, guys, well, what I mean, if it translates, if you create subtitles for all of them,",
+      "zh": "意思是，如果替全部語言翻譯、建立字幕，"
+    },
+    {
+      "start": 3568.519,
+      "end": 3574.519,
+      "en": "we can't use some subtitles.",
+      "zh": "其中有些字幕無法在這裡使用。"
+    },
+    {
+      "start": 3574.519,
+      "end": 3584.519,
+      "en": "But how can I get, is it, there is a way, is there any way to get all these subtitles here?",
+      "zh": "不過是否有方法能取得這裡全部支援的字幕語言？"
+    },
+    {
+      "start": 3584.519,
+      "end": 3589.519,
+      "en": "I can choose any of them.",
+      "zh": "這些選項都可以選。"
+    },
+    {
+      "start": 3589.519,
+      "end": 3603.519,
+      "en": "Okay, guys, I think, and I want to be the first one.",
+      "zh": "好，我想成為第一個，"
+    },
+    {
+      "start": 3603.519,
+      "end": 3614.519,
+      "en": "I believe, on Yidemi, there is no course, has subtitles for all the possible languages,",
+      "zh": "我相信 Udemy 上沒有任何課程，提供所有"
+    },
+    {
+      "start": 3614.519,
+      "end": 3621.519,
+      "en": "which Yidemi support means Yidemi give that option.",
+      "zh": "平台支援、可選擇語言的字幕。"
+    },
+    {
+      "start": 3621.519,
+      "end": 3624.519,
+      "en": "I want you to be the first one.",
+      "zh": "我想成為第一個。"
+    },
+    {
+      "start": 3624.519,
+      "end": 3626.519,
+      "en": "Yeah, we can do it, why not?",
+      "zh": "對，可以做，何不試試？"
+    },
+    {
+      "start": 3626.519,
+      "end": 3632.519,
+      "en": "Because at the end, it won't us tired, guys.",
+      "zh": "因為最後也不會累到我們，"
+    },
+    {
+      "start": 3632.519,
+      "end": 3635.519,
+      "en": "We will just click one button.",
+      "zh": "只要按一個按鈕，"
+    },
+    {
+      "start": 3635.519,
+      "end": 3643.519,
+      "en": "We will just click run here, and it can take hours behind when I'm watching videos or doing other things.",
+      "zh": "這裡按 Run，背景就算跑幾小時，我仍能看影片或做其他事，"
+    },
+    {
+      "start": 3643.519,
+      "end": 3649.519,
+      "en": "It will be handled, so let's do it.",
+      "zh": "它會自行處理，那就做吧。"
+    },
+    {
+      "start": 3649.519,
+      "end": 3654.519,
+      "en": "Yeah, it will be funny.",
+      "zh": "對，應該會很有趣。"
+    },
+    {
+      "start": 3654.519,
+      "end": 3661.519,
+      "en": "Okay, guys, now, how to do that?",
+      "zh": "好，現在怎麼做？"
+    },
+    {
+      "start": 3673.519,
+      "end": 3680.519,
+      "en": "We need to create folder for each language, right?",
+      "zh": "每種語言都需要建立一個資料夾，對吧？"
+    },
+    {
+      "start": 3680.519,
+      "end": 3688.519,
+      "en": "If we do that on the other side, when we merge,",
+      "zh": "如果等到另一邊、合併時再做，"
+    },
+    {
+      "start": 3688.519,
+      "end": 3696.519,
+      "en": "I think things will be complicated, right?",
+      "zh": "事情會比較複雜，對吧？"
+    },
+    {
+      "start": 3697.519,
+      "end": 3716.519,
+      "en": "Let's create those folders using this file.",
+      "zh": "先用這個檔案建立那些資料夾。"
+    },
+    {
+      "start": 3716.519,
+      "end": 3719.519,
+      "en": "Here, we need to create folders, right?",
+      "zh": "這裡需要建立資料夾，"
+    },
+    {
+      "start": 3719.519,
+      "end": 3724.519,
+      "en": "Like in subtitles, now we just have English.",
+      "zh": "例如 subtitles 目前只有 English，"
+    },
+    {
+      "start": 3724.519,
+      "end": 3731.519,
+      "en": "We need to have other, like, more than 130 folders.",
+      "zh": "還需要另外一百三十多個。"
+    },
+    {
+      "start": 3731.519,
+      "end": 3741.519,
+      "en": "So, just here, we get the name of these languages.",
+      "zh": "現在已經取得所有語言名稱，"
+    },
+    {
+      "start": 3741.519,
+      "end": 3752.519,
+      "en": "Just use these languages to create folders.",
+      "zh": "直接用它們建立資料夾。"
+    },
+    {
+      "start": 3752.519,
+      "end": 3758.519,
+      "en": "Okay, let's try.",
+      "zh": "好，試試看。"
+    },
+    {
+      "start": 3758.519,
+      "end": 3767.519,
+      "en": "Because this code is simpler, if we have any problem, we can easily fix it.",
+      "zh": "因為這份程式比較簡單，有問題也容易修正。"
+    },
+    {
+      "start": 3767.519,
+      "end": 3775.519,
+      "en": "Now, create.",
+      "zh": "現在建立，"
+    },
+    {
+      "start": 3775.519,
+      "end": 3781.519,
+      "en": "Okay, before that, guys, let's improve this.",
+      "zh": "好，在那之前，再改善一下。"
+    },
+    {
+      "start": 3781.519,
+      "end": 3786.519,
+      "en": "Now, we have all these languages, right?",
+      "zh": "現在有全部這些語言，對吧？"
+    },
+    {
+      "start": 3786.519,
+      "end": 3793.519,
+      "en": "What we want, while we are creating subtitles for other languages, we will use a loop, right?",
+      "zh": "為其他語言建立字幕時，會使用迴圈，對吧？"
+    },
+    {
+      "start": 3793.519,
+      "end": 3797.519,
+      "en": "So, first, we will have English subtitles then.",
+      "zh": "所以先有英文字幕，"
+    },
+    {
+      "start": 3797.519,
+      "end": 3805.519,
+      "en": "We have a loop, and in each loop, we will translate, for example, in the first loop,",
+      "zh": "再用迴圈，每一輪翻成一種語言，例如第一輪"
+    },
+    {
+      "start": 3805.519,
+      "end": 3811.519,
+      "en": "we will translate that English subtitles into Turkish, in the second loop, into Chinese.",
+      "zh": "把英文字幕翻成土耳其語，第二輪翻成中文，"
+    },
+    {
+      "start": 3811.519,
+      "end": 3812.519,
+      "en": "It goes like this.",
+      "zh": "依序處理。"
+    },
+    {
+      "start": 3812.519,
+      "end": 3824.519,
+      "en": "So, now, let's make this code to translate this, our sentence,",
+      "zh": "先讓這份程式把我們的句子"
+    },
+    {
+      "start": 3824.519,
+      "end": 3826.519,
+      "en": "Hello, how are you?",
+      "zh": "Hello, how are you？"
+    },
+    {
+      "start": 3826.519,
+      "end": 3830.519,
+      "en": "Into all the languages.",
+      "zh": "翻成全部語言。"
+    },
+    {
+      "start": 3830.519,
+      "end": 3856.519,
+      "en": "Now, translate the sentence into all, how can we say all available languages?",
+      "zh": "現在翻成全部，該怎麼說？全部可用語言，"
+    },
+    {
+      "start": 3856.519,
+      "end": 3873.519,
+      "en": "The languages in the library,",
+      "zh": "這個程式庫裡的語言，"
+    },
+    {
+      "start": 3874.519,
+      "end": 3890.519,
+      "en": "and say it into text file again.",
+      "zh": "再保存到文字檔。"
+    },
+    {
+      "start": 3890.519,
+      "end": 3901.519,
+      "en": "In this way, on the text file, we can see how other languages look, guys, if there is a problem, we can fix it.",
+      "zh": "這樣能從文字檔檢查其他語言的顯示情況，有問題就修正。"
+    },
+    {
+      "start": 3901.519,
+      "end": 3909.519,
+      "en": "Now, translate the sentence into all available languages in the library and say them into text file.",
+      "zh": "「請把這句話翻成程式庫中全部可用語言，並存到文字檔。」"
+    },
+    {
+      "start": 3909.519,
+      "end": 3914.519,
+      "en": "Okay, let's see.",
+      "zh": "好，來看看。"
+    },
+    {
+      "start": 3914.519,
+      "end": 3928.519,
+      "en": "Yeah, it's really getting excited.",
+      "zh": "對，越來越令人期待了。"
+    },
+    {
+      "start": 3928.519,
+      "end": 3936.519,
+      "en": "Here, translations, it's using for loop, guys, take languages.",
+      "zh": "這裡是 translations，使用 for 迴圈取得語言。"
+    },
+    {
+      "start": 3936.519,
+      "end": 3945.519,
+      "en": "I checked, and the code.",
+      "zh": "我檢查過程式碼了，"
+    },
+    {
+      "start": 3945.519,
+      "end": 3955.519,
+      "en": "Now, it will take a while to translate it into all hundred thirty-three languages.",
+      "zh": "翻成全部 133 種語言需要一點時間。"
+    },
+    {
+      "start": 3975.519,
+      "end": 3978.519,
+      "en": "You",
+      "zh": "你們"
+    },
+    {
+      "start": 4035.519,
+      "end": 4055.519,
+      "en": "can see it.",
+      "zh": "可以看到。"
+    },
+    {
+      "start": 4055.519,
+      "end": 4057.519,
+      "en": "Okay, guys, it finished.",
+      "zh": "好，完成了。"
+    },
+    {
+      "start": 4057.519,
+      "end": 4064.519,
+      "en": "Actually, it took a few minutes, and let's see.",
+      "zh": "其實花了幾分鐘，來看看。"
+    },
+    {
+      "start": 4064.519,
+      "end": 4069.519,
+      "en": "All are here. We are translation outputs.",
+      "zh": "都在這裡，translation outputs。"
+    },
+    {
+      "start": 4069.519,
+      "end": 4078.519,
+      "en": "Okay, guys, as you can see, let's carefully check translation for all available languages, original, hello, how are you?",
+      "zh": "仔細檢查，全部可用語言的翻譯，原文是 Hello, how are you？"
+    },
+    {
+      "start": 4078.519,
+      "end": 4080.519,
+      "en": "Applicants.",
+      "zh": "這裡是南非語。"
+    },
+    {
+      "start": 4080.519,
+      "end": 4095.519,
+      "en": "Now, we check how they are looking.",
+      "zh": "現在看看顯示情況，"
+    },
+    {
+      "start": 4095.519,
+      "end": 4119.52,
+      "en": "They are Chinese in flight Chinese traditional.",
+      "zh": "這裡有簡體中文、繁體中文。"
+    },
+    {
+      "start": 4119.52,
+      "end": 4132.52,
+      "en": "It seems there is no broken letters, guys, all the languages are looking accurate.",
+      "zh": "看起來沒有亂碼，所有語言都顯示正常。"
+    },
+    {
+      "start": 4132.52,
+      "end": 4135.52,
+      "en": "Yeah, Persian.",
+      "zh": "對，波斯語，"
+    },
+    {
+      "start": 4135.52,
+      "end": 4137.52,
+      "en": "It's kind of Arabic.",
+      "zh": "有點像阿拉伯文，"
+    },
+    {
+      "start": 4137.52,
+      "end": 4139.52,
+      "en": "Pesh-taw.",
+      "zh": "普什圖語，"
+    },
+    {
+      "start": 4139.52,
+      "end": 4148.52,
+      "en": "I don't know.",
+      "zh": "我不熟悉。"
+    },
+    {
+      "start": 4148.52,
+      "end": 4151.52,
+      "en": "Total translation, 133.",
+      "zh": "翻譯總數 133。"
+    },
+    {
+      "start": 4151.52,
+      "end": 4163.52,
+      "en": "Okay, guys, as you can see, now we successfully created this one.",
+      "zh": "好，現在已經成功建立這個，"
+    },
+    {
+      "start": 4163.52,
+      "end": 4165.52,
+      "en": "Transeta.",
+      "zh": "翻譯器。"
+    },
+    {
+      "start": 4165.52,
+      "end": 4176.52,
+      "en": "Now, let's use this tool to create the folders in subtitles for all these languages.",
+      "zh": "接著用這個工具，為全部語言在 subtitles 內建立資料夾。"
+    },
+    {
+      "start": 4176.52,
+      "end": 4194.52,
+      "en": "Now, I want you to create all folders.",
+      "zh": "現在我希望建立所有資料夾，"
+    },
+    {
+      "start": 4194.52,
+      "end": 4223.52,
+      "en": "Create one for each available language.",
+      "zh": "每個可用語言各一個，"
+    },
+    {
+      "start": 4223.52,
+      "end": 4239.52,
+      "en": "And subtitles, right?",
+      "zh": "位於 subtitles，對吧？"
+    },
+    {
+      "start": 4239.52,
+      "end": 4242.52,
+      "en": "Foulder.",
+      "zh": "資料夾。"
+    },
+    {
+      "start": 4242.52,
+      "end": 4257.52,
+      "en": "Foulder names will be the language name.",
+      "zh": "資料夾名稱就是語言名稱。"
+    },
+    {
+      "start": 4257.52,
+      "end": 4265.52,
+      "en": "Okay, now I want you to create folders for each available language in the subtitles folder.",
+      "zh": "好，「請在 subtitles 資料夾內，替每個可用語言建立資料夾，"
+    },
+    {
+      "start": 4265.52,
+      "end": 4272.52,
+      "en": "Foulder names will be the language name.",
+      "zh": "資料夾名使用語言名稱。」"
+    },
+    {
+      "start": 4272.52,
+      "end": 4278.52,
+      "en": "Okay, let's send it.",
+      "zh": "送出。"
+    },
+    {
+      "start": 4278.52,
+      "end": 4292.52,
+      "en": "And we also have English here, guys.",
+      "zh": "這裡也有英文，"
+    },
+    {
+      "start": 4292.52,
+      "end": 4305.52,
+      "en": "They are using Ores.",
+      "zh": "它使用 os。"
+    },
+    {
+      "start": 4305.52,
+      "end": 4313.52,
+      "en": "Okay, let's first delete this English folder.",
+      "zh": "好，先刪掉原本的 English 資料夾，"
+    },
+    {
+      "start": 4313.52,
+      "end": 4319.52,
+      "en": "Otherwise, we can have some error.",
+      "zh": "否則可能有錯誤，"
+    },
+    {
+      "start": 4319.52,
+      "end": 4325.52,
+      "en": "It will translate again, right?",
+      "zh": "而且也會重新翻譯，對吧？"
+    },
+    {
+      "start": 4325.52,
+      "end": 4331.52,
+      "en": "Okay, let's run.",
+      "zh": "好，執行。"
+    },
+    {
+      "start": 4331.52,
+      "end": 4335.52,
+      "en": "Are you past the video here, guys?",
+      "zh": "這裡先暫停影片，"
+    },
+    {
+      "start": 4335.52,
+      "end": 4346.52,
+      "en": "I will start when it's finished, because it will again take a few minutes to translate all for these languages.",
+      "zh": "完成後再繼續，因為又要花幾分鐘翻譯所有語言。"
+    },
+    {
+      "start": 4346.52,
+      "end": 4350.52,
+      "en": "Okay, guys, it's finished.",
+      "zh": "好，完成了。"
+    },
+    {
+      "start": 4350.52,
+      "end": 4354.52,
+      "en": "Let's... wow.",
+      "zh": "來，哇，"
+    },
+    {
+      "start": 4354.52,
+      "end": 4355.52,
+      "en": "Okay, guys.",
+      "zh": "各位，"
+    },
+    {
+      "start": 4355.52,
+      "end": 4363.52,
+      "en": "Here, as you can see, it's small, but it's written 133 items, guys.",
+      "zh": "這裡字很小，但寫著 133 個項目。"
+    },
+    {
+      "start": 4363.52,
+      "end": 4370.52,
+      "en": "So, we successfully created folders for each languages.",
+      "zh": "成功為每種語言建立了資料夾。"
+    },
+    {
+      "start": 4370.52,
+      "end": 4376.52,
+      "en": "And of course, for English, we have...",
+      "zh": "當然，英文也有，"
+    },
+    {
+      "start": 4376.52,
+      "end": 4383.52,
+      "en": "Yeah, here, guys, for English, we have...",
+      "zh": "對，這裡英文裡，"
+    },
+    {
+      "start": 4383.52,
+      "end": 4389.52,
+      "en": "You have that?",
+      "zh": "也有嗎？"
+    },
+    {
+      "start": 4389.52,
+      "end": 4392.52,
+      "en": "Wow, wait a minute.",
+      "zh": "哇，等一下，"
+    },
+    {
+      "start": 4392.52,
+      "end": 4394.52,
+      "en": "We have a sentence here.",
+      "zh": "這裡有句子。"
+    },
+    {
+      "start": 4394.52,
+      "end": 4396.52,
+      "en": "Hello. How are you today?",
+      "zh": "Hello. How are you today？"
+    },
+    {
+      "start": 4396.52,
+      "end": 4399.52,
+      "en": "And hello. How are you today?",
+      "zh": "以及 Hello. How are you today？"
+    },
+    {
+      "start": 4399.52,
+      "end": 4407.52,
+      "en": "For example, in Chinese, where is that?",
+      "zh": "例如中文在哪裡？"
+    },
+    {
+      "start": 4407.52,
+      "end": 4408.52,
+      "en": "Chinese simplified.",
+      "zh": "Chinese simplified，"
+    },
+    {
+      "start": 4408.52,
+      "end": 4409.52,
+      "en": "Here, sentence.",
+      "zh": "這裡有句子，"
+    },
+    {
+      "start": 4409.52,
+      "end": 4410.52,
+      "en": "Wow.",
+      "zh": "哇。"
+    },
+    {
+      "start": 4410.52,
+      "end": 4427.52,
+      "en": "We didn't want these guys, but in every folder, it also puts sentence, text file, and translates the sentence in English into that language.",
+      "zh": "我們沒有要求這件事，但它也在每個資料夾放了 sentence 文字檔，把英文句子翻成該語言。"
+    },
+    {
+      "start": 4427.52,
+      "end": 4433.52,
+      "en": "But that's really good.",
+      "zh": "這其實很好。"
+    },
+    {
+      "start": 4433.52,
+      "end": 4437.52,
+      "en": "Okay, guys, actually, this is great.",
+      "zh": "好，這真的很棒。"
+    },
+    {
+      "start": 4437.52,
+      "end": 4442.52,
+      "en": "Now, let's... most of them together.",
+      "zh": "現在來把兩部分合併，"
+    },
+    {
+      "start": 4442.52,
+      "end": 4449.52,
+      "en": "I hope we won't have any problem here.",
+      "zh": "希望不會有問題。"
+    },
+    {
+      "start": 4450.52,
+      "end": 4470.52,
+      "en": "Now, what we are doing in this first file, we can create English subtitles, right?",
+      "zh": "第一個檔案目前能建立英文字幕，對吧？"
+    },
+    {
+      "start": 4470.52,
+      "end": 4473.52,
+      "en": "And save it.",
+      "zh": "並且保存。"
+    },
+    {
+      "start": 4474.52,
+      "end": 4497.52,
+      "en": "So, before merging, let's try to get sentences and write them.",
+      "zh": "所以合併前，先嘗試取出句子並印出，"
+    },
+    {
+      "start": 4497.52,
+      "end": 4509.52,
+      "en": "Because it's important, guys, when we translate, we will get English sentences one by one from that VTT file.",
+      "zh": "這很重要，因為翻譯時，要從 VTT 裡逐一取得英文句子，"
+    },
+    {
+      "start": 4509.52,
+      "end": 4511.52,
+      "en": "And later we will print them.",
+      "zh": "接著先印出它們。"
+    },
+    {
+      "start": 4511.52,
+      "end": 4518.52,
+      "en": "Because when we directly merge, the model itself needs to understand.",
+      "zh": "如果直接合併，就得讓模型自己理解，"
+    },
+    {
+      "start": 4518.52,
+      "end": 4521.52,
+      "en": "First, it needs to...",
+      "zh": "首先需要，"
+    },
+    {
+      "start": 4521.52,
+      "end": 4526.52,
+      "en": "...secret those sentences and then translate.",
+      "zh": "抽取句子，接著翻譯。"
+    },
+    {
+      "start": 4526.52,
+      "end": 4531.52,
+      "en": "But if we do like that, we...",
+      "zh": "如果直接這樣做，"
+    },
+    {
+      "start": 4531.52,
+      "end": 4535.52,
+      "en": "...there is a high possibility to get error.",
+      "zh": "很可能出錯。"
+    },
+    {
+      "start": 4535.52,
+      "end": 4543.52,
+      "en": "So, let's make that small step here, and later we merge that.",
+      "zh": "因此先完成這一小步，之後再合併。"
+    },
+    {
+      "start": 4543.52,
+      "end": 4550.52,
+      "en": "Now, I want you to...",
+      "zh": "「現在請"
+    },
+    {
+      "start": 4550.52,
+      "end": 4556.52,
+      "en": "...get...",
+      "zh": "取得"
+    },
+    {
+      "start": 4562.52,
+      "end": 4572.52,
+      "en": "...get sentences from VTT.",
+      "zh": "VTT 裡的句子，"
+    },
+    {
+      "start": 4573.52,
+      "end": 4582.52,
+      "en": "File and print them one by one.",
+      "zh": "並逐句列印。」"
+    },
+    {
+      "start": 4582.52,
+      "end": 4586.52,
+      "en": "Yeah, because we need to translate them sentence by sentence.",
+      "zh": "對，因為需要逐句翻譯。"
+    },
+    {
+      "start": 4586.52,
+      "end": 4595.52,
+      "en": "Now, I want you to get sentences from VTT file at print them one by one.",
+      "zh": "「現在請取得 VTT 檔的句子，並逐句列印。」"
+    },
+    {
+      "start": 4595.52,
+      "end": 4619.52,
+      "en": "Let's see.",
+      "zh": "來看看，"
+    },
+    {
+      "start": 4619.52,
+      "end": 4625.52,
+      "en": "How it's doing that. Let me make it...",
+      "zh": "它如何處理。我把畫面，"
+    },
+    {
+      "start": 4625.52,
+      "end": 4629.52,
+      "en": "...all of our guys.",
+      "zh": "讓大家看清楚。"
+    },
+    {
+      "start": 4629.52,
+      "end": 4631.52,
+      "en": "I want to make sure...",
+      "zh": "想確認，"
+    },
+    {
+      "start": 4631.52,
+      "end": 4633.52,
+      "en": "...nothing in this day.",
+      "zh": "這裡沒有其他問題。"
+    },
+    {
+      "start": 4633.52,
+      "end": 4636.52,
+      "en": "Print subtitles from VTT file.",
+      "zh": "從 VTT 檔列印字幕，"
+    },
+    {
+      "start": 4636.52,
+      "end": 4639.52,
+      "en": "Open output file.",
+      "zh": "開啟 output file，"
+    },
+    {
+      "start": 4639.52,
+      "end": 4642.52,
+      "en": "It's reading those...",
+      "zh": "讀取那些，"
+    },
+    {
+      "start": 4642.52,
+      "end": 4649.52,
+      "en": "...after I get blocks, C-trip, this one, and...",
+      "zh": "先取得 blocks，使用 strip，這個，接著"
+    },
+    {
+      "start": 4649.52,
+      "end": 4654.52,
+      "en": "...plokes, X-Lash-N, and Limewise line.",
+      "zh": "區塊用 \\n 分隔，再逐行處理，"
+    },
+    {
+      "start": 4654.52,
+      "end": 4660.52,
+      "en": "I will print line one by two.",
+      "zh": "接著列印 line，這裡是 one by two。"
+    },
+    {
+      "start": 4660.52,
+      "end": 4669.52,
+      "en": "Now, it seems it will print with...",
+      "zh": "看起來會把"
+    },
+    {
+      "start": 4669.52,
+      "end": 4671.52,
+      "en": "...those times.",
+      "zh": "時間一起列印。"
+    },
+    {
+      "start": 4671.52,
+      "end": 4679.52,
+      "en": "Okay, guys. It looks...",
+      "zh": "好，看起來，"
+    },
+    {
+      "start": 4679.52,
+      "end": 4681.52,
+      "en": "...it looks good.",
+      "zh": "看起來不錯。"
+    },
+    {
+      "start": 4681.52,
+      "end": 4688.52,
+      "en": "But it seems...",
+      "zh": "但似乎，"
+    },
+    {
+      "start": 4688.52,
+      "end": 4691.52,
+      "en": "...now the code don't simply...",
+      "zh": "現在程式沒有區分"
+    },
+    {
+      "start": 4691.52,
+      "end": 4694.52,
+      "en": "...the times and text.",
+      "zh": "時間與文字，"
+    },
+    {
+      "start": 4694.52,
+      "end": 4698.52,
+      "en": "It will probably print each line...",
+      "zh": "可能會把每行文字與"
+    },
+    {
+      "start": 4698.52,
+      "end": 4700.52,
+      "en": "...with times together.",
+      "zh": "時間一起印出。"
+    },
+    {
+      "start": 4700.52,
+      "end": 4704.52,
+      "en": "Let's see.",
+      "zh": "看看。"
+    },
+    {
+      "start": 4704.52,
+      "end": 4710.52,
+      "en": "And guys, as you can see, it's important to...",
+      "zh": "各位可以看到，這很重要，"
+    },
+    {
+      "start": 4710.52,
+      "end": 4720.52,
+      "en": "...why it's not printing.",
+      "zh": "為什麼沒有列印？"
+    },
+    {
+      "start": 4720.52,
+      "end": 4728.52,
+      "en": "Print subtitles from VTT.",
+      "zh": "Print subtitles from VTT，"
+    },
+    {
+      "start": 4728.52,
+      "end": 4733.52,
+      "en": "Intent FWit.",
+      "zh": "這裡的縮排，"
+    },
+    {
+      "start": 4733.52,
+      "end": 4739.52,
+      "en": "Things line.",
+      "zh": "這些行，"
+    },
+    {
+      "start": 4739.52,
+      "end": 4748.52,
+      "en": "Look, subtitle blocks.",
+      "zh": "看，subtitle blocks，"
+    },
+    {
+      "start": 4748.52,
+      "end": 4754.52,
+      "en": "Doesn't print anything.",
+      "zh": "什麼都沒印出來。"
+    },
+    {
+      "start": 4754.52,
+      "end": 4757.52,
+      "en": "But here, guys, we have...",
+      "zh": "但這裡有，"
+    },
+    {
+      "start": 4757.52,
+      "end": 4761.52,
+      "en": "...we are saving these subtitles into English, right?",
+      "zh": "字幕會保存到 English，對吧？"
+    },
+    {
+      "start": 4761.52,
+      "end": 4766.52,
+      "en": "We deleted that one, but here what we expected...",
+      "zh": "剛才刪除了，不過預期"
+    },
+    {
+      "start": 4766.52,
+      "end": 4771.52,
+      "en": "...we will have those subtitles in this English folder again...",
+      "zh": "會在 English 資料夾重新出現字幕，"
+    },
+    {
+      "start": 4771.52,
+      "end": 4773.52,
+      "en": "...here, as you can see.",
+      "zh": "這裡能看到，"
+    },
+    {
+      "start": 4773.52,
+      "end": 4776.52,
+      "en": "We have...",
+      "zh": "我們有"
+    },
+    {
+      "start": 4776.52,
+      "end": 4781.52,
+      "en": "...those sentences here.",
+      "zh": "這些句子。"
+    },
+    {
+      "start": 4781.52,
+      "end": 4788.52,
+      "en": "Hmm...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 4788.52,
+      "end": 4793.52,
+      "en": "Okay, but we can't print anything.",
+      "zh": "但就是印不出來，"
+    },
+    {
+      "start": 4793.52,
+      "end": 4796.52,
+      "en": "Why?",
+      "zh": "為什麼？"
+    },
+    {
+      "start": 4796.52,
+      "end": 4806.52,
+      "en": "Let's...",
+      "zh": "來，"
+    },
+    {
+      "start": 4806.52,
+      "end": 4815.52,
+      "en": "...let's copy this one.",
+      "zh": "把這個複製起來。"
+    },
+    {
+      "start": 4815.52,
+      "end": 4823.52,
+      "en": "I do not see the sentences.",
+      "zh": "「我在"
+    },
+    {
+      "start": 4823.52,
+      "end": 4837.52,
+      "en": "I'll put section.",
+      "zh": "輸出區看不到句子。」"
+    },
+    {
+      "start": 4837.52,
+      "end": 4841.52,
+      "en": "But here in the code, it's printing line.",
+      "zh": "但程式裡確實在印出 line，"
+    },
+    {
+      "start": 4841.52,
+      "end": 4845.52,
+      "en": "And what's the problem here?",
+      "zh": "問題在哪？"
+    },
+    {
+      "start": 4845.52,
+      "end": 4848.52,
+      "en": "Line start with...",
+      "zh": "line.startswith，"
+    },
+    {
+      "start": 4871.52,
+      "end": 4878.52,
+      "en": "...and then...",
+      "zh": "接著，"
+    },
+    {
+      "start": 4878.52,
+      "end": 4883.52,
+      "en": "...and then...",
+      "zh": "然後，"
+    },
+    {
+      "start": 4883.52,
+      "end": 4890.52,
+      "en": "...and then...",
+      "zh": "然後，"
+    },
+    {
+      "start": 4890.52,
+      "end": 4898.52,
+      "en": "...and then...",
+      "zh": "接著，"
+    },
+    {
+      "start": 4898.52,
+      "end": 4901.52,
+      "en": "...okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 4901.52,
+      "end": 4904.52,
+      "en": "Now we are printing them.",
+      "zh": "現在印出來了，"
+    },
+    {
+      "start": 4904.52,
+      "end": 4913.52,
+      "en": "But here, as you can see, guys, we are printing one by one.",
+      "zh": "可以看到正在逐句列印。"
+    },
+    {
+      "start": 4913.52,
+      "end": 4922.52,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 4922.52,
+      "end": 4932.52,
+      "en": "Now let's merge them slightly.",
+      "zh": "現在開始逐步合併，"
+    },
+    {
+      "start": 4932.52,
+      "end": 4939.52,
+      "en": "Give a text like this.",
+      "zh": "提供這樣的文字："
+    },
+    {
+      "start": 4939.52,
+      "end": 4950.52,
+      "en": "Just translate these...",
+      "zh": "「把這些"
+    },
+    {
+      "start": 4950.52,
+      "end": 4960.52,
+      "en": "...subtitle like into Turkish.",
+      "zh": "字幕翻成土耳其語，"
+    },
+    {
+      "start": 4960.52,
+      "end": 4964.52,
+      "en": "And we will save it in Turkish folder.",
+      "zh": "保存到 Turkish 資料夾。」"
+    },
+    {
+      "start": 4964.52,
+      "end": 4969.52,
+      "en": "But let's do it one by one.",
+      "zh": "但一步一步來，"
+    },
+    {
+      "start": 4969.52,
+      "end": 4978.52,
+      "en": "Now we need to...",
+      "zh": "現在需要"
+    },
+    {
+      "start": 4978.52,
+      "end": 4985.52,
+      "en": "...translate these...",
+      "zh": "把這些"
+    },
+    {
+      "start": 4985.52,
+      "end": 4991.52,
+      "en": "...in English subtitles to...",
+      "zh": "英文字幕翻成"
+    },
+    {
+      "start": 4991.52,
+      "end": 5003.52,
+      "en": "...Turkish subtitles.",
+      "zh": "土耳其語字幕，"
+    },
+    {
+      "start": 5003.52,
+      "end": 5013.52,
+      "en": "And save it in Turkish.",
+      "zh": "並保存到 Turkish。"
+    },
+    {
+      "start": 5013.52,
+      "end": 5024.52,
+      "en": "We will use...",
+      "zh": "會使用"
+    },
+    {
+      "start": 5024.52,
+      "end": 5028.52,
+      "en": "...this...",
+      "zh": "這個"
+    },
+    {
+      "start": 5028.52,
+      "end": 5034.52,
+      "en": "...dance editor library.",
+      "zh": "deep-translator 程式庫。"
+    },
+    {
+      "start": 5034.52,
+      "end": 5043.52,
+      "en": "You can check...",
+      "zh": "可以查看"
+    },
+    {
+      "start": 5043.52,
+      "end": 5047.52,
+      "en": "...2.py...",
+      "zh": "2.py"
+    },
+    {
+      "start": 5047.52,
+      "end": 5049.52,
+      "en": "...fire...",
+      "zh": "檔案，"
+    },
+    {
+      "start": 5049.52,
+      "end": 5053.52,
+      "en": "...how to do it.",
+      "zh": "了解如何使用。"
+    },
+    {
+      "start": 5053.52,
+      "end": 5055.52,
+      "en": "Okay, guys.",
+      "zh": "好，各位，"
+    },
+    {
+      "start": 5055.52,
+      "end": 5059.52,
+      "en": "In the English videos, we talked about how we set other Python files.",
+      "zh": "先前影片談過如何引用其他 Python 檔案，"
+    },
+    {
+      "start": 5059.52,
+      "end": 5060.52,
+      "en": "You can set...",
+      "zh": "可以引用，"
+    },
+    {
+      "start": 5060.52,
+      "end": 5062.52,
+      "en": "...here, let me show you...",
+      "zh": "這裡示範一下，"
+    },
+    {
+      "start": 5062.52,
+      "end": 5064.52,
+      "en": "...which is...",
+      "zh": "就是"
+    },
+    {
+      "start": 5064.52,
+      "end": 5065.52,
+      "en": "...et...",
+      "zh": "&，"
+    },
+    {
+      "start": 5065.52,
+      "end": 5068.52,
+      "en": "...and the name of the file here.",
+      "zh": "加上檔案名稱。"
+    },
+    {
+      "start": 5068.52,
+      "end": 5070.52,
+      "en": "So when we do this...",
+      "zh": "這樣做時，"
+    },
+    {
+      "start": 5070.52,
+      "end": 5075.52,
+      "en": "...we also add these codes in the prompt.",
+      "zh": "也會把該檔案的程式碼加入提示詞。"
+    },
+    {
+      "start": 5075.52,
+      "end": 5077.52,
+      "en": "So the model...",
+      "zh": "模型就能"
+    },
+    {
+      "start": 5077.52,
+      "end": 5079.52,
+      "en": "...we'll understand...",
+      "zh": "理解"
+    },
+    {
+      "start": 5079.52,
+      "end": 5083.52,
+      "en": "...how we can use this...",
+      "zh": "如何使用這個"
+    },
+    {
+      "start": 5083.52,
+      "end": 5086.52,
+      "en": "...dance editor.",
+      "zh": "deep-translator。"
+    },
+    {
+      "start": 5086.52,
+      "end": 5089.52,
+      "en": "Now we need to translate...",
+      "zh": "現在需要翻譯，"
+    },
+    {
+      "start": 5089.52,
+      "end": 5094.52,
+      "en": "...translate these English subtitles...",
+      "zh": "把這些英文字幕"
+    },
+    {
+      "start": 5094.52,
+      "end": 5098.52,
+      "en": "...to Turkish subtitles and save it in VTT.",
+      "zh": "翻成土耳其語字幕，保存為 VTT。"
+    },
+    {
+      "start": 5098.52,
+      "end": 5100.52,
+      "en": "We will use the translated library.",
+      "zh": "會使用 deep-translator。"
+    },
+    {
+      "start": 5100.52,
+      "end": 5102.52,
+      "en": "We can check...",
+      "zh": "可以查看，"
+    },
+    {
+      "start": 5102.52,
+      "end": 5103.52,
+      "en": "...you can check...",
+      "zh": "「你可以查看"
+    },
+    {
+      "start": 5103.52,
+      "end": 5104.52,
+      "en": "...this one...",
+      "zh": "這個檔案，"
+    },
+    {
+      "start": 5104.52,
+      "end": 5105.52,
+      "en": "...how to do it.",
+      "zh": "了解如何操作。」"
+    },
+    {
+      "start": 5110.52,
+      "end": 5112.52,
+      "en": "Okay, let's see.",
+      "zh": "好，看看。"
+    },
+    {
+      "start": 5115.52,
+      "end": 5117.52,
+      "en": "Things are getting complicated.",
+      "zh": "事情開始複雜了，"
+    },
+    {
+      "start": 5117.52,
+      "end": 5120.52,
+      "en": "I hope we won't have any problem.",
+      "zh": "希望不要出問題。"
+    },
+    {
+      "start": 5122.52,
+      "end": 5124.52,
+      "en": "No, no, no, no, no, no.",
+      "zh": "不，不，不。"
+    },
+    {
+      "start": 5124.52,
+      "end": 5125.52,
+      "en": "Pencil.",
+      "zh": "取消。"
+    },
+    {
+      "start": 5126.52,
+      "end": 5129.52,
+      "en": "We are updating those seconds.",
+      "zh": "現在改到第二個檔案了，"
+    },
+    {
+      "start": 5133.52,
+      "end": 5135.52,
+      "en": "We will use this prompt in...",
+      "zh": "這個提示詞應該用在"
+    },
+    {
+      "start": 5135.52,
+      "end": 5138.52,
+      "en": "...the first Python file.",
+      "zh": "第一個 Python 檔案。"
+    },
+    {
+      "start": 5139.52,
+      "end": 5141.52,
+      "en": "Sphere.",
+      "zh": "這裡。"
+    },
+    {
+      "start": 5141.52,
+      "end": 5143.52,
+      "en": "I'm using the same...",
+      "zh": "我使用相同的"
+    },
+    {
+      "start": 5143.52,
+      "end": 5145.52,
+      "en": "...prompt guys.",
+      "zh": "提示詞。"
+    },
+    {
+      "start": 5156.52,
+      "end": 5159.52,
+      "en": "Here, we are using...",
+      "zh": "這裡使用"
+    },
+    {
+      "start": 5160.52,
+      "end": 5162.52,
+      "en": "...dip translator...",
+      "zh": "deep-translator，"
+    },
+    {
+      "start": 5162.52,
+      "end": 5164.52,
+      "en": "...where...",
+      "zh": "這裡，"
+    },
+    {
+      "start": 5164.52,
+      "end": 5166.52,
+      "en": "...upput...",
+      "zh": "輸出，"
+    },
+    {
+      "start": 5166.52,
+      "end": 5168.52,
+      "en": "...volupat, Turkish.",
+      "zh": "資料夾路徑是 Turkish，"
+    },
+    {
+      "start": 5170.52,
+      "end": 5172.52,
+      "en": "And then...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5172.52,
+      "end": 5173.52,
+      "en": "...what are we doing?",
+      "zh": "它做了什麼？"
+    },
+    {
+      "start": 5173.52,
+      "end": 5175.52,
+      "en": "English...",
+      "zh": "English，"
+    },
+    {
+      "start": 5175.52,
+      "end": 5177.52,
+      "en": "...output file...",
+      "zh": "輸出檔案，"
+    },
+    {
+      "start": 5178.52,
+      "end": 5180.52,
+      "en": "...video...",
+      "zh": "影片，"
+    },
+    {
+      "start": 5180.52,
+      "end": 5182.52,
+      "en": "...in English VTT.",
+      "zh": "英文 VTT，"
+    },
+    {
+      "start": 5184.52,
+      "end": 5186.52,
+      "en": "And...",
+      "zh": "接著，"
+    },
+    {
+      "start": 5186.52,
+      "end": 5188.52,
+      "en": "...vital.",
+      "zh": "這個檔案，"
+    },
+    {
+      "start": 5189.52,
+      "end": 5192.52,
+      "en": "That's what file are.",
+      "zh": "開啟檔案，"
+    },
+    {
+      "start": 5192.52,
+      "end": 5194.52,
+      "en": "Turkish lines, VTT kind of...",
+      "zh": "Turkish lines，VTT 格式的"
+    },
+    {
+      "start": 5194.52,
+      "end": 5195.52,
+      "en": "...camsion.",
+      "zh": "字幕，"
+    },
+    {
+      "start": 5195.52,
+      "end": 5196.52,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 5197.52,
+      "end": 5198.52,
+      "en": "Don't write...",
+      "zh": "不要寫"
+    },
+    {
+      "start": 5198.52,
+      "end": 5199.52,
+      "en": "...twice...",
+      "zh": "兩次，"
+    },
+    {
+      "start": 5199.52,
+      "end": 5202.52,
+      "en": "...tores and target tier.",
+      "zh": "source en 與 target tr。"
+    },
+    {
+      "start": 5205.52,
+      "end": 5207.52,
+      "en": "Process each line.",
+      "zh": "處理每一行，"
+    },
+    {
+      "start": 5211.52,
+      "end": 5213.52,
+      "en": "Video name...",
+      "zh": "影片名稱，"
+    },
+    {
+      "start": 5213.52,
+      "end": 5214.52,
+      "en": "...Turkish VTT.",
+      "zh": "Turkish.vtt，"
+    },
+    {
+      "start": 5214.52,
+      "end": 5216.52,
+      "en": "Turkish folder path.",
+      "zh": "Turkish folder path。"
+    },
+    {
+      "start": 5218.52,
+      "end": 5223.52,
+      "en": "It will also save this file in the Turkish folder, guys.",
+      "zh": "這個檔案也會保存在 Turkish 資料夾。"
+    },
+    {
+      "start": 5227.52,
+      "end": 5228.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5229.52,
+      "end": 5231.52,
+      "en": "...let me check it.",
+      "zh": "讓我檢查一下，"
+    },
+    {
+      "start": 5233.52,
+      "end": 5234.52,
+      "en": "Somewhere.",
+      "zh": "某個地方。"
+    },
+    {
+      "start": 5234.52,
+      "end": 5235.52,
+      "en": "Here.",
+      "zh": "這裡。"
+    },
+    {
+      "start": 5235.52,
+      "end": 5236.52,
+      "en": "Yeah.",
+      "zh": "對。"
+    },
+    {
+      "start": 5236.52,
+      "end": 5237.52,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 5238.52,
+      "end": 5239.52,
+      "en": "Let's apply...",
+      "zh": "套用，"
+    },
+    {
+      "start": 5241.52,
+      "end": 5242.52,
+      "en": "...randeq.",
+      "zh": "再執行，"
+    },
+    {
+      "start": 5257.52,
+      "end": 5258.52,
+      "en": "...and...",
+      "zh": "接著，"
+    },
+    {
+      "start": 5258.52,
+      "end": 5259.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5259.52,
+      "end": 5260.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5260.52,
+      "end": 5261.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5261.52,
+      "end": 5262.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5262.52,
+      "end": 5263.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5263.52,
+      "end": 5264.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5264.52,
+      "end": 5265.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5265.52,
+      "end": 5266.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5266.52,
+      "end": 5267.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5267.52,
+      "end": 5268.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5268.52,
+      "end": 5269.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5269.52,
+      "end": 5270.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5270.52,
+      "end": 5271.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5271.52,
+      "end": 5272.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5273.52,
+      "end": 5274.52,
+      "en": "It's finished.",
+      "zh": "完成了。"
+    },
+    {
+      "start": 5274.52,
+      "end": 5278.52,
+      "en": "Subtitles, Turkish, ...one download.",
+      "zh": "Subtitles、Turkish，1 Download。"
+    },
+    {
+      "start": 5278.52,
+      "end": 5279.52,
+      "en": "Oh, it's...",
+      "zh": "喔，這是，"
+    },
+    {
+      "start": 5279.52,
+      "end": 5280.52,
+      "en": "...a query.",
+      "zh": "這個詞在原字幕裡辨識不清。"
+    },
+    {
+      "start": 5281.52,
+      "end": 5282.52,
+      "en": "Let's go, guys.",
+      "zh": "來看看，各位，"
+    },
+    {
+      "start": 5282.52,
+      "end": 5284.52,
+      "en": "I'm really excited.",
+      "zh": "我真的很期待。"
+    },
+    {
+      "start": 5285.52,
+      "end": 5287.52,
+      "en": "Now, again, we have...",
+      "zh": "現在再次有"
+    },
+    {
+      "start": 5287.52,
+      "end": 5288.52,
+      "en": "...English.",
+      "zh": "英文"
+    },
+    {
+      "start": 5288.52,
+      "end": 5289.52,
+      "en": "Subtitles.",
+      "zh": "字幕，"
+    },
+    {
+      "start": 5289.52,
+      "end": 5290.52,
+      "en": "We already saw that.",
+      "zh": "已經看過了。"
+    },
+    {
+      "start": 5291.52,
+      "end": 5292.52,
+      "en": "Let's go to...",
+      "zh": "來到"
+    },
+    {
+      "start": 5292.52,
+      "end": 5293.52,
+      "en": "...Turkish folder.",
+      "zh": "Turkish 資料夾。"
+    },
+    {
+      "start": 5296.52,
+      "end": 5297.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5297.52,
+      "end": 5298.52,
+      "en": "Where is that?",
+      "zh": "在哪裡？"
+    },
+    {
+      "start": 5298.52,
+      "end": 5299.52,
+      "en": "Turkish folder.",
+      "zh": "Turkish 資料夾，"
+    },
+    {
+      "start": 5299.52,
+      "end": 5300.52,
+      "en": "Here.",
+      "zh": "這裡。"
+    },
+    {
+      "start": 5301.52,
+      "end": 5302.52,
+      "en": "Yes.",
+      "zh": "對，"
+    },
+    {
+      "start": 5303.52,
+      "end": 5304.52,
+      "en": "Yes.",
+      "zh": "對，"
+    },
+    {
+      "start": 5304.52,
+      "end": 5305.52,
+      "en": "Yes.",
+      "zh": "對。"
+    },
+    {
+      "start": 5305.52,
+      "end": 5307.52,
+      "en": "We have, again, two which file, guys.",
+      "zh": "同樣有兩個 VTT 檔，"
+    },
+    {
+      "start": 5308.52,
+      "end": 5309.52,
+      "en": "Let's open it.",
+      "zh": "打開它。"
+    },
+    {
+      "start": 5310.52,
+      "end": 5311.52,
+      "en": "No.",
+      "zh": "不對，"
+    },
+    {
+      "start": 5315.52,
+      "end": 5317.52,
+      "en": "It's in English, guys.",
+      "zh": "還是英文。"
+    },
+    {
+      "start": 5321.52,
+      "end": 5323.52,
+      "en": "We are close, but...",
+      "zh": "已經很接近，但，"
+    },
+    {
+      "start": 5330.52,
+      "end": 5331.52,
+      "en": "...yeah.",
+      "zh": "對，"
+    },
+    {
+      "start": 5332.52,
+      "end": 5334.52,
+      "en": "We didn't translate.",
+      "zh": "沒有翻譯。"
+    },
+    {
+      "start": 5341.52,
+      "end": 5343.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5344.52,
+      "end": 5346.52,
+      "en": "Let's open it again.",
+      "zh": "再打開一次，"
+    },
+    {
+      "start": 5353.52,
+      "end": 5356.52,
+      "en": "Otherwise, I'm going to do the new learn.",
+      "zh": "不然就要重新處理，這句後半辨識不清。"
+    },
+    {
+      "start": 5360.52,
+      "end": 5362.52,
+      "en": "Actually, it's finished.",
+      "zh": "其實已經完成，"
+    },
+    {
+      "start": 5362.52,
+      "end": 5363.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5363.52,
+      "end": 5364.52,
+      "en": "...it's...",
+      "zh": "它把"
+    },
+    {
+      "start": 5364.52,
+      "end": 5368.52,
+      "en": "...murged these sentences into one sentence.",
+      "zh": "這些句子合成了一句。"
+    },
+    {
+      "start": 5370.52,
+      "end": 5373.52,
+      "en": "Here, as you can see, we also added a resource.",
+      "zh": "這裡也把原始資料附上了，"
+    },
+    {
+      "start": 5373.52,
+      "end": 5376.52,
+      "en": "Into, of course, that Python files.",
+      "zh": "就是那些 Python 檔。"
+    },
+    {
+      "start": 5376.52,
+      "end": 5379.52,
+      "en": "Actually, here, it makes mistakes.",
+      "zh": "其實這裡做錯了，"
+    },
+    {
+      "start": 5381.52,
+      "end": 5382.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5382.52,
+      "end": 5383.52,
+      "en": "...like...",
+      "zh": "像是"
+    },
+    {
+      "start": 5383.52,
+      "end": 5384.52,
+      "en": "...Fund download.",
+      "zh": "1 Download，"
+    },
+    {
+      "start": 5385.52,
+      "end": 5387.52,
+      "en": "In English version, guys, we don't have any problem.",
+      "zh": "英文版本沒有問題，"
+    },
+    {
+      "start": 5387.52,
+      "end": 5389.52,
+      "en": "But...",
+      "zh": "但，"
+    },
+    {
+      "start": 5393.52,
+      "end": 5396.52,
+      "en": "In Turkish version, it also broke the sentences.",
+      "zh": "土耳其語版本還破壞了句子，"
+    },
+    {
+      "start": 5396.52,
+      "end": 5398.52,
+      "en": "Like, try to merge them.",
+      "zh": "嘗試把它們合起來。"
+    },
+    {
+      "start": 5398.52,
+      "end": 5401.52,
+      "en": "Why...",
+      "zh": "為什麼，"
+    },
+    {
+      "start": 5401.52,
+      "end": 5403.52,
+      "en": "...rehear with?",
+      "zh": "這裡，"
+    },
+    {
+      "start": 5403.52,
+      "end": 5406.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5406.52,
+      "end": 5409.52,
+      "en": "...in...",
+      "zh": "在"
+    },
+    {
+      "start": 5419.52,
+      "end": 5422.52,
+      "en": "...Turkish...",
+      "zh": "Turkish"
+    },
+    {
+      "start": 5422.52,
+      "end": 5425.52,
+      "en": "...that type to files.",
+      "zh": "字幕檔裡，"
+    },
+    {
+      "start": 5425.52,
+      "end": 5427.52,
+      "en": "The sentences...",
+      "zh": "句子"
+    },
+    {
+      "start": 5427.52,
+      "end": 5431.52,
+      "en": "...are still in English.",
+      "zh": "仍然是英文。"
+    },
+    {
+      "start": 5434.52,
+      "end": 5436.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5436.52,
+      "end": 5439.52,
+      "en": "...you can...",
+      "zh": "可以"
+    },
+    {
+      "start": 5442.52,
+      "end": 5446.52,
+      "en": "...translate.",
+      "zh": "翻譯，"
+    },
+    {
+      "start": 5446.52,
+      "end": 5449.52,
+      "en": "...and...",
+      "zh": "並且，"
+    },
+    {
+      "start": 5449.52,
+      "end": 5452.52,
+      "en": "...translate.",
+      "zh": "翻譯，"
+    },
+    {
+      "start": 5452.52,
+      "end": 5455.52,
+      "en": "Translate.",
+      "zh": "翻譯。"
+    },
+    {
+      "start": 5457.52,
+      "end": 5458.52,
+      "en": "We just...",
+      "zh": "我們只是，"
+    },
+    {
+      "start": 5458.52,
+      "end": 5461.52,
+      "en": "...here, we need to give the solution.",
+      "zh": "這裡需要提供解法。"
+    },
+    {
+      "start": 5461.52,
+      "end": 5464.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5467.52,
+      "end": 5469.52,
+      "en": "Let's...",
+      "zh": "來，"
+    },
+    {
+      "start": 5469.52,
+      "end": 5470.52,
+      "en": "...check it again.",
+      "zh": "再檢查一次。"
+    },
+    {
+      "start": 5470.52,
+      "end": 5472.52,
+      "en": "Here, guys, we have lines right.",
+      "zh": "這裡有一行行文字，對吧？"
+    },
+    {
+      "start": 5472.52,
+      "end": 5474.52,
+      "en": "Web-VTT, kind of captions.",
+      "zh": "WebVTT 類型的字幕，"
+    },
+    {
+      "start": 5474.52,
+      "end": 5475.52,
+      "en": "And, uh...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5475.52,
+      "end": 5477.52,
+      "en": "...here, empty line.",
+      "zh": "這裡是空白行，"
+    },
+    {
+      "start": 5477.52,
+      "end": 5478.52,
+      "en": "One.",
+      "zh": "一，"
+    },
+    {
+      "start": 5478.52,
+      "end": 5479.52,
+      "en": "Here, we have numbers.",
+      "zh": "這裡有數字，"
+    },
+    {
+      "start": 5479.52,
+      "end": 5481.52,
+      "en": "One, two, it goes like this.",
+      "zh": "一、二，依序下去。"
+    },
+    {
+      "start": 5482.52,
+      "end": 5484.52,
+      "en": "And then...",
+      "zh": "接著，"
+    },
+    {
+      "start": 5484.52,
+      "end": 5486.52,
+      "en": "...these numbers...",
+      "zh": "這些數字，"
+    },
+    {
+      "start": 5486.52,
+      "end": 5488.52,
+      "en": "...here.",
+      "zh": "這裡，"
+    },
+    {
+      "start": 5489.52,
+      "end": 5491.52,
+      "en": "And...",
+      "zh": "再來，"
+    },
+    {
+      "start": 5491.52,
+      "end": 5493.52,
+      "en": "...later, we have text.",
+      "zh": "後面有文字。"
+    },
+    {
+      "start": 5493.52,
+      "end": 5495.52,
+      "en": "And two...",
+      "zh": "然後是二，"
+    },
+    {
+      "start": 5495.52,
+      "end": 5496.52,
+      "en": "...tier, time-step...",
+      "zh": "時間戳記，"
+    },
+    {
+      "start": 5496.52,
+      "end": 5498.52,
+      "en": "...and text.",
+      "zh": "以及文字。"
+    },
+    {
+      "start": 5498.52,
+      "end": 5501.52,
+      "en": "We have...",
+      "zh": "我們還有，"
+    },
+    {
+      "start": 5503.52,
+      "end": 5505.52,
+      "en": "Also...",
+      "zh": "另外，"
+    },
+    {
+      "start": 5505.52,
+      "end": 5507.52,
+      "en": "...the text, guys, just one line.",
+      "zh": "文字其實只有一行，"
+    },
+    {
+      "start": 5507.52,
+      "end": 5511.52,
+      "en": "When I make it bigger, it becomes two lines.",
+      "zh": "把字放大時，畫面上才會換成兩行。"
+    },
+    {
+      "start": 5512.52,
+      "end": 5520.52,
+      "en": "So, when we draw, one line by line, ...we can get sentences.",
+      "zh": "所以逐行取出，就能取得句子。"
+    },
+    {
+      "start": 5520.52,
+      "end": 5523.52,
+      "en": "So...",
+      "zh": "因此，"
+    },
+    {
+      "start": 5523.52,
+      "end": 5526.52,
+      "en": "...uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5526.52,
+      "end": 5531.52,
+      "en": "...we just need to translate...",
+      "zh": "只需要把"
+    },
+    {
+      "start": 5531.52,
+      "end": 5537.52,
+      "en": "...the text into Turkish and keep the order same.",
+      "zh": "文字翻成土耳其語，並保留原本順序。"
+    },
+    {
+      "start": 5537.52,
+      "end": 5541.52,
+      "en": "So, we need to explain this logic to the model.",
+      "zh": "需要向模型說明這個邏輯。"
+    },
+    {
+      "start": 5542.52,
+      "end": 5544.52,
+      "en": "Uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5547.52,
+      "end": 5551.52,
+      "en": "...like we copy here.",
+      "zh": "像這裡複製的內容："
+    },
+    {
+      "start": 5556.52,
+      "end": 5560.52,
+      "en": "The sentences are still in English.",
+      "zh": "「句子仍然是英文，"
+    },
+    {
+      "start": 5560.52,
+      "end": 5563.52,
+      "en": "You can use...",
+      "zh": "你可以使用"
+    },
+    {
+      "start": 5565.52,
+      "end": 5566.52,
+      "en": "...uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5566.52,
+      "end": 5569.52,
+      "en": "...these methods.",
+      "zh": "這些方法。"
+    },
+    {
+      "start": 5570.52,
+      "end": 5572.52,
+      "en": "First...",
+      "zh": "首先，"
+    },
+    {
+      "start": 5574.52,
+      "end": 5577.52,
+      "en": "...get each line...",
+      "zh": "取得每一行，"
+    },
+    {
+      "start": 5577.52,
+      "end": 5579.52,
+      "en": "...get each line...",
+      "zh": "取得每一行，"
+    },
+    {
+      "start": 5579.52,
+      "end": 5582.52,
+      "en": "...from the...",
+      "zh": "從"
+    },
+    {
+      "start": 5582.52,
+      "end": 5587.52,
+      "en": "...English subtitle...",
+      "zh": "英文字幕"
+    },
+    {
+      "start": 5587.52,
+      "end": 5590.52,
+      "en": "...file.",
+      "zh": "檔案中取出。"
+    },
+    {
+      "start": 5590.52,
+      "end": 5592.52,
+      "en": "And it will...",
+      "zh": "它會"
+    },
+    {
+      "start": 5592.52,
+      "end": 5596.52,
+      "en": "...looks like...",
+      "zh": "看起來"
+    },
+    {
+      "start": 5597.52,
+      "end": 5598.52,
+      "en": "...uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5598.52,
+      "end": 5600.52,
+      "en": "...the following.",
+      "zh": "像下面這樣。」"
+    },
+    {
+      "start": 5605.52,
+      "end": 5608.52,
+      "en": "Here...",
+      "zh": "這裡，"
+    },
+    {
+      "start": 5611.52,
+      "end": 5612.52,
+      "en": "...uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5612.52,
+      "end": 5615.52,
+      "en": "...as you can see...",
+      "zh": "可以看到，"
+    },
+    {
+      "start": 5615.52,
+      "end": 5620.52,
+      "en": "...we have...",
+      "zh": "我們有，"
+    },
+    {
+      "start": 5620.52,
+      "end": 5622.52,
+      "en": "...uh...",
+      "zh": "嗯，"
+    },
+    {
+      "start": 5622.52,
+      "end": 5625.52,
+      "en": "...one line...",
+      "zh": "一行"
+    },
+    {
+      "start": 5625.52,
+      "end": 5628.52,
+      "en": "...for numbers...",
+      "zh": "用來放編號，"
+    },
+    {
+      "start": 5628.52,
+      "end": 5631.52,
+      "en": "...one line...",
+      "zh": "一行"
+    },
+    {
+      "start": 5631.52,
+      "end": 5634.52,
+      "en": "...for time...",
+      "zh": "用來放時間，"
+    },
+    {
+      "start": 5634.52,
+      "end": 5636.52,
+      "en": "...one line...",
+      "zh": "一行"
+    },
+    {
+      "start": 5636.52,
+      "end": 5637.52,
+      "en": "...for...",
+      "zh": "用來放"
+    },
+    {
+      "start": 5637.52,
+      "end": 5640.52,
+      "en": "...tax.",
+      "zh": "文字。"
+    },
+    {
+      "start": 5640.52,
+      "end": 5643.52,
+      "en": "And it...",
+      "zh": "而且會"
+    },
+    {
+      "start": 5643.52,
+      "end": 5648.52,
+      "en": "...kips repeating.",
+      "zh": "重複出現。"
+    },
+    {
+      "start": 5648.52,
+      "end": 5651.52,
+      "en": "You can...",
+      "zh": "你可以"
+    },
+    {
+      "start": 5651.52,
+      "end": 5654.52,
+      "en": "...detect...",
+      "zh": "偵測"
+    },
+    {
+      "start": 5655.52,
+      "end": 5658.52,
+      "en": "...the text...",
+      "zh": "文字，"
+    },
+    {
+      "start": 5658.52,
+      "end": 5661.52,
+      "en": "...and translates...",
+      "zh": "並把它翻譯"
+    },
+    {
+      "start": 5661.52,
+      "end": 5664.52,
+      "en": "...it into...",
+      "zh": "成"
+    },
+    {
+      "start": 5664.52,
+      "end": 5667.52,
+      "en": "...target...",
+      "zh": "目標"
+    },
+    {
+      "start": 5667.52,
+      "end": 5670.52,
+      "en": "...language...",
+      "zh": "語言，"
+    },
+    {
+      "start": 5670.52,
+      "end": 5672.52,
+      "en": "...which...",
+      "zh": "也就是"
+    },
+    {
+      "start": 5672.52,
+      "end": 5674.52,
+      "en": "...is...",
+      "zh": "這裡的"
+    },
+    {
+      "start": 5674.52,
+      "end": 5678.52,
+      "en": "...Target here...",
+      "zh": "target tr，"
+    },
+    {
+      "start": 5680.52,
+      "end": 5683.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5686.52,
+      "end": 5688.52,
+      "en": "...and...",
+      "zh": "然後，"
+    },
+    {
+      "start": 5690.52,
+      "end": 5692.52,
+      "en": "...when...",
+      "zh": "當，"
+    },
+    {
+      "start": 5694.52,
+      "end": 5697.52,
+      "en": "...finish...",
+      "zh": "完成"
+    },
+    {
+      "start": 5697.52,
+      "end": 5700.52,
+      "en": "...all...",
+      "zh": "全部"
+    },
+    {
+      "start": 5701.52,
+      "end": 5704.52,
+      "en": "...lines.",
+      "zh": "行之後，"
+    },
+    {
+      "start": 5704.52,
+      "end": 5707.52,
+      "en": "Just...",
+      "zh": "只要"
+    },
+    {
+      "start": 5709.52,
+      "end": 5712.52,
+      "en": "...used...",
+      "zh": "使用"
+    },
+    {
+      "start": 5712.52,
+      "end": 5714.52,
+      "en": "...Target...",
+      "zh": "目標語言的"
+    },
+    {
+      "start": 5714.52,
+      "end": 5718.52,
+      "en": "...contents...",
+      "zh": "內容，"
+    },
+    {
+      "start": 5718.52,
+      "end": 5720.52,
+      "en": "...for the...",
+      "zh": "取代"
+    },
+    {
+      "start": 5720.52,
+      "end": 5722.52,
+      "en": "...text...",
+      "zh": "文字，"
+    },
+    {
+      "start": 5722.52,
+      "end": 5724.52,
+      "en": "...and...",
+      "zh": "並且"
+    },
+    {
+      "start": 5724.52,
+      "end": 5728.52,
+      "en": "...create...",
+      "zh": "建立"
+    },
+    {
+      "start": 5728.52,
+      "end": 5733.52,
+      "en": "...VTT...",
+      "zh": "VTT"
+    },
+    {
+      "start": 5733.52,
+      "end": 5736.52,
+      "en": "...Target...",
+      "zh": "目標語言"
+    },
+    {
+      "start": 5736.52,
+      "end": 5738.52,
+      "en": "...subtitle...",
+      "zh": "字幕"
+    },
+    {
+      "start": 5738.52,
+      "end": 5741.52,
+      "en": "...file.",
+      "zh": "檔案。」"
+    },
+    {
+      "start": 5742.52,
+      "end": 5744.52,
+      "en": "Okay, I think I explained clearly.",
+      "zh": "好，我想解釋得很清楚了。"
+    },
+    {
+      "start": 5744.52,
+      "end": 5746.52,
+      "en": "Intercept titles...",
+      "zh": "在土耳其語字幕裡，"
+    },
+    {
+      "start": 5746.52,
+      "end": 5748.52,
+      "en": "...the sentence are...",
+      "zh": "句子"
+    },
+    {
+      "start": 5748.52,
+      "end": 5749.52,
+      "en": "...still...",
+      "zh": "仍然"
+    },
+    {
+      "start": 5749.52,
+      "end": 5750.52,
+      "en": "...in English.",
+      "zh": "是英文。"
+    },
+    {
+      "start": 5750.52,
+      "end": 5752.52,
+      "en": "You can use these methods.",
+      "zh": "可以使用這些方法，"
+    },
+    {
+      "start": 5752.52,
+      "end": 5754.52,
+      "en": "I explained the problem and...",
+      "zh": "我說明了問題，"
+    },
+    {
+      "start": 5754.52,
+      "end": 5758.52,
+      "en": "...to just the methods here.",
+      "zh": "也建議了處理方法。"
+    },
+    {
+      "start": 5758.52,
+      "end": 5760.52,
+      "en": "First...",
+      "zh": "首先，"
+    },
+    {
+      "start": 5760.52,
+      "end": 5763.52,
+      "en": "...get each.",
+      "zh": "取得每一行。"
+    },
+    {
+      "start": 5763.52,
+      "end": 5766.52,
+      "en": "You also can make this part a little...",
+      "zh": "這個區塊也可以再"
+    },
+    {
+      "start": 5766.52,
+      "end": 5768.52,
+      "en": "...lash guys.",
+      "zh": "放大一點，"
+    },
+    {
+      "start": 5768.52,
+      "end": 5771.52,
+      "en": "Here I can't read what I wrote clearly.",
+      "zh": "現在看不清自己寫了什麼。"
+    },
+    {
+      "start": 5773.52,
+      "end": 5777.52,
+      "en": "So, the text earlier needs to be bigger.",
+      "zh": "所以文字區需要更大，"
+    },
+    {
+      "start": 5777.52,
+      "end": 5780.52,
+      "en": "But I'll just send it.",
+      "zh": "不過先送出。"
+    },
+    {
+      "start": 5780.52,
+      "end": 5781.52,
+      "en": "Here we can.",
+      "zh": "這裡可以，"
+    },
+    {
+      "start": 5781.52,
+      "end": 5782.52,
+      "en": "We can read.",
+      "zh": "可以閱讀。"
+    },
+    {
+      "start": 5782.52,
+      "end": 5784.52,
+      "en": "Intercush subtitle files.",
+      "zh": "「土耳其語字幕檔裡，"
+    },
+    {
+      "start": 5784.52,
+      "end": 5787.52,
+      "en": "Sentents are still in English and you can use this method.",
+      "zh": "句子仍是英文，可以用這個方法："
+    },
+    {
+      "start": 5787.52,
+      "end": 5790.52,
+      "en": "First, get each line from English subtitle file.",
+      "zh": "先從英文字幕檔取得每一行，"
+    },
+    {
+      "start": 5790.52,
+      "end": 5792.52,
+      "en": "And it will look like the following.",
+      "zh": "內容會像下面這樣。」"
+    },
+    {
+      "start": 5792.52,
+      "end": 5796.52,
+      "en": "Here I shared it.",
+      "zh": "我把範例貼上，"
+    },
+    {
+      "start": 5798.52,
+      "end": 5801.52,
+      "en": "And...",
+      "zh": "接著，"
+    },
+    {
+      "start": 5801.52,
+      "end": 5804.52,
+      "en": "...as you can see we have one line.",
+      "zh": "可以看到一行一行的結構。"
+    },
+    {
+      "start": 5804.52,
+      "end": 5808.52,
+      "en": "Okay, let's...",
+      "zh": "好，來，"
+    },
+    {
+      "start": 5817.52,
+      "end": 5821.52,
+      "en": "Just change one line.",
+      "zh": "只改了一行，"
+    },
+    {
+      "start": 5826.52,
+      "end": 5829.52,
+      "en": "I think it won't...",
+      "zh": "我覺得可能不能"
+    },
+    {
+      "start": 5831.52,
+      "end": 5833.52,
+      "en": "...sold the problem.",
+      "zh": "解決問題，"
+    },
+    {
+      "start": 5833.52,
+      "end": 5835.52,
+      "en": "But...",
+      "zh": "不過，"
+    },
+    {
+      "start": 5835.52,
+      "end": 5838.52,
+      "en": "...okay, let's run.",
+      "zh": "好，執行看看。"
+    },
+    {
+      "start": 5861.52,
+      "end": 5890.52,
+      "en": "Okay guys, it finished but it took around like 5 to 10 minutes.",
+      "zh": "好，各位，完成了，不過大約花了五到十分鐘，"
+    },
+    {
+      "start": 5890.52,
+      "end": 5895.52,
+      "en": "Because we are translating many sentences there.",
+      "zh": "因為要翻譯很多句子。"
+    },
+    {
+      "start": 5895.52,
+      "end": 5897.52,
+      "en": "Let's see.",
+      "zh": "來看看。"
+    },
+    {
+      "start": 5897.52,
+      "end": 5901.52,
+      "en": "Here again, Turkish subtitle saved to...",
+      "zh": "這裡又顯示土耳其語字幕保存到"
+    },
+    {
+      "start": 5901.52,
+      "end": 5907.52,
+      "en": "...into Turkish folder.",
+      "zh": "Turkish 資料夾。"
+    },
+    {
+      "start": 5907.52,
+      "end": 5909.52,
+      "en": "Now we are in Turkish folder.",
+      "zh": "現在就在 Turkish，"
+    },
+    {
+      "start": 5909.52,
+      "end": 5912.52,
+      "en": "Let's open this one.",
+      "zh": "開啟這一個。"
+    },
+    {
+      "start": 5912.52,
+      "end": 5914.52,
+      "en": "Wow!",
+      "zh": "哇！"
+    },
+    {
+      "start": 5914.52,
+      "end": 5917.52,
+      "en": "Yes!",
+      "zh": "對！"
+    },
+    {
+      "start": 5917.52,
+      "end": 5919.52,
+      "en": "It's really good.",
+      "zh": "真的很好，"
+    },
+    {
+      "start": 5919.52,
+      "end": 5921.52,
+      "en": "It's really good.",
+      "zh": "真的很好。"
+    },
+    {
+      "start": 5921.52,
+      "end": 5923.52,
+      "en": "Hello guys.",
+      "zh": "「大家好。」"
+    },
+    {
+      "start": 5923.52,
+      "end": 5925.52,
+      "en": "Take care of the host card.",
+      "zh": "接著這句土耳其語，原字幕辨識不清。"
+    },
+    {
+      "start": 5925.52,
+      "end": 5927.52,
+      "en": "It's really good.",
+      "zh": "真的很好，"
+    },
+    {
+      "start": 5927.52,
+      "end": 5929.52,
+      "en": "It's really good.",
+      "zh": "真的很好。"
+    },
+    {
+      "start": 5929.52,
+      "end": 5933.52,
+      "en": "This video is in this video with you.",
+      "zh": "「這支影片，在這支影片裡與你……」"
+    },
+    {
+      "start": 5933.52,
+      "end": 5936.52,
+      "en": "It's also good.",
+      "zh": "這裡也很好。"
+    },
+    {
+      "start": 5936.52,
+      "end": 5939.52,
+      "en": "Here, it's really special.",
+      "zh": "這個是特殊名稱，"
+    },
+    {
+      "start": 5939.52,
+      "end": 5942.52,
+      "en": "Because of the base model.",
+      "zh": "因為使用 base 模型，"
+    },
+    {
+      "start": 5942.52,
+      "end": 5944.52,
+      "en": "It couldn't understand it.",
+      "zh": "沒有正確理解，"
+    },
+    {
+      "start": 5944.52,
+      "end": 5946.52,
+      "en": "Clearly, it's really good.",
+      "zh": "不過整體很清楚、很好。"
+    },
+    {
+      "start": 5946.52,
+      "end": 5948.52,
+      "en": "The most important thing is...",
+      "zh": "最重要的是，"
+    },
+    {
+      "start": 5948.52,
+      "end": 5952.52,
+      "en": "...the translator is also considered a special word.",
+      "zh": "翻譯器也把它當成特殊詞彙，"
+    },
+    {
+      "start": 5952.52,
+      "end": 5954.52,
+      "en": "And it didn't translate it.",
+      "zh": "沒有翻譯它，"
+    },
+    {
+      "start": 5954.52,
+      "end": 5957.52,
+      "en": "It didn't try to translate something weird.",
+      "zh": "沒有硬翻成奇怪的東西，"
+    },
+    {
+      "start": 5957.52,
+      "end": 5960.52,
+      "en": "So, keep it as a special.",
+      "zh": "而是保留特殊名稱，"
+    },
+    {
+      "start": 5960.52,
+      "end": 5961.52,
+      "en": "Olimaya.",
+      "zh": "Ollama。"
+    },
+    {
+      "start": 5961.52,
+      "end": 5962.52,
+      "en": "That's all how...",
+      "zh": "這就是它的處理方式，"
+    },
+    {
+      "start": 5962.52,
+      "end": 5966.52,
+      "en": "...and IndyMac is download because like this.",
+      "zh": "而 indirmek 是「下載」，像這樣。"
+    },
+    {
+      "start": 5966.52,
+      "end": 5970.52,
+      "en": "So, that's really great.",
+      "zh": "所以真的很好。"
+    },
+    {
+      "start": 5970.52,
+      "end": 5975.52,
+      "en": "Now, the most important thing guys here...",
+      "zh": "現在最重要的是這裡的"
+    },
+    {
+      "start": 5975.52,
+      "end": 5977.52,
+      "en": "...the time...",
+      "zh": "時間，"
+    },
+    {
+      "start": 5977.52,
+      "end": 5979.52,
+      "en": "...pimes here.",
+      "zh": "這些時間值。"
+    },
+    {
+      "start": 5979.52,
+      "end": 5981.52,
+      "en": "Let me check...",
+      "zh": "檢查一下，"
+    },
+    {
+      "start": 5981.52,
+      "end": 5985.52,
+      "en": "...let me open the English one.",
+      "zh": "開啟英文版本。"
+    },
+    {
+      "start": 5985.52,
+      "end": 5987.52,
+      "en": "If they are not same...",
+      "zh": "如果時間不同，"
+    },
+    {
+      "start": 5989.52,
+      "end": 5992.52,
+      "en": "...you will have problem.",
+      "zh": "就會有問題。"
+    },
+    {
+      "start": 5992.52,
+      "end": 5994.52,
+      "en": "Okay, hello guys. Welcome again.",
+      "zh": "好，「大家好，歡迎回來。」"
+    },
+    {
+      "start": 5994.52,
+      "end": 5998.52,
+      "en": "It starts 2859.",
+      "zh": "起點這裡的數值是 2859，"
+    },
+    {
+      "start": 5998.52,
+      "end": 6003.52,
+      "en": "No, it is another...",
+      "zh": "不對，這是另一個，"
+    },
+    {
+      "start": 6003.52,
+      "end": 6006.52,
+      "en": "Oh, I closed it.",
+      "zh": "喔，關掉了，"
+    },
+    {
+      "start": 6016.52,
+      "end": 6018.52,
+      "en": "Where is that?",
+      "zh": "在哪裡？"
+    },
+    {
+      "start": 6025.52,
+      "end": 6028.52,
+      "en": "2859.",
+      "zh": "2859，"
+    },
+    {
+      "start": 6028.52,
+      "end": 6032.52,
+      "en": "In English, 2859.",
+      "zh": "英文也是 2859，"
+    },
+    {
+      "start": 6032.52,
+      "end": 6035.52,
+      "en": "That's great guys.",
+      "zh": "很好。"
+    },
+    {
+      "start": 6035.52,
+      "end": 6037.52,
+      "en": "Here, as you can see...",
+      "zh": "這裡可以看到，"
+    },
+    {
+      "start": 6037.52,
+      "end": 6039.52,
+      "en": "...time is same.",
+      "zh": "時間相同。"
+    },
+    {
+      "start": 6039.52,
+      "end": 6042.52,
+      "en": "And web-vity-concaptions.",
+      "zh": "還有 WebVTT 字幕標頭，"
+    },
+    {
+      "start": 6042.52,
+      "end": 6045.52,
+      "en": "In Turkish, also, we have that.",
+      "zh": "土耳其語也有，"
+    },
+    {
+      "start": 6045.52,
+      "end": 6049.52,
+      "en": "And we keep this part and this one line.",
+      "zh": "保留這一部分與這一行。"
+    },
+    {
+      "start": 6049.52,
+      "end": 6053.52,
+      "en": "Later, we are starting with 1,2...",
+      "zh": "後面從一、二開始，"
+    },
+    {
+      "start": 6053.52,
+      "end": 6055.52,
+      "en": "...104.",
+      "zh": "到 104，"
+    },
+    {
+      "start": 6055.52,
+      "end": 6058.52,
+      "en": "So, we have 104 sentences here.",
+      "zh": "所以這裡有 104 句，"
+    },
+    {
+      "start": 6059.52,
+      "end": 6063.52,
+      "en": "And in English version, also, we have same.",
+      "zh": "英文版本也一樣。"
+    },
+    {
+      "start": 6063.52,
+      "end": 6065.52,
+      "en": "Yes, yes.",
+      "zh": "對，對，"
+    },
+    {
+      "start": 6065.52,
+      "end": 6068.52,
+      "en": "It's really good.",
+      "zh": "真的很好。"
+    },
+    {
+      "start": 6068.52,
+      "end": 6071.52,
+      "en": "Okay, let's buy the way.",
+      "zh": "好，順便說一下，"
+    },
+    {
+      "start": 6071.52,
+      "end": 6077.52,
+      "en": "Now, the video is 1 hour, 41 minutes.",
+      "zh": "現在影片已經一小時四十一分了，"
+    },
+    {
+      "start": 6077.52,
+      "end": 6080.52,
+      "en": "But I don't want to...",
+      "zh": "但我不想"
+    },
+    {
+      "start": 6080.52,
+      "end": 6085.52,
+      "en": "...close it here guys, because we already finished.",
+      "zh": "在這裡結束，因為幾乎完成了。"
+    },
+    {
+      "start": 6085.52,
+      "end": 6089.52,
+      "en": "Otherwise, next video will be 5-10 minutes.",
+      "zh": "否則下一支影片只會有五到十分鐘，"
+    },
+    {
+      "start": 6089.52,
+      "end": 6092.52,
+      "en": "So, if you watch this video, answer here.",
+      "zh": "所以既然已經看到這裡，"
+    },
+    {
+      "start": 6092.52,
+      "end": 6097.52,
+      "en": "I think you will keep watching 10 minutes more.",
+      "zh": "我想大家還會願意多看十分鐘。"
+    },
+    {
+      "start": 6097.52,
+      "end": 6100.52,
+      "en": "Now, we are very close.",
+      "zh": "現在非常接近完成了。"
+    },
+    {
+      "start": 6100.52,
+      "end": 6108.52,
+      "en": "Now, we can translate this 1 English subtitle 2.",
+      "zh": "已經能把一份英文字幕"
+    },
+    {
+      "start": 6108.52,
+      "end": 6111.52,
+      "en": "1 target language, which is Turkish here.",
+      "zh": "翻成一種目標語言，這裡是土耳其語。"
+    },
+    {
+      "start": 6111.52,
+      "end": 6126.52,
+      "en": "Now, we will use all the languages and translate those subtitles into those languages.",
+      "zh": "現在要使用全部語言，把字幕翻成每種語言。"
+    },
+    {
+      "start": 6126.52,
+      "end": 6130.52,
+      "en": "So, again, here you guys...",
+      "zh": "所以，各位，"
+    },
+    {
+      "start": 6130.52,
+      "end": 6140.52,
+      "en": "...actually, you also see that if we give details to the model here tool,",
+      "zh": "其實也能看到，只要提供細節給模型、給工具，"
+    },
+    {
+      "start": 6141.52,
+      "end": 6143.52,
+      "en": "it solved the problem.",
+      "zh": "它就能解決問題。"
+    },
+    {
+      "start": 6143.52,
+      "end": 6155.52,
+      "en": "Before we just translate this subtitle into Turkish,",
+      "zh": "先前只說把字幕翻成土耳其語，"
+    },
+    {
+      "start": 6155.52,
+      "end": 6159.52,
+      "en": "but we didn't tell how the model should be.",
+      "zh": "卻沒說明該如何處理，"
+    },
+    {
+      "start": 6159.52,
+      "end": 6163.52,
+      "en": "So, the model itself needs to find the solution.",
+      "zh": "所以模型必須自己找解法。"
+    },
+    {
+      "start": 6164.52,
+      "end": 6166.52,
+      "en": "At the time, if we...",
+      "zh": "那時如果，"
+    },
+    {
+      "start": 6166.52,
+      "end": 6172.52,
+      "en": "...because we are using a local model, the code has a problem.",
+      "zh": "因為使用本機模型，程式碼就出了問題。"
+    },
+    {
+      "start": 6172.52,
+      "end": 6183.52,
+      "en": "But when we logically explain the method, the methodology, and which it should use, it's solved directly.",
+      "zh": "但當我們合理解釋方法、流程，以及應該用什麼，就直接解決了。"
+    },
+    {
+      "start": 6183.52,
+      "end": 6191.52,
+      "en": "So, here, the most important thing is, you must be able to solve that problem by yourself in your mind.",
+      "zh": "最重要的是，你自己必須先能在腦中想出解法。"
+    },
+    {
+      "start": 6192.52,
+      "end": 6197.52,
+      "en": "We are just using AI to write the code.",
+      "zh": "AI 只是替我們寫程式碼。"
+    },
+    {
+      "start": 6197.52,
+      "end": 6201.52,
+      "en": "Now, just writing code line by line is just...",
+      "zh": "現在逐行寫程式這件事，"
+    },
+    {
+      "start": 6201.52,
+      "end": 6204.52,
+      "en": "...in this area, we don't need that.",
+      "zh": "在這個時代不一定需要自己做，"
+    },
+    {
+      "start": 6204.52,
+      "end": 6208.52,
+      "en": "But, we need to understand what's going on here.",
+      "zh": "但必須理解這裡發生什麼，"
+    },
+    {
+      "start": 6208.52,
+      "end": 6213.52,
+      "en": "So, it's still important.",
+      "zh": "這仍然重要。"
+    },
+    {
+      "start": 6213.52,
+      "end": 6221.52,
+      "en": "If you don't know anything about what's going on here, at some point, you will have a problem.",
+      "zh": "如果完全不懂，總有一個時候會遇到問題。"
+    },
+    {
+      "start": 6221.52,
+      "end": 6223.52,
+      "en": "It's not just about this tool.",
+      "zh": "不只是這個工具，"
+    },
+    {
+      "start": 6223.52,
+      "end": 6227.52,
+      "en": "In this tool, we are just using local models.",
+      "zh": "它使用的是本機模型，"
+    },
+    {
+      "start": 6227.52,
+      "end": 6229.52,
+      "en": "You will face many problems.",
+      "zh": "所以會遇到很多問題，"
+    },
+    {
+      "start": 6229.52,
+      "end": 6238.52,
+      "en": "But, even if you are using other paid models in cursor or other models, you will face similar problems, guys.",
+      "zh": "但即使在 Cursor 裡使用其他付費模型，也會遇到類似問題。"
+    },
+    {
+      "start": 6238.52,
+      "end": 6243.52,
+      "en": "I'm using cursor, by the way, and I face similar problems.",
+      "zh": "順便說，我也用 Cursor，也會碰到，"
+    },
+    {
+      "start": 6243.52,
+      "end": 6247.52,
+      "en": "If I don't give this kind of details.",
+      "zh": "尤其沒有提供這些細節時。"
+    },
+    {
+      "start": 6247.52,
+      "end": 6252.52,
+      "en": "So, here, also, we see that we experience the same thing here.",
+      "zh": "所以這裡也得到相同經驗。"
+    },
+    {
+      "start": 6252.52,
+      "end": 6262.52,
+      "en": "So, even if it is a local model, if you solve that problem in your mind, and if you give the correct directions,",
+      "zh": "即使只是本機模型，只要自己先想出解法，提供正確方向，"
+    },
+    {
+      "start": 6262.52,
+      "end": 6264.52,
+      "en": "you can solve any problem.",
+      "zh": "就能解決問題。"
+    },
+    {
+      "start": 6264.52,
+      "end": 6266.52,
+      "en": "We solve it.",
+      "zh": "我們已經解決了，"
+    },
+    {
+      "start": 6266.52,
+      "end": 6269.52,
+      "en": "Now, let's solve the next problem.",
+      "zh": "現在處理下一個問題。"
+    },
+    {
+      "start": 6269.52,
+      "end": 6273.52,
+      "en": "Now, we...",
+      "zh": "現在我們，"
+    },
+    {
+      "start": 6278.52,
+      "end": 6289.52,
+      "en": "We need to translate the English subtitle",
+      "zh": "需要把英文字幕"
+    },
+    {
+      "start": 6289.52,
+      "end": 6306.52,
+      "en": "to all available language",
+      "zh": "翻成全部可用語言，"
+    },
+    {
+      "start": 6306.52,
+      "end": 6318.52,
+      "en": "in language,",
+      "zh": "也就是語言，"
+    },
+    {
+      "start": 6318.52,
+      "end": 6334.52,
+      "en": "which differentiates the library supports.",
+      "zh": "deep-translator 程式庫支援的語言。"
+    },
+    {
+      "start": 6334.52,
+      "end": 6339.52,
+      "en": "And you can check...",
+      "zh": "可以查看，"
+    },
+    {
+      "start": 6339.52,
+      "end": 6346.52,
+      "en": "again, guys, here, and to.py, we will cite the...",
+      "zh": "同樣在這裡引用 2.py，"
+    },
+    {
+      "start": 6346.52,
+      "end": 6354.52,
+      "en": "to.py file to learn...",
+      "zh": "參考 2.py，學習"
+    },
+    {
+      "start": 6354.52,
+      "end": 6358.52,
+      "en": "to learn how to...",
+      "zh": "如何"
+    },
+    {
+      "start": 6358.52,
+      "end": 6362.52,
+      "en": "get...",
+      "zh": "取得"
+    },
+    {
+      "start": 6362.52,
+      "end": 6368.52,
+      "en": "available languages",
+      "zh": "可用語言。"
+    },
+    {
+      "start": 6368.52,
+      "end": 6380.52,
+      "en": "and translate them using the same sutra.g.",
+      "zh": "並使用相同策略翻譯，"
+    },
+    {
+      "start": 6380.52,
+      "end": 6387.52,
+      "en": "We are using now.",
+      "zh": "也就是目前使用的方式。"
+    },
+    {
+      "start": 6387.52,
+      "end": 6390.52,
+      "en": "Okay, I think everything is clear.",
+      "zh": "好，我想都很清楚了。"
+    },
+    {
+      "start": 6390.52,
+      "end": 6401.52,
+      "en": "Now, guys, we just have one target languages and directly do that.",
+      "zh": "目前只設定一種目標語言，直接處理，"
+    },
+    {
+      "start": 6401.52,
+      "end": 6403.52,
+      "en": "So, what should we do?",
+      "zh": "那應該怎麼改？"
+    },
+    {
+      "start": 6403.52,
+      "end": 6408.52,
+      "en": "First, from the...",
+      "zh": "首先，從，"
+    },
+    {
+      "start": 6408.52,
+      "end": 6417.52,
+      "en": "in the second Python file, what we did, we get this available languages, and we did for loop.",
+      "zh": "第二個 Python 檔取得可用語言，再使用 for 迴圈，"
+    },
+    {
+      "start": 6417.52,
+      "end": 6427.52,
+      "en": "In each loop, we used one language there, and we used that language as a target language,",
+      "zh": "每次取一種語言，把它設為目標語言，"
+    },
+    {
+      "start": 6427.52,
+      "end": 6438.52,
+      "en": "and we did the same thing here for that language, and then in the second loop, target language will be different, and we translate for that language,",
+      "zh": "做這裡相同的操作。第二輪目標語言會不同，再翻成另一種語言，"
+    },
+    {
+      "start": 6438.52,
+      "end": 6443.52,
+      "en": "and then we keep doing for all the languages.",
+      "zh": "持續處理全部語言，"
+    },
+    {
+      "start": 6443.52,
+      "end": 6446.52,
+      "en": "That's all.",
+      "zh": "就這樣。"
+    },
+    {
+      "start": 6447.52,
+      "end": 6450.52,
+      "en": "Okay, I understand it.",
+      "zh": "好，我理解了。"
+    },
+    {
+      "start": 6450.52,
+      "end": 6452.52,
+      "en": "Actually, we need to translate...",
+      "zh": "其實需要翻譯，"
+    },
+    {
+      "start": 6452.52,
+      "end": 6456.52,
+      "en": "Okay, I did spelling mistakes.",
+      "zh": "好，我打錯字了，"
+    },
+    {
+      "start": 6456.52,
+      "end": 6458.52,
+      "en": "I think I shouldn't do that.",
+      "zh": "不應該打錯，"
+    },
+    {
+      "start": 6458.52,
+      "end": 6468.52,
+      "en": "I hope the model understands clearly.",
+      "zh": "希望模型能清楚理解。"
+    },
+    {
+      "start": 6468.52,
+      "end": 6473.52,
+      "en": "Now, I want to check, guys, here,",
+      "zh": "現在想檢查這裡，"
+    },
+    {
+      "start": 6473.52,
+      "end": 6482.52,
+      "en": "this part, finished English and Turkish.",
+      "zh": "這一段原本處理英文與土耳其語。"
+    },
+    {
+      "start": 6482.52,
+      "end": 6495.52,
+      "en": "Okay, so what will be your name, English output,",
+      "zh": "好，影片名稱、English output，"
+    },
+    {
+      "start": 6495.52,
+      "end": 6499.52,
+      "en": "your name, English.",
+      "zh": "影片名稱、English，"
+    },
+    {
+      "start": 6499.52,
+      "end": 6504.52,
+      "en": "Okay, it's same.",
+      "zh": "相同。"
+    },
+    {
+      "start": 6504.52,
+      "end": 6508.52,
+      "en": "Supporting languages, okay, here, what's going on?",
+      "zh": "Supported languages，這裡做了什麼？"
+    },
+    {
+      "start": 6508.52,
+      "end": 6511.52,
+      "en": "It's taking...",
+      "zh": "它取得，"
+    },
+    {
+      "start": 6511.52,
+      "end": 6515.52,
+      "en": "Support the language, guys, by using this, it gets support language function.",
+      "zh": "支援語言，透過 get_supported_languages 函式，"
+    },
+    {
+      "start": 6515.52,
+      "end": 6517.52,
+      "en": "That's good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 6517.52,
+      "end": 6529.52,
+      "en": "And using for loop, now, line is the language, and using translator and source language is English,",
+      "zh": "接著使用 for 迴圈，這個值是語言。建立翻譯器，來源語言是英文，"
+    },
+    {
+      "start": 6529.52,
+      "end": 6539.52,
+      "en": "and target language is language here, as I told you before, and output will be...",
+      "zh": "目標語言就是目前的 language，和剛才所說相同，輸出則是，"
+    },
+    {
+      "start": 6539.52,
+      "end": 6540.52,
+      "en": "It's great.",
+      "zh": "很好，"
+    },
+    {
+      "start": 6540.52,
+      "end": 6550.52,
+      "en": "This language, here, output folder, is the subtitles folder, here we are, and language,",
+      "zh": "這個語言。output folder 是 subtitles 資料夾，這裡再接語言，"
+    },
+    {
+      "start": 6550.52,
+      "end": 6560.52,
+      "en": "it will be like Turkish, Chinese, it goes like this, and the subtitle name is video name,",
+      "zh": "像 Turkish、Chinese，依此類推。字幕檔名使用影片名稱，"
+    },
+    {
+      "start": 6560.52,
+      "end": 6571.52,
+      "en": "we are checking the videos, and here, symmetry, and language, the name of the language, got VTT, this is what we want.",
+      "zh": "我們逐一處理影片，這裡加連字號、語言名稱及 .vtt，正是需要的。"
+    },
+    {
+      "start": 6571.52,
+      "end": 6574.52,
+      "en": "Okay,",
+      "zh": "好，"
+    },
+    {
+      "start": 6580.52,
+      "end": 6592.52,
+      "en": "everything looks good, guys, just applied, but here, what I want,",
+      "zh": "看起來都很好，先套用。不過我還想看，"
+    },
+    {
+      "start": 6597.52,
+      "end": 6607.52,
+      "en": "in this for loop, we are doing everything here, for block, we are translating here, like a line by line,",
+      "zh": "這個 for 迴圈內會逐行、逐塊進行翻譯，"
+    },
+    {
+      "start": 6607.52,
+      "end": 6618.52,
+      "en": "and for languages, with prints, language,",
+      "zh": "每種語言再印出 language，"
+    },
+    {
+      "start": 6618.52,
+      "end": 6622.52,
+      "en": "a subtitle saved to.",
+      "zh": "subtitle saved to。"
+    },
+    {
+      "start": 6622.52,
+      "end": 6631.52,
+      "en": "Okay, actually, for each language, when we finish one language, we are printing this one.",
+      "zh": "對，其實每完成一種語言就會印出這個，"
+    },
+    {
+      "start": 6631.52,
+      "end": 6639.52,
+      "en": "This language subtitle saved to this one, and the second language subtitle,",
+      "zh": "「這個語言的字幕保存到這裡」，第二種語言字幕"
+    },
+    {
+      "start": 6639.52,
+      "end": 6646.52,
+      "en": "we will save, we will save there.",
+      "zh": "則保存到另一個位置。"
+    },
+    {
+      "start": 6646.52,
+      "end": 6660.52,
+      "en": "Okay, guys, I think it's working.",
+      "zh": "好，我想能正常運作。"
+    },
+    {
+      "start": 6660.52,
+      "end": 6670.52,
+      "en": "So, what we expect, of course, it will take a long time, guys, so first language is, Africans, right?",
+      "zh": "預期當然會花很久，第一種語言是 Afrikaans，對吧？"
+    },
+    {
+      "start": 6670.52,
+      "end": 6680.52,
+      "en": "So, here, now we have two videos, it will keep running until",
+      "zh": "現在有兩支影片，會一直執行，直到"
+    },
+    {
+      "start": 6680.52,
+      "end": 6690.52,
+      "en": "all these language folders will have two VTT files,",
+      "zh": "所有語言資料夾都各有兩個 VTT 檔。"
+    },
+    {
+      "start": 6690.52,
+      "end": 6698.52,
+      "en": "it will take more than one hour, maybe two hours, maybe three hours, I'm not sure.",
+      "zh": "會超過一小時，可能兩小時、三小時，我不確定。"
+    },
+    {
+      "start": 6698.52,
+      "end": 6708.52,
+      "en": "So, now I will pause the video, guys, I will wait until we see the VTT files in this",
+      "zh": "現在先暫停影片，等到在這個"
+    },
+    {
+      "start": 6708.52,
+      "end": 6711.52,
+      "en": "African-African folder.",
+      "zh": "Afrikaans 資料夾看到 VTT。"
+    },
+    {
+      "start": 6711.52,
+      "end": 6722.52,
+      "en": "If we have VTT files here, and then, if we really have those tags in Africans,",
+      "zh": "如果這裡有 VTT，而且文字確實是南非語，"
+    },
+    {
+      "start": 6722.52,
+      "end": 6724.52,
+      "en": "we can understand it.",
+      "zh": "就能知道結果。"
+    },
+    {
+      "start": 6724.52,
+      "end": 6729.52,
+      "en": "If it is not English, it means that we already translated.",
+      "zh": "只要不是英文，就代表已經翻譯，"
+    },
+    {
+      "start": 6729.52,
+      "end": 6736.52,
+      "en": "So, it means we, our, the application, is running working successfully.",
+      "zh": "也就是應用程式成功運作。"
+    },
+    {
+      "start": 6736.52,
+      "end": 6744.52,
+      "en": "So, guys, let me pause, and I will continue when we start to see that.",
+      "zh": "所以先暫停，看到檔案後再繼續。"
+    },
+    {
+      "start": 6744.52,
+      "end": 6754.52,
+      "en": "Hello, guys, again, we have one VTT file here, it translated first video for African languages, here,",
+      "zh": "大家好，現在這裡有一個 VTT，第一支影片已經翻成南非語。"
+    },
+    {
+      "start": 6754.52,
+      "end": 6766.52,
+      "en": "let me show you, and as you can see, it's not English, and the time steps are same, and here, hello, I want, and welcome, beer,",
+      "zh": "示範一下，可以看到不是英文，時間戳記也相同。這裡是 Hello 與 Welcome 的翻譯。"
+    },
+    {
+      "start": 6766.52,
+      "end": 6777.52,
+      "en": "and I checked it, guys, in Google translate, here, let me show you, and it's really African, and hello, guys, welcome back.",
+      "zh": "我也用 Google Translate 檢查過，給大家看，確實是南非語，意思是「大家好，歡迎回來」。"
+    },
+    {
+      "start": 6777.52,
+      "end": 6781.52,
+      "en": "So, okay, everything works well.",
+      "zh": "好，一切正常。"
+    },
+    {
+      "start": 6781.52,
+      "end": 6787.52,
+      "en": "And, guys, now we have two videos here.",
+      "zh": "現在這裡有兩支影片，"
+    },
+    {
+      "start": 6787.52,
+      "end": 6791.52,
+      "en": "I won't stop it.",
+      "zh": "我不會停止程式，"
+    },
+    {
+      "start": 6791.52,
+      "end": 6797.52,
+      "en": "I will wait, like, now it's 12 o'clock at night.",
+      "zh": "會繼續等待。現在是晚上十二點，"
+    },
+    {
+      "start": 6797.52,
+      "end": 6809.52,
+      "en": "So, tomorrow, I will keep the computer open, and I think, when I wake up, all subtitles will be ready for all these languages.",
+      "zh": "所以電腦開著，等明天醒來，想必全部語言字幕都準備好了。"
+    },
+    {
+      "start": 6809.52,
+      "end": 6814.52,
+      "en": "And, tomorrow, I will shoot another video to show the results.",
+      "zh": "明天會再錄一支影片展示結果，"
+    },
+    {
+      "start": 6814.52,
+      "end": 6820.52,
+      "en": "If, all of them are working well, we will check some of them.",
+      "zh": "如果都正常，會抽查幾種，"
+    },
+    {
+      "start": 6820.52,
+      "end": 6828.52,
+      "en": "We will understand, guys, this tool is working very well.",
+      "zh": "就能知道這個工具運作得很好，"
+    },
+    {
+      "start": 6829.52,
+      "end": 6831.52,
+      "en": "This one.",
+      "zh": "就是這個工具。"
+    },
+    {
+      "start": 6831.52,
+      "end": 6839.52,
+      "en": "And, in the next video, also, I will share the code, guys, in total, now, what we have 134 lines.",
+      "zh": "下一支影片也會分享程式碼，目前總共有 134 行。"
+    },
+    {
+      "start": 6839.52,
+      "end": 6843.52,
+      "en": "I think that's a very clear and useful project.",
+      "zh": "我覺得這個專案很清楚，也很實用，"
+    },
+    {
+      "start": 6843.52,
+      "end": 6849.52,
+      "en": "And, I think, some of you can use this tool.",
+      "zh": "有些人可能會用到，"
+    },
+    {
+      "start": 6849.52,
+      "end": 6852.52,
+      "en": "It's really useful.",
+      "zh": "真的很有幫助。"
+    },
+    {
+      "start": 6852.52,
+      "end": 6861.52,
+      "en": "If you are shooting video somewhere, you can easily create subtitles for any languages.",
+      "zh": "如果你在其他地方錄影片，也能輕鬆建立各種語言字幕。"
+    },
+    {
+      "start": 6861.52,
+      "end": 6865.52,
+      "en": "Okay, guys, I hope you like this video.",
+      "zh": "希望大家喜歡這支影片，"
+    },
+    {
+      "start": 6865.52,
+      "end": 6874.52,
+      "en": "It's around two hours, one hours, and 54 minutes.",
+      "zh": "大約兩小時，一小時五十四分。"
+    },
+    {
+      "start": 6874.52,
+      "end": 6876.52,
+      "en": "Okay, see you in the next video.",
+      "zh": "好，下支影片見，"
+    },
+    {
+      "start": 6876.52,
+      "end": 6878.52,
+      "en": "Bye-bye.",
+      "zh": "拜拜。"
+    },
+    {
+      "start": 6878.52,
+      "end": 6886.52,
+      "en": "And, before we close, guys, I forget to say, and it shows us, the tool is really useful.",
+      "zh": "結束前，忘了說，這證明了工具真的很實用，"
+    },
+    {
+      "start": 6886.52,
+      "end": 6892.52,
+      "en": "As you can see, we can create a working tool, working application here.",
+      "zh": "可以看到，我們成功建立了能運作的工具、應用程式，"
+    },
+    {
+      "start": 6892.52,
+      "end": 6900.52,
+      "en": "So, you can, really, use this tool to do your own projects.",
+      "zh": "所以大家真的能用它製作自己的專案。"
+    },
+    {
+      "start": 6900.52,
+      "end": 6908.52,
+      "en": "I want you to hear your opinions and you can write on question and answer section, or you can send me a message on UDM.",
+      "zh": "想聽聽你們的意見，可以在問答區留言，或在 Udemy 傳訊息給我。"
+    },
+    {
+      "start": 6908.52,
+      "end": 6912.52,
+      "en": "I really wonder what you are thinking about this tool.",
+      "zh": "我真的很想知道你們對這個工具的看法。"
+    },
+    {
+      "start": 6912.52,
+      "end": 6914.52,
+      "en": "Okay, see you in the next video.",
+      "zh": "好，下支影片見，"
+    },
+    {
+      "start": 6914.52,
+      "end": 6915.52,
+      "en": "Bye-bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}

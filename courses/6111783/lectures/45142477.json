@@ -1,0 +1,217 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142477",
+  "title": "5 Use Exac function to run a Code in String Type",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4c4506a551325a176cbe6f5c3a059931fa90944b2f2c832200b8c04e6441f83b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.679,
+      "en": "Hello guys welcome again in this video I will show you a great function it is",
+      "zh": "大家好，歡迎回來。這支影片要介紹一個很棒的函式，"
+    },
+    {
+      "start": 6.679,
+      "end": 13.839,
+      "en": "exact function if you don't use or didn't know before you will love it for",
+      "zh": "也就是 exec。如果以前沒用過或不知道它，你應該會喜歡。"
+    },
+    {
+      "start": 13.839,
+      "end": 21.519,
+      "en": "example you just imagine you'll have a code but that code is a string so how",
+      "zh": "想像一下，你有一段程式碼，不過它是字串，"
+    },
+    {
+      "start": 21.519,
+      "end": 31.6,
+      "en": "can you run it actually there is a way to run a code which in string type here",
+      "zh": "那要怎麼執行？其實有方法可以執行字串形式的程式碼。"
+    },
+    {
+      "start": 31.6,
+      "end": 39.96,
+      "en": "we use exact function before this let me show you in a simple way for",
+      "zh": "這裡使用 exec 函式。在此之前，先用簡單的例子示範，"
+    },
+    {
+      "start": 39.96,
+      "end": 48.399,
+      "en": "example like we can use prints hello right when I run this one just I see",
+      "zh": "例如使用 print 輸出 hello。執行後就會看到"
+    },
+    {
+      "start": 48.399,
+      "end": 65.84,
+      "en": "hello if this prints like type code is like in this way okay you have a code",
+      "zh": "hello。如果把這段 print 程式碼寫成這樣，變成字串，"
+    },
+    {
+      "start": 65.84,
+      "end": 72.039,
+      "en": "like prints hello how can we run this code we are using exact function",
+      "zh": "像是輸出 hello 的程式碼，要怎麼執行？就使用 exec。"
+    },
+    {
+      "start": 72.6,
+      "end": 86.92,
+      "en": "next that function just put this code here and result will be hello and when you",
+      "zh": "把程式碼放進 exec，結果就會是 hello。如果"
+    },
+    {
+      "start": 86.92,
+      "end": 95.44,
+      "en": "have if this code has a error like this let me run here as you can see we will",
+      "zh": "程式碼有錯，像這樣，執行後就會"
+    },
+    {
+      "start": 95.439,
+      "end": 104.439,
+      "en": "get a error like this it says syntax error and maybe some of you think it's we",
+      "zh": "得到這個錯誤，顯示 SyntaxError。也許有人會以為"
+    },
+    {
+      "start": 104.439,
+      "end": 112.68,
+      "en": "can use simple with simple code it's not guys even you even you can use",
+      "zh": "它只能執行簡單的程式碼，其實不是，甚至能使用"
+    },
+    {
+      "start": 112.68,
+      "end": 119.92,
+      "en": "libraries for example you can import like random let me write simple code you",
+      "zh": "程式庫。例如匯入 random，我寫一段簡單的程式，"
+    },
+    {
+      "start": 119.92,
+      "end": 125.519,
+      "en": "will import random and we will print random number random",
+      "zh": "匯入 random，接著輸出一個隨機數。"
+    },
+    {
+      "start": 125.519,
+      "end": 139.8,
+      "en": "and in I hope I can type correctly like 0 10 okay it should print a random number",
+      "zh": "希望沒有打錯，參數填 0、10，應該會輸出一個"
+    },
+    {
+      "start": 139.8,
+      "end": 142.75900000000001,
+      "en": "between 0 and 10 right?",
+      "zh": "介於 0 到 10 之間的隨機數，對吧？"
+    },
+    {
+      "start": 142.75900000000001,
+      "end": 154.84,
+      "en": "the code random they were close friends oh here I forgot to close this",
+      "zh": "它顯示括號沒有關閉；我在這裡忘了補上"
+    },
+    {
+      "start": 154.84,
+      "end": 164.84,
+      "en": "parentheses run again okay as you can see we can import a library and it can be",
+      "zh": "右括號。再執行一次。你看，這樣也能匯入程式庫，所以即使是"
+    },
+    {
+      "start": 164.84,
+      "end": 175,
+      "en": "a complex code here when I run with exact function I can run this code in",
+      "zh": "複雜的程式碼，也能透過 exec 執行"
+    },
+    {
+      "start": 175,
+      "end": 187.25900000000001,
+      "en": "string type okay as part here as you can see like random random pins I deleted",
+      "zh": "字串形式的程式。再看看這裡，我把這個名稱中的"
+    },
+    {
+      "start": 187.25900000000001,
+      "end": 197.179,
+      "en": "that T here we have error so we don't want this so for that we are using try",
+      "zh": "t 刪掉，就會出錯。我們不希望程式直接中斷，所以可以使用 try、"
+    },
+    {
+      "start": 197.179,
+      "end": 210.139,
+      "en": "except right so here don't use this one if we use try except and let's keep",
+      "zh": "except，對吧？先不用這一段，改成 try、except，並保留"
+    },
+    {
+      "start": 210.139,
+      "end": 221.539,
+      "en": "this code same here and exact code and when we have a problem here we will print",
+      "zh": "相同的程式碼，使用 exec(code) 執行。發生問題時，就輸出"
+    },
+    {
+      "start": 221.539,
+      "end": 228.739,
+      "en": "this error executive generate code E whatever this error is like random here",
+      "zh": "執行產生程式碼時的錯誤，以及例外 e。無論實際錯誤是什麼，像這裡的 random，"
+    },
+    {
+      "start": 228.739,
+      "end": 235.41899999999998,
+      "en": "random again we have error and we run the code error executive in general code here",
+      "zh": "再次造成錯誤後，執行就會在這裡顯示執行程式碼失敗，"
+    },
+    {
+      "start": 235.97899999999998,
+      "end": 247.5,
+      "en": "module random has no attribute random when I correct the error here the code is working",
+      "zh": "指出 random 模組沒有指定屬性。把這裡修正後，程式就能正常"
+    },
+    {
+      "start": 247.5,
+      "end": 258.699,
+      "en": "very well okay yes in this video I just wanted to show you exact function but still we don't",
+      "zh": "執行。這支影片主要是想介紹 exec，不過現在還沒有"
+    },
+    {
+      "start": 258.699,
+      "end": 268.86,
+      "en": "have what we get because okay now we learned how we can use this code as a string but how can we",
+      "zh": "取得我們要的結果。我們已經知道如何執行字串形式的程式碼，但要怎麼"
+    },
+    {
+      "start": 268.86,
+      "end": 284.779,
+      "en": "get this tool as a variable now we are just running this code for example let's here I don't want",
+      "zh": "把輸出存成變數？目前只是執行程式，例如這裡，我不想"
+    },
+    {
+      "start": 285.099,
+      "end": 299.259,
+      "en": "just run this code and get output let's see for example we have a result so I have a code",
+      "zh": "只執行並看到畫面輸出。假設有一個 result，我有一段程式碼，"
+    },
+    {
+      "start": 300.219,
+      "end": 309.5,
+      "en": "and I will run this code with exact function and I want to have this result what is the result",
+      "zh": "透過 exec 執行後，想把執行結果，無論結果是什麼，"
+    },
+    {
+      "start": 309.5,
+      "end": 322.3,
+      "en": "whatever the result here and put it here as a result so when I here when I print result I will have",
+      "zh": "存放在 result 裡。這樣輸出 result 時，就能取得"
+    },
+    {
+      "start": 322.3,
+      "end": 331.019,
+      "en": "this answer in the next video guys I will show you how can we do that in this way using this",
+      "zh": "這個答案。下支影片會示範怎麼做，讓"
+    },
+    {
+      "start": 331.019,
+      "end": 341.5,
+      "en": "exact function will make more sense okay if you have any questions please ask me see you in the next video bye bye",
+      "zh": "exec 的用途更完整。有任何問題請向我提問，我們下支影片見，再見。"
+    }
+  ]
+}

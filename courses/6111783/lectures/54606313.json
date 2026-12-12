@@ -1,0 +1,643 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54606313",
+  "title": "31 Dowload and Delete HuggingFace Models",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ffa9bf7ebc6f92e12ff1011f1e268f9c464007cd2be36a8314e3386e7d9e6a3b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.12,
+      "en": "Hello guys welcome again in this video I will show you how can we use this how can we download this",
+      "zh": "大家好，歡迎回來。這支影片要示範如何使用、下載這個"
+    },
+    {
+      "start": 8.12,
+      "end": 14.439,
+      "en": "X generation model to our computer and how can if you want how can we delete that",
+      "zh": "文字生成模型到電腦，以及需要時如何刪除它。"
+    },
+    {
+      "start": 14.439,
+      "end": 23.359,
+      "en": "here first I filtered it before in the previous video I filtered wrong play like if we do",
+      "zh": "這裡先做篩選。上一支影片我篩錯了，如果這樣選，"
+    },
+    {
+      "start": 23.359,
+      "end": 30.679,
+      "en": "like this we will see the models with the way in xpillion to what 500 billion",
+      "zh": "會看到參數量介於六十億到五千億之間的模型。"
+    },
+    {
+      "start": 30.679,
+      "end": 42.28,
+      "en": "parameters but what we want is that we want to see the small models they can have at most",
+      "zh": "但我們要的是小模型，最多"
+    },
+    {
+      "start": 42.28,
+      "end": 49.28,
+      "en": "6 billion parameters so in this way we can run these models in our computer and here",
+      "zh": "六十億參數，這樣才方便在自己的電腦上執行。這裡"
+    },
+    {
+      "start": 49.28,
+      "end": 56.24,
+      "en": "guys let me choose take generation and filter with the parameters we will see more than",
+      "zh": "選 Text Generation，再依參數數量篩選，就會看到超過"
+    },
+    {
+      "start": 56.24,
+      "end": 64.32,
+      "en": "100,000 models and they will be ordered according to a trending here you can change them for",
+      "zh": "十萬個模型，按 Trending 排序。也可以改成"
+    },
+    {
+      "start": 64.32,
+      "end": 72.319,
+      "en": "the most likes most downloads and I think trending is good and you can try other models guys",
+      "zh": "最多讚、最多下載。我覺得熱門排序不錯，各位也能嘗試其他模型。"
+    },
+    {
+      "start": 72.319,
+      "end": 80.799,
+      "en": "and in this video I will show you how can you delete that so let's check the first model and we",
+      "zh": "這支影片會示範刪除的方法。先點第一個模型，"
+    },
+    {
+      "start": 80.799,
+      "end": 89.56,
+      "en": "open it guys here I open it and you also you can see the parameter of the models it's take",
+      "zh": "開啟後，這裡也能看到模型參數。類型是 Text"
+    },
+    {
+      "start": 89.56,
+      "end": 96.519,
+      "en": "generation what we want and 1b here 1 billion parameters or billion parameters from the",
+      "zh": "Generation，正是我們想要的。這裡的 1B 是十億參數，"
+    },
+    {
+      "start": 96.519,
+      "end": 107.56,
+      "en": "link it goes like this so we filter them here we have also very small models like 97 megabytes",
+      "zh": "從連結也能看出來。我們已經做了篩選，也有非常小的模型，例如九十七 MB。"
+    },
+    {
+      "start": 107.56,
+      "end": 117.56,
+      "en": "so if you want to do an application to use on a mobile app maybe so you can use this kind of",
+      "zh": "如果想做手機應用程式之類的東西，也許可以使用這種"
+    },
+    {
+      "start": 117.56,
+      "end": 129.8,
+      "en": "model okay how can we download it here we open it it's simple guys you just click here use",
+      "zh": "模型。好，如何下載？開啟模型頁，很簡單，按這裡的 Use"
+    },
+    {
+      "start": 129.8,
+      "end": 140.039,
+      "en": "this model and we will use transformers library you also can use on google collab but if you don't",
+      "zh": "this model，我們會使用 Transformers 函式庫。也能在 Google Colab 執行，不過如果"
+    },
+    {
+      "start": 141,
+      "end": 150.68,
+      "en": "pay money on google collab you have a limited to them and space that so I didn't achieve to run",
+      "zh": "不付費，可使用的時間與記憶體空間有限，因此我沒能在"
+    },
+    {
+      "start": 150.68,
+      "end": 161.47899999999998,
+      "en": "these models on google collab successfully because I get an error like RAM is totally used so maybe",
+      "zh": "Google Colab 成功執行這些模型，會出現 RAM 耗盡等錯誤。也許"
+    },
+    {
+      "start": 162.439,
+      "end": 172.679,
+      "en": "you can run these very small models like your point 3 billion parameters on google collab but",
+      "zh": "零點三十億參數這種很小的模型，可以在 Colab 上執行，不過"
+    },
+    {
+      "start": 173.56,
+      "end": 183.239,
+      "en": "I strongly suggest you to learn how to use them on our computer locally because we don't just use",
+      "zh": "我強烈建議學習如何在自己電腦本機使用，因為不只是"
+    },
+    {
+      "start": 183.48,
+      "end": 193.159,
+      "en": "them we will make projects using them so running them locally is important okay to run them locally we",
+      "zh": "使用模型，還要以它們製作專案，所以本機執行很重要。要在本機執行，"
+    },
+    {
+      "start": 193.159,
+      "end": 202.52,
+      "en": "will we need transformers this library I will show you how to solve them and here guys we will use",
+      "zh": "需要 Transformers 函式庫，我會說明如何安裝。這裡使用"
+    },
+    {
+      "start": 202.52,
+      "end": 212.28,
+      "en": "pipeline take it from transformers so this is easier method we will use this part of code but later I",
+      "zh": "從 transformers 匯入的 pipeline，這是比較簡單的方法。我們會用這段程式，稍後"
+    },
+    {
+      "start": 212.28,
+      "end": 223.719,
+      "en": "will also talk about different parameters how can we control the answer of the model so just use",
+      "zh": "也會談不同參數，看看如何控制模型回答。先使用"
+    },
+    {
+      "start": 223.719,
+      "end": 232.439,
+      "en": "this part and I can use the pipeline guys with editor so you can use whatever you want as an editor",
+      "zh": "這段 pipeline 程式碼。編輯器可以任選自己喜歡的。"
+    },
+    {
+      "start": 233.079,
+      "end": 242.68,
+      "en": "here in the previous item files also I updated guys you can check them if you already finished the",
+      "zh": "前面影片的 Python 檔我也更新過了，各位可以查看。如果已經完成"
+    },
+    {
+      "start": 242.68,
+      "end": 254.36,
+      "en": "course I had detailed description about what's going on in this code line so maybe like one year later",
+      "zh": "課程，我加上了詳細說明，解釋每行程式在做什麼。可能一年後"
+    },
+    {
+      "start": 255.32,
+      "end": 263.16,
+      "en": "if you want to do another project and you forget what's happening here without watching that video",
+      "zh": "想做另一個專案，卻忘記這裡的運作方式，就不必重新看影片，"
+    },
+    {
+      "start": 263.72,
+      "end": 270.28,
+      "en": "you can come here and read quickly and you can understand what's going on so I edited this",
+      "zh": "直接快速閱讀，也能理解。所以我補上這些"
+    },
+    {
+      "start": 270.28,
+      "end": 283.48,
+      "en": "descriptions here first we are using transformers library and to run that we need to install libraries",
+      "zh": "說明。首先使用 transformers，為了執行，需要先安裝"
+    },
+    {
+      "start": 283.56,
+      "end": 291.319,
+      "en": "here I also wrote half the install these libraries you need to install transformers and torch",
+      "zh": "函式庫。我也把安裝方法寫在這裡，需要 transformers 與 torch。"
+    },
+    {
+      "start": 291.319,
+      "end": 302.12,
+      "en": "libraries we are using PyTorch because background we are running the model AI model here so",
+      "zh": "這裡使用 PyTorch，因為背後要執行 AI 模型，"
+    },
+    {
+      "start": 303.16,
+      "end": 311.24,
+      "en": "we are using PyTorch for that and transformers for that so actually while we are downloading we are",
+      "zh": "所以會用到 PyTorch 與 Transformers。實際上，下載時"
+    },
+    {
+      "start": 311.24,
+      "end": 318.36,
+      "en": "just downloading the weights of the model so maybe you know these neural networks actually those",
+      "zh": "只是下載模型的權重。各位也許知道，神經網路其實"
+    },
+    {
+      "start": 318.36,
+      "end": 329.079,
+      "en": "neural networks are just numbers and we call them weights and pioses so to make those numbers",
+      "zh": "就是許多數字，我們稱為權重和偏差。要讓這些數字"
+    },
+    {
+      "start": 329.079,
+      "end": 338.84000000000003,
+      "en": "meaningful we are using these libraries I can explain simply like that okay and to run this we can",
+      "zh": "發揮作用，就需要這些函式庫，簡單來說就是如此。執行時，"
+    },
+    {
+      "start": 339.56,
+      "end": 348.199,
+      "en": "we just can run this like that and if you want to run it like Python 31 but Py because the name",
+      "zh": "可以直接這樣執行；也能輸入 python，再加上這裡的 Python 檔名。"
+    },
+    {
+      "start": 348.199,
+      "end": 360.039,
+      "en": "of the Python file here guys I want to show you first we are using from transformers import pipeline",
+      "zh": "先看這裡，我們使用 from transformers import pipeline。"
+    },
+    {
+      "start": 360.92,
+      "end": 370.52,
+      "en": "and then here in pipeline we are writing text generation because we are the category of the model",
+      "zh": "在 pipeline 裡寫 text-generation，代表模型的任務類型，"
+    },
+    {
+      "start": 370.52,
+      "end": 379.879,
+      "en": "and the name of the model so you can take them simply from here text generation and this model",
+      "zh": "再指定模型名稱。這些資訊都能直接從這裡取得，text-generation 與這個模型。"
+    },
+    {
+      "start": 379.879,
+      "end": 386.28,
+      "en": "you text generation comes from we choose text generation right the category name and this is the",
+      "zh": "text-generation 是因為我們選了這個分類，這裡則是"
+    },
+    {
+      "start": 386.279,
+      "end": 392.679,
+      "en": "name of the model that's all you also you are seeing that text generation category and the name of",
+      "zh": "模型名稱，就這樣。各位也能看到任務類別與模型名稱，"
+    },
+    {
+      "start": 392.679,
+      "end": 402.679,
+      "en": "the model so you can open the code and see them you also can understand because without opening this",
+      "zh": "開啟程式碼就知道；就算不開啟程式碼，"
+    },
+    {
+      "start": 402.679,
+      "end": 409.079,
+      "en": "file also you can check the category here you are seeing them take generation and the name of the",
+      "zh": "從模型頁也能看到 text-generation 分類以及模型名稱。"
+    },
+    {
+      "start": 409.24,
+      "end": 420.68,
+      "en": "model okay and then we are creating a object here and then we are generating message",
+      "zh": "好，接著在這裡建立物件，再準備 message，"
+    },
+    {
+      "start": 422.199,
+      "end": 427.719,
+      "en": "we are giving that is a list actually these are the same we did the same thing with",
+      "zh": "message 是串列，這與之前用"
+    },
+    {
+      "start": 427.72,
+      "end": 438.28,
+      "en": "Olama library here defining the role is user and content is where you and also this model this",
+      "zh": "Ollama 所做的相同：role 設為 user，content 是「你是誰？」另外，這個"
+    },
+    {
+      "start": 438.28,
+      "end": 447,
+      "en": "look at AI model is a thinking model here you are seeing that and then we run it guys",
+      "zh": "Liquid AI 模型是思考模型，這裡可以看到。接著執行，"
+    },
+    {
+      "start": 448.52,
+      "end": 451.72,
+      "en": "here is the answer let me run it again",
+      "zh": "這裡就是答案，我再執行一次。"
+    },
+    {
+      "start": 458.28,
+      "end": 472.76,
+      "en": "is it is it is I understand it is slower than Olama so I suggest you if you you want to",
+      "zh": "依我的觀察，它比 Ollama 慢。所以若要"
+    },
+    {
+      "start": 473.56,
+      "end": 484.76,
+      "en": "use text generation models like this one which are to use Olama so Olama is faster than this one",
+      "zh": "使用這類文字生成模型，我建議優先考慮 Ollama，速度比較快。"
+    },
+    {
+      "start": 484.839,
+      "end": 493.399,
+      "en": "but here guys you are seeing this thinking version because it is thinking it can be slower",
+      "zh": "不過，這裡使用的是思考版本，因為會進行思考，所以可能較慢。"
+    },
+    {
+      "start": 495.079,
+      "end": 501.8,
+      "en": "because with Olama we just use this die direct models not thinking models here these are the",
+      "zh": "之前使用 Ollama 時，用的是直接回答、沒有思考的模型。這裡"
+    },
+    {
+      "start": 501.8,
+      "end": 511.48,
+      "en": "thinking parts then we have a two sentences answer first thinking and see how you can see what",
+      "zh": "是思考的部分，接著才有兩句回答。先思考，各位可以看到"
+    },
+    {
+      "start": 511.96,
+      "end": 519.48,
+      "en": "what the model is thinking and the answer is question wise who are you and hello I am a system",
+      "zh": "模型在想什麼。問題是「你是誰？」它回答：「你好，我是一套設計來"
+    },
+    {
+      "start": 519.48,
+      "end": 525.32,
+      "en": "designed by provide information assist with tests and engage in meaningful conversations and it",
+      "zh": "提供資訊、協助任務，並進行有意義對話的系統」，"
+    },
+    {
+      "start": 525.32,
+      "end": 533.72,
+      "en": "goes like this and to get this text guys we are printing and we are creating output here and",
+      "zh": "後面就像這樣。要取得這段文字，我們在這裡印出結果，建立 outputs，"
+    },
+    {
+      "start": 533.8,
+      "end": 543.32,
+      "en": "we are giving this pipe this message we are the created pipe and in that pipe we are giving message",
+      "zh": "呼叫已建立的 pipe，並把 message 傳入其中。"
+    },
+    {
+      "start": 545,
+      "end": 550.84,
+      "en": "later in that code guys we don't have these parameters but I think these parameters are so",
+      "zh": "原先的程式碼沒有這些參數，不過我覺得它們非常"
+    },
+    {
+      "start": 550.84,
+      "end": 558.6,
+      "en": "important in the next video guys I want to explain each parameter in detail if you understand",
+      "zh": "重要。下一支影片會逐一詳細說明，理解它們"
+    },
+    {
+      "start": 558.68,
+      "end": 566.279,
+      "en": "these parameters how they work you will understand these transformers models this AI models",
+      "zh": "如何運作後，就能理解 Transformers 模型，以及這些 AI 模型。"
+    },
+    {
+      "start": 568.44,
+      "end": 576.2,
+      "en": "here we are printing them and it is a list also in the next video also we can just check this what",
+      "zh": "這裡印出的是串列。下一支影片也會檢查這個輸出，"
+    },
+    {
+      "start": 576.2,
+      "end": 584.759,
+      "en": "is this output and why we are going to first element then we are going to a dictionary it goes",
+      "zh": "看看為什麼先取第一個項目，再進入字典，"
+    },
+    {
+      "start": 584.84,
+      "end": 592.6,
+      "en": "like this and so we also can understand that in this video guys I want to show you that first",
+      "zh": "像這樣一層層取值。我們也能理解它。這支影片先示範的是，"
+    },
+    {
+      "start": 592.6,
+      "end": 600.6,
+      "en": "when you run this code because in your computer you don't have this model you start to download it",
+      "zh": "第一次執行程式時，由於電腦裡還沒有這個模型，就會開始下載。"
+    },
+    {
+      "start": 600.6,
+      "end": 609.399,
+      "en": "so it will take a few minutes it depends on your current connection and here is a problem as I",
+      "zh": "這可能花幾分鐘，視目前網路速度而定。問題來了，像前面"
+    },
+    {
+      "start": 609.559,
+      "end": 619.399,
+      "en": "said before we will maybe you don't like this model and you will try you want to try another model",
+      "zh": "說過，你可能不喜歡這個模型，想再試另一個。"
+    },
+    {
+      "start": 621.079,
+      "end": 627.799,
+      "en": "that situation in on your computer you will have many models and each of them has like",
+      "zh": "這樣電腦就會累積許多模型，每個大約"
+    },
+    {
+      "start": 628.679,
+      "end": 635.96,
+      "en": "the size around five gigabytes so after a while you will realize that your computer don't have",
+      "zh": "五 GB。一段時間後，就會發現電腦"
+    },
+    {
+      "start": 636.519,
+      "end": 646.759,
+      "en": "enough place that they are filled with the unnecessary like models which you are not using so",
+      "zh": "空間不夠，被沒有在使用的模型塞滿。"
+    },
+    {
+      "start": 647.879,
+      "end": 655.879,
+      "en": "learn how to delete these models is also crucial so I also want to teach you how to do that",
+      "zh": "所以，學會刪除模型也很重要，我也想教各位怎麼做。"
+    },
+    {
+      "start": 656.759,
+      "end": 665.8,
+      "en": "do that guys here we will use another library hugging phase hub clients here so you just type",
+      "zh": "這裡會使用 Hugging Face Hub 的命令列工具，只要輸入"
+    },
+    {
+      "start": 665.799,
+      "end": 676.199,
+      "en": "copy here I explained everything here let's copy this one and on your terminal here you can see that",
+      "zh": "這裡的指令。我已經把說明寫清楚，先複製，再到終端機，"
+    },
+    {
+      "start": 676.199,
+      "end": 685.799,
+      "en": "you can just terminal and pip install hugging phase hub client and you run it of course first",
+      "zh": "用 pip install 安裝 huggingface_hub 的 CLI。當然，別忘了先"
+    },
+    {
+      "start": 686.519,
+      "end": 694.359,
+      "en": "don't forget to install pip install transformers and torch here if you don't do that you will get error",
+      "zh": "用 pip install 安裝 transformers 和 torch，否則會出錯。"
+    },
+    {
+      "start": 696.199,
+      "end": 714.039,
+      "en": "you guys I already downloaded so after that the scan is models we are using hfk",
+      "zh": "我已經下載過模型了，接著用 hf 指令掃描模型。"
+    },
+    {
+      "start": 714.8389999999999,
+      "end": 726.679,
+      "en": "here if you don't want to use that guys here also I add where you can find these models so on windows",
+      "zh": "如果不想使用指令，我也列出了模型的儲存位置。在 Windows 上，"
+    },
+    {
+      "start": 727.48,
+      "end": 735.799,
+      "en": "you can go to it like user and your username dot catch file folder then hugging phase folder and hub",
+      "zh": "到 Users 下自己的使用者資料夾，再進入 .cache、huggingface、hub，"
+    },
+    {
+      "start": 735.879,
+      "end": 745.399,
+      "en": "that's place you will see the name of the model there also you can delete this model but I want to do",
+      "zh": "就會看到模型名稱，也能直接刪除。但我比較喜歡"
+    },
+    {
+      "start": 745.399,
+      "end": 756.519,
+      "en": "this kind of things with code it's if you after you learn that much more practical so delete that just",
+      "zh": "用程式碼處理，學會之後更方便。要刪除，先"
+    },
+    {
+      "start": 757.319,
+      "end": 761.96,
+      "en": "copy this one hf it's hugging phase sketch scan",
+      "zh": "複製 hf cache scan 這行指令，"
+    },
+    {
+      "start": 765.079,
+      "end": 768.759,
+      "en": "when you run it guys you are you will see the models here",
+      "zh": "執行後就能看到模型。"
+    },
+    {
+      "start": 773.639,
+      "end": 780.199,
+      "en": "we have two models here right",
+      "zh": "這裡有兩個模型，對吧？"
+    },
+    {
+      "start": 780.84,
+      "end": 794.12,
+      "en": "here are the other model I started to download it but I didn't finish guys so it looks like this",
+      "zh": "另外還有這個，我開始下載了，但沒有完成，所以是這個樣子。"
+    },
+    {
+      "start": 794.6,
+      "end": 802.28,
+      "en": "but before I was using this open pmb agent cpm model and here as you can see it is",
+      "zh": "之前也使用過 OpenBMB 的 MiniCPM 模型，各位可以看到，"
+    },
+    {
+      "start": 803,
+      "end": 814.36,
+      "en": "uh doing team gigabyte I hear what we are using is liquid ai model so I have a model which I don't",
+      "zh": "大約占了二十 GB。我們目前用的是 Liquid AI 模型，所以這個"
+    },
+    {
+      "start": 814.36,
+      "end": 824.36,
+      "en": "use this one and it takes a lot of place the space in my computer so I want to delete that so",
+      "zh": "沒在用的模型占了很多電腦空間，我想把它刪掉。"
+    },
+    {
+      "start": 824.36,
+      "end": 835.08,
+      "en": "which scan hf h scan you can see all these models then just now I want to delete them",
+      "zh": "透過 hf cache scan 可以查看所有模型，現在來刪除，"
+    },
+    {
+      "start": 837,
+      "end": 849.159,
+      "en": "hf catch delete run and here guys I will see like at least the none of the following if I",
+      "zh": "執行 hf cache delete。這裡會看到清單，也有 None of the following。如果"
+    },
+    {
+      "start": 849.24,
+      "end": 863.559,
+      "en": "just with space guys I am selecting one here you can see that if you don't want to delete",
+      "zh": "按空白鍵，就能選擇項目；若不想刪除"
+    },
+    {
+      "start": 863.559,
+      "end": 870.8389999999999,
+      "en": "enough time just select the first one none of the following but I want to delete this",
+      "zh": "任何模型，就選第一個 None of the following。不過，我想刪掉這個"
+    },
+    {
+      "start": 870.92,
+      "end": 883.08,
+      "en": "alibaba model liquid ai we are using and the last one open bm bmb model so here press space to select",
+      "zh": "Alibaba 模型，Liquid AI 還在使用；最後一個 OpenBMB 模型也要刪除。按空白鍵選取，"
+    },
+    {
+      "start": 883.72,
+      "end": 895.8,
+      "en": "enter to validate and control c to quit without modification so here I select two models and now I am",
+      "zh": "按 Enter 確認，或按 Ctrl+C 退出且不做修改。現在我選了兩個模型，"
+    },
+    {
+      "start": 896.199,
+      "end": 909.559,
+      "en": "pressing enter and yes here and I deleted those models now let's scan the models",
+      "zh": "按 Enter，再確認 Yes，就刪除了。重新掃描模型，"
+    },
+    {
+      "start": 911.799,
+      "end": 915.079,
+      "en": "here you can see oh it is like",
+      "zh": "這裡可以看到，喔，好像"
+    },
+    {
+      "start": 915.4,
+      "end": 928.68,
+      "en": "it looks like it's still located this model we still have that but the size is half so let's",
+      "zh": "這個模型還在，但大小變成一半，我們再"
+    },
+    {
+      "start": 929.639,
+      "end": 942.599,
+      "en": "delete that again this model press space and enter and yes here let's check",
+      "zh": "刪一次。選這個模型，按空白鍵、Enter，再確認 Yes，接著檢查。"
+    },
+    {
+      "start": 946.599,
+      "end": 958.439,
+      "en": "okay guys now I only have one model it's a liquid ai model so now I am using that the in the next video side you will use it I hope you understand guys how can we",
+      "zh": "好，現在只剩一個 Liquid AI 模型，就是目前使用的，下一支影片還會用它。希望各位了解如何"
+    },
+    {
+      "start": 959.9590000000001,
+      "end": 969.48,
+      "en": "download this model and the most important is how can we see which models we have and how can we",
+      "zh": "下載模型，更重要的是如何查看自己有哪些模型，以及如何"
+    },
+    {
+      "start": 970.12,
+      "end": 976.759,
+      "en": "delete these downloaded models if you have any questions guys please ask me in the next video",
+      "zh": "刪除已下載的模型。有問題都可以問我。下一支影片，"
+    },
+    {
+      "start": 977.48,
+      "end": 984.36,
+      "en": "let's talk about these parameters these are very important when you understand them you will",
+      "zh": "來談這些重要參數。理解之後，"
+    },
+    {
+      "start": 984.36,
+      "end": 994.12,
+      "en": "understand how these transformers of these gpt's work behind and then just analyze these outputs",
+      "zh": "就能知道 Transformers、這些 GPT 模型背後如何運作，再仔細分析輸出。"
+    },
+    {
+      "start": 994.12,
+      "end": 1001.559,
+      "en": "in the tail now we have the output with thinking but generally when we print you don't need to",
+      "zh": "現在輸出包含思考內容，但一般顯示時不一定需要"
+    },
+    {
+      "start": 1001.639,
+      "end": 1011.399,
+      "en": "see thinking parts so we simply delete the thinking part and just print this final answer",
+      "zh": "看到思考過程，因此也會簡單移除它，只印出最終回答。"
+    },
+    {
+      "start": 1011.9590000000001,
+      "end": 1022.759,
+      "en": "okay see you in the next video bye bye",
+      "zh": "好，下支影片見，拜拜。"
+    }
+  ]
+}

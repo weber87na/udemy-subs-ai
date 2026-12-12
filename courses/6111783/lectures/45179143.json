@@ -1,0 +1,253 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45179143",
+  "title": "8 Make llava describe the image",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a72af97525c316bcd56c303e1cbc483700ef8bcebb18bda2708787bc5838f515",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.919,
+      "en": "Hello guys welcome again in this video we will make the model describe this",
+      "zh": "大家好，歡迎回來。這支影片會請模型描述這張"
+    },
+    {
+      "start": 5.919,
+      "end": 18.16,
+      "en": "image but for that we can't use that's Lama 3.1 so we will use Lawa 8p",
+      "zh": "圖片。不過不能使用先前的 Llama 3.1，我們改用 LLaVA 8B。"
+    },
+    {
+      "start": 18.16,
+      "end": 26.56,
+      "en": "8p here 8 billion parameters and you can find it from Olamas website and",
+      "zh": "這裡的 8B 表示 80 億參數，可以在 Ollama 網站找到。"
+    },
+    {
+      "start": 27.039,
+      "end": 34.32,
+      "en": "and here we have 13p and 34 billion parameters also but I will use 8",
+      "zh": "這裡也有 13B 和 340 億參數版本，不過我會使用 80 億"
+    },
+    {
+      "start": 34.32,
+      "end": 42.239,
+      "en": "billions parameters to find you click on it here you will see the name of the model",
+      "zh": "參數版本。點進去，就能看到模型名稱，"
+    },
+    {
+      "start": 42.239,
+      "end": 49.359,
+      "en": "Lawa 8p so to run this one we will use run but first we need to pull it and to",
+      "zh": "LLaVA 8B。執行要用 run，但首先要 pull 下來。"
+    },
+    {
+      "start": 49.359,
+      "end": 58.719,
+      "en": "pull it just come here and type Olama pull Lawa 8p and it is 4.1 gigabyte so it",
+      "zh": "在這裡輸入 ollama pull，再接上 LLaVA 8B 的模型名稱。檔案是 4.1 GB，"
+    },
+    {
+      "start": 58.719,
+      "end": 66.64,
+      "en": "will take a while to download it later come here and again we will import Olama",
+      "zh": "所以下載需要一些時間。之後回到程式，同樣先匯入 ollama。"
+    },
+    {
+      "start": 66.64,
+      "end": 72.96000000000001,
+      "en": "it's we already learned that and here we are using chat not generate for this",
+      "zh": "這個步驟已經學過了。這次使用 chat，不用 generate。"
+    },
+    {
+      "start": 73.599,
+      "end": 82.319,
+      "en": "Olama chat and model now Lawa 8p we just pulled it and message before actually we was using",
+      "zh": "呼叫 ollama.chat，model 指定剛下載的 LLaVA 8B。messages 先前其實是使用"
+    },
+    {
+      "start": 82.319,
+      "end": 89.759,
+      "en": "this one and the role is user and content is here you can ask a question so if you use other",
+      "zh": "這種形式，role 是 user，content 則是問題。若使用其他"
+    },
+    {
+      "start": 90.319,
+      "end": 97.439,
+      "en": "models and you will get answer and here if you want to make the model describe an image here also",
+      "zh": "模型，就能得到回答。如果想請模型描述圖片，還要"
+    },
+    {
+      "start": 97.519,
+      "end": 105.92,
+      "en": "you will create another key it's sent dictionary here and key is image and the value of this key",
+      "zh": "在同一個字典加入另一個鍵 images，它的值"
+    },
+    {
+      "start": 105.92,
+      "end": 115.28,
+      "en": "must be a list and in that list we will put the name of the image file here image pp.",
+      "zh": "必須是串列，裡面放圖片檔名，例如這裡的圖片檔。"
+    },
+    {
+      "start": 116.479,
+      "end": 123.359,
+      "en": "and I put this file in the same folder here let me show you",
+      "zh": "我已經把這個檔案放在同一個資料夾，示範給你看。"
+    },
+    {
+      "start": 123.679,
+      "end": 130.47899999999998,
+      "en": "here it's an open form folder and here you can see that",
+      "zh": "這是目前的專案資料夾，這裡可以看到圖片。"
+    },
+    {
+      "start": 133.439,
+      "end": 140.719,
+      "en": "simply I just wrote the path of the file and then for the content I am just typing",
+      "zh": "簡單來說，就是在這裡填入圖片的路徑。content 則輸入"
+    },
+    {
+      "start": 141.52,
+      "end": 150.4,
+      "en": "described image and to get the results if we use chat we was using message and content",
+      "zh": "「描述這張圖片」。使用 chat 取得結果時，要取 message 裡的 content。"
+    },
+    {
+      "start": 151.2,
+      "end": 158.24,
+      "en": "so when I run here let me open the image also",
+      "zh": "現在執行，也把圖片打開。"
+    },
+    {
+      "start": 162.07999999999998,
+      "end": 166.8,
+      "en": "here you will see the description image is a digital",
+      "zh": "這裡就能看到描述：「這張圖片是數位藝術作品，"
+    },
+    {
+      "start": 171.12,
+      "end": 178.96,
+      "en": "artwork that features a trend-cale scene at night yeah with an other worldly theme",
+      "zh": "呈現寧靜的夜間場景，帶有超凡脫俗的主題。」"
+    },
+    {
+      "start": 179.76,
+      "end": 188.96,
+      "en": "in the foreground there is a person standing on that appears to be a hill or mountain",
+      "zh": "「前景有一個人，站在看似山丘或山頂的地方。」"
+    },
+    {
+      "start": 189.68,
+      "end": 202.07999999999998,
+      "en": "up that's also correct easing out into cosmos yeah they are positioned towards the",
+      "zh": "這也正確。「他凝望著宇宙，位於"
+    },
+    {
+      "start": 202.24,
+      "end": 213.28,
+      "en": "the left of the frame and are depicted in a casual stance suggesting interpolation or admiration",
+      "zh": "畫面左側，姿態輕鬆，似乎正在沉思或欣賞"
+    },
+    {
+      "start": 214.32,
+      "end": 223.76,
+      "en": "for the view here I'm just wondering we have llama and python image here let's see",
+      "zh": "眼前景色。」我好奇的是，圖片裡有羊駝和 Python 圖示，看看"
+    },
+    {
+      "start": 224,
+      "end": 232.639,
+      "en": "I understand them the sky is filled with array and clasrael bodies including planets stars and",
+      "zh": "它能不能辨識。「天空充滿各式天體，包括行星、恆星和"
+    },
+    {
+      "start": 232.639,
+      "end": 240,
+      "en": "galaxies all rendered in vibrant colors okay",
+      "zh": "星系，色彩都很鮮豔。」好。"
+    },
+    {
+      "start": 246.799,
+      "end": 253.359,
+      "en": "yeah here another little feature of the image is the presence of a large llama standing on the",
+      "zh": "這裡還提到：「圖片另一個顯著特色，是右側有一隻大羊駝。」"
+    },
+    {
+      "start": 253.44,
+      "end": 262.319,
+      "en": "right side here that's really good here on the right side of the man we have a large llama and here",
+      "zh": "這很好，人的右邊確實有一隻大羊駝。"
+    },
+    {
+      "start": 262.319,
+      "end": 268.879,
+      "en": "you can see that the model and describe it but the whole feature of the image is the presence of",
+      "zh": "你看，模型可以描述出來：「整張圖片的特色，是右側、"
+    },
+    {
+      "start": 268.879,
+      "end": 277.92,
+      "en": "a large llama standing on the right side slightly behind the person this llama has a street feature",
+      "zh": "人物稍後方站著一隻大羊駝；這隻羊駝具有某種設計風格，"
+    },
+    {
+      "start": 278.08,
+      "end": 279.84000000000003,
+      "en": "design it's called like this",
+      "zh": "描述就像這樣。」"
+    },
+    {
+      "start": 283.759,
+      "end": 287.28,
+      "en": "the crowns let's see there is a python",
+      "zh": "再看看，圖片裡還有一個 Python"
+    },
+    {
+      "start": 290.64,
+      "end": 298.879,
+      "en": "icon there also",
+      "zh": "圖示。"
+    },
+    {
+      "start": 299.519,
+      "end": 312,
+      "en": "it seems there is nothing with about python icon here but when we ask",
+      "zh": "不過這份回答似乎沒有提到 Python 圖示。如果"
+    },
+    {
+      "start": 312.639,
+      "end": 320.24,
+      "en": "when we run again the answer will be different so if you don't like it here as you can see the answer",
+      "zh": "再次執行，答案也會不同。不喜歡目前的回答，可以重試，如你所見，答案"
+    },
+    {
+      "start": 320.24,
+      "end": 331.28,
+      "en": "changed and here in this way we can make the model describe the images and in the next video",
+      "zh": "已經改變。這就是讓模型描述圖片的方式。下一支影片"
+    },
+    {
+      "start": 331.28,
+      "end": 341.199,
+      "en": "guys we will integrate this code into streamlit page so in this way on the streamlit page we can",
+      "zh": "會將這段程式整合到 Streamlit 頁面。如此就能在頁面中"
+    },
+    {
+      "start": 341.199,
+      "end": 349.28,
+      "en": "upload any image and then we will get this result on streamlit image so in this way it looks",
+      "zh": "上傳任何圖片，再於 Streamlit 顯示結果，看起來也會"
+    },
+    {
+      "start": 350.24,
+      "end": 358.15999999999997,
+      "en": "more professional so if you have any question about this please ask in see you in the next video bye bye",
+      "zh": "更加專業。有任何問題請向我提問，我們下支影片見，再見。"
+    }
+  ]
+}

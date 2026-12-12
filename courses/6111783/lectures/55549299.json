@@ -1,0 +1,457 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55549299",
+  "title": "51 The tool will remember the chat history",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "808e181244370beec2f6565c509319f65026398870c98c45f4f3fbd72cfdcb27",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.8,
+      "en": "Hello guys welcome again let's start to learn features 1 by 1 of these tools.",
+      "zh": "大家好，歡迎回來。開始逐一學習這個工具的功能。"
+    },
+    {
+      "start": 8.8,
+      "end": 17.92,
+      "en": "First feature guys it is mandatory the LLM tool should remember what's going on in",
+      "zh": "第一項是必要功能：LLM 工具應該記得"
+    },
+    {
+      "start": 17.92,
+      "end": 23,
+      "en": "the chat so it should remember the chat history right.",
+      "zh": "對話內容，也就是保留聊天紀錄，對吧？"
+    },
+    {
+      "start": 23,
+      "end": 29.96,
+      "en": "I added that how to test it for example now our chat is empty here you can see it.",
+      "zh": "我已經加入了，要如何測試呢？例如現在對話是空的，這裡可以看到。"
+    },
+    {
+      "start": 30.519,
+      "end": 32.96,
+      "en": "Let me write I am",
+      "zh": "我輸入「我是"
+    },
+    {
+      "start": 35.679,
+      "end": 36.679,
+      "en": "Optoroman",
+      "zh": "Abdurrahman」。"
+    },
+    {
+      "start": 42.76,
+      "end": 50.48,
+      "en": "How are you? I just ask this question without like it's not about the code.",
+      "zh": "「你好嗎？」先問這個與程式碼無關的問題。"
+    },
+    {
+      "start": 50.48,
+      "end": 53.48,
+      "en": "The model will give me answer.",
+      "zh": "模型會回答我。"
+    },
+    {
+      "start": 53.839,
+      "end": 61.319,
+      "en": "So just ask another question like what is 9 plus 7?",
+      "zh": "再問另一個問題，例如「9 加 7 等於多少？」"
+    },
+    {
+      "start": 66.679,
+      "end": 71.319,
+      "en": "Here it will give another answer and here it wrote the code.",
+      "zh": "這裡又會回答，而且寫了一段程式碼。"
+    },
+    {
+      "start": 73.64,
+      "end": 79.319,
+      "en": "For example here we don't want the tool write any code but it when it's",
+      "zh": "例如這次我們並不想讓工具寫程式，但"
+    },
+    {
+      "start": 80.279,
+      "end": 89.559,
+      "en": "whenever the tool write any code here you will see this page if you don't want just click on",
+      "zh": "每當工具寫出程式碼，就會出現這個視窗。不需要時，按"
+    },
+    {
+      "start": 89.559,
+      "end": 93.319,
+      "en": "cancel and keep hearing the old code.",
+      "zh": "Cancel，保留舊程式碼即可。"
+    },
+    {
+      "start": 95.07900000000001,
+      "end": 100.679,
+      "en": "Okay now I will ask who am I?",
+      "zh": "好，現在問「我是誰？」"
+    },
+    {
+      "start": 101.64,
+      "end": 109.16,
+      "en": "So if model don't keep the chat history he won't know who am I?",
+      "zh": "如果模型沒有保留聊天紀錄，就不會知道我是誰。"
+    },
+    {
+      "start": 110.2,
+      "end": 116.6,
+      "en": "So when I ask this question guys here I hope you can see it you are Optoroman.",
+      "zh": "這裡可以看到，當我問這個問題時，它回答「你是 Abdurrahman」。"
+    },
+    {
+      "start": 116.6,
+      "end": 120.76,
+      "en": "So it will keep the chat history.",
+      "zh": "所以它會保留聊天紀錄。"
+    },
+    {
+      "start": 120.76,
+      "end": 126.44,
+      "en": "How you are seeing here guys data chat new Jason.",
+      "zh": "如何保存呢？這裡可以看到 data、chats、new.json。"
+    },
+    {
+      "start": 127.399,
+      "end": 135.47899999999998,
+      "en": "Because we are talking on talking about this new pie right so the chosen file is new pie.",
+      "zh": "因為我們是在 new.py 裡對話，目前選取的檔案是 new.py。"
+    },
+    {
+      "start": 136.919,
+      "end": 147.639,
+      "en": "And in this data folder we have chats and whenever we talk for example we create another file like snakegain.py",
+      "zh": "data 資料夾內有 chats。如果再建立另一個檔案，例如 snakegame.py，"
+    },
+    {
+      "start": 148.599,
+      "end": 156.279,
+      "en": "whenever we start to chat with LAM on that python file here you will see",
+      "zh": "開始在該 Python 檔案中與 LLM 對話時，這裡會看到"
+    },
+    {
+      "start": 157.959,
+      "end": 169.239,
+      "en": "let me make it bigger here you will see guys snakegain.json file and if we have new Jason file here",
+      "zh": "我放大一下，就會看到 snakegame.json。而這裡已經有 new.json，"
+    },
+    {
+      "start": 169.879,
+      "end": 177.47899999999998,
+      "en": "and you can see all the chat history here like first message is",
+      "zh": "也能看到裡面的全部聊天紀錄，例如第一則訊息是"
+    },
+    {
+      "start": 177.799,
+      "end": 185.399,
+      "en": "aim Optoroman how are you and the answer of the LAM? Second question is this one the answer",
+      "zh": "「我是 Abdurrahman，你好嗎？」以及 LLM 的回答；第二個問題與回答，"
+    },
+    {
+      "start": 186.199,
+      "end": 193.559,
+      "en": "and third question is who am I? So the LAM we are giving this",
+      "zh": "第三個問題是「我是誰？」所以我們會把這些"
+    },
+    {
+      "start": 195.319,
+      "end": 204.519,
+      "en": "old text to LAM. But here the main problem is for example if we are working on a",
+      "zh": "舊文字提供給 LLM。但主要問題是，假設正在進行"
+    },
+    {
+      "start": 205.48,
+      "end": 213.879,
+      "en": "big project right we will make the tool right like 1000 2000 calls on that python file.",
+      "zh": "大型專案，讓工具在那個 Python 檔案裡寫 1,000、2,000 行程式碼。"
+    },
+    {
+      "start": 215.16,
+      "end": 223.96,
+      "en": "While doing that we will have to chat many times so this Jason file will be longer and longer",
+      "zh": "過程中必須對話很多次，JSON 檔會越來越長。"
+    },
+    {
+      "start": 225.07999999999998,
+      "end": 232.92000000000002,
+      "en": "and we all know that we have a context window. We can't give you a LAM",
+      "zh": "大家都知道模型有上下文視窗，不能提供"
+    },
+    {
+      "start": 233.879,
+      "end": 249.959,
+      "en": "very long text so we need to use a very logical strategy. To at the same time we need to make the LAM",
+      "zh": "過長的文字，因此必須使用合理策略，既能讓 LLM"
+    },
+    {
+      "start": 249.959,
+      "end": 260.919,
+      "en": "remember what we was talking about and we keep that memory as small as possible. How we do that?",
+      "zh": "記得對話內容，又盡量縮小記憶。怎麼做呢？"
+    },
+    {
+      "start": 261.879,
+      "end": 270.439,
+      "en": "Here you guys we have a problem and I found some ways to solve that problem. If you have",
+      "zh": "我們遇到了這個問題，我找到一些解決方法。如果你們有"
+    },
+    {
+      "start": 270.439,
+      "end": 275.96,
+      "en": "any other ideas but we can't talk about it or you can write on question and answer section.",
+      "zh": "其他想法，也能討論，或寫在問答區。"
+    },
+    {
+      "start": 275.96,
+      "end": 284.28,
+      "en": "Later I will talk about that. Here I solved this way. When we keep chatting for example we just",
+      "zh": "稍後會談。這裡我用這種方式解決：例如剛才"
+    },
+    {
+      "start": 284.359,
+      "end": 291.479,
+      "en": "chat three times right and here you can see we are saving that. But the logic is this one.",
+      "zh": "對話了三次，可以看到紀錄已保存。基本概念是："
+    },
+    {
+      "start": 292.119,
+      "end": 299.719,
+      "en": "After this text exists some barrier like for example 50,000 characters in that chat.",
+      "zh": "當對話文字超過某個門檻，例如 50,000 個字元，"
+    },
+    {
+      "start": 299.8,
+      "end": 314.76,
+      "en": "Background we are making a summary of the previous message. For example we keep the last two chat,",
+      "zh": "背景就會摘要較舊的訊息。例如保留最後兩次對話、"
+    },
+    {
+      "start": 315.96,
+      "end": 328.84,
+      "en": "two messages. Directly we don't touch them but we are summary the oldest message and we are",
+      "zh": "最後兩則訊息，完全不修改；較舊的訊息則做摘要，"
+    },
+    {
+      "start": 328.839,
+      "end": 337.719,
+      "en": "keeping them in rolling summary because we just start to chat it's empty but when you keep chatting",
+      "zh": "存進 rolling summary。現在剛開始聊天，所以還是空的，但持續對話，"
+    },
+    {
+      "start": 337.719,
+      "end": 348.519,
+      "en": "when it's longer when we exit that threshold we make a summary and we increase this rolling summary",
+      "zh": "長度超過門檻後，就會摘要並更新這個滾動摘要。"
+    },
+    {
+      "start": 349.159,
+      "end": 355.799,
+      "en": "and we are using kind of prompt that just keep the most important things as a ballad something",
+      "zh": "我們會使用像是「以條列保留最重要內容」這類提示詞。"
+    },
+    {
+      "start": 355.8,
+      "end": 367.079,
+      "en": "like that. So we are reducing the size of this chat memory and the model in this way will keep",
+      "zh": "這樣能減少聊天記憶的大小，而模型仍能"
+    },
+    {
+      "start": 367.079,
+      "end": 381,
+      "en": "remember the most important things in the like old chat and it will remember very clearly in the",
+      "zh": "記住舊對話中最重要的事情，也能清楚記得"
+    },
+    {
+      "start": 381.079,
+      "end": 390.68,
+      "en": "just recent message. This is the way I found to solve this problem guys. We have many different",
+      "zh": "最近的訊息。這就是我找到的解法。其實有很多不同"
+    },
+    {
+      "start": 390.68,
+      "end": 399.8,
+      "en": "strategies so for this just the alarm should remember must remember the chat chat story and this",
+      "zh": "策略；LLM 必須保留聊天紀錄，"
+    },
+    {
+      "start": 399.8,
+      "end": 405.959,
+      "en": "is the way I found. I hope you like it. If you have any ideas guys please write me on question",
+      "zh": "這是我採用的方式。希望你們喜歡。如果有想法，請在"
+    },
+    {
+      "start": 406.039,
+      "end": 415.959,
+      "en": "answer section. I will also open another new featured question. After telling you all the features I",
+      "zh": "問答區告訴我。我也會開一個新功能建議問題，介紹完所有功能後，"
+    },
+    {
+      "start": 415.959,
+      "end": 422.759,
+      "en": "will talk about that so we will keep improving this stuff. This is the most basic version of it.",
+      "zh": "會再說明，讓我們持續改善工具。現在這是最基本的版本。"
+    },
+    {
+      "start": 425,
+      "end": 432.919,
+      "en": "When I have like whenever you face some problems and you can send me a message and I can fix it",
+      "zh": "每當遇到問題，都可以傳訊息告訴我，我可以更新工具"
+    },
+    {
+      "start": 433.48,
+      "end": 442.04,
+      "en": "by updating the tool and in this way we keep updating the tool. Okay guys I hope you understand",
+      "zh": "來修正，我們就能持續改進。希望大家理解。"
+    },
+    {
+      "start": 442.04,
+      "end": 452.68,
+      "en": "when we are just making summary. When we create a new python file or we can work on existing",
+      "zh": "剛才談的是摘要。建立新 Python 檔案，或者使用既有"
+    },
+    {
+      "start": 453.24,
+      "end": 463.4,
+      "en": "files whenever we start to chat on that python file it directly creates a JSON file in data folder",
+      "zh": "檔案時，只要開始對話，就會在 data 資料夾建立 JSON 檔。"
+    },
+    {
+      "start": 463.4,
+      "end": 473.15999999999997,
+      "en": "and in that data folder we have chats folder and here you will see like abc.py you have here you will",
+      "zh": "data 裡有 chats 資料夾，例如你有 abc.py，這裡"
+    },
+    {
+      "start": 473.15999999999997,
+      "end": 481.72,
+      "en": "see abc.json file and you will see the chat history. You also later can come here to check what was",
+      "zh": "就會看到 abc.json 與聊天紀錄。以後也能回來查看先前"
+    },
+    {
+      "start": 481.72,
+      "end": 498.28,
+      "en": "you chatting with alarm with tool. Okay guys this is how we keep chat history consistently. So",
+      "zh": "與 LLM、與工具的對話。這就是持續保存聊天紀錄的方法。"
+    },
+    {
+      "start": 498.359,
+      "end": 511.239,
+      "en": "then we close the app. For example let me then we open it guys just control see type control see",
+      "zh": "即使關閉應用程式也一樣。例如按 Ctrl+C，"
+    },
+    {
+      "start": 511.239,
+      "end": 527.159,
+      "en": "and now it's stop. We can't run this tool here again. Let's open the tool again and here we open",
+      "zh": "現在就停止了，這裡不能再使用。重新開啟工具，"
+    },
+    {
+      "start": 527.159,
+      "end": 536.199,
+      "en": "new file right new.py and you will see guys we still have the same chat so whenever we open the tool",
+      "zh": "再開 new.py，就會看到相同的聊天紀錄。每次開啟工具，"
+    },
+    {
+      "start": 537.159,
+      "end": 549.399,
+      "en": "and when we open a python file here if we have chats which saved before we draw the text from there",
+      "zh": "並選取某個 Python 檔案，只要先前保存過聊天內容，就會讀取"
+    },
+    {
+      "start": 549.399,
+      "end": 559.48,
+      "en": "and you will see that chat on the screen. For example if we don't have any chats like 47 I don't",
+      "zh": "並顯示在畫面上。例如沒有聊天紀錄的檔案，像 47，我應該"
+    },
+    {
+      "start": 559.48,
+      "end": 570.84,
+      "en": "think here as you can see guys I don't I don't chat with alarm and then I open 47.py file and here",
+      "zh": "還沒與模型聊過。開啟 47.py，這裡可以看到"
+    },
+    {
+      "start": 570.92,
+      "end": 580.12,
+      "en": "you can see we don't have any chat and on that folder here you can see we don't have any messages",
+      "zh": "沒有任何對話，資料夾內也沒有訊息。"
+    },
+    {
+      "start": 580.12,
+      "end": 589.639,
+      "en": "here. This is just the basic one we keep this summary. When I send message we will have one",
+      "zh": "只有最基本的摘要資料。當我傳送訊息，這裡就會有一則"
+    },
+    {
+      "start": 589.72,
+      "end": 594.279,
+      "en": "message here. Okay guys I hope you understand the logic how we keep",
+      "zh": "訊息。希望大家了解我們如何保持"
+    },
+    {
+      "start": 599.24,
+      "end": 606.039,
+      "en": "the chat memory refreshed and persistent. If you have any questions guys please ask me",
+      "zh": "聊天記憶更新並持久保存。有任何問題請問我。"
+    },
+    {
+      "start": 606.679,
+      "end": 612.84,
+      "en": "in the next video just using this feature because this feature is default feature so we can't",
+      "zh": "這是預設功能，所以無法用這裡的設定"
+    },
+    {
+      "start": 613.32,
+      "end": 625.56,
+      "en": "cancel it using these adjustments. We can play with other features like web search our tool can do",
+      "zh": "將它取消。不過其他功能可以調整，例如網路搜尋，這個工具能"
+    },
+    {
+      "start": 625.56,
+      "end": 635.72,
+      "en": "webst research. We can open it close it here I will close and planning the tool can plan how to",
+      "zh": "進行網路研究，可以在這裡開關。我先關閉。Planning 能規劃"
+    },
+    {
+      "start": 635.72,
+      "end": 644.279,
+      "en": "do that project we can close and open it here and also we can snippet this is a very good",
+      "zh": "如何製作專案，也可以開關。另外還有 snippets，這是很好的"
+    },
+    {
+      "start": 644.279,
+      "end": 653.639,
+      "en": "strategy later I will explain maybe end of this section I will explain it it's also closed now",
+      "zh": "策略，稍後、可能章節結尾會介紹。現在也先關掉。"
+    },
+    {
+      "start": 654.759,
+      "end": 662.519,
+      "en": "and this file version is different team I will explain. So now in the next video we will try to",
+      "zh": "File Versions 是另一件事，稍後會解釋。下一支影片先嘗試"
+    },
+    {
+      "start": 662.519,
+      "end": 670.439,
+      "en": "create a snake game by just using this default just we our model will keep remembering the chat",
+      "zh": "只用預設功能製作貪食蛇。模型會記住聊天內容，"
+    },
+    {
+      "start": 670.439,
+      "end": 684.039,
+      "en": "but it can't make plan or it can't do web research to find just useful knowledge to make a better",
+      "zh": "但不會規劃，也不能上網研究，尋找有用資訊來做出更好的"
+    },
+    {
+      "start": 684.039,
+      "end": 688.8389999999999,
+      "en": "project. Okay guys see you in the next video bye bye",
+      "zh": "專案。好，下支影片見，拜拜。"
+    }
+  ]
+}

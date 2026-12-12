@@ -1,0 +1,727 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54789083",
+  "title": "34 Use Text to Image Model",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f117d4127e36dab2de91154ef27a0f7fea62a35524f8173c8cb900baa19bc240",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.14,
+      "en": "Hi guys, welcome again in this video guys we will learn how to use a text to image model.",
+      "zh": "大家好，歡迎回來。這支影片要學習如何使用文字轉圖片模型。"
+    },
+    {
+      "start": 7.14,
+      "end": 15.38,
+      "en": "Actually I checked many models here and I found one model which is working properly because",
+      "zh": "其實，我查了很多模型，才找到一個能正常運作的，因為"
+    },
+    {
+      "start": 15.38,
+      "end": 22.42,
+      "en": "okay we have like millions of models here but not every one of them working properly.",
+      "zh": "雖然有數百萬個模型，並不是每個都能正常使用。"
+    },
+    {
+      "start": 23.14,
+      "end": 30.58,
+      "en": "Here which I found is from Bytons it is lightning model and ST here comes from guys",
+      "zh": "我找到的是 ByteDance 的 Lightning 模型，SD 代表"
+    },
+    {
+      "start": 31.7,
+      "end": 39.78,
+      "en": "stable diffusion I think all of you heard about it and it is a stable diffusion based model",
+      "zh": "Stable Diffusion，我想各位都聽過，它是基於 Stable Diffusion 的模型。"
+    },
+    {
+      "start": 40.82,
+      "end": 48.66,
+      "en": "and we will talk about how we install it in our computer and these are the results they",
+      "zh": "我們會談如何在電腦上安裝。這些是他們提供的生成結果，"
+    },
+    {
+      "start": 49.299,
+      "end": 58.339,
+      "en": "report cards and I will actually create another image which with this prompt is smiling boy",
+      "zh": "我另外也用「a smiling boy」，一個微笑男孩，這個提示詞生成了另一張圖片，"
+    },
+    {
+      "start": 59.299,
+      "end": 70.9,
+      "en": "and the result is here is this one so I think it's not that bad and the main advantage of",
+      "zh": "結果就在這裡。我覺得還不錯。這類"
+    },
+    {
+      "start": 70.9,
+      "end": 79.38,
+      "en": "these models is it's so fast and in just four steps we are creating this image so in seconds",
+      "zh": "模型最大的優點就是非常快，只要四個步驟，就能生成這張圖片。"
+    },
+    {
+      "start": 79.38,
+      "end": 90.18,
+      "en": "we can create image in this quality and it's not bad so we can use this model in our projects later.",
+      "zh": "幾秒鐘內就能得到這種品質，表現不差，之後能把它用在專案裡。"
+    },
+    {
+      "start": 90.82,
+      "end": 102.1,
+      "en": "Okay now let's start here guys again I had explanations for example which",
+      "zh": "好，現在開始。我一樣加上說明，例如"
+    },
+    {
+      "start": 102.74000000000001,
+      "end": 108.9,
+      "en": "dictionaries which libraries we are using and how we install them for example here we are",
+      "zh": "使用哪些函式庫，以及如何安裝。這裡"
+    },
+    {
+      "start": 108.9,
+      "end": 115.94,
+      "en": "using a torch diffusional diffusors before we already installed torch so we don't need to install",
+      "zh": "用到 torch 和 diffusers，之前已安裝 torch，所以不必重新安裝。"
+    },
+    {
+      "start": 116.019,
+      "end": 124.179,
+      "en": "them but just copy and run this on terminal so if you are already installed then you want install it",
+      "zh": "只要複製這行，在終端機執行，已安裝的項目就不會重複安裝。"
+    },
+    {
+      "start": 124.179,
+      "end": 130.419,
+      "en": "again and transform us we already used externally we used as I remember we used in the previous project",
+      "zh": "還有之前用過的 transformers、accelerate，記得前一個專案也用過，"
+    },
+    {
+      "start": 130.97899999999998,
+      "end": 139.939,
+      "en": "and save dancers maybe use or here we are using again phase hop this library also we are using",
+      "zh": "以及 safetensors。另外，一樣使用 huggingface_hub，"
+    },
+    {
+      "start": 140.02,
+      "end": 149.139,
+      "en": "to download models from hugging phase so just copy and paste it here we just",
+      "zh": "用來從 Hugging Face 下載模型。直接複製、貼上，"
+    },
+    {
+      "start": 150.659,
+      "end": 159.939,
+      "en": "here there is a simple explanation how we are using it this guys we are using this high quality",
+      "zh": "這裡也有簡單說明。我們使用這個高品質的"
+    },
+    {
+      "start": 159.939,
+      "end": 167.86,
+      "en": "image and it is stable diffusion excel based on it so in a short version it's the excel",
+      "zh": "模型，它基於 Stable Diffusion XL，簡稱 SDXL。"
+    },
+    {
+      "start": 168.1,
+      "end": 176.66,
+      "en": "and here we are using excel lightning so here is the transform stable diffusion and normally",
+      "zh": "這裡用的是 SDXL-Lightning。原本 Stable Diffusion"
+    },
+    {
+      "start": 177.38,
+      "end": 184.5,
+      "en": "here's a stable diffusion models takes like two or two 50 steps it means there is a noise",
+      "zh": "模型通常需要大約二十到五十步，意思是一開始整張圖片"
+    },
+    {
+      "start": 184.5,
+      "end": 193.78,
+      "en": "like all image at first like all blur noise and in like 50 steps it will be clearly",
+      "zh": "都是模糊的雜訊，再經過大約五十步，逐漸清楚地"
+    },
+    {
+      "start": 194.58,
+      "end": 203.86,
+      "en": "convert into an image this is how diffuser models are working behind but here with lightning model",
+      "zh": "變成圖片。這是擴散模型背後的運作方式。不過，Lightning 模型"
+    },
+    {
+      "start": 203.86,
+      "end": 213.06,
+      "en": "they reduce the steps number into four so in just four steps we can get a clear image so",
+      "zh": "把步數減為四，所以只要四步，就能得到清晰圖片。"
+    },
+    {
+      "start": 214.02,
+      "end": 222.099,
+      "en": "the advantage because of that the main advantage of this model is it is so fast here let me show you",
+      "zh": "因此最大的優點就是快，讓我示範"
+    },
+    {
+      "start": 222.099,
+      "end": 235.379,
+      "en": "how fast it is and just running it and of course for efforts it needs to load the weights from the catch",
+      "zh": "有多快。直接執行，當然一開始要從快取載入權重，"
+    },
+    {
+      "start": 237.939,
+      "end": 239.539,
+      "en": "so it takes a few seconds",
+      "zh": "所以要花幾秒。"
+    },
+    {
+      "start": 240.179,
+      "end": 256.74,
+      "en": "probably it's already finished yeah it saved output the ng and here let me close it",
+      "zh": "應該已經完成了，對，存成 output.png。我先關掉，"
+    },
+    {
+      "start": 262.18,
+      "end": 264.74,
+      "en": "prompt is this mining boy I think it's not bad",
+      "zh": "提示詞是微笑的男孩，我覺得還不錯。"
+    },
+    {
+      "start": 264.9,
+      "end": 276.42,
+      "en": "okay guys so this is the main advantage so in just four steps here you can see that four steps",
+      "zh": "這就是它主要的優點，只需四步，這裡能看到，"
+    },
+    {
+      "start": 276.42,
+      "end": 284.18,
+      "en": "here so for example if you are using different models so you can again try another model on",
+      "zh": "就是四步。如果使用其他模型，也可以到"
+    },
+    {
+      "start": 284.18,
+      "end": 290.9,
+      "en": "hugging phase so you will see this number of steps you would change in here also we are",
+      "zh": "Hugging Face 試試，會看到不同的步數，這裡也能"
+    },
+    {
+      "start": 290.899,
+      "end": 296.739,
+      "en": "defining that number as a parameter number inference step four but in lightning model we are",
+      "zh": "用 num_inference_steps 參數指定，目前是四。但 Lightning 是"
+    },
+    {
+      "start": 296.739,
+      "end": 305.939,
+      "en": "using a special model so four is the best one because it's default so in other models maybe you",
+      "zh": "特殊模型，四是它預設、合適的設定。其他模型可以"
+    },
+    {
+      "start": 305.939,
+      "end": 317.139,
+      "en": "can try by changing these values okay now let's talk about how we use this model on stable",
+      "zh": "修改這些數值試試。好，現在談如何使用這個模型。在 Stable"
+    },
+    {
+      "start": 317.62,
+      "end": 324.579,
+      "en": "division we have trick concepts guys first one is pipeline than scheduler and checkpoints",
+      "zh": "Diffusion 裡有三個概念，分別是 pipeline、scheduler、checkpoint。"
+    },
+    {
+      "start": 326.5,
+      "end": 333.3,
+      "en": "like pipeline like it is a manager that coordinates the text encoder and we are using units",
+      "zh": "pipeline 像管理者，協調文字編碼器等部分，這裡會使用 UNet；"
+    },
+    {
+      "start": 334.019,
+      "end": 340.099,
+      "en": "for that and scheduler the algorithm that iteratively refine the noise into an image",
+      "zh": "scheduler 則是反覆把雜訊改善成圖片的演算法。"
+    },
+    {
+      "start": 340.18,
+      "end": 346.65999999999997,
+      "en": "uh in the code we will see how we do that and checkpoints specific model weights",
+      "zh": "稍後程式碼會看到如何操作。checkpoint 是特定模型的權重，"
+    },
+    {
+      "start": 347.62,
+      "end": 352.34000000000003,
+      "en": "and it is we are using a lightning one so we will merge these",
+      "zh": "而我們用的是 Lightning，因此會把"
+    },
+    {
+      "start": 353.06,
+      "end": 362.58,
+      "en": "checkpoints which is like in one into unit so unit is our manager here",
+      "zh": "Lightning checkpoint 載入 UNet，這裡可以把 UNet 視為處理核心。"
+    },
+    {
+      "start": 363.78,
+      "end": 369.54,
+      "en": "and as I said before this is how we install the necessary libraries so you can",
+      "zh": "前面說過，必要函式庫就是這樣安裝，"
+    },
+    {
+      "start": 370.18,
+      "end": 376.58,
+      "en": "install them and the name of the file is started for like just using this",
+      "zh": "可以先安裝它們，再用這一行，指定"
+    },
+    {
+      "start": 379.379,
+      "end": 387.379,
+      "en": "line to run the file here we are importing these libraries and necessary package",
+      "zh": "檔名來執行程式。這裡先匯入所需函式庫和套件。"
+    },
+    {
+      "start": 389.3,
+      "end": 393.14,
+      "en": "here guys we are having we need three different",
+      "zh": "我們需要三項不同的資訊。"
+    },
+    {
+      "start": 393.86,
+      "end": 402.259,
+      "en": "okay the first one is base is stable division here excel base one in the website also you can",
+      "zh": "第一個 base，是 Stable Diffusion XL base，在網站也能"
+    },
+    {
+      "start": 402.259,
+      "end": 409.06,
+      "en": "see that here with this code guys I will share you the link with you can click on resource",
+      "zh": "看到。程式碼的連結我會分享，點課程"
+    },
+    {
+      "start": 410.419,
+      "end": 418.659,
+      "en": "of the card or of the video so you can reach that link here you will see",
+      "zh": "或影片的資源就能找到，連結裡會看到，"
+    },
+    {
+      "start": 419.3,
+      "end": 424.1,
+      "en": "uh they said that our modules are received from stable to AI depusions of",
+      "zh": "他們的模型源自 Stability AI 的 Stable Diffusion，"
+    },
+    {
+      "start": 424.98,
+      "end": 432.98,
+      "en": "that's more that's text comes from here stability AI stable division excel base 1.0",
+      "zh": "所以這段文字來自這裡：stabilityai/stable-diffusion-xl-base-1.0。"
+    },
+    {
+      "start": 434.42,
+      "end": 442.82,
+      "en": "and here we are using that they also gave us the code here I use this code and",
+      "zh": "我們在這裡使用它，官方也提供了程式碼，我以此為基礎，"
+    },
+    {
+      "start": 443.78,
+      "end": 445.78,
+      "en": "uh it's explanation",
+      "zh": "再補上說明。"
+    },
+    {
+      "start": 448.98,
+      "end": 456.42,
+      "en": "later here ripper's uh ripper story is the lightning model it's a bytance it's uh",
+      "zh": "接著，repo 是 Lightning 模型的儲存庫，是 ByteDance 的"
+    },
+    {
+      "start": 456.42,
+      "end": 463.62,
+      "en": "stxl lightning so it this is just directly comes from this one the name of the model bytance",
+      "zh": "SDXL-Lightning，名稱直接來自這裡，"
+    },
+    {
+      "start": 464.26,
+      "end": 474.26,
+      "en": "bytance sx stxl lightning and then checkpoints we have different checkpoints for this",
+      "zh": "ByteDance/SDXL-Lightning。這個模型還有不同的 checkpoint，"
+    },
+    {
+      "start": 474.339,
+      "end": 482.259,
+      "en": "model guys and they gave us here and we will use units so for unit we are using this checkpoints",
+      "zh": "官方在這裡提供。我們會使用 UNet，因此選擇對應 UNet 的"
+    },
+    {
+      "start": 483.699,
+      "end": 492.98,
+      "en": "checkpoints so just use this one here also we have that's uh in this code we can see all of them",
+      "zh": "checkpoint，就使用這個。這份程式碼裡也能看到全部資訊。"
+    },
+    {
+      "start": 493.3,
+      "end": 505.7,
+      "en": "okay uh then we are just uh starting to create this architecture first we are creating units",
+      "zh": "好，開始建立架構，先建立 UNet，"
+    },
+    {
+      "start": 506.5,
+      "end": 517.539,
+      "en": "uh to create that we are using units to dimensional conditional model which we import that package here from the teaser",
+      "zh": "使用從 diffusers 匯入的 UNet2DConditionModel。"
+    },
+    {
+      "start": 522.019,
+      "end": 530.74,
+      "en": "uh okay here and from uh config function guys we are creating like an architecture",
+      "zh": "在這裡透過 from_config 建立架構，"
+    },
+    {
+      "start": 531.539,
+      "end": 543.06,
+      "en": "but it will be an empty architecture without weights you can consider like that so we will just uh first create architecture but without any meaning so",
+      "zh": "不過它是還沒有權重的空架構，可以先這樣理解：先建立沒有實際"
+    },
+    {
+      "start": 544.019,
+      "end": 547.379,
+      "en": "uh without weights later we will uh",
+      "zh": "意義的架構，還沒載入權重，稍後"
+    },
+    {
+      "start": 549.619,
+      "end": 557.539,
+      "en": "add this architecture our lightning so first to create this architecture our base architecture",
+      "zh": "再把 Lightning 加入這個架構。要建立它，先用基礎架構，"
+    },
+    {
+      "start": 557.539,
+      "end": 568.3389999999999,
+      "en": "right so we are using this base table diffusion for that after that uh first we are using",
+      "zh": "因此使用這個 base，也就是 Stable Diffusion。接著，"
+    },
+    {
+      "start": 568.5,
+      "end": 579.7,
+      "en": "here hugging face hub download rupor repository repressor what's plus uh repository this is the lightning uh model so we are downloading it",
+      "zh": "透過 huggingface_hub 的下載功能，從 repo，也就是 Lightning"
+    },
+    {
+      "start": 580.66,
+      "end": 587.62,
+      "en": "here in this function and then uh we are loading those lot while here loading those",
+      "zh": "模型儲存庫下載檔案，然後載入"
+    },
+    {
+      "start": 588.66,
+      "end": 598.259,
+      "en": "weights into this uh architecture this is the like noodle networks so all these neurons",
+      "zh": "權重到這個架構。這就像神經網路，所有神經元"
+    },
+    {
+      "start": 598.58,
+      "end": 608.42,
+      "en": "are just weights and biases so uh we are just here downloading the weights from for the lightning",
+      "zh": "都是權重和偏差。所以這裡先下載 Lightning"
+    },
+    {
+      "start": 608.42,
+      "end": 616.98,
+      "en": "weights your lightning model and we are just using lightning weights into stable diffusion model you",
+      "zh": "模型的權重，再把它們用在 Stable Diffusion 模型中，"
+    },
+    {
+      "start": 616.98,
+      "end": 627.46,
+      "en": "can think uh like that so this is here what we are doing that later we are using uh we are creating",
+      "zh": "可以這樣理解。這就是目前做的事。之後，"
+    },
+    {
+      "start": 627.46,
+      "end": 636.259,
+      "en": "a pipeline by using stable diffusion uh pipeline here and from pre-trained uh we are using from",
+      "zh": "使用 Stable Diffusion 的 pipeline，透過 from_pretrained"
+    },
+    {
+      "start": 636.259,
+      "end": 643.86,
+      "en": "pre-trained function so we you can see this function for other models also takes a text uh so",
+      "zh": "建立物件，這個方法在其他模型也會看到。"
+    },
+    {
+      "start": 643.86,
+      "end": 650.5,
+      "en": "this is the pre-trained model so we are using pre-trained model to create a pipeline first we are using",
+      "zh": "這裡使用預訓練模型建立 pipeline，先指定"
+    },
+    {
+      "start": 650.5,
+      "end": 661.059,
+      "en": "base our base model is stable diffusion and unit here we are using unit and uh first we are",
+      "zh": "base，基礎模型是 Stable Diffusion；unet 則用這個 UNet。"
+    },
+    {
+      "start": 661.059,
+      "end": 666.259,
+      "en": "we created empty unit empty like uh architecture here later we",
+      "zh": "一開始建立的是空的 UNet，也就是空架構，之後"
+    },
+    {
+      "start": 667.7,
+      "end": 676.019,
+      "en": "etch that's architecture with uh the lightning weights so uh we are using that",
+      "zh": "再把 Lightning 權重加進去，所以現在使用這個。"
+    },
+    {
+      "start": 676.98,
+      "end": 685.379,
+      "en": "here and we are defining the data type here touch state type touch plot 16 and to variant is",
+      "zh": "這裡指定資料型別，torch_dtype=torch.float16，variant"
+    },
+    {
+      "start": 685.379,
+      "end": 694.5,
+      "en": "uh fp60 and we are using kuda it means dpu create image this how we create pipeline guys",
+      "zh": "設為 fp16，並使用 CUDA，表示由 GPU 生成圖片。這就是建立 pipeline 的方式。"
+    },
+    {
+      "start": 695.62,
+      "end": 703.939,
+      "en": "later we are using scheduler here we are uh adding scheduler to a pipeline to do that we are",
+      "zh": "接著加入 scheduler，將它加到 pipeline，"
+    },
+    {
+      "start": 703.94,
+      "end": 711.54,
+      "en": "using scheduler uh discrete scheduler this is they explain to you they are using that here",
+      "zh": "使用這個離散 scheduler，官方說明中也有用到，"
+    },
+    {
+      "start": 711.54,
+      "end": 720.18,
+      "en": "you can check that guys and in the code also they are they use that scheduler here and sure",
+      "zh": "各位可以查看，程式碼裡同樣如此。還要確保"
+    },
+    {
+      "start": 720.18,
+      "end": 730.66,
+      "en": "sampler uses trailing time step and they are using trailing time steps here uh after that here",
+      "zh": "取樣器使用 trailing timesteps，這裡就是這個設定。接著，"
+    },
+    {
+      "start": 731.379,
+      "end": 740.659,
+      "en": "we finished the created a proper pipeline then we are just defining a prompt here i just write",
+      "zh": "合適的 pipeline 就建立完成，再定義 prompt，我先寫"
+    },
+    {
+      "start": 741.86,
+      "end": 750.419,
+      "en": "a simple prompt a smiling boy and we are printing the same image and then we are creating image",
+      "zh": "簡單的「a smiling boy」，並顯示這項生成資訊。接著"
+    },
+    {
+      "start": 750.5,
+      "end": 760.5,
+      "en": "using this pipeline into that we are first giving prompt and then other parameters number of",
+      "zh": "用 pipeline 建立圖片，先傳入 prompt，再指定其他參數。"
+    },
+    {
+      "start": 761.139,
+      "end": 767.219,
+      "en": "here inference steps it is for it's default for this model lighting model and then",
+      "zh": "num_inference_steps 是四，這是 Lightning 模型的預設值。"
+    },
+    {
+      "start": 767.779,
+      "end": 773.62,
+      "en": "guidance scale is also zero it's default for this model but what does it mean",
+      "zh": "guidance_scale 一樣是零，也是這個模型的預設值，但代表什麼？"
+    },
+    {
+      "start": 773.7,
+      "end": 785.139,
+      "en": "uh i think all of you still remember that we talked about the parameters in text to text models",
+      "zh": "各位應該還記得，前面談過文字轉文字模型的參數，"
+    },
+    {
+      "start": 785.779,
+      "end": 796.58,
+      "en": "there with temperature we can control the creativity of the model right so uh heroes in image",
+      "zh": "可以用 temperature 控制創意，對吧？圖片這裡"
+    },
+    {
+      "start": 796.58,
+      "end": 802.74,
+      "en": "also we can control that creativity with guidance scale if you increase this value",
+      "zh": "也能透過 guidance_scale 控制。提高數值時，"
+    },
+    {
+      "start": 804.179,
+      "end": 814.1,
+      "en": "it means that the model will be strict to your prompt so it will tend to do what you want exactly",
+      "zh": "模型就會更嚴格遵循提示詞，更傾向完全照你的需求生成。"
+    },
+    {
+      "start": 814.74,
+      "end": 821.539,
+      "en": "but if that value is smaller smaller uh it can create a little different so",
+      "zh": "數值較小時，就可能生成一些不同的內容，"
+    },
+    {
+      "start": 822.179,
+      "end": 828.82,
+      "en": "you simply you can increase creativity of the model but again here we are using a special",
+      "zh": "可以簡單看成增加創意。不過這裡使用的是特殊"
+    },
+    {
+      "start": 828.82,
+      "end": 836.5,
+      "en": "model so the default value is zero but maybe if we just want to directly use table division",
+      "zh": "模型，因此預設為零。如果直接使用 Stable Diffusion，"
+    },
+    {
+      "start": 837.22,
+      "end": 844.26,
+      "en": "you can try different values for this one and actually the most important part is here what we",
+      "zh": "可以嘗試不同數值。實際上，另一個重要部分是這裡，"
+    },
+    {
+      "start": 844.26,
+      "end": 854.02,
+      "en": "are using this uh changing sizes so here uh the height is these are the pixel numbers so you can",
+      "zh": "也就是尺寸，height 這些數值是像素數量，"
+    },
+    {
+      "start": 854.579,
+      "end": 864.819,
+      "en": "uh change the uh size here and this functionized scale was a list and in that list there will be",
+      "zh": "可以修改圖片大小。這個函式回傳的 images 是串列，"
+    },
+    {
+      "start": 864.819,
+      "end": 871.539,
+      "en": "image but here we are creating just one image so we are using zero index to get one image so",
+      "zh": "裡面包含圖片，但目前只生成一張，因此用索引零取出，"
+    },
+    {
+      "start": 872.1,
+      "end": 880.34,
+      "en": "this is the image and later we are saving this image as output kng file and we are printing that",
+      "zh": "這就是圖片，再保存成 output.png，並顯示儲存資訊。"
+    },
+    {
+      "start": 880.899,
+      "end": 889.139,
+      "en": "so let me run again",
+      "zh": "我再執行一次。"
+    },
+    {
+      "start": 899.139,
+      "end": 908.9,
+      "en": "at first i uh with olem we don't see that but uh to use these models from hugging phase",
+      "zh": "一開始，用 Ollama 時不會看到這些，但從 Hugging Face 使用"
+    },
+    {
+      "start": 909.699,
+      "end": 914.5,
+      "en": "at first they need to load these weights but it takes a few seconds",
+      "zh": "模型時，必須先載入權重，大概需要幾秒。"
+    },
+    {
+      "start": 916.019,
+      "end": 927.939,
+      "en": "uh but one they already loaded in this period the this model is uh create image in seconds",
+      "zh": "載入完成後，模型在這次執行期間，就能在幾秒內生成圖片，"
+    },
+    {
+      "start": 927.939,
+      "end": 932.34,
+      "en": "but it's very fast here again we create another image",
+      "zh": "非常快，這裡又生成了一張。"
+    },
+    {
+      "start": 932.66,
+      "end": 940.66,
+      "en": "you guys as you can see we also can try another",
+      "zh": "各位也可以試別的"
+    },
+    {
+      "start": 943.06,
+      "end": 949.7,
+      "en": "front like girl let's check how is the result",
+      "zh": "提示詞，例如 girl，來看看結果。"
+    },
+    {
+      "start": 962.5,
+      "end": 964.5,
+      "en": "you",
+      "zh": "好。"
+    },
+    {
+      "start": 976.5,
+      "end": 983.86,
+      "en": "and swine girl result is like that but there is a small problem for in eyes not so clear",
+      "zh": "微笑女孩的結果是這樣，不過眼睛有點小問題，不太清楚。"
+    },
+    {
+      "start": 984.98,
+      "end": 989.54,
+      "en": "and of course guys uh we are using local models so the biggest disadvantage is",
+      "zh": "當然，使用本機模型最大的缺點，"
+    },
+    {
+      "start": 990.5,
+      "end": 999.379,
+      "en": "they are they are not as they don't have as high quality as the uh like most",
+      "zh": "就是品質沒有那些"
+    },
+    {
+      "start": 1000.5,
+      "end": 1008.259,
+      "en": "uh modern models like from goggles or open AI because we are using small models and",
+      "zh": "Google、OpenAI 等最新模型那麼高，因為我們使用小模型，"
+    },
+    {
+      "start": 1009.62,
+      "end": 1017.939,
+      "en": "because we can run other models but this is the advantage but if they are okay uh if they are",
+      "zh": "受限於能執行的模型。不過，這也有它的優點。如果"
+    },
+    {
+      "start": 1017.94,
+      "end": 1026.34,
+      "en": "okay to use in projects for example if you are doing a video uh and if you are using a",
+      "zh": "這種品質能用在專案，例如製作影片時，"
+    },
+    {
+      "start": 1027.62,
+      "end": 1036.74,
+      "en": "picture with this quality i think it's not that bad but it's acceptable so i just tried to find an",
+      "zh": "採用這種品質的圖片，我覺得不算太差，還能接受。因此，我想找的是"
+    },
+    {
+      "start": 1036.74,
+      "end": 1043.86,
+      "en": "acceptable model i think this is the uh one of them and i also wonder your opinion",
+      "zh": "品質可接受的模型，這應該就是其中之一。我也想知道各位的看法。"
+    },
+    {
+      "start": 1044.819,
+      "end": 1051.779,
+      "en": "if you want me to try other models also you can uh write on the question answer section",
+      "zh": "如果希望我試其他模型，可以在問答區"
+    },
+    {
+      "start": 1051.779,
+      "end": 1058.259,
+      "en": "so i can try one uh others but in the next video guys uh i'm exactly about that uh we will try to",
+      "zh": "留言，我能再嘗試其他模型。不過下一支影片，我很期待，會嘗試"
+    },
+    {
+      "start": 1059.139,
+      "end": 1069.619,
+      "en": "use text to video models so we will directly create a video by giving prompt uh i think that will be",
+      "zh": "文字轉影片模型，直接用提示詞生成影片，應該會"
+    },
+    {
+      "start": 1069.619,
+      "end": 1079.779,
+      "en": "much better than this one okay guys i hope you enjoy and learn uh if you have any question please estimate see you in the next video guys uh bye bye",
+      "zh": "比這個更有趣。希望各位學得開心，有問題都可以問我，下支影片見，拜拜。"
+    }
+  ]
+}

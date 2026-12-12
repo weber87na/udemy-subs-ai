@@ -1,0 +1,751 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142091",
+  "title": "Introduction",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b7c148c9a6d64ea075719b0092c747d6ae192e0a4e08bcc52c013095e95be71f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.68,
+      "en": "Hello everyone, welcome to my course.",
+      "zh": "大家好，歡迎來到我的課程。"
+    },
+    {
+      "start": 3.68,
+      "end": 11.919,
+      "en": "In this course you will learn how to use local models, local LLMs in your projects to solve problems.",
+      "zh": "這門課會教你如何在專案中使用本機模型，也就是本機大型語言模型，來解決問題。"
+    },
+    {
+      "start": 11.919,
+      "end": 15.88,
+      "en": "At first, let me introduce myself briefly.",
+      "zh": "首先，讓我簡單自我介紹一下。"
+    },
+    {
+      "start": 15.88,
+      "end": 24.24,
+      "en": "I am Abdrahman and currently I am doing PhD and I already published three papers and",
+      "zh": "我是 Abdurrahman，目前正在攻讀博士，已經發表了三篇論文，"
+    },
+    {
+      "start": 24.24,
+      "end": 33.039,
+      "en": "two of them published in aerospace science and technology, which is best journal in my field, which is aerospace engineering.",
+      "zh": "其中兩篇刊登在《Aerospace Science and Technology》，這是我所屬航太工程領域中的頂尖期刊。"
+    },
+    {
+      "start": 33.039,
+      "end": 38,
+      "en": "And I am using AI to design a card.",
+      "zh": "我也使用 AI 進行設計；這裡原字幕的 card 所指不明。"
+    },
+    {
+      "start": 38,
+      "end": 42.16,
+      "en": "Because of that, you can trust my knowledge about AI.",
+      "zh": "因此，你可以信賴我在 AI 方面的知識。"
+    },
+    {
+      "start": 42.16,
+      "end": 46.719,
+      "en": "And in the course, I am also teaching how the LLMs work.",
+      "zh": "課程也會說明大型語言模型的運作方式。"
+    },
+    {
+      "start": 46.719,
+      "end": 52.32,
+      "en": "When we are writing prompt, how we get answer to that, what's going on behind it?",
+      "zh": "我們寫下提示詞後，究竟如何得到答案？背後發生了什麼事？"
+    },
+    {
+      "start": 52.32,
+      "end": 54.16,
+      "en": "I am explaining it with math.",
+      "zh": "我會用數學加以解釋。"
+    },
+    {
+      "start": 54.159,
+      "end": 61.879,
+      "en": "So when you finish this course, you will understand and everything will be clear how you get the answer.",
+      "zh": "所以學完這門課，你就能清楚理解答案是如何產生的。"
+    },
+    {
+      "start": 61.879,
+      "end": 69.159,
+      "en": "But first, let me explain what you will learn step by step.",
+      "zh": "不過，先讓我逐步介紹你會學到哪些內容。"
+    },
+    {
+      "start": 69.159,
+      "end": 79.15899999999999,
+      "en": "In the first section, which is Olima, you can see here, we will learn how to download any model from Olima website to our computer.",
+      "zh": "首先是畫面上的 Ollama 章節，我們會學習從 Ollama 網站下載各種模型到自己的電腦。"
+    },
+    {
+      "start": 79.15899999999999,
+      "end": 83.759,
+      "en": "Later, we will learn how to run this model using Python.",
+      "zh": "接著，學習如何透過 Python 執行模型。"
+    },
+    {
+      "start": 83.76,
+      "end": 90.08,
+      "en": "In this way, we will be able to use the local LLMs in our projects.",
+      "zh": "這樣就能在自己的專案中運用本機大型語言模型。"
+    },
+    {
+      "start": 90.08,
+      "end": 94.4,
+      "en": "And we will do several small projects to understand the process.",
+      "zh": "我們也會做幾個小專案，藉此了解整個流程。"
+    },
+    {
+      "start": 94.4,
+      "end": 99.2,
+      "en": "Later, we will learn useful libraries, length chain and crevary.",
+      "zh": "接著會學習兩個實用的程式庫：LangChain 與 CrewAI。"
+    },
+    {
+      "start": 99.2,
+      "end": 104.03999999999999,
+      "en": "We will use length chain to separate chunks.",
+      "zh": "我們會利用 LangChain 將文字切成區塊。"
+    },
+    {
+      "start": 104.03999999999999,
+      "end": 112.56,
+      "en": "In this way, we will be able to chat with long texts like novels or longer videos in the",
+      "zh": "如此一來，就能針對小說這類長篇文字，或較長的影片進行對話。"
+    },
+    {
+      "start": 112.56,
+      "end": 118.15899999999999,
+      "en": "index section we are doing similar projects.",
+      "zh": "我們會在下一個章節製作這類專案。"
+    },
+    {
+      "start": 118.15899999999999,
+      "end": 129.4,
+      "en": "And in crevary with crevary library, we will create several agents and use them together to get better results.",
+      "zh": "至於 CrewAI，我們會用這個程式庫建立多個代理程式，讓它們合作，以取得更好的結果。"
+    },
+    {
+      "start": 129.4,
+      "end": 136.56,
+      "en": "Later, we will learn how to download models from hugging paste websites.",
+      "zh": "之後會學習從 Hugging Face 網站下載模型。"
+    },
+    {
+      "start": 136.56,
+      "end": 141,
+      "en": "We will first download text to text model.",
+      "zh": "首先下載文字轉文字模型。"
+    },
+    {
+      "start": 141,
+      "end": 144.879,
+      "en": "We are just giving text prompt and we are getting answered.",
+      "zh": "只要輸入文字提示詞，就能取得回答。"
+    },
+    {
+      "start": 144.879,
+      "end": 148.84,
+      "en": "Later, we will download another model to text to speech.",
+      "zh": "接著下載另一個文字轉語音模型。"
+    },
+    {
+      "start": 148.84,
+      "end": 153.8,
+      "en": "It will give more text to audio, which is very successful.",
+      "zh": "它能將文字轉成音訊，效果相當好。"
+    },
+    {
+      "start": 153.8,
+      "end": 161.56,
+      "en": "You will like it and you will learn how to download it on your computer and you can run it purely.",
+      "zh": "你應該會喜歡，也會學到如何下載到自己的電腦，免費執行。"
+    },
+    {
+      "start": 161.56,
+      "end": 169.84,
+      "en": "Later, we will download another model to text to image and you can create image purely",
+      "zh": "之後再下載文字轉圖片模型，就能免費產生圖片，"
+    },
+    {
+      "start": 169.84,
+      "end": 174.599,
+      "en": "and text to video and other model and image to video model.",
+      "zh": "以及文字轉影片、圖片轉影片等其他模型。"
+    },
+    {
+      "start": 174.599,
+      "end": 182.64,
+      "en": "So when you finish this section, you will be able to download any model from hugging face.",
+      "zh": "所以完成這個章節後，你就能從 Hugging Face 下載各種模型。"
+    },
+    {
+      "start": 182.64,
+      "end": 186.36,
+      "en": "Because on hugging face, we have more than 2 million models.",
+      "zh": "因為 Hugging Face 上有超過兩百萬個模型。"
+    },
+    {
+      "start": 186.36,
+      "end": 190.719,
+      "en": "And when you finish this section, you will be able to download any of them.",
+      "zh": "學完這一章，你就能下載其中任何一個，"
+    },
+    {
+      "start": 190.719,
+      "end": 194.84,
+      "en": "If your computer is good enough.",
+      "zh": "前提是電腦效能足以支援。"
+    },
+    {
+      "start": 194.84,
+      "end": 202.639,
+      "en": "Later guys, we will learn how to find 2 elements, which is one of the most important part of the course.",
+      "zh": "接下來，我們會學習如何微調大型語言模型，這是本課最重要的部分之一。"
+    },
+    {
+      "start": 202.639,
+      "end": 209.12,
+      "en": "Because most of the elements don't know the current updated information.",
+      "zh": "因為多數大型語言模型並不知道最新的資訊。"
+    },
+    {
+      "start": 209.12,
+      "end": 211.919,
+      "en": "For example, your personal information.",
+      "zh": "例如你的個人資訊。"
+    },
+    {
+      "start": 211.919,
+      "end": 218.039,
+      "en": "If you ask them who you are, they will hallucinate, they will give wrong answer.",
+      "zh": "如果問它你是誰，它可能產生幻覺，給出錯誤的答案。"
+    },
+    {
+      "start": 218.039,
+      "end": 229.399,
+      "en": "But you can train the local model with your personal information and then when you ask a question, it will be able to answer correctly.",
+      "zh": "不過，你可以用自己的個人資料訓練本機模型，之後提問時，它就能正確回答。"
+    },
+    {
+      "start": 229.399,
+      "end": 233.519,
+      "en": "And in this section, we are teaching how you can do that.",
+      "zh": "這個章節會教你如何做到這件事。"
+    },
+    {
+      "start": 233.519,
+      "end": 243.28,
+      "en": "Later, when you find 2 model, you also can deploy your own personal model to Olama website.",
+      "zh": "模型微調完後，還可以把自己的個人化模型部署到 Ollama 網站。"
+    },
+    {
+      "start": 243.28,
+      "end": 245.56,
+      "en": "Here, let me show you.",
+      "zh": "來，我示範給你看。"
+    },
+    {
+      "start": 245.56,
+      "end": 247.519,
+      "en": "This is the Olama website.",
+      "zh": "這就是 Ollama 網站。"
+    },
+    {
+      "start": 247.56,
+      "end": 251.88,
+      "en": "When I search, you can find my model here, Abdrahman model.",
+      "zh": "搜尋後，你可以在這裡找到我的模型，Abdurrahman 模型。"
+    },
+    {
+      "start": 251.88,
+      "end": 256.439,
+      "en": "Here, you can see all the models.",
+      "zh": "這裡可以看到所有模型。"
+    },
+    {
+      "start": 256.439,
+      "end": 262.68,
+      "en": "When I type, Abdrahman, you can see Abdrahman model.",
+      "zh": "輸入 Abdurrahman，就能看到 Abdurrahman 模型。"
+    },
+    {
+      "start": 262.68,
+      "end": 264.879,
+      "en": "And let me show you here.",
+      "zh": "我在這裡示範一下。"
+    },
+    {
+      "start": 264.879,
+      "end": 267.6,
+      "en": "I can run this model in this way.",
+      "zh": "我可以用這種方式執行模型。"
+    },
+    {
+      "start": 267.6,
+      "end": 271.4,
+      "en": "You will learn how to run this Olama models in the course.",
+      "zh": "課程中會教你如何執行這些 Ollama 模型。"
+    },
+    {
+      "start": 271.4,
+      "end": 276.199,
+      "en": "And when I run and when I ask a question like this, who is Abdrahman taking?",
+      "zh": "執行後，我問了這樣一個問題：「Abdurrahman Tekin 是誰？」"
+    },
+    {
+      "start": 276.24,
+      "end": 285.599,
+      "en": "Before, guys, before training this model, the answer was just different every time and it's hallucinating, it gives wrong answer.",
+      "zh": "在訓練之前，模型每次給的答案都不同，會產生幻覺並提供錯誤資訊。"
+    },
+    {
+      "start": 285.599,
+      "end": 290.759,
+      "en": "But now, the model knows me and answers correctly.",
+      "zh": "不過現在模型認識我，能正確回答。"
+    },
+    {
+      "start": 290.759,
+      "end": 298.24,
+      "en": "Here, his courses, he knows I am a aerospace engineer and UDMA instructor here.",
+      "zh": "它知道我的課程，也知道我是航太工程師和 Udemy 講師。"
+    },
+    {
+      "start": 298.24,
+      "end": 308.439,
+      "en": "And his courses cover reinforcement learning, deep Q learning, large language models, air field, aerodynamics, aerodynamics and Python.",
+      "zh": "它列出我的課程涵蓋強化學習、深度 Q 學習、大型語言模型、air field（原字幕用語）、空氣動力學與 Python。"
+    },
+    {
+      "start": 308.439,
+      "end": 318.519,
+      "en": "So you will learn how to train, how to find two LLMs with your own data in this course.",
+      "zh": "所以這門課會教你使用自己的資料訓練、微調大型語言模型。"
+    },
+    {
+      "start": 321.519,
+      "end": 329.24,
+      "en": "Later, guys, in the last section, we are creating a LLM assistant coding tool.",
+      "zh": "最後一章，我們會製作大型語言模型輔助的程式開發工具。"
+    },
+    {
+      "start": 329.24,
+      "end": 333.759,
+      "en": "It will be a cursor like coding tool.",
+      "zh": "這會是一個類似 Cursor 的程式開發工具。"
+    },
+    {
+      "start": 333.759,
+      "end": 336,
+      "en": "Let me show it to you.",
+      "zh": "讓我示範給你看。"
+    },
+    {
+      "start": 336,
+      "end": 338.759,
+      "en": "We are using, again, stream it.",
+      "zh": "這裡同樣使用 Streamlit。"
+    },
+    {
+      "start": 338.759,
+      "end": 341.24,
+      "en": "And you can use this tool as an editor.",
+      "zh": "你可以把這個工具當成編輯器。"
+    },
+    {
+      "start": 341.24,
+      "end": 349.079,
+      "en": "You can run any Python code here and you can import libraries here.",
+      "zh": "在這裡執行任何 Python 程式碼，也能匯入程式庫。"
+    },
+    {
+      "start": 349.079,
+      "end": 353.8,
+      "en": "I am explaining all the features of this tool in detail.",
+      "zh": "我會詳細介紹這個工具的所有功能。"
+    },
+    {
+      "start": 353.8,
+      "end": 358.04,
+      "en": "But here, let me show you just two features.",
+      "zh": "不過，這裡先示範其中兩個功能。"
+    },
+    {
+      "start": 358.04,
+      "end": 363.24,
+      "en": "For example, you have Python code like this and you want to study it.",
+      "zh": "例如你有這樣一段 Python 程式碼，想研究它。"
+    },
+    {
+      "start": 363.24,
+      "end": 369.76,
+      "en": "When you select a few code lines or any code here, you will see explain button here.",
+      "zh": "選取幾行或任意一段程式碼後，這裡就會出現 Explain 按鈕。"
+    },
+    {
+      "start": 369.76,
+      "end": 372.08,
+      "en": "I hope you can see it clearly.",
+      "zh": "希望你能看清楚。"
+    },
+    {
+      "start": 372.08,
+      "end": 384.4,
+      "en": "When you click on it, in explanation section, pop up and here you will see the explanation",
+      "zh": "點下去之後，就會彈出說明區塊，在這裡看到"
+    },
+    {
+      "start": 384.4,
+      "end": 388.02,
+      "en": "of that code line.",
+      "zh": "對該行程式碼的解釋。"
+    },
+    {
+      "start": 388.019,
+      "end": 389.899,
+      "en": "And in this way, you can study.",
+      "zh": "這樣就能用來學習。"
+    },
+    {
+      "start": 389.899,
+      "end": 392.539,
+      "en": "And just close it.",
+      "zh": "再把它關掉。"
+    },
+    {
+      "start": 392.539,
+      "end": 395.419,
+      "en": "Here you study it.",
+      "zh": "你也可以研究這一段。"
+    },
+    {
+      "start": 395.419,
+      "end": 399.859,
+      "en": "Just come here, select explain.",
+      "zh": "到這裡選取，按 Explain。"
+    },
+    {
+      "start": 399.859,
+      "end": 407.299,
+      "en": "It will explain that part again.",
+      "zh": "它就會再次解釋選取的部分。"
+    },
+    {
+      "start": 407.299,
+      "end": 417.339,
+      "en": "In this way, guys, first, you can use this tool to study Python.",
+      "zh": "所以首先，你可以利用這個工具學習 Python。"
+    },
+    {
+      "start": 417.339,
+      "end": 424.179,
+      "en": "And here we get answers.",
+      "zh": "這裡已經取得回答了。"
+    },
+    {
+      "start": 424.179,
+      "end": 427.179,
+      "en": "Later, for example, we have another Python file here.",
+      "zh": "接著，假設我們這裡還有另一個 Python 檔案。"
+    },
+    {
+      "start": 427.179,
+      "end": 432.979,
+      "en": "You also can create a new Python file in the course you will learn everything about these two guys.",
+      "zh": "你也可以建立新的 Python 檔案，課程中會完整介紹這個工具。"
+    },
+    {
+      "start": 432.979,
+      "end": 439.219,
+      "en": "For example, we have this 34 lines in this Python file.",
+      "zh": "例如這個 Python 檔案裡有 34 行程式碼。"
+    },
+    {
+      "start": 439.219,
+      "end": 442.659,
+      "en": "And of course, we are not writing the code by ourselves here.",
+      "zh": "當然，這裡不是由我們親手把程式碼寫出來。"
+    },
+    {
+      "start": 442.66,
+      "end": 447.939,
+      "en": "We are using local LLAM and make the LLAM write the code.",
+      "zh": "我們會使用本機大型語言模型，讓模型幫忙撰寫。"
+    },
+    {
+      "start": 447.939,
+      "end": 455.74,
+      "en": "And for example, just improve the code.",
+      "zh": "例如，要求它改善程式碼。"
+    },
+    {
+      "start": 455.74,
+      "end": 459.78,
+      "en": "I asked the LLAM to improve the code and it's writing a new code there.",
+      "zh": "我請模型改善程式碼，它正在那邊撰寫新的版本。"
+    },
+    {
+      "start": 459.78,
+      "end": 469.98,
+      "en": "But we are not looking there when it finished the code.",
+      "zh": "不過，它完成時，我們不需要到那邊逐一查看。"
+    },
+    {
+      "start": 469.98,
+      "end": 473.86,
+      "en": "Here we will see this page.",
+      "zh": "這裡會出現這個頁面。"
+    },
+    {
+      "start": 473.86,
+      "end": 480.259,
+      "en": "The left part is the old code and the right part is the new code.",
+      "zh": "左側是舊程式碼，右側是新程式碼。"
+    },
+    {
+      "start": 480.259,
+      "end": 483.1,
+      "en": "And here you will see clearly what's changing.",
+      "zh": "你可以清楚看到修改了哪些地方。"
+    },
+    {
+      "start": 483.1,
+      "end": 485.54,
+      "en": "And the red one is just discarding.",
+      "zh": "紅色的部分表示要捨棄的內容。"
+    },
+    {
+      "start": 485.54,
+      "end": 490.34,
+      "en": "We are removing the red part and this green part we are adding.",
+      "zh": "也就是刪除紅色部分，加入綠色部分。"
+    },
+    {
+      "start": 490.34,
+      "end": 493.98,
+      "en": "So we also can use this part to study.",
+      "zh": "所以這個比較畫面也能用來學習。"
+    },
+    {
+      "start": 493.98,
+      "end": 502.9,
+      "en": "These are empty, for example, when we apply it, all these lines fill with this green part.",
+      "zh": "例如這裡原本是空白，套用之後，這些行就會填入綠色的內容。"
+    },
+    {
+      "start": 502.9,
+      "end": 510.939,
+      "en": "So you easily can compare which part is this removing and which part is entering.",
+      "zh": "你可以很容易地比較哪些內容被刪除，又加入了哪些內容。"
+    },
+    {
+      "start": 510.939,
+      "end": 513.62,
+      "en": "The right part is our new code.",
+      "zh": "右側就是新的程式碼。"
+    },
+    {
+      "start": 513.62,
+      "end": 519.62,
+      "en": "Then you apply, click on this apply more change.",
+      "zh": "接著套用，點這個套用變更的按鈕。"
+    },
+    {
+      "start": 519.62,
+      "end": 523.22,
+      "en": "Now this is our new code here.",
+      "zh": "現在這裡就是新版程式碼了。"
+    },
+    {
+      "start": 523.22,
+      "end": 532.62,
+      "en": "So you can run it and you can update it if you can add new features by chatting with LLAM.",
+      "zh": "你可以執行它，也可以繼續和模型對話，更新程式碼、加入新功能。"
+    },
+    {
+      "start": 532.62,
+      "end": 537.46,
+      "en": "Also this tool can do web research here.",
+      "zh": "這個工具也能在這裡進行網路研究。"
+    },
+    {
+      "start": 537.46,
+      "end": 538.82,
+      "en": "But you don't have to do that.",
+      "zh": "不過，你不一定要使用這項功能。"
+    },
+    {
+      "start": 538.82,
+      "end": 546.94,
+      "en": "You can select, you can open and close web research and code planning.",
+      "zh": "網路研究與程式碼規劃功能都可以自行開啟或關閉。"
+    },
+    {
+      "start": 546.94,
+      "end": 552.5,
+      "en": "Everything I am explaining in detail in the course guys.",
+      "zh": "我會在課程中詳細解釋。"
+    },
+    {
+      "start": 552.5,
+      "end": 559.58,
+      "en": "And after that, after creating, explaining how to use this, I created a new tool, a new",
+      "zh": "在建立這個工具並介紹使用方式之後，我又製作了另一個工具、"
+    },
+    {
+      "start": 559.58,
+      "end": 567.179,
+      "en": "application to prove these tools capability.",
+      "zh": "另一個應用程式，來證明它的能力。"
+    },
+    {
+      "start": 567.179,
+      "end": 579.899,
+      "en": "For example, we created an app which saw my problem and we created a subtitle generator.",
+      "zh": "例如，我們建立了一個能解決我實際問題的應用程式：字幕產生器。"
+    },
+    {
+      "start": 579.899,
+      "end": 588.399,
+      "en": "Here you are seeing that code and in this video here, let me show you, create subtitle generator.",
+      "zh": "這裡就是它的程式碼，而這支影片介紹如何建立字幕產生器，讓我展示一下。"
+    },
+    {
+      "start": 588.399,
+      "end": 590.779,
+      "en": "It is a two hours video guys.",
+      "zh": "各位，那是一支長達兩小時的影片。"
+    },
+    {
+      "start": 590.779,
+      "end": 597.1,
+      "en": "In that video, we created this tool together, subtitle generator.",
+      "zh": "在那支影片中，我們一起製作了字幕產生器。"
+    },
+    {
+      "start": 597.1,
+      "end": 603.059,
+      "en": "Then we run this code behind and let me show you what's happening.",
+      "zh": "接著在背景執行這份程式碼，看看會發生什麼事。"
+    },
+    {
+      "start": 603.059,
+      "end": 610.46,
+      "en": "We have, for example, we have a folder which is videos folder and in that folder, we are putting many videos.",
+      "zh": "例如，我們有一個 videos 資料夾，裡面放了許多影片。"
+    },
+    {
+      "start": 610.46,
+      "end": 614.98,
+      "en": "Here all these videos are the videos of the course.",
+      "zh": "這些全都是本課程的影片。"
+    },
+    {
+      "start": 614.98,
+      "end": 621.22,
+      "en": "When we run the code, we will have subtitles in the subtitles folder.",
+      "zh": "執行程式碼後，就會在 subtitles 資料夾中得到字幕。"
+    },
+    {
+      "start": 621.22,
+      "end": 629.74,
+      "en": "In the subtitles folder, we will have 133 folders and one folder for each language.",
+      "zh": "subtitles 資料夾內會有 133 個資料夾，每種語言各一個。"
+    },
+    {
+      "start": 629.74,
+      "end": 632.86,
+      "en": "For example, the first folder is the applicants.",
+      "zh": "例如，第一個資料夾的語言名稱被字幕辨識成 applicants。"
+    },
+    {
+      "start": 632.86,
+      "end": 643.3,
+      "en": "When I open it, I will, I am seeing here 57 different subtitles, one subtitle for each",
+      "zh": "打開後，可以看到 57 份不同的字幕，每支影片各有一份"
+    },
+    {
+      "start": 643.3,
+      "end": 644.3,
+      "en": "video.",
+      "zh": "字幕。"
+    },
+    {
+      "start": 644.3,
+      "end": 648.1,
+      "en": "When I open it, let me show you.",
+      "zh": "我打開一個給你看。"
+    },
+    {
+      "start": 648.1,
+      "end": 659.139,
+      "en": "Just open it with not bad.",
+      "zh": "直接用記事本開啟。"
+    },
+    {
+      "start": 659.139,
+      "end": 671.659,
+      "en": "Hey guys, you can see the subtitle in applicants and I am uploading these subtitles to course.",
+      "zh": "各位，可以看到這個語言的字幕，我也會把這些字幕上傳到課程。"
+    },
+    {
+      "start": 671.659,
+      "end": 683.059,
+      "en": "For example, this is the first video in the Olamas section and in the captions, you can see these subtitles and I will upload all of them.",
+      "zh": "例如，這是 Ollama 章節的第一支影片，可以在字幕選單看到這些字幕，我會把它們全部上傳。"
+    },
+    {
+      "start": 683.059,
+      "end": 692.739,
+      "en": "In this way, guys, I used the tool which I created to solve a real problem which is this one.",
+      "zh": "我就是用自己建立的工具，解決這個實際問題。"
+    },
+    {
+      "start": 692.739,
+      "end": 704.379,
+      "en": "So you also can use this tool to solve your problem to create any applications and everything in this tool is free and work locally.",
+      "zh": "你也可以利用這個工具解決自己的問題、製作各種應用程式；這個工具的功能免費，而且在本機運作。"
+    },
+    {
+      "start": 704.379,
+      "end": 711.939,
+      "en": "If you choose the tool become online to do web research, you can open it.",
+      "zh": "如果想讓它連上網路進行研究，可以開啟這個選項。"
+    },
+    {
+      "start": 711.94,
+      "end": 717.38,
+      "en": "But you don't have to open it so you can run this tool, use this tool offline.",
+      "zh": "不過，並不一定要開啟，所以也能離線執行、使用這個工具。"
+    },
+    {
+      "start": 717.38,
+      "end": 723.38,
+      "en": "Okay guys, I hope you will enjoy and learn a lot from this course.",
+      "zh": "好，各位，希望你們喜歡這門課，並從中學到很多東西。"
+    },
+    {
+      "start": 723.38,
+      "end": 724.38,
+      "en": "See you in the next videos.",
+      "zh": "我們下幾支影片見。"
+    },
+    {
+      "start": 724.38,
+      "end": 725.22,
+      "en": "Bye bye.",
+      "zh": "再見。"
+    }
+  ]
+}

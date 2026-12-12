@@ -1,0 +1,679 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45143195",
+  "title": "7 Do a Learning Python Tool with Ollama",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d87a914f5d614db991f1b6be1bce1aeb46304b45c56ccf54534438920701a04d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "So guys, welcome again. I created a project which can help you to learn Python.",
+      "zh": "各位，歡迎回來。我做了一個可以幫助你學習 Python 的專案。"
+    },
+    {
+      "start": 8,
+      "end": 16,
+      "en": "First, let me show you how it works. Later, I will show you the Python code. How can we create this project?",
+      "zh": "先示範它如何運作，再介紹 Python 程式碼，以及如何建立這個專案。"
+    },
+    {
+      "start": 16,
+      "end": 27,
+      "en": "Here, first we have a text area again. And here we will type and ask the model write a Python code.",
+      "zh": "首先，這裡同樣有文字輸入區，我們會在這裡請模型撰寫 Python 程式碼。"
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "en": "Here, for example, write a Python code to teach me psychplurn. Psychplurn, we are using that to AI, to train an AI.",
+      "zh": "例如：「寫一段 Python 程式碼教我 scikit-learn。」scikit-learn 可以用來訓練 AI。"
+    },
+    {
+      "start": 36,
+      "end": 49,
+      "en": "If you want to learn AI, you can start with psychplurn. And when we type OK, here, if the code is working well, here we have an output.",
+      "zh": "如果想學 AI，可以從 scikit-learn 開始。按 OK 後，如果程式運作正常，這裡就會顯示輸出。"
+    },
+    {
+      "start": 49,
+      "end": 56,
+      "en": "We have this code is working well. And when I press OK,",
+      "zh": "這裡顯示程式碼運作正常。再按一次 OK，"
+    },
+    {
+      "start": 57,
+      "end": 70,
+      "en": "the code is different. And here, code is working well. When we see this, we make sure this code has no error because we have this output here also.",
+      "zh": "就會產生不同的程式碼，同樣顯示正常。看到這個訊息，加上這裡的執行輸出，就知道程式沒有出錯。"
+    },
+    {
+      "start": 70,
+      "end": 81,
+      "en": "I have this output. If I copy this code and run on my computer, on PyCharm, I will get the same result.",
+      "zh": "這裡有輸出結果。把程式碼複製到自己的電腦，用 PyCharm 執行，也會得到相同結果。"
+    },
+    {
+      "start": 82,
+      "end": 97,
+      "en": "Now, for example, if you want to learn a new library or a new topic in Python, here you will have a code, but you have some codes you don't understand.",
+      "zh": "假設你想學新的 Python 程式庫或主題，這裡會產生範例，但其中有些程式碼看不懂。"
+    },
+    {
+      "start": 97,
+      "end": 107,
+      "en": "For example, here, what's happening here? You don't know. But you want to learn why we use this code line in this code.",
+      "zh": "例如這裡發生了什麼事？你不知道，想了解為什麼要使用這行程式碼。"
+    },
+    {
+      "start": 108,
+      "end": 115,
+      "en": "Just copy this code and come here as an ask.",
+      "zh": "只要複製這一段，到這裡按 Ask。"
+    },
+    {
+      "start": 117,
+      "end": 131,
+      "en": "Here, you will see the same code again. And here, this model explain this code in detail. And here you can read them and learn it.",
+      "zh": "這裡會再次顯示相同的程式碼，模型也會詳細解釋，你可以閱讀並學習。"
+    },
+    {
+      "start": 132,
+      "end": 143,
+      "en": "If this explanation is not enough, if you want to ask again, just come here and it's already written as again.",
+      "zh": "如果說明還不夠清楚，想再問一次，就回到這裡，內容已經保留，再按 Ask。"
+    },
+    {
+      "start": 147,
+      "end": 156,
+      "en": "Here, it will give you different answer. Now, OK, you understand why we use that.",
+      "zh": "它就會給出不同的回答。現在你了解為什麼要這樣寫了。"
+    },
+    {
+      "start": 157,
+      "end": 162,
+      "en": "Then come here, here, LR model predicts. We use predict.",
+      "zh": "接著看看這裡，lr_model.predict，我們使用 predict"
+    },
+    {
+      "start": 162,
+      "end": 169,
+      "en": "Anxion, copy this one. Test here as again.",
+      "zh": "函式。複製這一段，貼到這裡，再問一次。"
+    },
+    {
+      "start": 173,
+      "end": 184,
+      "en": "Here again, you will see the same code. Now, here, it's explaining why we use this one.",
+      "zh": "這裡同樣會顯示原本的程式碼，並解釋為什麼要使用這個函式。"
+    },
+    {
+      "start": 184,
+      "end": 198,
+      "en": "You read it and understand. And copy, for example, here, the street line, asq.",
+      "zh": "讀懂之後，例如再複製這三行，按 Ask。"
+    },
+    {
+      "start": 199,
+      "end": 217,
+      "en": "Here, we have a detailed explanation. In this way, guys, without going this pie charm, here, you can study Python.",
+      "zh": "就能看到詳細說明。這樣不需要另外切到 PyCharm，就能在這裡學習 Python。"
+    },
+    {
+      "start": 217,
+      "end": 224,
+      "en": "Actually, that's a really useful item. It's also a good project.",
+      "zh": "其實是很實用的工具，也是很好的專案。"
+    },
+    {
+      "start": 225,
+      "end": 231,
+      "en": "Now, let's see how can we do this project?",
+      "zh": "現在來看看要如何製作。"
+    },
+    {
+      "start": 231,
+      "end": 244,
+      "en": "Here, before we was using just streamlets and Olama, and when we write prompt and OK, we get answer. You all know that.",
+      "zh": "先前只使用 Streamlit 和 Ollama，輸入 prompt、按 OK 後取得回答，大家已經知道這個流程。"
+    },
+    {
+      "start": 245,
+      "end": 255,
+      "en": "After that, if button and if prompt, here, we just get response and printed response with Macdown, right?",
+      "zh": "接著在 button 為真且 prompt 有內容時，取得 response，再用 Markdown 顯示，對吧？"
+    },
+    {
+      "start": 255,
+      "end": 271,
+      "en": "That's all. Now, we are making wild true, because if we have error, let's me show you.",
+      "zh": "原本就是這樣。現在加入 while True，因為如果發生錯誤，我示範一下，"
+    },
+    {
+      "start": 272,
+      "end": 285,
+      "en": "This code has error fixing. When we can make this error, here, as you can see, it is making another.",
+      "zh": "這裡顯示程式碼有錯，正在修正。你看，它又開始產生另一份"
+    },
+    {
+      "start": 285,
+      "end": 294,
+      "en": "It's writing another code. Code is working well.",
+      "zh": "程式碼，這次顯示運作正常。"
+    },
+    {
+      "start": 295,
+      "end": 306,
+      "en": "This code is working well, but we get different. That's the response is not good. Press OK again.",
+      "zh": "雖然顯示正常，不過得到的回答不是很好，再按一次 OK。"
+    },
+    {
+      "start": 306,
+      "end": 315,
+      "en": "Code is working well. Here, actually, if there is an error, we just type OK.",
+      "zh": "這次顯示運作正常。如果發生錯誤，其實可以再按一次 OK。"
+    },
+    {
+      "start": 316,
+      "end": 329,
+      "en": "We are also using local models, and we have these advantage guys. Here, when you press models, you will see these new models will come.",
+      "zh": "我們使用的是本機模型，也有這個優勢：到 Models 頁面就能看到持續推出的新模型。"
+    },
+    {
+      "start": 329,
+      "end": 342,
+      "en": "So each model will be better and better. So maybe these new models can write better codes.",
+      "zh": "模型會愈來愈好，新的模型可能更擅長寫程式。"
+    },
+    {
+      "start": 343,
+      "end": 352,
+      "en": "Also, you can find like fine tuned models for code, for coding, deep seek color.",
+      "zh": "你也能找到專門針對程式碼微調的模型，例如 DeepSeek Coder。"
+    },
+    {
+      "start": 352,
+      "end": 361,
+      "en": "Actually, I tried this one, and that's not as good as these Lama 3.1.",
+      "zh": "不過我試過這個，覺得沒有這裡的 Llama 3.1 好。"
+    },
+    {
+      "start": 361,
+      "end": 372,
+      "en": "So what I mean is that when new model comes, you can just use new models and that they are probably better.",
+      "zh": "我的意思是，新模型推出後，可以直接換用，表現可能更好。"
+    },
+    {
+      "start": 372,
+      "end": 378,
+      "en": "And they will give you better answers. Now, I think this is all about 2.1.",
+      "zh": "它們也可能給出更好的答案。現在用的就是這個 Llama 模型。"
+    },
+    {
+      "start": 378,
+      "end": 387,
+      "en": "And we are using 8 billion parameters. And if you use 70 billion and 405 billion parameters.",
+      "zh": "我們使用的是 80 億參數版本，也可以選擇 700 億或 4,050 億參數版本。"
+    },
+    {
+      "start": 388,
+      "end": 402,
+      "en": "But to use them, you need to have good GPU. But new models will be better, even if they have less parameters.",
+      "zh": "不過，執行它們需要效能較好的 GPU。新模型即使參數更少，也可能有更好的表現。"
+    },
+    {
+      "start": 402,
+      "end": 411,
+      "en": "OK, now just this is what we have. And let's press OK. And if code is working well.",
+      "zh": "好，目前就是這樣。按 OK，看看程式能不能正常運作。"
+    },
+    {
+      "start": 412,
+      "end": 425,
+      "en": "Here, this code is working well and learn this one. If there is an error and if it couldn't fix that error by itself, just type OK again.",
+      "zh": "這裡顯示正常，就可以研究。如果有錯，而且無法自行修好，就再按一次 OK。"
+    },
+    {
+      "start": 426,
+      "end": 435,
+      "en": "But here, in the code, I add this fixing the error by itself.",
+      "zh": "不過，我已經在程式中加入自行修復錯誤的邏輯。"
+    },
+    {
+      "start": 435,
+      "end": 444,
+      "en": "So when you change this model later, if that model is better, it can fix the error by itself.",
+      "zh": "因此以後換成更好的模型，可能就能自己把錯誤修好。"
+    },
+    {
+      "start": 444,
+      "end": 451,
+      "en": "OK, how do we do that? Again, we are using Lama 3.1. And here is the prompt.",
+      "zh": "那要怎麼做？這裡同樣使用 Llama 3.1，這裡是 prompt。"
+    },
+    {
+      "start": 451,
+      "end": 457,
+      "en": "And that prompt comes from that text area. Here, text area.",
+      "zh": "prompt 來自這個文字輸入區。"
+    },
+    {
+      "start": 457,
+      "end": 466,
+      "en": "And then I added additional notes here. Output must have only Python code. Do not add any other explanation.",
+      "zh": "接著我加入額外要求：「輸出只能包含 Python 程式碼，不要加入其他說明。」"
+    },
+    {
+      "start": 466,
+      "end": 472,
+      "en": "You know, this model has explanation. This is the code. Or you can use this one.",
+      "zh": "你也知道，模型通常會加上「這是程式碼」、「你可以這樣使用」，"
+    },
+    {
+      "start": 472,
+      "end": 479,
+      "en": "Or do you have any other questions? It also writes this kind of additional sentences. We don't want them.",
+      "zh": "或「還有其他問題嗎？」這類額外句子，而我們不需要。"
+    },
+    {
+      "start": 480,
+      "end": 488,
+      "en": "So when we add these notes, the output will be just only code. Sometimes it adds another text.",
+      "zh": "所以加上這個要求，讓輸出只包含程式碼。不過偶爾仍會加入其他文字。"
+    },
+    {
+      "start": 488,
+      "end": 498,
+      "en": "So when you see that, just press OK again. Here, this part, you already know. Here, we have code.",
+      "zh": "看到那種情況，就再按 OK。這裡是大家已經知道的部分，我們取得 code。"
+    },
+    {
+      "start": 499,
+      "end": 507,
+      "en": "Code will be response, response. And we will replace Python.",
+      "zh": "code 會來自 response 裡的 response，接著移除 Python 標記。"
+    },
+    {
+      "start": 507,
+      "end": 514,
+      "en": "It's just delete Python and this one. Let me show you why we need to do that.",
+      "zh": "也就是刪掉 python 和這個符號。我示範為什麼需要這樣做。"
+    },
+    {
+      "start": 514,
+      "end": 525,
+      "en": "Here, when we get to response, here, just print.",
+      "zh": "取得 response 後，我先把它印出來。"
+    },
+    {
+      "start": 525,
+      "end": 532,
+      "en": "Response, response. But probably because of this one, we can't print.",
+      "zh": "輸出 response 裡的 response。不過可能因為這一段，無法正常輸出。"
+    },
+    {
+      "start": 532,
+      "end": 538,
+      "en": "It's right. Let's try.",
+      "zh": "對，來試試看。"
+    },
+    {
+      "start": 544,
+      "end": 562,
+      "en": "OK. Inside this, we can print.",
+      "zh": "好，可以在這裡面輸出。"
+    },
+    {
+      "start": 562,
+      "end": 581,
+      "en": "So let's take it out. OK, response. OK. Now we can print it.",
+      "zh": "先把這段移出來。好，輸出 response，現在可以印出來了。"
+    },
+    {
+      "start": 582,
+      "end": 597,
+      "en": "OK. It's working well. Here. And we print it.",
+      "zh": "好，運作正常，這裡把內容印出來。"
+    },
+    {
+      "start": 597,
+      "end": 606,
+      "en": "OK. Guys, it seems we can print it because of this code line.",
+      "zh": "各位，看起來是因為這行程式碼，才影響到輸出。"
+    },
+    {
+      "start": 607,
+      "end": 620,
+      "en": "But here, I want to show you, we will see a Python code here. And at the beginning of Python code, we will see Python.",
+      "zh": "我主要想說明，取得的 Python 程式碼前面，會有 python 標記。"
+    },
+    {
+      "start": 620,
+      "end": 632,
+      "en": "And then Python and this code, three codes here. So to run to use exact function, we need to remove them.",
+      "zh": "除了 python，前後還有三個反引號。因此要使用 exec 執行，就必須移除。"
+    },
+    {
+      "start": 632,
+      "end": 641,
+      "en": "Because they don't have any meaning for exact function. So here, what we are doing that.",
+      "zh": "因為這些標記對 exec 沒有意義，這裡就是在處理這件事。"
+    },
+    {
+      "start": 641,
+      "end": 652,
+      "en": "And then try it except before we use that. And then here output is the output of this code.",
+      "zh": "接著使用先前介紹的 try、except，output 就是這段程式碼的輸出，"
+    },
+    {
+      "start": 652,
+      "end": 661,
+      "en": "This response of the model. And when we get output, we are checking it.",
+      "zh": "也就是執行模型回傳程式碼後的結果。拿到 output 後，先檢查它。"
+    },
+    {
+      "start": 661,
+      "end": 670,
+      "en": "If here error executing generate code in output, it means that the code has error.",
+      "zh": "如果 output 裡包含執行產生程式碼失敗的錯誤訊息，就表示程式有錯。"
+    },
+    {
+      "start": 670,
+      "end": 678,
+      "en": "And then I am giving, I am changing the prompt. Front will be the following code has this error.",
+      "zh": "於是修改 prompt，改成「以下程式碼發生這個錯誤」。"
+    },
+    {
+      "start": 678,
+      "end": 693,
+      "en": "And output here, this output has the error, like error executing generate code and return what is the error is.",
+      "zh": "這裡的 output 包含錯誤訊息，以及實際例外內容。"
+    },
+    {
+      "start": 693,
+      "end": 705,
+      "en": "And then I am just writing here the code. The following code has this error, this is the error. And code, code, code comes from here.",
+      "zh": "再附上原本的程式碼，形成「以下程式碼有這個錯誤：錯誤內容；程式碼：……」，code 就來自這裡。"
+    },
+    {
+      "start": 705,
+      "end": 714,
+      "en": "Here we have code. And then we are in while true, we are looping again.",
+      "zh": "這裡保留著 code，而且身處 while True 迴圈，所以會再跑一次。"
+    },
+    {
+      "start": 714,
+      "end": 731,
+      "en": "Then we come here, prompt, now is this one. So the model try to fix the code, this current code according to this error.",
+      "zh": "接著回到這裡，此時 prompt 已經換成修正要求，模型就依照錯誤修復目前這段程式碼。"
+    },
+    {
+      "start": 731,
+      "end": 740,
+      "en": "Now, this response again another code. And we are checking it if there is error.",
+      "zh": "新的 response 又是一份程式碼，我們再檢查是否有錯。"
+    },
+    {
+      "start": 740,
+      "end": 749,
+      "en": "Again, try to fix it else, else means that here the code is working well.",
+      "zh": "有錯就再次嘗試修正；否則進入 else，表示程式可以正常執行。"
+    },
+    {
+      "start": 749,
+      "end": 760,
+      "en": "So, and when the code is has error, here code has error fixing. And we are typing, giving the response.",
+      "zh": "發生錯誤時，這裡顯示「程式碼有錯，正在修正」，並顯示回應。"
+    },
+    {
+      "start": 760,
+      "end": 767,
+      "en": "And this is the code. And this is the output if there is error, we also can see error.",
+      "zh": "這是程式碼，這是輸出；有錯的話，也能看到錯誤。"
+    },
+    {
+      "start": 767,
+      "end": 777,
+      "en": "Else, if it is successful, code is working well. And I am here, we are printing the code and the output.",
+      "zh": "如果成功，就顯示程式運作正常，並在這裡列出程式碼和輸出。"
+    },
+    {
+      "start": 777,
+      "end": 792,
+      "en": "What is the result of this code? And then here we are saving this output because this output is code and that's fighting code is working well.",
+      "zh": "這就是執行結果。接著保存這份回應，也就是程式碼，並顯示正常運作的訊息。"
+    },
+    {
+      "start": 792,
+      "end": 805,
+      "en": "So, it is a stream needs, like method, station, state. We create a key response.",
+      "zh": "這裡使用 Streamlit 的 session_state，建立一個 response 鍵。"
+    },
+    {
+      "start": 805,
+      "end": 814,
+      "en": "So that's key will be response, response is the code.",
+      "zh": "這個鍵存放 response，也就是程式碼。"
+    },
+    {
+      "start": 814,
+      "end": 824,
+      "en": "And then when code is working well, we are breaking this wild true loop.",
+      "zh": "當程式運作正常，就用 break 離開 while True。"
+    },
+    {
+      "start": 824,
+      "end": 835,
+      "en": "It means that when this working well, we are just typing the code here and then typing the output.",
+      "zh": "也就是顯示這裡的程式碼和輸出後，"
+    },
+    {
+      "start": 836,
+      "end": 850,
+      "en": "Now, we are going out of this wild true loop. Then we are creating another text area, this question takes area and ask button.",
+      "zh": "離開 while True 迴圈。接著再建立另一個文字輸入區 question，以及 Ask 按鈕。"
+    },
+    {
+      "start": 850,
+      "end": 853,
+      "en": "Here we have a question takes area and ask button.",
+      "zh": "這裡就是 question 文字輸入區與 Ask 按鈕。"
+    },
+    {
+      "start": 854,
+      "end": 867,
+      "en": "What's happening here? If ask button, okay, we are ST markdown here, station state response.",
+      "zh": "這裡在做什麼？按下 Ask 時，使用 st.markdown 顯示 session_state 裡的 response。"
+    },
+    {
+      "start": 867,
+      "end": 882,
+      "en": "Here we say here, station state response will be the current response. And because of that, for example, when I copy this one and come here,",
+      "zh": "先前已將目前 response 放進 session_state。所以例如我複製這一段，貼到這裡，"
+    },
+    {
+      "start": 882,
+      "end": 897,
+      "en": "when I press on S here, as you can see, the current output is gone because that output comes when we press on this button, okay, button.",
+      "zh": "按下 Ask，你會看到原本的輸出消失了，因為原本那段內容只有按 OK 時才顯示。"
+    },
+    {
+      "start": 897,
+      "end": 911,
+      "en": "Now it's gone, but we need to see it. So when I press S, I am seeing the same code that code comes from here, station state response.",
+      "zh": "現在雖然不見了，但仍需要顯示，因此按 Ask 時，再從 session_state.response 取回相同程式碼。"
+    },
+    {
+      "start": 912,
+      "end": 917,
+      "en": "Again, we are using ST markdown function here.",
+      "zh": "這裡同樣使用 st.markdown。"
+    },
+    {
+      "start": 917,
+      "end": 925,
+      "en": "Then we are creating a prompt here. Can you explain why we use this code?",
+      "zh": "接著建立 prompt：「能說明為什麼使用這段程式碼嗎？」"
+    },
+    {
+      "start": 925,
+      "end": 933,
+      "en": "And then the question here, question guys, this is the this code line is the question.",
+      "zh": "這裡的 question，就是想詢問的那行程式碼。"
+    },
+    {
+      "start": 933,
+      "end": 942,
+      "en": "So you can improve this prompt, for example, can explain why we use this code in very detail or step by step.",
+      "zh": "你也可以改良提示詞，例如要求非常詳細或逐步解釋為什麼使用這段程式碼。"
+    },
+    {
+      "start": 942,
+      "end": 953,
+      "en": "You can like enhance this prompt. And here the question is the code line.",
+      "zh": "提示詞可以繼續加強，而 question 就是選取的程式碼。"
+    },
+    {
+      "start": 953,
+      "end": 959,
+      "en": "And in the following code, that following code is ST station state response again.",
+      "zh": "再附上「在以下程式中」，這份完整程式碼同樣來自 st.session_state.response。"
+    },
+    {
+      "start": 959,
+      "end": 976,
+      "en": "Here we keep that this is our prompt. And we are using that prompt in the model that answer. And we are typing markdown answer response.",
+      "zh": "這就是保存好的 prompt。我們把它交給模型取得 answer，再以 Markdown 顯示 answer 裡的 response。"
+    },
+    {
+      "start": 977,
+      "end": 996,
+      "en": "So here model, answering this question, explaining the this code according to this following code and explaining why we use this code into this code here.",
+      "zh": "於是模型會根據後面的完整程式碼回答問題，解釋為什麼在這份程式中使用所選的片段。"
+    },
+    {
+      "start": 997,
+      "end": 1014,
+      "en": "And we also can write and explain why we use this code in the following code in like very detail step by step.",
+      "zh": "也可以明確要求在這份程式的脈絡下，非常詳細地逐步解釋。"
+    },
+    {
+      "start": 1015,
+      "end": 1031,
+      "en": "Okay, I think now you will have better results. Now code is working well. Then just copy this one.",
+      "zh": "好，我想現在結果會更好。程式運作正常後，就複製這一段。"
+    },
+    {
+      "start": 1032,
+      "end": 1040,
+      "en": "Here is the answer.",
+      "zh": "這裡是回答。"
+    },
+    {
+      "start": 1040,
+      "end": 1050,
+      "en": "Yeah, let me type in detail. We have better answer.",
+      "zh": "我加上「詳細說明」，就能得到更完整的答案。"
+    },
+    {
+      "start": 1050,
+      "end": 1075,
+      "en": "Okay, guys, that's all. Here we are like printing the answer here what we see. And here we have code and we understand this one later just copy this part and come here past S again.",
+      "zh": "好，就是這樣。我們把回答顯示在這裡。理解這一段後，再複製別的部分，貼到這裡按 Ask。"
+    },
+    {
+      "start": 1075,
+      "end": 1081,
+      "en": "Save the code. This is the same code.",
+      "zh": "保留的程式碼仍然是同一份。"
+    },
+    {
+      "start": 1081,
+      "end": 1095,
+      "en": "Here is the explanation. And understand this one if you do not understand here just press S again.",
+      "zh": "這裡是說明。如果還是看不懂，就再按一次 Ask。"
+    },
+    {
+      "start": 1096,
+      "end": 1106,
+      "en": "The answer change here as you can see read again. If you don't understand still don't understand S again.",
+      "zh": "如你所見，回答會改變。再讀一次，還不懂就再問一次。"
+    },
+    {
+      "start": 1106,
+      "end": 1123,
+      "en": "But you also can create like here okay again and let's the model write different Python code and study that code in this way guys you can really improve your Python knowledge.",
+      "zh": "你也可以重新按 OK，讓模型產生不同的 Python 程式碼再研究。這樣確實能增進 Python 知識。"
+    },
+    {
+      "start": 1123,
+      "end": 1139,
+      "en": "You can learn many different libraries. But in the previous video you remember we try to make a Python code for snake game actually for this model I think this model is not so good.",
+      "zh": "也能學會許多不同程式庫。不過還記得前一支影片想做貪食蛇嗎？我覺得這個模型還不夠擅長。"
+    },
+    {
+      "start": 1139,
+      "end": 1155,
+      "en": "So we keep having problem. Let me show you write a Python code for snake game.",
+      "zh": "所以一直遇到問題。我示範一下，請它寫貪食蛇遊戲的 Python 程式碼。"
+    },
+    {
+      "start": 1155,
+      "end": 1184,
+      "en": "So it couldn't write a working code. But in the picture okay code is working well really. Wow I surprised I couldn't make it very well here copy run.",
+      "zh": "先前它無法寫出能跑的程式。不過這次顯示正常，真的嗎？有點意外，先前還做不好。複製、執行看看。"
+    },
+    {
+      "start": 1184,
+      "end": 1197,
+      "en": "Okay at least we have a result. Did we have a output here and it used TK enter.",
+      "zh": "好，至少有結果了，也出現一個視窗；它使用的是 tkinter。"
+    },
+    {
+      "start": 1197,
+      "end": 1215,
+      "en": "Now as you can see it's okay we have we don't have error but we have missing code probably because it's not moving here.",
+      "zh": "雖然沒有錯誤，但程式碼可能還不完整，因為畫面沒有在動。"
+    },
+    {
+      "start": 1215,
+      "end": 1229,
+      "en": "So to write this kind of complex code you can try another models and wait new models.",
+      "zh": "因此要寫這類複雜程式，可以試試其他模型，或等待更新的模型。"
+    },
+    {
+      "start": 1229,
+      "end": 1251,
+      "en": "Okay guys I hope you learned a lot from this course and this project. Now I want to stop here for this course but if you want me to make similar projects like this please send me a message on you know.",
+      "zh": "好，希望你們從這個專案學到了很多。本來想在這裡結束這門課，不過如果想看類似專案，請在 Udemy 傳訊息給我。"
+    },
+    {
+      "start": 1251,
+      "end": 1266,
+      "en": "And I will add similar projects so you can give an idea and we can we try to make those kind of projects together.",
+      "zh": "我就會加入類似專案。你也可以提供想法，讓我們一起試著完成。"
+    },
+    {
+      "start": 1267,
+      "end": 1281,
+      "en": "This project I think you can use to learn Python. Okay see you in the next videos or other courses you can also check my other courses.",
+      "zh": "這個專案可以用來學習 Python。之後影片或其他課程見，也歡迎看看我的其他課程。"
+    },
+    {
+      "start": 1281,
+      "end": 1289,
+      "en": "I am creating AI courses and Python courses also. But most of the teaching Chinese you if you are interested you can check them.",
+      "zh": "我也製作 AI 和 Python 課程，但多數課程是在教中文，有興趣可以看看。"
+    },
+    {
+      "start": 1289,
+      "end": 1291,
+      "en": "Okay see you bye bye.",
+      "zh": "好，再見。"
+    }
+  ]
+}

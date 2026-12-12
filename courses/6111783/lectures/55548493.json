@@ -1,0 +1,583 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55548493",
+  "title": "49 The tool can explain the code",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c2e5698d96d5fe04d51a8c70e711c46ca9c4443a86ab7f1bc7b99273a0081011",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.12,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 3.12,
+      "end": 7.44,
+      "en": "Now let's keep introducing this tool.",
+      "zh": "現在繼續介紹這個工具。"
+    },
+    {
+      "start": 7.44,
+      "end": 16.48,
+      "en": "You guys, we have text right and maybe some of you are not some of you want different",
+      "zh": "各位，這裡有文字，對吧？也許有些人希望使用不同的"
+    },
+    {
+      "start": 16.48,
+      "end": 23.8,
+      "en": "size of text because we will look at, we will read many quotes here.",
+      "zh": "文字大小，因為我們會在這裡閱讀很多程式碼。"
+    },
+    {
+      "start": 23.8,
+      "end": 30.44,
+      "en": "To change the size guys, we have a place here like font.",
+      "zh": "要調整大小，這裡有 Font 設定。"
+    },
+    {
+      "start": 30.44,
+      "end": 36.52,
+      "en": "You just change this part like 26.",
+      "zh": "只要改這個值，例如 26。"
+    },
+    {
+      "start": 36.52,
+      "end": 40.2,
+      "en": "You can make it 20.",
+      "zh": "也可以設成 20。"
+    },
+    {
+      "start": 40.2,
+      "end": 47.799,
+      "en": "It will get smaller if you make it 15.",
+      "zh": "設成 15 時，文字就會更小。"
+    },
+    {
+      "start": 47.799,
+      "end": 61.239,
+      "en": "You can change font size here.",
+      "zh": "可以在這裡調整字級。"
+    },
+    {
+      "start": 61.239,
+      "end": 70.28,
+      "en": "It will affect this code size and the results text font size.",
+      "zh": "它會影響程式碼與執行結果的字級。"
+    },
+    {
+      "start": 70.28,
+      "end": 77.35900000000001,
+      "en": "The next feature you guys, for example, you can use this tool as a tool.",
+      "zh": "下一項功能，例如可以用這個工具來學習。"
+    },
+    {
+      "start": 77.35900000000001,
+      "end": 84,
+      "en": "For example, we have a code here, right?",
+      "zh": "假設這裡有一段程式碼，對吧？"
+    },
+    {
+      "start": 84,
+      "end": 86.239,
+      "en": "You don't know anything about Python.",
+      "zh": "你完全不懂 Python，"
+    },
+    {
+      "start": 86.239,
+      "end": 89.319,
+      "en": "You want to study this one.",
+      "zh": "想研究這段程式碼。"
+    },
+    {
+      "start": 89.319,
+      "end": 95.92,
+      "en": "Normally what we are doing here, we will chat with AI, chat with LLAM.",
+      "zh": "平常我們會與 AI，也就是 LLM 對話。"
+    },
+    {
+      "start": 95.92,
+      "end": 104.92,
+      "en": "In other kind of tools like in cursor, for example, I think most of you using cursor or similar tools.",
+      "zh": "在其他工具，例如 Cursor，我想很多人都使用 Cursor 或類似工具。"
+    },
+    {
+      "start": 104.92,
+      "end": 114.96000000000001,
+      "en": "We just copy this one or we just add this code to the chat and there we are asking what's",
+      "zh": "通常會複製這段程式碼，或把它加入對話，再問"
+    },
+    {
+      "start": 114.96000000000001,
+      "end": 118.64,
+      "en": "going on in this code or can you explain this code to me.",
+      "zh": "這段程式碼在做什麼，或者能不能解釋一下。"
+    },
+    {
+      "start": 118.64,
+      "end": 125.799,
+      "en": "We need to write a prompt to make that tool to explain it.",
+      "zh": "必須撰寫提示詞，請工具說明。"
+    },
+    {
+      "start": 125.799,
+      "end": 128,
+      "en": "But here guys, I add a new feature.",
+      "zh": "不過我在這裡加入了一項新功能。"
+    },
+    {
+      "start": 128.639,
+      "end": 137.159,
+      "en": "When we select a code here, you will see explain button just up on the mouse here.",
+      "zh": "選取程式碼時，就會在滑鼠上方看到 Explain 按鈕。"
+    },
+    {
+      "start": 137.159,
+      "end": 140.879,
+      "en": "I hope all of you can see it, explain button.",
+      "zh": "希望大家看得到這個 Explain 按鈕。"
+    },
+    {
+      "start": 140.879,
+      "end": 146.07999999999998,
+      "en": "When I don't choose, I don't select anything, I don't see.",
+      "zh": "沒有選取任何內容時，就不會出現。"
+    },
+    {
+      "start": 146.07999999999998,
+      "end": 156,
+      "en": "Whenever I select a text here, a line of code or several lines of code, I am seeing this explain button.",
+      "zh": "只要選取文字、一行程式碼或幾行程式碼，就會看到 Explain 按鈕。"
+    },
+    {
+      "start": 156,
+      "end": 165.91899999999998,
+      "en": "When I click on it, there will pop up page and here at the lamp behind explain this code",
+      "zh": "按下去會跳出一個視窗，背後的 LLM 就會說明這段程式碼"
+    },
+    {
+      "start": 165.91899999999998,
+      "end": 169.91899999999998,
+      "en": "to me.",
+      "zh": "給我聽。"
+    },
+    {
+      "start": 169.91899999999998,
+      "end": 174.719,
+      "en": "Here, you can see that.",
+      "zh": "這裡可以看到。"
+    },
+    {
+      "start": 174.719,
+      "end": 182.759,
+      "en": "I think that's really useful here because when we are studying the code, we don't need other parts.",
+      "zh": "我覺得非常實用，因為研究程式碼時不需要看其他部分。"
+    },
+    {
+      "start": 182.759,
+      "end": 190,
+      "en": "So if we chat with LLAM on the left side, later we will see that.",
+      "zh": "如果在左側與 LLM 對話，稍後會看到，"
+    },
+    {
+      "start": 190,
+      "end": 196.679,
+      "en": "It will be very tiring on other tools also, for the encursor.",
+      "zh": "或者在 Cursor 等其他工具裡，也會很累。"
+    },
+    {
+      "start": 196.679,
+      "end": 201.519,
+      "en": "We are just looking at the right side and the code is a middle side.",
+      "zh": "因為我們要看右邊的說明，而程式碼位於中間。"
+    },
+    {
+      "start": 201.519,
+      "end": 205,
+      "en": "So we just look at there, look at it's style.",
+      "zh": "視線要在兩邊來回移動，比較疲勞。"
+    },
+    {
+      "start": 205,
+      "end": 211.399,
+      "en": "But here, if we want to study, just be focused on the explanation here.",
+      "zh": "這裡想學習時，只要專心看說明即可。"
+    },
+    {
+      "start": 211.4,
+      "end": 213.24,
+      "en": "And we have two stage guides.",
+      "zh": "而且分成兩個階段。"
+    },
+    {
+      "start": 213.24,
+      "end": 218.52,
+      "en": "At first, it will explain it like simply.",
+      "zh": "首先會用簡單的方式說明。"
+    },
+    {
+      "start": 218.52,
+      "end": 224.2,
+      "en": "If you don't understand enough what's going on here.",
+      "zh": "如果還是沒有充分理解，"
+    },
+    {
+      "start": 224.2,
+      "end": 231.04,
+      "en": "Of course I know all of you know what's going on, but here we have another button, deep type.",
+      "zh": "當然我知道大家都看得懂，但這裡還有另一個 Deep Dive 按鈕。"
+    },
+    {
+      "start": 231.04,
+      "end": 241,
+      "en": "When I click on it, guys, it will also explain the same code, giving examples and the",
+      "zh": "按下去後，它會再次說明相同程式碼，提供範例，"
+    },
+    {
+      "start": 241,
+      "end": 243.56,
+      "en": "most important is giving analogy.",
+      "zh": "更重要的是提供類比。"
+    },
+    {
+      "start": 243.56,
+      "end": 250.96,
+      "en": "I think AI is really good at giving analogy to explain something.",
+      "zh": "我覺得 AI 很擅長用類比來解釋事情。"
+    },
+    {
+      "start": 250.96,
+      "end": 259.079,
+      "en": "So it makes very complex things to easy, makes it easy to understand.",
+      "zh": "可以把很複雜的內容講得更容易理解。"
+    },
+    {
+      "start": 259.079,
+      "end": 264.639,
+      "en": "Here, guys, you can understand, for example, the toolbox analogy functions.",
+      "zh": "例如這裡，用工具箱的類比來說明函式。"
+    },
+    {
+      "start": 264.639,
+      "end": 269.519,
+      "en": "Like, it takes planes in that way.",
+      "zh": "它會用這種方式解釋。"
+    },
+    {
+      "start": 269.519,
+      "end": 276.399,
+      "en": "And here you can see it will just give examples here.",
+      "zh": "這裡也能看到它提供的範例。"
+    },
+    {
+      "start": 276.399,
+      "end": 281.879,
+      "en": "How will you use and how will you get the results?",
+      "zh": "說明如何使用，以及會得到什麼結果。"
+    },
+    {
+      "start": 281.879,
+      "end": 290.519,
+      "en": "So if you don't understand with this text, you will, I'm sure you will understand here,",
+      "zh": "如果前面的文字看不懂，我相信看這裡就能理解，"
+    },
+    {
+      "start": 290.519,
+      "end": 297.639,
+      "en": "but even if you don't understand it, when you read all of it, here we are using LLM.",
+      "zh": "但如果全部讀完還是不明白，這裡使用的是 LLM，"
+    },
+    {
+      "start": 297.639,
+      "end": 307.8,
+      "en": "So whenever we ask the same question, give the same prompt, we will get different answers because we are using temperature and top P values.",
+      "zh": "因此即使問題與提示詞相同，因為 temperature 與 top_p 的設定，也會得到不同回答。"
+    },
+    {
+      "start": 307.8,
+      "end": 309.919,
+      "en": "You all know how it works now.",
+      "zh": "大家現在都知道它的運作方式了。"
+    },
+    {
+      "start": 309.919,
+      "end": 314.879,
+      "en": "And here we need to close it.",
+      "zh": "這裡先把視窗關掉。"
+    },
+    {
+      "start": 314.879,
+      "end": 320.199,
+      "en": "So when we explain it again, you can make it explain again and again.",
+      "zh": "再按 Explain，可以請它反覆說明。"
+    },
+    {
+      "start": 320.199,
+      "end": 323.079,
+      "en": "You will get different explanations.",
+      "zh": "每次都會得到不同的解釋。"
+    },
+    {
+      "start": 323.919,
+      "end": 331.639,
+      "en": "When we click on deep type, again, we get different explanation there.",
+      "zh": "再次點 Deep Dive，也會得到另一種說明。"
+    },
+    {
+      "start": 331.639,
+      "end": 334.479,
+      "en": "When we click on close guys, we will close it.",
+      "zh": "按 Close 就會關閉視窗。"
+    },
+    {
+      "start": 334.479,
+      "end": 338.879,
+      "en": "And the text there, here we are selecting this font size, right?",
+      "zh": "另外，這裡選擇字級，對吧？"
+    },
+    {
+      "start": 338.879,
+      "end": 344.039,
+      "en": "So this font size also affects this font size on the explanation.",
+      "zh": "這個字級也會影響說明視窗的字級。"
+    },
+    {
+      "start": 344.039,
+      "end": 351.439,
+      "en": "So I just decided to use just one font size for all of them.",
+      "zh": "我決定讓所有區塊共用一個字級設定。"
+    },
+    {
+      "start": 351.439,
+      "end": 355.04,
+      "en": "So this font size affects three parts.",
+      "zh": "所以這個設定影響三個部分："
+    },
+    {
+      "start": 355.04,
+      "end": 362.079,
+      "en": "This code font size, the result font size and the explanation font size.",
+      "zh": "程式碼、執行結果，以及解釋文字的字級。"
+    },
+    {
+      "start": 362.079,
+      "end": 370.48,
+      "en": "For example, when you make it like 15, it will get smaller.",
+      "zh": "例如改成 15，就會變小。"
+    },
+    {
+      "start": 370.48,
+      "end": 374.399,
+      "en": "When I explain it, here you will see all text are smaller.",
+      "zh": "再請它說明，這裡所有文字都會變小。"
+    },
+    {
+      "start": 374.399,
+      "end": 381.399,
+      "en": "So we just adjust this font size to adjust all these three parts.",
+      "zh": "因此只要調整這個字級，就能同時調整三個區塊。"
+    },
+    {
+      "start": 387.879,
+      "end": 398.12,
+      "en": "Okay guys, and here before we can choose files in this folder.",
+      "zh": "好，剛才我們能選擇這個資料夾中的檔案。"
+    },
+    {
+      "start": 398.12,
+      "end": 404.959,
+      "en": "For example, or main file is 47, right?",
+      "zh": "例如主程式是 47，對吧？"
+    },
+    {
+      "start": 404.959,
+      "end": 410.759,
+      "en": "Here we have around 2000 lines.",
+      "zh": "裡面大約有 2,000 行。"
+    },
+    {
+      "start": 410.759,
+      "end": 417.68,
+      "en": "I suggest you to use this feature to understand what's going on behind it.",
+      "zh": "建議各位用這個功能了解它背後的運作。"
+    },
+    {
+      "start": 417.68,
+      "end": 420.68,
+      "en": "For example, we are using these libraries.",
+      "zh": "例如這裡使用了這些程式庫，"
+    },
+    {
+      "start": 420.68,
+      "end": 427.8,
+      "en": "Just select them and click on X-Flying.",
+      "zh": "把它們選起來，再按 Explain。"
+    },
+    {
+      "start": 427.84,
+      "end": 434.8,
+      "en": "It will explain these libraries according to the whole Python file.",
+      "zh": "它會參考整個 Python 檔案，說明這些程式庫。"
+    },
+    {
+      "start": 442.72,
+      "end": 453,
+      "en": "Here you guys, it will use here a table to explain which library, which module do what?",
+      "zh": "這裡會用表格說明每個程式庫、每個模組的用途。"
+    },
+    {
+      "start": 453,
+      "end": 456,
+      "en": "So we are using them to do what?",
+      "zh": "也就是我們使用它們來做什麼。"
+    },
+    {
+      "start": 456,
+      "end": 457.879,
+      "en": "You can understand here.",
+      "zh": "在這裡就能理解。"
+    },
+    {
+      "start": 457.879,
+      "end": 461.12,
+      "en": "I will explain also.",
+      "zh": "我也會說明。"
+    },
+    {
+      "start": 461.12,
+      "end": 468.12,
+      "en": "But later just did type if you don't understand, it will give more details.",
+      "zh": "不過如果還不懂，接著按 Deep Dive，就會得到更多細節。"
+    },
+    {
+      "start": 475.12,
+      "end": 482.839,
+      "en": "Here first, at first it gives an analogy like thinking of Python as a workshop.",
+      "zh": "首先，它用類比說明，把 Python 想成一間工作坊。"
+    },
+    {
+      "start": 484,
+      "end": 486,
+      "en": "And we have tools here.",
+      "zh": "這裡有各種工具，"
+    },
+    {
+      "start": 486,
+      "end": 489,
+      "en": "Just each library is one tool.",
+      "zh": "每個程式庫就像一種工具。"
+    },
+    {
+      "start": 489,
+      "end": 494,
+      "en": "And it gives example code lines here.",
+      "zh": "接著也會提供程式碼範例。"
+    },
+    {
+      "start": 494,
+      "end": 496,
+      "en": "Okay guys, I hope you understand the logic.",
+      "zh": "好，希望大家理解這個概念。"
+    },
+    {
+      "start": 496,
+      "end": 501,
+      "en": "Later, again, we will do a very good project.",
+      "zh": "稍後我們還會製作一個很棒的專案。"
+    },
+    {
+      "start": 501,
+      "end": 504,
+      "en": "I have one idea, project idea.",
+      "zh": "我已經有一個專案構想。"
+    },
+    {
+      "start": 504,
+      "end": 510,
+      "en": "We will try to use this tool to create a very useful project.",
+      "zh": "我們會試著用這個工具建立一個很實用的專案。"
+    },
+    {
+      "start": 511,
+      "end": 517,
+      "en": "At that time, we will use all these features again and again.",
+      "zh": "到時候會反覆用到這些功能。"
+    },
+    {
+      "start": 517,
+      "end": 523,
+      "en": "Guys, I hope you all like this explanation feature.",
+      "zh": "希望大家喜歡這個說明功能。"
+    },
+    {
+      "start": 523,
+      "end": 528,
+      "en": "Let's go to new file.",
+      "zh": "接著切到新檔案。"
+    },
+    {
+      "start": 531,
+      "end": 539,
+      "en": "Okay, this explanation is enough for one video because I will adjust the name of the videos.",
+      "zh": "好，這項說明功能足夠介紹一支影片了，因為我會調整影片名稱，"
+    },
+    {
+      "start": 539,
+      "end": 544,
+      "en": "So you can understand which video is about what?",
+      "zh": "讓大家知道每支影片介紹什麼。"
+    },
+    {
+      "start": 544,
+      "end": 550,
+      "en": "So in the next video, we will see how we can fix the error in the code.",
+      "zh": "下一支影片會看如何修正程式碼中的錯誤。"
+    },
+    {
+      "start": 550,
+      "end": 553,
+      "en": "Okay, if you have any questions, please ask me.",
+      "zh": "如果有任何問題，請問我。"
+    },
+    {
+      "start": 553,
+      "end": 555,
+      "en": "There are many features, guys.",
+      "zh": "這裡的功能很多，"
+    },
+    {
+      "start": 555,
+      "end": 561,
+      "en": "Probably I will miss to tell you something.",
+      "zh": "我可能會漏講某些內容。"
+    },
+    {
+      "start": 561,
+      "end": 568,
+      "en": "So if you realize that you have a please ask me, I can shoot another video or answer your question on the question.",
+      "zh": "如果你發現有沒講清楚的地方，請提問，我可以另錄影片，或在問答區回答。"
+    },
+    {
+      "start": 568,
+      "end": 573,
+      "en": "So, I will answer your question on the question and answer section.",
+      "zh": "所以我會在課程問答區回答各位的問題。"
+    },
+    {
+      "start": 573,
+      "end": 574,
+      "en": "See you next video.",
+      "zh": "下支影片見。"
+    },
+    {
+      "start": 574,
+      "end": 575,
+      "en": "Bye bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}

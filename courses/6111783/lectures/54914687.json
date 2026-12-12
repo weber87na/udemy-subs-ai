@@ -1,0 +1,1831 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54914687",
+  "title": "35 Use Text to Video Model.",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c34645ee822580de0bdd70221ef8a02931014274970b43a2b955ccc764f68bf2",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.6,
+      "en": "Hello guys, welcome again. In this video guys we will learn how a model which is",
+      "zh": "大家好，歡迎回來。這支影片要學習使用"
+    },
+    {
+      "start": 6.6,
+      "end": 13.759,
+      "en": "text to video and first let me show you the results and I run it a few times.",
+      "zh": "文字轉影片模型。先看結果，我已經執行過幾次。"
+    },
+    {
+      "start": 13.759,
+      "end": 24.44,
+      "en": "For example, when our prompt is a girl is smiling and waving hands, this is the result and it is a four second video.",
+      "zh": "例如，提示詞是「一個女孩正在微笑並揮手」，這就是結果，是四秒的影片。"
+    },
+    {
+      "start": 25.44,
+      "end": 35.32,
+      "en": "Here as you can see I think the model is quite good and because for example image",
+      "zh": "各位可以看到，我覺得模型相當不錯。因為，例如圖片"
+    },
+    {
+      "start": 35.32,
+      "end": 41.52,
+      "en": "generation and other models like low quality models they can create eyes very",
+      "zh": "生成等低品質模型，往往無法把眼睛畫得"
+    },
+    {
+      "start": 41.52,
+      "end": 49.84,
+      "en": "clearly and here as you can see the face and especially eyes and the teeth looks good",
+      "zh": "清楚，但這裡的臉，尤其眼睛和牙齒，看起來都很好。"
+    },
+    {
+      "start": 49.84,
+      "end": 58.56,
+      "en": "and at the models the advantage is the poor side of the model is guys the",
+      "zh": "這個模型比較弱的地方，"
+    },
+    {
+      "start": 58.56,
+      "end": 67.56,
+      "en": "hands to show you that I use another prompt like two man is fighting each other",
+      "zh": "是手。為了示範，我用了另一個提示詞：「兩個男人互相打鬥。」"
+    },
+    {
+      "start": 67.56,
+      "end": 76.76,
+      "en": "here as you can see and are just mixing but creating face is quite good so just",
+      "zh": "各位可以看到，手混在一起，但臉生成得很好。所以"
+    },
+    {
+      "start": 76.76,
+      "end": 82.32,
+      "en": "be careful to create a video with this model don't focus on the hands maybe in",
+      "zh": "用這個模型生成影片時，要注意不要太著重手，也許可以"
+    },
+    {
+      "start": 82.32,
+      "end": 91.56,
+      "en": "the prompt you can describe it. I also generated other video with like dog I will",
+      "zh": "在提示詞裡描述。另外我也用狗生成過影片，會逐一說明。"
+    },
+    {
+      "start": 91.56,
+      "end": 98.439,
+      "en": "explain everything nice for example a dog is just walking here as you can see I",
+      "zh": "例如，這裡是一隻狗在走路，各位可以看到，"
+    },
+    {
+      "start": 99,
+      "end": 110.039,
+      "en": "think the quality is not bad now first let me show you where I did find this model",
+      "zh": "我覺得品質不差。先示範我在哪裡找到這個模型，"
+    },
+    {
+      "start": 110.039,
+      "end": 117.479,
+      "en": "it's again from Hagenface guys it's from skywork sky reals and volume two and",
+      "zh": "一樣是在 Hugging Face，來自 Skywork 的 SkyReels V2。"
+    },
+    {
+      "start": 117.479,
+      "end": 123.84,
+      "en": "we are using 1.3 billion parameters and the quality of the video is by",
+      "zh": "我們使用十三億參數的版本，影片品質是"
+    },
+    {
+      "start": 123.84,
+      "end": 135.56,
+      "en": "1.4.3 but to use this we need to clone a GitHub repository and by using this one",
+      "zh": "540P。要使用它，必須 clone 一個 GitHub 儲存庫，透過這個"
+    },
+    {
+      "start": 135.56,
+      "end": 145.4,
+      "en": "and I handled all of them guys and I simplified the project so I will add this",
+      "zh": "專案執行。我已經處理並簡化好，會把這份"
+    },
+    {
+      "start": 145.4,
+      "end": 154,
+      "en": "Python file just 35.5 file as a resource and when you run this code",
+      "zh": "Python 檔，也就是 35.py，放進資源。執行這份程式時，"
+    },
+    {
+      "start": 154,
+      "end": 160.75900000000001,
+      "en": "guys you will automatically clone that's GitHub repository so don't need to",
+      "zh": "就會自動 clone 那個 GitHub 儲存庫，所以不必"
+    },
+    {
+      "start": 160.75900000000001,
+      "end": 169.75900000000001,
+      "en": "handle that but if you have you will just run it without any problem so here in",
+      "zh": "自己處理，只要順利執行程式即可。在這裡，"
+    },
+    {
+      "start": 170.719,
+      "end": 178.679,
+      "en": "the code you just need to change these three variables first one is the most",
+      "zh": "只需要修改三個變數。第一個、也是最重要的，"
+    },
+    {
+      "start": 178.679,
+      "end": 185,
+      "en": "important one is the prompt here the last problem I used two man fighting in a",
+      "zh": "是 prompt。我最後用的提示詞是「兩個男人在公園打鬥」。接著是 duration_seconds，"
+    },
+    {
+      "start": 185,
+      "end": 192.959,
+      "en": "park and duration seconds so in this model we also can decide the duration of",
+      "zh": "這個模型也能指定影片長度，這很棒。不過當然有限制，因為即使只有五"
+    },
+    {
+      "start": 192.96,
+      "end": 200.64,
+      "en": "the video it is the best but we have a limitation of course because even 5",
+      "zh": "秒，也要花大約五到六分鐘。我試過生成三十秒影片，"
+    },
+    {
+      "start": 200.64,
+      "end": 209.24,
+      "en": "seconds take around 5 to 6 minutes I tried to create 30 seconds video and it",
+      "zh": "花了大約一個小時。這就是本機模型的缺點，"
+    },
+    {
+      "start": 209.24,
+      "end": 216.2,
+      "en": "took around 1 hour this is the disadvantage of the local models and this",
+      "zh": "文字轉影片非常耗時。這裡 seed 是 None，也許之前"
+    },
+    {
+      "start": 216.199,
+      "end": 225.239,
+      "en": "takes to video models really takes time and sit here none maybe before also",
+      "zh": "用過，如果重視結果的可重現性，"
+    },
+    {
+      "start": 225.239,
+      "end": 231.679,
+      "en": "be as I remember we used this guys if you are if care about this reproducibility",
+      "zh": "就能指定一個數字，數值本身不重要。只要"
+    },
+    {
+      "start": 231.679,
+      "end": 239.039,
+      "en": "you can define a number like potato it doesn't matter what is that if your",
+      "zh": "提示詞與 seed 相同，生成的影片結果"
+    },
+    {
+      "start": 239.039,
+      "end": 246.84,
+      "en": "prompt is same and your seat number is same your result the result video",
+      "zh": "就會相同。不過這裡想每次產生不同影片，"
+    },
+    {
+      "start": 246.84,
+      "end": 254.039,
+      "en": "always you'll be same but here we just can want to generate different videos",
+      "zh": "所以使用 None。如果專案需要相同影片，就依需求設定，我只是想把這個選項放進來。"
+    },
+    {
+      "start": 254.039,
+      "end": 265.439,
+      "en": "each time so I used none but maybe in your project you want to see the same video it depends on you I just want to add this option here you just define a",
+      "zh": "在這裡指定數字，當提示詞相同時，每次結果就會相同。"
+    },
+    {
+      "start": 265.439,
+      "end": 272.04,
+      "en": "number here and every time the result will be same when your prompt is the same",
+      "zh": "好，執行時可以直接在 Python 編輯器中執行，"
+    },
+    {
+      "start": 272.04,
+      "end": 280.279,
+      "en": "okay guys and to run this you just you can on python just run it here or on",
+      "zh": "或者在主控台輸入 python 35.py。為了 clone 專案，先"
+    },
+    {
+      "start": 280.279,
+      "end": 290.56,
+      "en": "console just type python 35.py first to clone this data project we need to",
+      "zh": "使用這些函式庫，不用擔心，不必另外安裝，都是內建的，直接匯入就能執行。"
+    },
+    {
+      "start": 290.56,
+      "end": 302.04,
+      "en": "use these libraries but don't worry you don't need to install enough them they are all filled in libraries just important you will you can run in this way",
+      "zh": "這裡有這個連結，就是 GitHub 連結，我也想給各位看，"
+    },
+    {
+      "start": 302.04,
+      "end": 314.079,
+      "en": "and here we have this link this is the heat up link and I also want to show",
+      "zh": "這就是專案，這裡也說明如何 clone，"
+    },
+    {
+      "start": 314.079,
+      "end": 321.879,
+      "en": "you here this is the project guys and here also they explain how to clone this",
+      "zh": "不過程式碼會自動處理，因此不用手動執行這行。"
+    },
+    {
+      "start": 321.879,
+      "end": 330.639,
+      "en": "but in that quote we will do it automatically so I don't need to run this one",
+      "zh": "回來這裡，先定義資料夾，"
+    },
+    {
+      "start": 331.24,
+      "end": 342.159,
+      "en": "and come here and this here we are just defining the directory and then",
+      "zh": "再指定專案連結。在這個函式中，會確保 SkyReels 儲存庫"
+    },
+    {
+      "start": 342.15999999999997,
+      "end": 353.04,
+      "en": "giving the link of the project and here you guys in this function we are ensuring we have this sky reals repository in our in the same director with",
+      "zh": "與 Python 檔位於同一個目錄。例如，我把這些影片對應的程式"
+    },
+    {
+      "start": 353.04,
+      "end": 362.68,
+      "en": "this python file for example in our folder I have all those videos like",
+      "zh": "放在名為 Ollama 的資料夾，同一個資料夾裡也有 SkyReels V2。"
+    },
+    {
+      "start": 362.68,
+      "end": 371.04,
+      "en": "folder name is Olamma and in the same folder we have here sky reals volume 2",
+      "zh": "在這裡定義路徑，再檢查是否有"
+    },
+    {
+      "start": 372,
+      "end": 380.28,
+      "en": "and there we are just defining this path and then we are checking if there is",
+      "zh": "skyreels_v2_infer，這是我們需要的部分。資料夾裡可以看到，"
+    },
+    {
+      "start": 380.28,
+      "end": 387.72,
+      "en": "sky reals volume inference this is what we need and in this folder you can see",
+      "zh": "就是 skyreels_v2_infer。希望各位看得清楚，因為我的螢幕"
+    },
+    {
+      "start": 387.72,
+      "end": 392.68,
+      "en": "that sky reals volume infer I hope you can see that guys because my secret is",
+      "zh": "很大，文字可能有點小，但各位也能在自己的電腦上"
+    },
+    {
+      "start": 392.68,
+      "end": 400.84000000000003,
+      "en": "big maybe this text is tiny but you also can check it on your computer",
+      "zh": "執行程式後確認。這就是需要匯入的資料夾，所以"
+    },
+    {
+      "start": 400.84000000000003,
+      "end": 409.96,
+      "en": "buying your render code this is folder we need to import so after",
+      "zh": "clone 完成後，會匯入 skyreels_v2_infer，"
+    },
+    {
+      "start": 409.96,
+      "end": 415.84000000000003,
+      "en": "cloning we will import these sky reals volume to infer folder and from that",
+      "zh": "使用裡面的 models 與 pipelines，全部都會自動處理，"
+    },
+    {
+      "start": 415.839,
+      "end": 424.359,
+      "en": "we will use modules and pipelines all of them will happen automatically so you",
+      "zh": "不用擔心。這裡只是檢查電腦裡是否已經有"
+    },
+    {
+      "start": 424.359,
+      "end": 431.839,
+      "en": "don't need to worry about that here we are just simply checking we already have",
+      "zh": "這個儲存庫、這個專案，如果沒有，"
+    },
+    {
+      "start": 431.839,
+      "end": 441.039,
+      "en": "that's repository that project in our computer or not if not here we are just",
+      "zh": "就把它 clone 到同一個資料夾。為了"
+    },
+    {
+      "start": 441.04,
+      "end": 450.36,
+      "en": "simply running the cloning that's project in the same folder that's all to do",
+      "zh": "做到這件事，使用 subprocess 函式庫，它能執行"
+    },
+    {
+      "start": 450.36,
+      "end": 456.76,
+      "en": "that we are using subprocess library with subprocess library guys you can run",
+      "zh": "這些指令，例如輸入 cmd，這裡開啟命令提示字元，"
+    },
+    {
+      "start": 456.76,
+      "end": 466.32,
+      "en": "these like friends of MB type see and here we are opening command prompt",
+      "zh": "正常 clone 時要輸入 git clone，各位可以看到這一行，"
+    },
+    {
+      "start": 466.48,
+      "end": 474.24,
+      "en": "so normally to clone that we need to type here git claw here you can see type",
+      "zh": "透過 subprocess 就能自動完成。例如，前面說過，"
+    },
+    {
+      "start": 474.24,
+      "end": 480.24,
+      "en": "this one so with subprocess we can do that automatically for example as I said",
+      "zh": "我正在讀博士，研究重點是訓練模型，"
+    },
+    {
+      "start": 480.24,
+      "end": 488.399,
+      "en": "before I am doing PhD and my study focus on the training models to",
+      "zh": "估算機翼效能，使用的是"
+    },
+    {
+      "start": 488.399,
+      "end": 498.959,
+      "en": "estimate the performance of the wing for that we are using a program with",
+      "zh": "XFOIL。所以在建立資料集時，我也使用 subprocess。如果"
+    },
+    {
+      "start": 498.959,
+      "end": 509.599,
+      "en": "xfoil so while doing while creating a data set I also use subprocess so if you",
+      "zh": "某個程式能用這種方式執行，就能透過 subprocess"
+    },
+    {
+      "start": 509.599,
+      "end": 517.12,
+      "en": "have any program like just running in this way you can use subprocess to run",
+      "zh": "自動化，這也是想提供給各位的構想。不必只看這個範例，"
+    },
+    {
+      "start": 517.12,
+      "end": 523.84,
+      "en": "automatically so this is the this idea also I want to give you so don't just look",
+      "zh": "它是很有用的函式庫，可以進一步搜尋了解。"
+    },
+    {
+      "start": 523.84,
+      "end": 531.12,
+      "en": "at here this is really useful library you can search more about it",
+      "zh": "這裡就是在命令提示字元執行這一行，"
+    },
+    {
+      "start": 531.12,
+      "end": 540.08,
+      "en": "whereas this is here we are just running this line in our command prompt and",
+      "zh": "完成後就 clone 好專案，最後會在這裡看到資料夾。"
+    },
+    {
+      "start": 540.56,
+      "end": 552.56,
+      "en": "absolutely finished it can take it up we clone that's project and at the end we will have a folder",
+      "zh": "一開始沒有，之後就會看到 SkyReels"
+    },
+    {
+      "start": 553.68,
+      "end": 560.8,
+      "en": "here as you can see at the beginning you won't have that but later you will see the sky reels",
+      "zh": "V2 資料夾。這裡也有 try/except，例如"
+    },
+    {
+      "start": 561.279,
+      "end": 570.879,
+      "en": "to folder okay and here we are using just tried except if it is not for example",
+      "zh": "網路連線出問題時，就會顯示這個錯誤，"
+    },
+    {
+      "start": 570.879,
+      "end": 577.279,
+      "en": "maybe you have an intern connection problem you will get this error so you're to get",
+      "zh": "這時可以手動 clone，自行輸入 git clone 及專案連結。不過，如果"
+    },
+    {
+      "start": 578.879,
+      "end": 588.319,
+      "en": "to clone it manually yours I can type git clone and link of the project here but if you don't have",
+      "zh": "網路沒問題，這應該能正常運作，我自己測試是成功的。若有任何"
+    },
+    {
+      "start": 588.32,
+      "end": 595.12,
+      "en": "any problem with connection intern connect this should work it worked for me but if you have any",
+      "zh": "問題，請在問答區提出。稍後也會談"
+    },
+    {
+      "start": 595.12,
+      "end": 603.2,
+      "en": "question guys please ask me on question answer section because later I'll also talk about",
+      "zh": "CUDA，執行這個檔案需要能搭配 CUDA 的 torch，因此也要安裝"
+    },
+    {
+      "start": 603.2,
+      "end": 615.52,
+      "en": "the kuda to run this file you need to use kuda with torch so for that also you need to install",
+      "zh": "這一行。有些人可能會遇到問題，有的話請問我，我想協助各位。"
+    },
+    {
+      "start": 615.6,
+      "end": 622.319,
+      "en": "this line maybe some of you have problems so if you have please ask me I want to help you",
+      "zh": "好，這就是專案安裝方式。如果以前用過"
+    },
+    {
+      "start": 625.199,
+      "end": 635.36,
+      "en": "okay guys this is the project how we install it but later maybe some of you are using this",
+      "zh": "GitHub 專案，應該知道重要的是這裡，我們需要很多函式庫，而全部"
+    },
+    {
+      "start": 635.36,
+      "end": 647.36,
+      "en": "GitHub projects before but the most important is here we need to use min libraries and all these",
+      "zh": "都列在 requirements.txt，裡面也會指定版本。"
+    },
+    {
+      "start": 647.36,
+      "end": 658.72,
+      "en": "libraries inside the requirements text here you will see all these libraries and with their version",
+      "zh": "clone 之後，就會在這個資料夾看到 requirements.txt，這裡可以看到。"
+    },
+    {
+      "start": 659.44,
+      "end": 670.8,
+      "en": "and when we clone that in this folder you will see that requirements text here you can see that",
+      "zh": "為了成功執行專案，也必須安裝裡面列出的所有函式庫。"
+    },
+    {
+      "start": 671.92,
+      "end": 679.92,
+      "en": "and also we need to install all these libraries to our computer to run that project successfully",
+      "zh": "同樣地，先定義 requirements.txt 的路徑，"
+    },
+    {
+      "start": 679.92,
+      "end": 687.6,
+      "en": "after do that again we are using this first we are defining the path for the requirements text",
+      "zh": "再使用 subprocess 執行 pip install，"
+    },
+    {
+      "start": 688.399,
+      "end": 696.56,
+      "en": "and then again we are using subforces library to run that the pip install here",
+      "zh": "-r 表示讀取這個文字檔，並安裝其中列出的函式庫。"
+    },
+    {
+      "start": 696.56,
+      "end": 704,
+      "en": "our comes from the reads so we are reading that text file and install all the libraries inside",
+      "zh": "因此，所有函式庫也會自動安裝。"
+    },
+    {
+      "start": 705.36,
+      "end": 708.96,
+      "en": "and again automatically we are installing all the libraries",
+      "zh": "接著還需要這些套件，所以用相同方式，在 for 迴圈"
+    },
+    {
+      "start": 709.28,
+      "end": 717.759,
+      "en": "and then we also need these packages so we are in the same way we are installing these three",
+      "zh": "安裝這三個套件。執行這個函式後，所有必要檔案和"
+    },
+    {
+      "start": 717.759,
+      "end": 730.24,
+      "en": "packages in the for loop and when we run this function guys all these necessary for files and",
+      "zh": "函式庫就都安裝好了。最後再把這個"
+    },
+    {
+      "start": 731.2,
+      "end": 741.919,
+      "en": "the libraries are installed and then at the end here we are just defining this always at this",
+      "zh": "repo 目錄加入 Python 匯入路徑，因為要把裡面的檔案匯入這份 Python 程式。"
+    },
+    {
+      "start": 741.919,
+      "end": 755.2,
+      "en": "repoder the Python import path because we need to import that files into this Python file",
+      "zh": "這裡可以看到，我示範一下，"
+    },
+    {
+      "start": 755.28,
+      "end": 759.28,
+      "en": "here you will see that let me show you",
+      "zh": "要從 skyreels_v2_infer 匯入這些模組，例如 download_model，"
+    },
+    {
+      "start": 766.4,
+      "end": 775.759,
+      "en": "here sky from skyreels volume to infer we need to import these models like donut model and",
+      "zh": "以及 pipelines 裡的 DiffusionForcingPipeline，因此它們需要在同一個"
+    },
+    {
+      "start": 775.759,
+      "end": 782.879,
+      "en": "diffusion forcing pipeline from pipelines also to do that they both need to be in the same",
+      "zh": "匯入路徑上。這裡處理這件事，也會切換"
+    },
+    {
+      "start": 783.039,
+      "end": 793.439,
+      "en": "path here we are doing that and we are changing this directory of the like working directory",
+      "zh": "工作目錄。"
+    },
+    {
+      "start": 794.879,
+      "end": 803.84,
+      "en": "okay guys this is the what's happening in the function and then we are just running the function",
+      "zh": "好，這就是這個函式裡做的事情，接著呼叫它。"
+    },
+    {
+      "start": 803.92,
+      "end": 813.28,
+      "en": "here and when this happens it will take a time we already after that it means we",
+      "zh": "執行可能需要一點時間，之後就表示"
+    },
+    {
+      "start": 814.16,
+      "end": 826.96,
+      "en": "clone that project and then we will see a folder named here skyreels volume 2 after that we",
+      "zh": "已經 clone 專案，看到名為 SkyReels V2 的資料夾，然後"
+    },
+    {
+      "start": 826.96,
+      "end": 835.04,
+      "en": "install all the necessary packages and libraries to run this file so we don't need to install",
+      "zh": "安裝了執行這個檔案所需的所有套件與函式庫，所以不必"
+    },
+    {
+      "start": 835.04,
+      "end": 848,
+      "en": "enough manually but later we have to use a media GPU and CUDA so maybe some of you before",
+      "zh": "逐一手動安裝。不過，接下來必須使用 NVIDIA GPU 與 CUDA。有些人"
+    },
+    {
+      "start": 848.08,
+      "end": 856.879,
+      "en": "also are dealing with like training AI models so I think some of you already have CUDA in your",
+      "zh": "以前也做過 AI 模型訓練，可能早就有 CUDA，"
+    },
+    {
+      "start": 856.879,
+      "end": 863.84,
+      "en": "computer and you already installed that because of that first we are checking import torch and",
+      "zh": "已經安裝完成。因此，先匯入 torch，"
+    },
+    {
+      "start": 864.72,
+      "end": 870.639,
+      "en": "if torch CUDA is available if it is true it means that you already have CUDA you are returning",
+      "zh": "檢查 torch.cuda.is_available()，如果為真，就表示已經有 CUDA，回傳即可。"
+    },
+    {
+      "start": 871.039,
+      "end": 880,
+      "en": "if not we are printing this guys so if you have this error here you will exit don't create",
+      "zh": "若沒有，就顯示這段資訊，並退出，不要"
+    },
+    {
+      "start": 880.639,
+      "end": 888.96,
+      "en": "don't start to generate video because you need that just type this just copy this line guys keep",
+      "zh": "開始生成影片，因為必須具備 CUDA。只要複製這行 pip"
+    },
+    {
+      "start": 888.96,
+      "end": 897.679,
+      "en": "install torch and torch region and this link when you run it on command prompt you will automatically",
+      "zh": "install torch、torchvision，以及這個下載來源連結，到命令提示字元執行，就會自動"
+    },
+    {
+      "start": 898.479,
+      "end": 906.959,
+      "en": "install that CUDA so after that your installation will be completed but I hope you won't have any",
+      "zh": "安裝 CUDA 相關版本，之後安裝就完成了。希望各位不會遇到"
+    },
+    {
+      "start": 906.959,
+      "end": 912.799,
+      "en": "problem because on windows these kind of things are really annoying for me for example I don't",
+      "zh": "問題，這類東西在 Windows 上真的很惱人。例如，我自己"
+    },
+    {
+      "start": 912.799,
+      "end": 921.599,
+      "en": "I don't have any problem but maybe some of you will have problem if you have you just again",
+      "zh": "沒有問題，但有些人可能會遇到。如果有，請"
+    },
+    {
+      "start": 922.24,
+      "end": 929.6,
+      "en": "ask me that question on the question answer section and please take a secret shout and",
+      "zh": "在問答區提出，附上螢幕截圖，"
+    },
+    {
+      "start": 930.96,
+      "end": 938.24,
+      "en": "give the error so what kind of error you have I can search it and also help you but also you can",
+      "zh": "提供完整錯誤，讓我知道遇到哪種問題，我就能查詢協助。也可以"
+    },
+    {
+      "start": 938.24,
+      "end": 946.24,
+      "en": "ask AI about that problem because they are just these kind of problems are like personal problems",
+      "zh": "向 AI 詢問，因為這些問題通常與個人"
+    },
+    {
+      "start": 947.2,
+      "end": 957.6,
+      "en": "because it's related to your system so I didn't have maybe most of the students who take this course",
+      "zh": "系統有關。我可能沒遇到，大部分購課學員也可能"
+    },
+    {
+      "start": 958.159,
+      "end": 966,
+      "en": "won't have but only you can have but these kind of things are annoying I know but we need to",
+      "zh": "不會遇到，但你有可能碰到。我知道這些事情很惱人，但必須"
+    },
+    {
+      "start": 966,
+      "end": 972.56,
+      "en": "solve it so I can help you if you have that problem okay guys if you don't have CUDA just you will",
+      "zh": "解決，遇到時我可以幫忙。若沒有 CUDA，就會"
+    },
+    {
+      "start": 972.639,
+      "end": 979.8389999999999,
+      "en": "have this error and just copy this and run it and CUDA installation is also completed okay now",
+      "zh": "看到這個錯誤，複製指令執行，CUDA 的安裝也就完成。"
+    },
+    {
+      "start": 981.359,
+      "end": 991.679,
+      "en": "all these necessary packages libraries and files are already installed now we are ready to generate video and we will do that in main function",
+      "zh": "好，所需套件、函式庫與檔案都已安裝，現在可以生成影片，這部分放在 main 函式裡。"
+    },
+    {
+      "start": 991.759,
+      "end": 1003.919,
+      "en": "okay here first before we define the prompt at the beginning of the file and here we are just",
+      "zh": "首先，prompt 已經在檔案最前面定義，這裡"
+    },
+    {
+      "start": 1003.919,
+      "end": 1010.239,
+      "en": "defining that by using CTRIP CTRIP punching guys are just removing the leading and trailing",
+      "zh": "用 strip() 處理。strip 函式會移除開頭與結尾的"
+    },
+    {
+      "start": 1010.239,
+      "end": 1019.519,
+      "en": "white space if you have a space just remove that it's not a big deal here we are just checking",
+      "zh": "空白，如果有多餘空格就去掉，這不是什麼複雜操作。接著檢查，"
+    },
+    {
+      "start": 1020.319,
+      "end": 1028,
+      "en": "for example just prompt your just space so if not prompt it means that it will return",
+      "zh": "例如 prompt 只有空白，if not prompt 就會"
+    },
+    {
+      "start": 1029.279,
+      "end": 1038.24,
+      "en": "true if you are if you didn't text anything in your prompt is a variable you will get error",
+      "zh": "成立。如果完全沒有輸入內容，就會有問題，"
+    },
+    {
+      "start": 1041.68,
+      "end": 1049.039,
+      "en": "and here if we don't have any prompt we will print these guys error like prompt is empty",
+      "zh": "因此沒有提示詞時，顯示這段錯誤：「prompt 是空的，"
+    },
+    {
+      "start": 1049.039,
+      "end": 1055.119,
+      "en": "so I'll set your prompt and we will exit the program so you won't get error I just exit",
+      "zh": "請設定提示詞」，然後退出程式。這樣不會繼續執行出錯，而是直接離開。"
+    },
+    {
+      "start": 1056.079,
+      "end": 1061.92,
+      "en": "and here we are just checking see it if see it is not none normally we define none",
+      "zh": "這裡檢查 seed，若不是 None，原本定義為 None，"
+    },
+    {
+      "start": 1062.879,
+      "end": 1069.599,
+      "en": "you will see that number but for example if you use porteto you will use porteto but if it is none",
+      "zh": "就使用指定數字；若填入某個數字，就會用那個數字。但如果是 None，"
+    },
+    {
+      "start": 1070.319,
+      "end": 1077.2,
+      "en": "here we are just randomly generates a number here between 0 and 2 over charted to minus 1",
+      "zh": "這裡會在零到二的三十二次方減一之間，隨機產生"
+    },
+    {
+      "start": 1077.84,
+      "end": 1083.92,
+      "en": "so it's a like a huge range so we will just choose random one",
+      "zh": "一個數字，範圍很大，所以隨機挑一個"
+    },
+    {
+      "start": 1086.08,
+      "end": 1094.799,
+      "en": "sit here one number and because every time the number will change and the result will be different",
+      "zh": "作為 seed。因為每次數字都會變，"
+    },
+    {
+      "start": 1094.799,
+      "end": 1102.24,
+      "en": "then you use the same prompt okay guys here we are just printing your prompt is this one and",
+      "zh": "即使提示詞相同，結果也會不同。這裡先印出 prompt"
+    },
+    {
+      "start": 1102.559,
+      "end": 1111.2,
+      "en": "sit this one and here we are just checking the kuda we define the function here so",
+      "zh": "與 seed，再檢查 CUDA，也就是這裡定義的函式。"
+    },
+    {
+      "start": 1112.559,
+      "end": 1120.559,
+      "en": "if everything is okay if we have kuda we will return true if not return false so as you know",
+      "zh": "如果一切正常、有 CUDA，就回傳 True；沒有則回傳 False。各位知道，"
+    },
+    {
+      "start": 1120.559,
+      "end": 1126.559,
+      "en": "that this is the basic of the like coding and python then we return in the function so we are",
+      "zh": "這是 Python 基本概念：在函式中 return，"
+    },
+    {
+      "start": 1126.559,
+      "end": 1134.48,
+      "en": "just going out of the function so we don't see this part so we don't print this part guys so",
+      "zh": "就會離開函式，不再執行下面這些部分，也不會印出它們。"
+    },
+    {
+      "start": 1135.359,
+      "end": 1146.72,
+      "en": "if we have torch this check kuda will be true so if not check kuda it means that we don't have",
+      "zh": "有 torch CUDA 時，check_cuda 會為真，因此 if not check_cuda"
+    },
+    {
+      "start": 1146.799,
+      "end": 1153.759,
+      "en": "kuda so it returns false and that's part also we are just",
+      "zh": "成立，就表示沒有 CUDA，回傳 False，這裡也會"
+    },
+    {
+      "start": 1155.36,
+      "end": 1163.6,
+      "en": "exiting the closing the program and if that happens we will the code will print this one",
+      "zh": "退出、關閉程式。如果發生這種情況，就會印出這段資訊，"
+    },
+    {
+      "start": 1164.16,
+      "end": 1169.92,
+      "en": "so that means you need to install kuda first but if it is if already have kuda",
+      "zh": "代表必須先安裝 CUDA。但如果已經有 CUDA，"
+    },
+    {
+      "start": 1170.88,
+      "end": 1179.759,
+      "en": "it will we don't enter here and we will keep running the other lines and here we are defining the",
+      "zh": "就不進入這個分支，繼續執行其餘程式碼。接著定義"
+    },
+    {
+      "start": 1179.759,
+      "end": 1184.32,
+      "en": "modal ID and this is the modul name here also you can see that",
+      "zh": "model_id，模型名稱在這裡也能看到，"
+    },
+    {
+      "start": 1188.96,
+      "end": 1194.96,
+      "en": "the skyreels will empty f 1.3 billion and i found 40 p",
+      "zh": "是 SkyReels V2 DF 的十三億參數、540P 版本。"
+    },
+    {
+      "start": 1195.759,
+      "end": 1207.44,
+      "en": "and then fps we are defining fps 24 i think all of you other know fps guys are what fps and frame",
+      "zh": "再設定 fps=24。各位應該知道 FPS 是 frames"
+    },
+    {
+      "start": 1207.44,
+      "end": 1217.12,
+      "en": "for second so in one second how many frames we need to have because we are just generating video",
+      "zh": "per second，也就是每秒幾張影格。我們要生成影片，"
+    },
+    {
+      "start": 1217.919,
+      "end": 1226.079,
+      "en": "you know that video is generated by frames this model also the bottom model actually generate frames",
+      "zh": "而影片由影格組成。這個模型其實也是生成影格，"
+    },
+    {
+      "start": 1226.079,
+      "end": 1234.719,
+      "en": "actually generate many like image the difference between them for example in the previous",
+      "zh": "也就是許多張圖片。與前一支影片學的"
+    },
+    {
+      "start": 1234.719,
+      "end": 1242.959,
+      "en": "year we learned texture image right so we have a prompt and we just have one image here in this",
+      "zh": "文字轉圖片不同，當時一個提示詞只產生一張圖；文字轉影片"
+    },
+    {
+      "start": 1243.92,
+      "end": 1254.079,
+      "en": "texture video models generating many image and they are related to each other so they are just",
+      "zh": "則產生許多彼此相關的圖片，"
+    },
+    {
+      "start": 1255.12,
+      "end": 1262.72,
+      "en": "because to make a smooth transitioning from one image to another image so when we are seeing",
+      "zh": "讓前後圖片之間能平順過渡。快速觀看"
+    },
+    {
+      "start": 1262.72,
+      "end": 1270.48,
+      "en": "all these images quickly for example in one second we are seeing 24 image so we are seeing",
+      "zh": "所有圖片，例如一秒二十四張，就會看起來"
+    },
+    {
+      "start": 1270.96,
+      "end": 1280.24,
+      "en": "as a video this is the main logic and i can all of you already know that so to make this video",
+      "zh": "像影片。這就是基本原理，我想各位已經知道。所以使用二十四，"
+    },
+    {
+      "start": 1280.24,
+      "end": 1288.72,
+      "en": "like 24 is just classic for film and cinematic look and this is the lowest fps we can use to see",
+      "zh": "是傳統電影與電影感常見的設定，也是能流暢觀看影片的較低"
+    },
+    {
+      "start": 1288.72,
+      "end": 1297.599,
+      "en": "it as a video smoothly and the model if we increase that okay the video will look more",
+      "zh": "影格率。增加之後，影片會更"
+    },
+    {
+      "start": 1297.599,
+      "end": 1305.279,
+      "en": "smoother but it will take much more time because if we are if we are using like 60 and when we",
+      "zh": "流暢，但耗時也增加。例如設成六十，"
+    },
+    {
+      "start": 1306.559,
+      "end": 1316.24,
+      "en": "generate five seconds video and we need to create 300 image so it will take much longer time",
+      "zh": "生成五秒影片就得建立三百張圖片，需要更久。"
+    },
+    {
+      "start": 1317.599,
+      "end": 1323.519,
+      "en": "because of that we are just simply using 24 guys and here there is a number of frames",
+      "zh": "所以這裡直接用二十四。接著，number_of_frames"
+    },
+    {
+      "start": 1323.839,
+      "end": 1334.72,
+      "en": "90 7 this is the full kinds because while training they are they use this and 97 is recommended",
+      "zh": "是九十七，這與訓練時使用的設定有關，是推薦值。"
+    },
+    {
+      "start": 1334.72,
+      "end": 1346,
+      "en": "or 140 feet here pixel this quality so i don't change it but this also is the chunk while",
+      "zh": "對這個解析度來說，九十七是建議設定，所以我沒有更改。不過它也是生成影格時的"
+    },
+    {
+      "start": 1347.68,
+      "end": 1359.2,
+      "en": "generating these frames guys they are generating chunks by chunk before we already learned that chunking system i hope all of you still remember that",
+      "zh": "區塊大小。模型會分塊生成，前面學過分塊，應該還記得。"
+    },
+    {
+      "start": 1360.319,
+      "end": 1366.559,
+      "en": "for example when we deal with long novels or text what what we're doing we are just",
+      "zh": "例如，處理長篇小說或文字時，"
+    },
+    {
+      "start": 1366.559,
+      "end": 1376.96,
+      "en": "dividing into chunks so here for example when we generate a long video we don't the module don't",
+      "zh": "會把內容分成區塊。在這裡，若要生成長影片，模型也不會"
+    },
+    {
+      "start": 1376.96,
+      "end": 1383.279,
+      "en": "generate all the frames all the necessary frames at the same time we are just supporting",
+      "zh": "同時產生所有必要影格，而是把"
+    },
+    {
+      "start": 1383.279,
+      "end": 1394,
+      "en": "chunks the all the frames for example we define like 30 seconds and maybe we need 1000 frames the",
+      "zh": "全部影格分塊。例如指定三十秒，可能要一千張影格，"
+    },
+    {
+      "start": 1394,
+      "end": 1403.039,
+      "en": "model don't create 1000 frames at the same time first we are splitting all the frames into chunks",
+      "zh": "模型不會同時建立一千張，而是先分組，"
+    },
+    {
+      "start": 1403.2,
+      "end": 1415.279,
+      "en": "so here 97 means the size of the chunks so we are splitting 1000 frames into 97 chunks here",
+      "zh": "這裡九十七代表每個區塊的大小，也就是以九十七張為一組。"
+    },
+    {
+      "start": 1415.279,
+      "end": 1424.159,
+      "en": "and in each iteration we are just generating 97 frames 97 image and the model itself",
+      "zh": "每次迭代生成九十七張影格，而模型會讓"
+    },
+    {
+      "start": 1424.799,
+      "end": 1432.639,
+      "en": "all these 97 image will be related to each other that will be a smooth transition from one image to",
+      "zh": "這九十七張彼此相關，前後能平順過渡。"
+    },
+    {
+      "start": 1432.64,
+      "end": 1439.68,
+      "en": "another image after that all-lab history again if you remember that's chunking system",
+      "zh": "接著是 overlap_history，若還記得之前的分塊方法，"
+    },
+    {
+      "start": 1441.759,
+      "end": 1446.32,
+      "en": "clearly you will easily maybe you already guessed what is that number",
+      "zh": "也許已經猜到這個數字的意思。"
+    },
+    {
+      "start": 1449.2,
+      "end": 1457.84,
+      "en": "because if we don't use an all-lab history you imagine like that okay we have like 1000 frames",
+      "zh": "如果不使用 overlap_history，想像要生成一千張影格，"
+    },
+    {
+      "start": 1457.919,
+      "end": 1466.639,
+      "en": "like we need to create that and 97 we created and for other chunks we need to generate just",
+      "zh": "已經完成第一組九十七張，下一個區塊又要生成"
+    },
+    {
+      "start": 1467.359,
+      "end": 1474.72,
+      "en": "other 97 frames but the model how the model can understand can know",
+      "zh": "另外九十七張，但模型如何知道"
+    },
+    {
+      "start": 1477.199,
+      "end": 1486.959,
+      "en": "the relationship between the last frame from the previous chunk and the first frame from the",
+      "zh": "上一個區塊最後一張，與下一個區塊"
+    },
+    {
+      "start": 1488,
+      "end": 1497.759,
+      "en": "next chunk so the model can't know that if that happens we will see like critical cuts",
+      "zh": "第一張之間的關聯？它不會知道，於是就會看到明顯的切換，"
+    },
+    {
+      "start": 1498.559,
+      "end": 1508.079,
+      "en": "directly changing the like image and video we will see certain cuts in the video because of this",
+      "zh": "圖片直接改變，影片出現突兀剪接，原因就是"
+    },
+    {
+      "start": 1508.96,
+      "end": 1517.839,
+      "en": "like connectionless uh uh and connection of the chunks so to make that connection",
+      "zh": "區塊之間缺少連結。因此，為了建立連結，"
+    },
+    {
+      "start": 1517.839,
+      "end": 1526.079,
+      "en": "guys we are using all-lab history here 17 means that for example we first we generate 97 chunks",
+      "zh": "我們在這裡用 overlap_history=17。例如，先產生九十七張，"
+    },
+    {
+      "start": 1526.079,
+      "end": 1536.96,
+      "en": "right 97 frames when we generate the second chunk we don't generate all the new frames",
+      "zh": "對，是九十七張影格。生成第二個區塊時，不是全部重新生成，"
+    },
+    {
+      "start": 1538.079,
+      "end": 1551.519,
+      "en": "first we are using first uh 17 frames from the previous chunk previous chunk and then other",
+      "zh": "而先使用上一個區塊裡的十七張影格，"
+    },
+    {
+      "start": 1552.72,
+      "end": 1565.439,
+      "en": "70 frames we will generate so because the model know the 17 frames 70 frames before from the previous",
+      "zh": "再生成另外七十張。因為模型知道上一個區塊的這十七張影格，"
+    },
+    {
+      "start": 1565.92,
+      "end": 1578.32,
+      "en": "chunk you will understand what kind of image it should generate to keep this smooth transition",
+      "zh": "就能理解接下來該生成什麼圖片，保持平順過渡。"
+    },
+    {
+      "start": 1579.6,
+      "end": 1590.72,
+      "en": "so these uh these are really important so if this 17 is larger you will see smoother transitions",
+      "zh": "所以這些設定很重要，十七這個值越大，轉場會越平順。"
+    },
+    {
+      "start": 1590.72,
+      "end": 1597.6,
+      "en": "so i i just try to explain the meaning guys so if you understand how they are working so you just",
+      "zh": "我想先解釋意義，理解運作之後，"
+    },
+    {
+      "start": 1598.48,
+      "end": 1608.48,
+      "en": "you can play them freely here 17 is the default but until now i hope all of you understand that so",
+      "zh": "各位就能自由調整。十七是預設值，目前應該都能理解。"
+    },
+    {
+      "start": 1609.36,
+      "end": 1615.519,
+      "en": "what's happened if we reduce and decrease and decrease this one let me increase",
+      "zh": "那麼，降低或增加它會怎樣？例如增加，"
+    },
+    {
+      "start": 1616.48,
+      "end": 1627.759,
+      "en": "uh we will have much more smoothy but uh for example if it is like 50 or each chunk we will",
+      "zh": "會更平順；若設五十，每個區塊"
+    },
+    {
+      "start": 1628.559,
+      "end": 1637.039,
+      "en": "only generate like if it is 50 we will just generate 47 new frames from the next one so if we",
+      "zh": "就只生成四十七張新影格。所以若總共要一千張，"
+    },
+    {
+      "start": 1637.039,
+      "end": 1643.92,
+      "en": "totally generate 1,000 frames it will take much longer time but we will have smoother transition",
+      "zh": "就會花更長時間，但轉場更平順。"
+    },
+    {
+      "start": 1644.72,
+      "end": 1650.72,
+      "en": "if it is less the model couldn't understand the transition interval and you will see",
+      "zh": "數值太小，模型可能無法掌握區塊間的過渡，"
+    },
+    {
+      "start": 1651.44,
+      "end": 1659.68,
+      "en": "like the cuts in the video so there is a here there is a trade-off if it is larger okay it will be",
+      "zh": "影片就會有切換痕跡。因此有個取捨：數值大，"
+    },
+    {
+      "start": 1659.68,
+      "end": 1668.08,
+      "en": "smoother video but it will take much longer time if it is very small okay it will be faster but",
+      "zh": "影片較流暢，但更耗時；數值很小，速度較快，"
+    },
+    {
+      "start": 1669.039,
+      "end": 1677.679,
+      "en": "the video can have not smooth as before okay yes here this is the size of the video and these are",
+      "zh": "不過影片就可能沒有那麼平順。好，這裡是影片尺寸，"
+    },
+    {
+      "start": 1677.679,
+      "end": 1684.639,
+      "en": "the different kinds i don't suggest to change it because to generate 504 feet these are the heights",
+      "zh": "這些是固定設定，我不建議修改。因為要生成這個解析度，這些是高度，"
+    },
+    {
+      "start": 1685.6,
+      "end": 1696.32,
+      "en": "so as you can see the model name is the model name has that value where was that",
+      "zh": "各位可以看到，模型名稱就包含這個數值，在哪裡呢？"
+    },
+    {
+      "start": 1698.08,
+      "end": 1705.2,
+      "en": "here 540 feet so don't change it just we are using that size",
+      "zh": "就是這裡的 540P，因此不要改，先維持這個尺寸。"
+    },
+    {
+      "start": 1707.28,
+      "end": 1714.32,
+      "en": "okay here and guys let me define the duration like five seconds",
+      "zh": "好，例如把 duration 定為五秒，"
+    },
+    {
+      "start": 1714.399,
+      "end": 1724.96,
+      "en": "and like 10 seconds these are the like a period decided frames these are the recommended",
+      "zh": "或十秒，這裡是預先決定、建議的影格數。"
+    },
+    {
+      "start": 1724.96,
+      "end": 1734.639,
+      "en": "frames guys for example for five seconds it's recommended to use 97 frames for example around 10",
+      "zh": "例如五秒建議用九十七張，十秒左右"
+    },
+    {
+      "start": 1734.64,
+      "end": 1745.44,
+      "en": "seconds it's recommended to use 257 so i use this if else condition here if you want to create",
+      "zh": "建議用二百五十七張，因此我用 if/else 處理。如果要生成"
+    },
+    {
+      "start": 1746.96,
+      "end": 1755.12,
+      "en": "longer than 30 seconds here it's automatically calculate how many frames we need but",
+      "zh": "超過三十秒，這裡會自動算需要幾張影格。不過，"
+    },
+    {
+      "start": 1755.919,
+      "end": 1769.039,
+      "en": "i'm using my my GPU is 4090 RTX 4090 actually it's not so bad but to generate 30 seconds video took",
+      "zh": "我的 GPU 是 RTX 4090，其實不算差，但生成三十秒影片"
+    },
+    {
+      "start": 1769.039,
+      "end": 1782.319,
+      "en": "one hour and also the heat of the GPU also reached around 70 as you see so if you don't have a",
+      "zh": "花了一小時，而且 GPU 溫度也到大約七十度。所以如果沒有"
+    },
+    {
+      "start": 1782.319,
+      "end": 1791.839,
+      "en": "really strong computer and maybe several GPU i don't suggest you to generate longer videos",
+      "zh": "非常強的電腦、也許多張 GPU，我不建議生成太長的影片。"
+    },
+    {
+      "start": 1791.839,
+      "end": 1800.879,
+      "en": "maybe you can try it if you have any problem just pause the process okay i stayed here",
+      "zh": "當然也能試，有問題就暫停處理。好，在這裡"
+    },
+    {
+      "start": 1801.679,
+      "end": 1809.439,
+      "en": "we are defining the number of the frames here the frames here took two frames of the video",
+      "zh": "定義的是影片總影格數，"
+    },
+    {
+      "start": 1810.32,
+      "end": 1822.24,
+      "en": "not the chunk size okay guidance scale for transformers also we used that one we saw it but there",
+      "zh": "不是區塊大小。接著是 guidance_scale，先前 Transformers、"
+    },
+    {
+      "start": 1824.32,
+      "end": 1831.2,
+      "en": "in previous video it takes to image also we used that but we used a specific model so we used",
+      "zh": "前一支文字轉圖片影片也用過，不過那時是特定模型，所以設成"
+    },
+    {
+      "start": 1831.2,
+      "end": 1839.12,
+      "en": "zero or i don't remember now the same mode you guys if your guidance scale is higher it means that",
+      "zh": "零，我現在有點忘了。原理相同，guidance_scale 越高，"
+    },
+    {
+      "start": 1839.759,
+      "end": 1849.039,
+      "en": "the model will be strict we follow your problems strictly and here is six is acceptable and default",
+      "zh": "模型就越嚴格遵循提示詞。這裡用六，是合適的預設"
+    },
+    {
+      "start": 1849.039,
+      "end": 1859.759,
+      "en": "and it's recommended and shift here is about this faster in noisy because we are using",
+      "zh": "建議值。shift 則與去雜訊的速度有關，因為我們使用"
+    },
+    {
+      "start": 1859.759,
+      "end": 1868.64,
+      "en": "diffusion model the future model at first there is a noise and in like we will define that for example here",
+      "zh": "擴散模型，一開始是雜訊，再經過這裡指定的步數，"
+    },
+    {
+      "start": 1868.64,
+      "end": 1877.359,
+      "en": "we are defining torte steps in that torte steps we are just making that noise is a clear image",
+      "zh": "逐漸把雜訊轉成清楚的圖片，"
+    },
+    {
+      "start": 1877.359,
+      "end": 1885.92,
+      "en": "here clear frames so here we are defining which shift we are defining that's the speed of that",
+      "zh": "也就是清晰影格。這裡透過 shift 決定這個過程的速度。"
+    },
+    {
+      "start": 1886,
+      "end": 1892.32,
+      "en": "the higher shift here faster in noisy lower shift is slower but potentially smoother",
+      "zh": "shift 越高，去雜訊越快；較低則較慢，但可能更平順。"
+    },
+    {
+      "start": 1893.279,
+      "end": 1903.12,
+      "en": "so you can arrange that so it is recommended but you can try other values and here i",
+      "zh": "可以自行調整，目前是推薦值，也能試其他設定。這裡"
+    },
+    {
+      "start": 1904.24,
+      "end": 1912.16,
+      "en": "almost all these parameters i explain how they are affecting the result so you can also read that",
+      "zh": "幾乎每個參數都解釋了對結果的影響，各位也能自行閱讀。"
+    },
+    {
+      "start": 1912.8,
+      "end": 1920.88,
+      "en": "after maybe like one or like maybe one year later you will need some knowledge here just check that",
+      "zh": "或許一年後需要這些知識，只要查這裡，"
+    },
+    {
+      "start": 1920.88,
+      "end": 1927.2,
+      "en": "you will easily understand how this parameter affects the result so you can play with them",
+      "zh": "就能理解參數如何影響結果，再自行調整。"
+    },
+    {
+      "start": 1928.72,
+      "end": 1938.32,
+      "en": "inference steps guys at the beginning all of the like all which is noise nothing is clear and",
+      "zh": "inference_steps 指的是：一開始全部是雜訊，沒有清晰內容，"
+    },
+    {
+      "start": 1938.399,
+      "end": 1947.919,
+      "en": "in torte steps it will be converted into a real image a real frame so",
+      "zh": "經過指定步數，就轉成真正的圖片、真正的影格。"
+    },
+    {
+      "start": 1950.96,
+      "end": 1958.319,
+      "en": "let me run let me show you guys let me run the code you will see here",
+      "zh": "我執行程式，示範給各位看，"
+    },
+    {
+      "start": 1958.559,
+      "end": 1972.159,
+      "en": "sorry you will see a bar with torte steps so in torte steps we will generate a video",
+      "zh": "不好意思，這裡會看到對應步數的進度條，透過這些步數生成影片。"
+    },
+    {
+      "start": 1972.159,
+      "end": 1982.159,
+      "en": "but if you increase that like for like increase it to 100 you will see 100 in that bar",
+      "zh": "若把它增加到一百，進度條上就會顯示一百。"
+    },
+    {
+      "start": 1983.12,
+      "end": 1992.56,
+      "en": "okay it's run but again it's start to run takes a while",
+      "zh": "好，已經執行，不過開始仍需要等一下。"
+    },
+    {
+      "start": 1995.759,
+      "end": 2001.92,
+      "en": "so if we are using fewer steps it will faster generation but",
+      "zh": "使用較少步數，生成比較快，"
+    },
+    {
+      "start": 2002.64,
+      "end": 2013.44,
+      "en": "it can be a blur or miss prompt details so if you reduce this number if the quality will be",
+      "zh": "但可能模糊，或遺漏提示詞細節。因此降低數字，品質可能"
+    },
+    {
+      "start": 2013.44,
+      "end": 2020.16,
+      "en": "lower if you increase that the quality will be higher but again the problem is if you increase it",
+      "zh": "變差；增加則可能更好，但問題是，增加後"
+    },
+    {
+      "start": 2020.16,
+      "end": 2026.8,
+      "en": "if you will take much longer time so there is a trade-off here so you need to find the best option",
+      "zh": "會花更久，所以又有取捨，得找到最合適的選項。"
+    },
+    {
+      "start": 2026.879,
+      "end": 2036.319,
+      "en": "so here again torte is recommended but maybe your specific needs you need to change it update that",
+      "zh": "這裡是推薦設定，但特定需求可能需要調整，"
+    },
+    {
+      "start": 2036.319,
+      "end": 2046.319,
+      "en": "video so you can try okay let's hear you can see that one to to torte that torte comes from this one",
+      "zh": "各位可以試。這裡可以看到，進度條的總步數就來自這一項。"
+    },
+    {
+      "start": 2046.879,
+      "end": 2054.079,
+      "en": "so if you change it you will see this one and here you can see that that like five seconds video",
+      "zh": "修改後，這裡也會跟著改。各位可以看到，五秒影片"
+    },
+    {
+      "start": 2054.799,
+      "end": 2065.599,
+      "en": "takes take one minute or like at around six minutes so if you make it like 100 8 I tried because",
+      "zh": "大概要花幾分鐘，約六分鐘。我也試過改成一百，"
+    },
+    {
+      "start": 2066.159,
+      "end": 2075.84,
+      "en": "when their fighting hands are missing right so I thought if I do this like to 100 the model can",
+      "zh": "因為打鬥時手會不見，對吧？所以我想，如果增加到一百，"
+    },
+    {
+      "start": 2075.84,
+      "end": 2084.64,
+      "en": "create a better result for fighting it didn't change because it's about to models capacity",
+      "zh": "模型也許能產生更好的打鬥結果。但沒有改善，因為這是模型能力"
+    },
+    {
+      "start": 2084.64,
+      "end": 2094.48,
+      "en": "models capacity is not enough to handle that's difficult situation so increasing that doesn't affect",
+      "zh": "的限制，不足以處理這種困難情境，所以增加步數"
+    },
+    {
+      "start": 2095.84,
+      "end": 2103.519,
+      "en": "that much and doesn't affect the result that much okay just stop it",
+      "zh": "對結果沒有太大影響。好，先停止。"
+    },
+    {
+      "start": 2106.8,
+      "end": 2112.88,
+      "en": "and then here guys we have a negative problem so what we don't have and here we are just",
+      "zh": "接著有 negative_prompt，表示我們不希望出現什麼，"
+    },
+    {
+      "start": 2113.36,
+      "end": 2121.6,
+      "en": "defining a glorious static distortion face hands inside that because the model is Chinese",
+      "zh": "這裡列出模糊、靜態、扭曲的臉和手等內容。因為模型來自中國，"
+    },
+    {
+      "start": 2121.6,
+      "end": 2128.8,
+      "en": "model and while they are training they use this Chinese negative problem so I didn't want to change",
+      "zh": "訓練時使用中文負面提示詞，我不想修改，"
+    },
+    {
+      "start": 2128.8,
+      "end": 2137.6,
+      "en": "that so I keep it same so but if you want you can add more for negative problem",
+      "zh": "所以保持相同；不過各位可以自行增加其他負面提示詞。"
+    },
+    {
+      "start": 2140,
+      "end": 2153.44,
+      "en": "guys here we defined this parameters by important parameters and now now we will need to",
+      "zh": "好，重要參數都定義完了，接著需要"
+    },
+    {
+      "start": 2153.679,
+      "end": 2159.92,
+      "en": "load the model and pipeline so that we are important torch and image IO for image IO",
+      "zh": "載入模型與 pipeline。先匯入 torch 和 imageio。模型會回傳"
+    },
+    {
+      "start": 2161.28,
+      "end": 2169.92,
+      "en": "the model will give us guys the frames of the video later we will we need to convert those",
+      "zh": "影片影格，之後必須將這些"
+    },
+    {
+      "start": 2169.92,
+      "end": 2176.079,
+      "en": "frames into a video to do that we will use image IO library for writing video frames to",
+      "zh": "影格轉成影片，因此使用 imageio，將影格"
+    },
+    {
+      "start": 2176.159,
+      "end": 2187.199,
+      "en": "Mp4 file and this from here sky reals where we are true in inference they are important",
+      "zh": "寫入 MP4 檔。接著從 skyreels_v2_infer 匯入"
+    },
+    {
+      "start": 2187.199,
+      "end": 2198.88,
+      "en": "diffusion forcing pipeline and download model and this is the folder in our project here you can",
+      "zh": "DiffusionForcingPipeline 和 download_model。就是專案裡的這個資料夾，"
+    },
+    {
+      "start": 2198.88,
+      "end": 2208.559,
+      "en": "see that and from the models from pipelines your diffusion forcing pipeline is another file",
+      "zh": "各位可以看到。pipelines 裡的 DiffusionForcingPipeline 是另一個檔案，"
+    },
+    {
+      "start": 2208.559,
+      "end": 2219.039,
+      "en": "we are importing that and from models we are importing download model so by using this we will",
+      "zh": "我們匯入它，再從 models 匯入 download_model，用這個函式"
+    },
+    {
+      "start": 2220.24,
+      "end": 2227.039,
+      "en": "download the model we already defined model ID above",
+      "zh": "下載模型，前面已經定義 model_id，"
+    },
+    {
+      "start": 2229.36,
+      "end": 2241.119,
+      "en": "here model ID so using that download model function we are here we are just downloading that model",
+      "zh": "就是這裡。因此呼叫 download_model 來下載。"
+    },
+    {
+      "start": 2242.079,
+      "end": 2250.96,
+      "en": "and here we are printing loading pipeline and here we guys we are defining pipeline by using",
+      "zh": "接著印出「Loading pipeline」，並用"
+    },
+    {
+      "start": 2250.96,
+      "end": 2257.119,
+      "en": "this diffusion forcing pipeline class and we are just creating an object here and in that we are",
+      "zh": "DiffusionForcingPipeline 類別建立物件，"
+    },
+    {
+      "start": 2257.119,
+      "end": 2270.48,
+      "en": "just giving model paths and here we define model path and just giving also here this path guys",
+      "zh": "傳入 model_path，這裡已經定義，另外也指定"
+    },
+    {
+      "start": 2270.48,
+      "end": 2279.519,
+      "en": "diffusion transformers the core model the path of the core model again the same at device is the",
+      "zh": "Diffusion Transformer，也就是核心模型的路徑，同樣是這個路徑。device"
+    },
+    {
+      "start": 2279.519,
+      "end": 2287.519,
+      "en": "CUDA your touch device CUDA and data type is here we are defining data type and use usp and",
+      "zh": "設為 CUDA，也就是 torch.device('cuda')。這裡指定資料型別，以及 use_usp、"
+    },
+    {
+      "start": 2287.519,
+      "end": 2298,
+      "en": "offload false use usp guys multi GPU acceleration we are using false if you have single GPU I have",
+      "zh": "offload=False。use_usp 用於多 GPU 加速，我們設 False，因為只有單張 GPU，"
+    },
+    {
+      "start": 2298,
+      "end": 2307.28,
+      "en": "single GPU but if you have several GPUs you can use it true and offload false here if offload false",
+      "zh": "我也是單張。若有多張 GPU，可以設 True。offload=False"
+    },
+    {
+      "start": 2307.76,
+      "end": 2318.08,
+      "en": "the model only will use your GPU if it is true it will share the load between CPU and GPU like 30",
+      "zh": "表示模型只使用 GPU；若為 True，會分散到 CPU 與 GPU，例如約百分之三十"
+    },
+    {
+      "start": 2318.08,
+      "end": 2326.48,
+      "en": "around 30 person will go on CPU and 20 person will work on GPU but if you don't have enough",
+      "zh": "由 CPU 處理、百分之二十由 GPU 處理。如果 VRAM 不夠，"
+    },
+    {
+      "start": 2326.719,
+      "end": 2338,
+      "en": "VRAM design all 492 has 24 gigabytes VRAM so I use false but your second make it true",
+      "zh": "就能使用。我的 RTX 4090 有二十四 GB VRAM，因此設 False；若"
+    },
+    {
+      "start": 2339.519,
+      "end": 2349.759,
+      "en": "if your GPU doesn't have high VRAM so guys this is how we generate pipeline and here we are generating video",
+      "zh": "顯示記憶體不夠多，就能設 True。這就是建立 pipeline 的方式，接著生成影片。"
+    },
+    {
+      "start": 2352.159,
+      "end": 2363.039,
+      "en": "so that we are opening this model this is how we open that we are using CUDA and we are using",
+      "zh": "為此，先用這種方式準備模型，使用 CUDA，"
+    },
+    {
+      "start": 2363.44,
+      "end": 2372.559,
+      "en": "pipe from pipe transformers and torch no grids e grids comes from gradient we are using gradients",
+      "zh": "以及 pipe 的 Transformer，並透過 torch.no_grad() 關閉梯度。grad 代表 gradient，梯度"
+    },
+    {
+      "start": 2372.559,
+      "end": 2381.84,
+      "en": "guys to train the model these are the details but we don't need to use gradients to use the model",
+      "zh": "是訓練模型時使用的細節，不過只是執行模型就不必計算梯度。"
+    },
+    {
+      "start": 2382.719,
+      "end": 2392.159,
+      "en": "so this is important if you don't use that you will use much more RAM while running the model",
+      "zh": "這點很重要，否則執行時會占用更多記憶體。"
+    },
+    {
+      "start": 2393.039,
+      "end": 2397.039,
+      "en": "we don't need that so in this way we will use lower VRAM",
+      "zh": "不需要的部分關閉，就能降低 VRAM 用量。"
+    },
+    {
+      "start": 2398.48,
+      "end": 2407.36,
+      "en": "okay and here how we generate video frames until here everything with this to just generate video",
+      "zh": "好，接著如何產生影格？到目前為止的準備，都是為了"
+    },
+    {
+      "start": 2407.36,
+      "end": 2416.639,
+      "en": "frames to create that we are again using this pipe we define that and in that we are giving",
+      "zh": "生成影格。再使用這裡定義好的 pipe，"
+    },
+    {
+      "start": 2416.719,
+      "end": 2426.879,
+      "en": "prompt before we define it and then negative prompt image and image for this model also we are",
+      "zh": "傳入前面定義的 prompt、negative_prompt、image 與 end_image。"
+    },
+    {
+      "start": 2426.879,
+      "end": 2433.759,
+      "en": "we also can use it to image to video we are giving this image and image",
+      "zh": "這個模型也能用來做圖片轉影片，可以提供起始圖片與結束"
+    },
+    {
+      "start": 2436.239,
+      "end": 2441.519,
+      "en": "as I didn't try this guys but in the next video let me try this one and in the next video",
+      "zh": "圖片。我還沒試過，下一支影片來試看看，"
+    },
+    {
+      "start": 2442.48,
+      "end": 2454,
+      "en": "I will show you how it works so as I understand here if we give like two images for example this is",
+      "zh": "再示範如何使用。依我的理解，如果提供兩張圖，例如這是"
+    },
+    {
+      "start": 2454,
+      "end": 2464.559,
+      "en": "the first image and the end image it will generate a video like that video transition from first image",
+      "zh": "第一張、那是結束圖片，就會產生從第一張過渡到最後一張的影片。"
+    },
+    {
+      "start": 2465.039,
+      "end": 2473.759,
+      "en": "image so it seems we don't also we don't have to give an image here if we don't do that it we will",
+      "zh": "看起來不一定必須提供結束圖片。如果沒有，"
+    },
+    {
+      "start": 2473.759,
+      "end": 2483.119,
+      "en": "just start that video start from the first image let me try it first and in the next video I will",
+      "zh": "就會以第一張作為影片起點。我先測試，下一支影片"
+    },
+    {
+      "start": 2483.92,
+      "end": 2493.279,
+      "en": "explain how to do that and here before also we define height and width of the video and we are",
+      "zh": "再說明。接著傳入之前定義的高度、寬度，以及"
+    },
+    {
+      "start": 2493.28,
+      "end": 2501.6,
+      "en": "giving that number of frames we also calculated that number inference steps the how many steps",
+      "zh": "計算好的影格數、inference_steps，也就是去雜訊步數，"
+    },
+    {
+      "start": 2501.6,
+      "end": 2509.28,
+      "en": "we are denoising the image so we define a tutor and shift we define 8 guidance scale",
+      "zh": "這裡使用設定好的數值，shift 則設八，guidance_scale"
+    },
+    {
+      "start": 2509.28,
+      "end": 2518.64,
+      "en": "we all all of them we talked about and generator they are using torch generator and devices",
+      "zh": "也都談過了。generator 使用 torch.Generator，指定 device，"
+    },
+    {
+      "start": 2519.44,
+      "end": 2526.799,
+      "en": "and manual sit is sit here we define sit if it's now we will just select number random number",
+      "zh": "再以 manual_seed 設定 seed。若原先是 None，就隨機選一個數字。"
+    },
+    {
+      "start": 2527.519,
+      "end": 2537.359,
+      "en": "over the history it was 17 here we are using that at noise condition 20 again it's about like",
+      "zh": "overlap_history 之前設十七，這裡使用它。add_noise_condition 設二十，也與"
+    },
+    {
+      "start": 2538,
+      "end": 2544.159,
+      "en": "noisy here at slight noise the conditioning for smoother long videos so for long videos",
+      "zh": "雜訊有關，替條件加入少量雜訊，讓較長影片更平順，"
+    },
+    {
+      "start": 2544.639,
+      "end": 2554.639,
+      "en": "we have a smoother transition we have this one I played higher if it is like torta and 50",
+      "zh": "長影片的過渡會更流暢。我試著提高到四十、五十，"
+    },
+    {
+      "start": 2554.639,
+      "end": 2561.199,
+      "en": "smoother but may reduce consistency if it is lower it will be sharper but may have visible",
+      "zh": "會更平順，但可能降低一致性；數值較低，畫面較銳利，但可能看見"
+    },
+    {
+      "start": 2561.199,
+      "end": 2568.719,
+      "en": "transitions and here base number frames it is 97 so I don't suggest you use or change it",
+      "zh": "切換痕跡。base_num_frames 是九十七，我不建議更改，"
+    },
+    {
+      "start": 2568.799,
+      "end": 2575.199,
+      "en": "because it's default and recovered then they on GitHub project also they",
+      "zh": "因為這是預設與建議值，GitHub 專案上也有"
+    },
+    {
+      "start": 2576.079,
+      "end": 2586.959,
+      "en": "specify that they state that until second is the default here are step 0 and it is auto aggressive",
+      "zh": "特別註明。接著 ar_step 預設為零，是自迴歸"
+    },
+    {
+      "start": 2586.959,
+      "end": 2594.239,
+      "en": "step count it is security all frames at once so we are using that if it is higher",
+      "zh": "步數。零表示一次處理全部影格，所以使用這個。如果數值較高，"
+    },
+    {
+      "start": 2594.959,
+      "end": 2602.479,
+      "en": "so if you want to generate a synchrome it means generate in blocks it will be slower but better",
+      "zh": "也就是分塊生成，速度較慢，但可能較好。"
+    },
+    {
+      "start": 2605.199,
+      "end": 2614.399,
+      "en": "so if you use like higher numbers not 0 you can define here casual block size the size of the",
+      "zh": "如果使用非零的較高值，就能在 causal_block_size 設定"
+    },
+    {
+      "start": 2615.36,
+      "end": 2626.8,
+      "en": "these blocks so if you use 0 here you also you need to use 1 just ignore this parameter you can",
+      "zh": "每個區塊的大小；這裡若為零，就用一，先忽略這個參數即可。"
+    },
+    {
+      "start": 2626.8,
+      "end": 2634.88,
+      "en": "also try these guys so creating each video takes longer time so I didn't try all these parameters I",
+      "zh": "各位也能自行嘗試。每段影片都很耗時，所以我沒有把所有參數"
+    },
+    {
+      "start": 2634.88,
+      "end": 2643.68,
+      "en": "didn't change them but here I explained the logic behind them so if you didn't have the result",
+      "zh": "都試過，也沒有全部修改，但已解釋背後的邏輯。如果結果"
+    },
+    {
+      "start": 2644.48,
+      "end": 2653.76,
+      "en": "how you want you can play these parameters maybe you will get better result and here also finally",
+      "zh": "不符合預期，可以調整這些參數，或許就能改善。最後"
+    },
+    {
+      "start": 2653.84,
+      "end": 2666,
+      "en": "we are defining FPS and it is 24 and as these frames are the like list and we are just choosing the",
+      "zh": "指定 FPS 為二十四。frames 像是一個串列，我們取"
+    },
+    {
+      "start": 2666,
+      "end": 2676.88,
+      "en": "first element and it will be a non-py array shape includes height width and the days will have RGB",
+      "zh": "第一個元素，會得到 NumPy 陣列，形狀包含高度、寬度，以及 RGB"
+    },
+    {
+      "start": 2676.96,
+      "end": 2688.4,
+      "en": "values because like frames means image and all these image as the colors and we are defining the color",
+      "zh": "色彩值。因為影格就是圖片，圖片包含顏色，顏色"
+    },
+    {
+      "start": 2688.4,
+      "end": 2696.88,
+      "en": "with RGB values and then we are defining the output path in the same folder with the Python file",
+      "zh": "由 RGB 數值定義。接著指定與 Python 檔位於同資料夾的輸出路徑。"
+    },
+    {
+      "start": 2696.96,
+      "end": 2708.4,
+      "en": "guys and here now we have video frames and by using image ior we are writing those frames into",
+      "zh": "現在有了 video_frames，再用 imageio 把影格"
+    },
+    {
+      "start": 2708.4,
+      "end": 2718.32,
+      "en": "a paper file by using name right function first we are giving output paths video frames here",
+      "zh": "寫入 MP4 檔，使用 mimwrite，先提供輸出路徑及剛才建立的"
+    },
+    {
+      "start": 2718.8,
+      "end": 2729.6,
+      "en": "we created that and then FPS we are giving FPS and quality 8 it also it is like a good balance",
+      "zh": "video_frames，再提供 FPS，quality 設八，這是個不錯的平衡。"
+    },
+    {
+      "start": 2730.8,
+      "end": 2738.24,
+      "en": "if it is higher means better but I don't think it will affect so much but so just use 8 maybe you can",
+      "zh": "數值越高品質越好，但我覺得影響不一定很大，所以先用八，也可以"
+    },
+    {
+      "start": 2738.24,
+      "end": 2747.12,
+      "en": "try 10 the output parameter serial log level and error so if you have error it will print",
+      "zh": "試十。output_params 裡指定錯誤記錄層級，這樣發生錯誤時就會"
+    },
+    {
+      "start": 2748.32,
+      "end": 2754.96,
+      "en": "it will give a result of what is the error and finally we are printing saved the output path",
+      "zh": "顯示錯誤內容。最後印出「Saved」及輸出路徑，"
+    },
+    {
+      "start": 2754.96,
+      "end": 2763.039,
+      "en": "we are printing that and guys these are all happen in the main function of course",
+      "zh": "把它顯示出來。這些事情當然全都發生在 main 函式中，"
+    },
+    {
+      "start": 2766.64,
+      "end": 2774.559,
+      "en": "so we are here these are under main function and here we are running the main function",
+      "zh": "這裡都位於 main 之下，最後再呼叫 main。"
+    },
+    {
+      "start": 2775.199,
+      "end": 2785.84,
+      "en": "okay I hope you understand I think I explained every detail so if you have any problem specific",
+      "zh": "好，希望各位理解。我想已經解釋每項細節，如果執行時有"
+    },
+    {
+      "start": 2785.84,
+      "end": 2794.159,
+      "en": "when you are running guys I hope you want face in error but if you face please ask me on question",
+      "zh": "特定問題，希望不會遇到錯誤，但若遇到，請在課程頁面的"
+    },
+    {
+      "start": 2794.159,
+      "end": 2804.239,
+      "en": "answer section on the my course page I will help you guys okay see you in the next video guys bye bye",
+      "zh": "問答區提出，我會協助各位。好，下支影片見，拜拜。"
+    }
+  ]
+}

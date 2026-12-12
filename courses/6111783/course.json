@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:6111783:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "6111783",
+    "slug": "mastering-local-llms-with-ollama-and-python-doing-projects",
+    "title": "Ollama & Local LLMs: Fine-Tune, Deploy, Build Python AI Apps",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 60,
+    "articles": 0,
+    "cues": 8001
+  },
+  "lectures": [
+    {
+      "lectureId": "45142091",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/45142091.json",
+      "sha256": "91ef56b66d7bd127a0f5242eefc6dd96bfc8603d680efb0bd948aca38e00c046",
+      "cueCount": 123
+    },
+    {
+      "lectureId": "55663221",
+      "title": "Do not Hesitate to Ask Questions",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/55663221.json",
+      "sha256": "e96dc276cb65af400b7117a6827a9c13b1978076dbe827d16df5909ae7bad58e",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "45142099",
+      "title": "1 Download and Use OLLAMA",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45142099.json",
+      "sha256": "ea1656216ef9cf72e935074c6e4de81c921e79739c9ba1b16125d304a1eec46f",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "45142187",
+      "title": "2 Use Ollama with Python",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45142187.json",
+      "sha256": "f4f5a9fdc5a37b8fd3b95b9ba163e5c0f185aa72c173679fc3ce814338a9d0b3",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "45142289",
+      "title": "3 Use Streamlit",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45142289.json",
+      "sha256": "9834cd6f34d8624c23c0e41b792d7a958c37d2797b0aa70dddc2458ae3ce430d",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "45142355",
+      "title": "4 Integrate LLM Model to Streamlit",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45142355.json",
+      "sha256": "5de424ca87d79d8681a3afae67dcd5095a1f0f1152919c44581ce7aff3466f66",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "45142477",
+      "title": "5 Use Exac function to run a Code in String Type",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45142477.json",
+      "sha256": "667de0b55c313ae0b8501958a2ac3daed3110c719ad0245a3fd606588c5dd210",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "45142527",
+      "title": "6 Get the output of the Exac function as a variable",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45142527.json",
+      "sha256": "9aa64bf0c45849e90a3badc70e583faba7e3b857d1209f9a3f1a8dd95a87da87",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "45143195",
+      "title": "7 Do a Learning Python Tool with Ollama",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45143195.json",
+      "sha256": "3c471ec967da80b8d20cda8bc32ef2b4e3c5b4bd7dd2eb87ba4fd89106e4c7bb",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "45179143",
+      "title": "8 Make llava describe the image",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45179143.json",
+      "sha256": "eeaa79f629a90c21a5ec621c93ed115e8aeed48ae122e11ac006e740388dc270",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "45179641",
+      "title": "9 Make an Image Describer Page on Streamlit",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45179641.json",
+      "sha256": "71ab89af876f75a9cdb1881f25869f2910966e3489fef4c9b7d4a6aa7770b8b4",
+      "cueCount": 47
+    },
+    {
+      "lectureId": "45179841",
+      "title": "10 Describe multiple images",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45179841.json",
+      "sha256": "32eef05292397e7f42645393ceb364fb800a069de778e09b0155e4bfbb2e742d",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "45179967",
+      "title": "11 Separate a video into frames",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45179967.json",
+      "sha256": "690c3ce11bd101356f3bd0800a5600d44b7a400cfeaf77c0fe0f83dccf99760a",
+      "cueCount": 118
+    },
+    {
+      "lectureId": "45180361",
+      "title": "12 Make a Video Describer",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45180361.json",
+      "sha256": "c1986583c7ce4d7068cdf892311738b251e8e7085141eb8b79f27fec00199fb7",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "45884501",
+      "title": "13 Chat with PDF using Ollama LLM",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45884501.json",
+      "sha256": "fa0c3338c90614ed816838016642f15b4ea99673524fd8dc8ccd788e62bdba4e",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "45885715",
+      "title": "14 Chat with VIDEO using Ollama LLM and Whisper",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/45885715.json",
+      "sha256": "889816cba2fb14c974c6026083ae8801ed1f8feb5ed39e9df6cbbd4b38a28ea9",
+      "cueCount": 133
+    },
+    {
+      "lectureId": "45926189",
+      "title": "15 - Use Local LLM with Langchain",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45926189.json",
+      "sha256": "ece2d4609c1b300095a58f3299c5d3417073d6ab85ec6ca1743df80f0efe2821",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "45926603",
+      "title": "16 Use PromptTemplate and LLMChain",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45926603.json",
+      "sha256": "5859b21eb59b5eaf9b63f34478deee1de2eb872576f5e7cb58ae71fe2f9161e3",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "45926775",
+      "title": "17 Use 4 input variables in the template",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45926775.json",
+      "sha256": "b4c197ddaa3f5408d969bb25cb0719e9dbf0d8a63f952b5f9b9dda9cab79e59d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "45930033",
+      "title": "18 Learn Chunking Long Texts",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45930033.json",
+      "sha256": "58e8474f3b0f3e95618025e5c7607c21e6a972d90ef7efe9bc723d432dccaac0",
+      "cueCount": 187
+    },
+    {
+      "lectureId": "45932289",
+      "title": "19 Get embedding and similarity between two texts",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45932289.json",
+      "sha256": "aa51aeabfc249ee24faef4749da47718997f2bb0a35a175045d761ecb9b44504",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "45932763",
+      "title": "20 Find the most similiar sentence in the text",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45932763.json",
+      "sha256": "21bf25c101bb2fc0df60f49d6706962049436c1e33e2b097a4cb65d31b85d4a1",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "45934001",
+      "title": "21 Get model answer questions based on long stories",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45934001.json",
+      "sha256": "7f717cf4470034b13c25313d7b38ae43c4712c54b6880ab93146032cb4db5227",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "45946741",
+      "title": "22 - Chat with Your Note",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45946741.json",
+      "sha256": "e7c9b5d5b221f33c98097e271343ac2650cb7d6b22b6237f6b468a0afcb486af",
+      "cueCount": 112
+    },
+    {
+      "lectureId": "45947419",
+      "title": "23 Chat with Your Diary",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/45947419.json",
+      "sha256": "26a6dba676dee0c7cce6e8f25e7d81b3a23fa602398049e1687d172aae541dbb",
+      "cueCount": 209
+    },
+    {
+      "lectureId": "46051697",
+      "title": "24 Create Virtual Environment on Power Shell",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46051697.json",
+      "sha256": "bac85cb02af93eac9a259263abb06ecd4d2b0ed577b07ce61ae0812427d63e04",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "46051829",
+      "title": "25 Use Local Ollama LLM with CrewAI",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46051829.json",
+      "sha256": "55b80b4e4b9121116aaa8a572d30cfc739af0bd28bfac50bb7777b473d32931f",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "46053017",
+      "title": "26 Story Writing with CrewAI and Ollama",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46053017.json",
+      "sha256": "19f3412b24fe8f58820877751b05c81a6c993faaeb3a7f0a3534e3a7c89393cd",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "46069001",
+      "title": "27 Recipe Generator and Nutrition Analyzer",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46069001.json",
+      "sha256": "80b0c1a7be043510e213c292b77a7f6fa60b82bca3756195a480f3fd1ac13068",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "46069227",
+      "title": "28 Travel Itinerary Planner",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46069227.json",
+      "sha256": "7ad5b41b30cb963f1e1aa8bea76a2e28fb829651237d41ee979f7e89e8543fb1",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "46069535",
+      "title": "29 Personal Finance Advisor",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/46069535.json",
+      "sha256": "9406c11835efac07c0a268a53d6c693ab7fa2dde2a6078228429a700d3f65c61",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "46118773",
+      "title": "30 Introduction to HuggingFace",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/46118773.json",
+      "sha256": "99351cc6f06478d1b9043cfd1a5cacedc4633d4dbf46711274610fa6244ac534",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "54606313",
+      "title": "31 Dowload and Delete HuggingFace Models",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54606313.json",
+      "sha256": "8f232d9b452fb16e01fcedad983f17fd9db822b88241212218a11b39ce167628",
+      "cueCount": 105
+    },
+    {
+      "lectureId": "54606847",
+      "title": "32 Understand the critical parameters of the models (temperature, top_k, top_p)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54606847.json",
+      "sha256": "ceeed78f92972a31ffafdce147e38b9ded0ed1eba22c48176dc2e9771c9382ac",
+      "cueCount": 328
+    },
+    {
+      "lectureId": "54617079",
+      "title": "33 Using Text to Speech model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54617079.json",
+      "sha256": "376e855c94af31a117c9a942847dfc5a4da91217a9667c1a4b47e29a9328eadd",
+      "cueCount": 162
+    },
+    {
+      "lectureId": "54789083",
+      "title": "34 Use Text to Image Model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54789083.json",
+      "sha256": "f99e94e8ec4094e85e7ca6935bed67fafcce66243cf1c8b229bca215f14e2c76",
+      "cueCount": 119
+    },
+    {
+      "lectureId": "54914687",
+      "title": "35 Use Text to Video Model.",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54914687.json",
+      "sha256": "99dab6aed5198bade19488d0221265cb123d30b2958ba68f9d783cb999501fbc",
+      "cueCount": 303
+    },
+    {
+      "lectureId": "54949463",
+      "title": "36 Use Image to Video Model",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54949463.json",
+      "sha256": "2cf8ca292de0187e03dfc4ff4a14a9806eae65a193cd7bbbbedc512432cb992a",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "54991647",
+      "title": "37 Introduction to Unsloth",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/54991647.json",
+      "sha256": "43179184fb8fdcbcb97681b92ff6c57be2680e0d72b82ef18dcd61684e444128",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "54991915",
+      "title": "38 What are the parameters and How AI works",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/54991915.json",
+      "sha256": "8f4db9284a585052e32d91c97f4d5351788cb2e448a2edf55ece7894dd9d9eea",
+      "cueCount": 211
+    },
+    {
+      "lectureId": "54993113",
+      "title": "39 How LLM Parameters Are Stored in Memory",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/54993113.json",
+      "sha256": "27a38c208de444e408a14d0534a02bde27e6ae86a4a9a9e91c0b5533fda46a7d",
+      "cueCount": 434
+    },
+    {
+      "lectureId": "55018007",
+      "title": "40 How Tokenizer Works",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55018007.json",
+      "sha256": "4990e21d1cc71769ebf2076fadfbf3e7ebfd7ab0bdf4cdaf4627e7f58118034b",
+      "cueCount": 274
+    },
+    {
+      "lectureId": "55063821",
+      "title": "41 Embedding the Inputs",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55063821.json",
+      "sha256": "23c09f23184df6b6fcfd1a25f9b9ae07bdf8ee4ef0309f1c689f8a40796d850c",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "55079193",
+      "title": "42 What Happens End-to-End, and Adding Position to Vectors",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55079193.json",
+      "sha256": "cc1b8924b2224ccf0b216d819e8b344785af975a2476cbf1ff069b24c3004c51",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "55383457",
+      "title": "43 How the Model choose the Tokens with Probabilities",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55383457.json",
+      "sha256": "f1ace0e865d66ef47de6ac620033956a7f67bb3c30c760cd23bd057a1dc061ed",
+      "cueCount": 167
+    },
+    {
+      "lectureId": "55435959",
+      "title": "44 Learn Fine-Tuning End to End",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55435959.json",
+      "sha256": "fa7fff8069a6e4247a53062210d904b61c1432bcc2529c1f928081a327d14f1a",
+      "cueCount": 338
+    },
+    {
+      "lectureId": "55436127",
+      "title": "45 Use the Trained Model",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55436127.json",
+      "sha256": "73c2f5c2bd5b62cd1a3f8b011e1f11c14450c8deba99bfeea0bc811deb5384d6",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "55437383",
+      "title": "46 Upload Your Model to Ollama Website",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55437383.json",
+      "sha256": "6d1c3bd088347bbcb2687e2df1e177c0f36eb48549a516bfffc84df648400fb4",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "55437635",
+      "title": "47 Share Your Fine-Tuned Models on Udemy with Others",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55437635.json",
+      "sha256": "8846180556b9459c9c026afb66899ec296f1f51ffba4639428887fbf55d75fee",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "55548339",
+      "title": "48 Introduction to the Local LLM-Assisted Coding Tool",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55548339.json",
+      "sha256": "2f74a42be720890ee32ce87793ef47fb9800aba413bfce20de611f354fb9f099",
+      "cueCount": 130
+    },
+    {
+      "lectureId": "55548493",
+      "title": "49 The tool can explain the code",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55548493.json",
+      "sha256": "96346266db89008d8cb34018d9d8cd1db03275a155be4cd8e15481525c0f96be",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "55548657",
+      "title": "50. Easily fix errors.",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55548657.json",
+      "sha256": "1c77d9322f8c348628dfc8d8adf20c91605be27045e92d473878ce24cae1568b",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "55549299",
+      "title": "51 The tool will remember the chat history",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55549299.json",
+      "sha256": "8855751046c42a3b60c73ac49b193007c9cb8df5309ae2104fa8be002faff554",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "55549665",
+      "title": "52 Try to Create Snake Game",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55549665.json",
+      "sha256": "0964fba7b67ae4044533e2c45e896a78309ad13532f50d60a9d13444c0eaa58b",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "55550539",
+      "title": "53 The Tool can Do Planning and Web Research",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55550539.json",
+      "sha256": "0eecf93df089b850bbd7306bd5a0ae8fa23886891efcc9b1824e745f505f7f5f",
+      "cueCount": 207
+    },
+    {
+      "lectureId": "55550859",
+      "title": "54 Save the current files in snippets and Inject top smiliar snippets into Chat",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55550859.json",
+      "sha256": "160ffb032d909602e021348ade909438ee011bb1450ddc0b39ddcc3f6d24650f",
+      "cueCount": 319
+    },
+    {
+      "lectureId": "55550991",
+      "title": "55 Cite the existing file, add image in the chat, go back to previous code.",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55550991.json",
+      "sha256": "46c4accc26ed0f389dd3d3423ff5bab607efffbf9f18d9f131821f61f2960441",
+      "cueCount": 108
+    },
+    {
+      "lectureId": "55567849",
+      "title": "56 Create a Subtitle Generator Using the Local LLM-Assisted Coding Tool",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55567849.json",
+      "sha256": "089177362cdea557c3a90b7b12d39f261296165d4399781a192275d11df8077a",
+      "cueCount": 1129
+    },
+    {
+      "lectureId": "55576823",
+      "title": "57 I am waiting your suggestions about the tool",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55576823.json",
+      "sha256": "1504dd0738aa55e4e0f4a49ce233959b8123b1c49f036925719c391f63fb5402",
+      "cueCount": 161
+    },
+    {
+      "lectureId": "55661637",
+      "title": "58 Language Practice App",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55661637.json",
+      "sha256": "683a16ca129bc1391a5490a5be4cc61a126162764923f2e1e0f8c33b12dc51bb",
+      "cueCount": 138
+    }
+  ]
+}

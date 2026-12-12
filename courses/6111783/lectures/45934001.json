@@ -1,0 +1,607 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45934001",
+  "title": "21 Get model answer questions based on long stories",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "99cfd120215d5afc06b4ee6552e3123c1c592231dd2243b1b479d52f45d5b59f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.04,
+      "en": "Hello guys, welcome again. In this video we will combine what we have learned in the",
+      "zh": "大家好，歡迎回來。這支影片要把上一支影片所學的內容，"
+    },
+    {
+      "start": 7.04,
+      "end": 16,
+      "en": "previous video and with the simulet and this LLM model. First let me show you here we",
+      "zh": "與 Streamlit 以及大型語言模型結合。先示範一下，這裡"
+    },
+    {
+      "start": 16,
+      "end": 26.679,
+      "en": "have a story. I open it on Gutenberg.org and I copy it all text here as you can see the",
+      "zh": "有一個故事。我從 gutenberg.org 開啟它，複製全部文字，各位可以看到，"
+    },
+    {
+      "start": 26.679,
+      "end": 36.96,
+      "en": "very long story. And then here the first sentence we have a information like 1 mL",
+      "zh": "這個故事很長。第一句有一項資訊，大意是 Mary Lennox"
+    },
+    {
+      "start": 36.96,
+      "end": 45.719,
+      "en": "was sent to result weights manner to live with her uncle. It goes like this. And I copy it here",
+      "zh": "被送到 Misselthwaite Manor，與叔叔一起生活，後面繼續講。我把它複製到"
+    },
+    {
+      "start": 45.719,
+      "end": 54.799,
+      "en": "in text area and my question was where was mLenux sent to? So the answer is this missile",
+      "zh": "這裡的文字區，問題則是：「Mary Lennox 被送去哪裡？」所以答案應該是 Misselthwaite"
+    },
+    {
+      "start": 54.799,
+      "end": 66.64,
+      "en": "weight manner to live there. When I click on answer we expect that answer this question",
+      "zh": "Manor，去那裡生活。按下 Answer 後，我們預期模型能"
+    },
+    {
+      "start": 66.64,
+      "end": 79.239,
+      "en": "correctly. And at background I split into chunks I will show you how to do that. But first I want",
+      "zh": "正確回答。程式在背後會先分塊，我稍後示範方法，但先"
+    },
+    {
+      "start": 79.239,
+      "end": 90.919,
+      "en": "to show you. I will answer correctly. Okay here mLenux 1 center missile weight manner",
+      "zh": "給各位看結果。應該會答對。好，這裡回答：「Mary Lennox 被送到英格蘭的 Misselthwaite Manor，"
+    },
+    {
+      "start": 90.919,
+      "end": 100.759,
+      "en": "in England where she would live with her uncle Mr. Archibald Kraywan. Here in this sentence",
+      "zh": "與叔叔 Archibald Craven 先生同住。」這個句子裡"
+    },
+    {
+      "start": 100.75999999999999,
+      "end": 112.96000000000001,
+      "en": "it didn't write there is no name of her uncle. But let me crack it. It's correct or not.",
+      "zh": "原本沒寫叔叔的名字。不過，讓我確認一下對不對。"
+    },
+    {
+      "start": 112.96000000000001,
+      "end": 130.719,
+      "en": "Okay you are going to your uncle. His name is Mr. Archibald Kraywan. Okay. In",
+      "zh": "好，這裡說：「你要去叔叔那裡，他叫 Archibald Craven 先生。」所以"
+    },
+    {
+      "start": 130.719,
+      "end": 143.599,
+      "en": "this chunks probably there is uncle's name here. So the answer is really quite good. But",
+      "zh": "這些區塊中應該也包含叔叔的名字，回答相當不錯。不過，"
+    },
+    {
+      "start": 143.599,
+      "end": 155.68,
+      "en": "maybe you think you can think this question was about first sentence right? So for AI for",
+      "zh": "各位也許會想，這個問題問的就是第一句，對吧？因此對 AI"
+    },
+    {
+      "start": 155.68,
+      "end": 163.52,
+      "en": "model easy to answer this question. Maybe you think you can think like that. But the problem is",
+      "zh": "模型而言，應該很容易回答，也許你會這樣想。不過問題在於"
+    },
+    {
+      "start": 163.52,
+      "end": 174.48,
+      "en": "here the size of the whole text. And let me show you. I will just change the text here long text.",
+      "zh": "整段文字的大小。我示範一下，先把這裡的輸入改成 long_text。"
+    },
+    {
+      "start": 175.76,
+      "end": 184.56,
+      "en": "Later I will explain in detail guys. But first I will show you why we need to use this chunks.",
+      "zh": "稍後再詳細解釋，先讓各位看看為什麼需要分塊。"
+    },
+    {
+      "start": 186.08,
+      "end": 198.879,
+      "en": "Actually here for this kind of problems using chunks is not better to use. It is we must use to",
+      "zh": "其實，對這種問題，分塊並不只是比較好的做法，而是必須使用，"
+    },
+    {
+      "start": 198.879,
+      "end": 208.879,
+      "en": "handle this kind of problems. Now we are asking this question just according to this text,",
+      "zh": "才能處理這類問題。現在改成只依據這整段文字"
+    },
+    {
+      "start": 208.879,
+      "end": 217.599,
+      "en": "whole text. And the answer here as you can see there is like unrelieved answer. The",
+      "zh": "來回答問題。各位可以看到，這裡的答案並不相關。"
+    },
+    {
+      "start": 217.599,
+      "end": 226.639,
+      "en": "product text is less agreement for project Gutenberg. It goes like this license copyright and",
+      "zh": "它說：「Project Gutenberg 的產品文字授權協議……」"
+    },
+    {
+      "start": 226.639,
+      "end": 237.439,
+      "en": "disclaimer. It goes like this because when I copy I just use control A and I copy this part also.",
+      "zh": "接著是授權、著作權及免責聲明，因為複製時我用了 Ctrl+A，連這一部分也一起複製了。"
+    },
+    {
+      "start": 238.24,
+      "end": 252.159,
+      "en": "Probably that license part somewhere here I'm not sure. So when the input solve large this kind of",
+      "zh": "授權文字大概就在這裡某處，我不確定。所以當輸入太大，這類"
+    },
+    {
+      "start": 252.159,
+      "end": 261.04,
+      "en": "models doesn't work well. But then we chunk and find similarity. We are just giving this three",
+      "zh": "模型就無法好好運作。但先分塊、計算相似度後，就只會交給模型這三段"
+    },
+    {
+      "start": 261.6,
+      "end": 275.28,
+      "en": "text. And we are giving the model this short text and s this question. And with this small input,",
+      "zh": "文字。我們提供較短文字，再問這個問題。輸入"
+    },
+    {
+      "start": 275.28,
+      "end": 285.04,
+      "en": "small size input, a long model works well. This is the logic. So I hope I make you accept we must",
+      "zh": "變小，大型語言模型就能正常運作。這就是邏輯，希望各位認同分塊是必須的，"
+    },
+    {
+      "start": 285.04,
+      "end": 294,
+      "en": "use chunks. Not better to use. Okay guys now let's look at the code.",
+      "zh": "不只是比較好的選擇。好，現在看程式碼。"
+    },
+    {
+      "start": 296.24,
+      "end": 305.6,
+      "en": "Here before we use this part, Olauma Lampchain from template and this text reader. Now I just",
+      "zh": "這部分之前用過 Ollama、LangChain、PromptTemplate 和文字分割器。現在只新增"
+    },
+    {
+      "start": 306.32,
+      "end": 314.16,
+      "en": "add space because we already download that model. So we don't need to use space CLI again.",
+      "zh": "spaCy，因為模型已經下載好，不必再使用 spacy.cli。"
+    },
+    {
+      "start": 314.96,
+      "end": 321.76,
+      "en": "Here we are loading the same model. And then title here. Okay we can change title but it's",
+      "zh": "這裡載入相同模型。接著是標題，標題可以改，但目前"
+    },
+    {
+      "start": 322.64,
+      "end": 330.4,
+      "en": "not important now. And here long text is text area. Pass your long text here. Hide 300.",
+      "zh": "不重要。long_text 是文字輸入區，提示是「在這裡貼上長文字」，height 設為三百。"
+    },
+    {
+      "start": 331.199,
+      "end": 338.399,
+      "en": "Here you can change the height of this text area. Here you can see it 300. You make it like 500 it",
+      "zh": "這裡可以改文字區的高度，目前是三百。改成五百，"
+    },
+    {
+      "start": 338.399,
+      "end": 346.079,
+      "en": "will be higher. And question another text area here and we have button answer button.",
+      "zh": "輸入區就會更高。question 是另一個文字輸入區，還有 Answer 按鈕。"
+    },
+    {
+      "start": 347.439,
+      "end": 355.199,
+      "en": "And then I mark down the length of the text here. You can see that in this text, in this story,",
+      "zh": "接著我用 markdown 顯示文字長度。各位可以看到，這個故事"
+    },
+    {
+      "start": 355.92,
+      "end": 360.8,
+      "en": "we have 147,000 characters.",
+      "zh": "有十四萬七千個字元。"
+    },
+    {
+      "start": 364.959,
+      "end": 373.36,
+      "en": "Okay and then if button if long text is true, we are defining model here and defining the template.",
+      "zh": "好，當 button 和 long_text 成立時，定義模型及範本。"
+    },
+    {
+      "start": 374.159,
+      "end": 379.039,
+      "en": "What's template here? You are a helpful assistant. Please answer the following question here.",
+      "zh": "範本是什麼？「你是一位樂於助人的助理，請回答以下問題。」"
+    },
+    {
+      "start": 380.56,
+      "end": 383.439,
+      "en": "Based on the below text and text here.",
+      "zh": "「根據下方文字作答」，再附上 text。"
+    },
+    {
+      "start": 386.159,
+      "end": 393.12,
+      "en": "We can make space here. And from templates is here we have two different variables here. Text",
+      "zh": "這裡可以空一行。PromptTemplate 有兩個不同變數，分別是 text"
+    },
+    {
+      "start": 393.12,
+      "end": 402.399,
+      "en": "and question. And then text reader. We are using this one chunk size 500 chunk over left 150.",
+      "zh": "和 question。文字分割器使用 chunk_size=500、chunk_overlap=150。"
+    },
+    {
+      "start": 403.12,
+      "end": 409.039,
+      "en": "Now you know how they are working so you can change them according to your project.",
+      "zh": "現在各位知道它們如何運作，可以依專案需求調整。"
+    },
+    {
+      "start": 409.68,
+      "end": 415.439,
+      "en": "And chunks here we are splitting them. And similarities we have an empty list.",
+      "zh": "在這裡切分成 chunks，再建立空的 similarities 串列。"
+    },
+    {
+      "start": 415.439,
+      "end": 421.84,
+      "en": "Actually we are doing the similar thing with this previous code. And then smooth score.",
+      "zh": "實際上，跟上一段程式碼做的事情類似。接著是相似度分數，"
+    },
+    {
+      "start": 422.64,
+      "end": 430.24,
+      "en": "Here we are finding similarities. And then we are adding the smooth score and this chunk.",
+      "zh": "這裡計算相似度，然後把分數和這個區塊加入串列。"
+    },
+    {
+      "start": 430.879,
+      "end": 438.48,
+      "en": "We are taking this chunk as a text by using page content before we use that.",
+      "zh": "文字區塊以 page_content 取出字串，之前已經用過。"
+    },
+    {
+      "start": 439.92,
+      "end": 445.68,
+      "en": "We are saving them as a tuple into a smooth list.",
+      "zh": "我們將它們以 tuple 的形式存進相似度串列。"
+    },
+    {
+      "start": 446.8,
+      "end": 454.96,
+      "en": "So when this loop finished we will have all the text with chunks and a smooth score in this list.",
+      "zh": "因此迴圈結束時，串列裡會有所有文字區塊及其相似度分數。"
+    },
+    {
+      "start": 456.08,
+      "end": 467.28,
+      "en": "Now we can reorder this list according to similarities. So reverse true here. And we know that",
+      "zh": "現在依相似度重新排序，這裡設 reverse=True，知道這樣"
+    },
+    {
+      "start": 468.239,
+      "end": 475.919,
+      "en": "it's ordered from high similarity to lowest similarity. And here the last part.",
+      "zh": "就會從最高的相似度排到最低。最後這個部分，"
+    },
+    {
+      "start": 477.759,
+      "end": 486.719,
+      "en": "3 it's the list guys. So if I use this one it means that I will just this will be a list again.",
+      "zh": "三，這是對串列取切片。使用這個寫法，結果仍然是串列，"
+    },
+    {
+      "start": 486.719,
+      "end": 497.199,
+      "en": "And I will take the first three items. If I make it 10 this will be a list which has",
+      "zh": "只會取前三個項目。如果改成十，就會取得"
+    },
+    {
+      "start": 497.519,
+      "end": 511.519,
+      "en": "the first 10 items. And 3 here means I will just use the most similar three chunks.",
+      "zh": "前十項。這裡設三，表示只使用最相似的三個文字區塊，"
+    },
+    {
+      "start": 511.519,
+      "end": 518.799,
+      "en": "Not others. Again according to your project you can increase it. For example if you want to",
+      "zh": "其餘不使用。同樣地，可以依專案需求增加。例如，希望"
+    },
+    {
+      "start": 519.679,
+      "end": 527.679,
+      "en": "ask like use more chunks just use 10. Okay but be careful if your chunk size is",
+      "zh": "使用更多區塊，就改成十。但要注意，如果 chunk_size"
+    },
+    {
+      "start": 528.799,
+      "end": 539.439,
+      "en": "higher larger. And if your chunk 20s is also higher. For example if you use like 2000 chunks",
+      "zh": "較大，區塊數量也很多，例如每塊兩千個字元，"
+    },
+    {
+      "start": 539.439,
+      "end": 548.559,
+      "en": "size and 10 or 20 the whole text will be longer again. So the model can't work very well.",
+      "zh": "再取十塊或二十塊，合起來的文字又會變長，模型就無法好好運作。"
+    },
+    {
+      "start": 548.639,
+      "end": 561.439,
+      "en": "In that station, that condition. Okay now we have ordered a list here and then we are taking",
+      "zh": "在那種情況下就是如此。好，這裡已有排序好的串列，接著取出"
+    },
+    {
+      "start": 561.439,
+      "end": 573.119,
+      "en": "score and sentence and empty. Thanks to we have here and here I am writing these sentences,",
+      "zh": "score 和 sentence，並準備空的 text。在這裡把這些句子，"
+    },
+    {
+      "start": 573.12,
+      "end": 584.639,
+      "en": "these chunks we can say. Here for example I use 3 and here I am seeing 3 chunks. These chunks",
+      "zh": "也可以說是文字區塊，顯示出來。例如，我設三，就看到三個區塊，它們"
+    },
+    {
+      "start": 584.639,
+      "end": 593.679,
+      "en": "are most similar to this question. And for example I should not want to go talking about so",
+      "zh": "和這個問題最相似。例如，這裡有「我不想去談……」"
+    },
+    {
+      "start": 593.759,
+      "end": 604.959,
+      "en": "that little Mary it goes like this. And all of them has Mary name and they are this is a",
+      "zh": "接著提到小 Mary 等內容，這些區塊都包含 Mary 的名字，這就是"
+    },
+    {
+      "start": 604.959,
+      "end": 616.639,
+      "en": "similarity. Okay after that in this loop I am adding these sentence into this text.",
+      "zh": "相似度的效果。接著在迴圈中，將句子加到 text。"
+    },
+    {
+      "start": 617.6,
+      "end": 626.24,
+      "en": "So when this loop finished I will have these best 3 chunks in one text. Then I am",
+      "zh": "迴圈結束時，就能把最相關的三個區塊合成一段文字。然後"
+    },
+    {
+      "start": 626.24,
+      "end": 636.08,
+      "en": "changing this model and from template we learned this before. And then to get the answer I am using",
+      "zh": "將模型與提示詞範本串接，這個之前學過。取得答案時使用"
+    },
+    {
+      "start": 636.16,
+      "end": 645.36,
+      "en": "chain run because I have two different variables here. I am using a dictionary text.",
+      "zh": "chain.run，因為這裡有兩個不同的變數，所以傳入一個字典。text"
+    },
+    {
+      "start": 646.639,
+      "end": 655.84,
+      "en": "Here the variable text will be text is one. Question will be question and question is",
+      "zh": "這個變數用這裡的 text，question 則使用 question，而 question 就在"
+    },
+    {
+      "start": 656.639,
+      "end": 668.8,
+      "en": "here. And answer will be answer of the LAMP. And here I am just creating subheader and markdown",
+      "zh": "這裡。answer 會是 LLM 的回答。接著建立子標題，再以 markdown"
+    },
+    {
+      "start": 668.8,
+      "end": 679.519,
+      "en": "answer. Here we have subheader and answer. So now we are just using text and run",
+      "zh": "顯示 answer。這裡就有子標題與答案。現在改回使用 text，並執行"
+    },
+    {
+      "start": 679.84,
+      "end": 690.079,
+      "en": "to code. So now we expect proper answer.",
+      "zh": "程式，應該就能得到正確答案。"
+    },
+    {
+      "start": 690.08,
+      "end": 718.879,
+      "en": "And also it answered correctly again. If you increase this chunk size",
+      "zh": "它又答對了。如果增加 chunk_size，"
+    },
+    {
+      "start": 720.08,
+      "end": 732.32,
+      "en": "it will take shorter time because I use chunk size 500 and here you can see like for 500 we will",
+      "zh": "花的時間會較短。因為我設五百，各位可以看到，這樣可能會有"
+    },
+    {
+      "start": 732.32,
+      "end": 740.72,
+      "en": "have around 1000 chunks. And because of that just finding the similarity between 1000 chunks",
+      "zh": "大約一千個文字區塊，所以光計算一千塊的相似度"
+    },
+    {
+      "start": 740.72,
+      "end": 748.24,
+      "en": "will take around 10 seconds. I showed you before. And after that model also takes time to answer",
+      "zh": "就要大約十秒，之前示範過。接著模型回答"
+    },
+    {
+      "start": 748.24,
+      "end": 759.36,
+      "en": "the question. But if you increase from 502 like 1000 it will take shorter time because you will",
+      "zh": "問題也要時間。但若把五百增加到一千，耗時就會較短，因為"
+    },
+    {
+      "start": 759.36,
+      "end": 770.399,
+      "en": "have around 500 chunks. Let's see if we get correct answer.",
+      "zh": "大約只剩五百個區塊。看看是否仍能答對。"
+    },
+    {
+      "start": 771.199,
+      "end": 781.759,
+      "en": "I send to your share specific event to your share which is state.",
+      "zh": "回答說她被送到約克郡，確切地說，是約克郡的一處莊園。"
+    },
+    {
+      "start": 783.679,
+      "end": 790.24,
+      "en": "Okay your share specifically you want to evaluate manner your share.",
+      "zh": "好，具體來說是位於約克郡的 Misselthwaite Manor。"
+    },
+    {
+      "start": 791.12,
+      "end": 797.039,
+      "en": "Yeah the answer is correct. So let's ask this question who is",
+      "zh": "對，答案正確。我們再問：「誰是"
+    },
+    {
+      "start": 801.759,
+      "end": 807.44,
+      "en": "Mr. Archivalk K1. So we know that he is Mary's uncle.",
+      "zh": "Archibald Craven 先生？」我們知道他是 Mary 的叔叔。"
+    },
+    {
+      "start": 820.24,
+      "end": 824.56,
+      "en": "YK at 시간. affect my share.",
+      "zh": "〔此處原字幕混雜其他文字，語意不明。〕"
+    },
+    {
+      "start": 824.56,
+      "end": 827.519,
+      "en": "صich ok.",
+      "zh": "〔此處原字幕無法清楚辨識。〕"
+    },
+    {
+      "start": 828.48,
+      "end": 835.68,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 842.96,
+      "end": 846.159,
+      "en": "running.",
+      "zh": "正在執行。"
+    },
+    {
+      "start": 846.159,
+      "end": 856.199,
+      "en": "Okay guys we get answer Let's see Fantastic this Dr. Kroen's name. He's not report doctor professional",
+      "zh": "好，取得回答了，來看看。太好了，這裡提到 Craven 的名字，後面關於 doctor 的原字幕不清楚。"
+    },
+    {
+      "start": 859.319,
+      "end": 871.279,
+      "en": "Kroen Okay, it's a short answer Well, I hope you understand the logic guys. Oh, you can improve this project according to your need",
+      "zh": "好，這是個簡短回答。希望各位理解這個邏輯，也能依需求改善專案。"
+    },
+    {
+      "start": 872.439,
+      "end": 879.68,
+      "en": "For example Actually, I don't want to do this because it's kind of wasting your time",
+      "zh": "例如，其實我不想再示範一次，因為有點浪費各位時間，"
+    },
+    {
+      "start": 881.12,
+      "end": 886.36,
+      "en": "For example before we learned that like while cheating PDF",
+      "zh": "之前我們學過與 PDF 對話，"
+    },
+    {
+      "start": 888.32,
+      "end": 898.12,
+      "en": "In that project we learned that how can we upload PDF and How can we Commodity PDF into text file?",
+      "zh": "在那個專案中，學過如何上傳 PDF，以及如何把 PDF 轉成文字檔。"
+    },
+    {
+      "start": 898.92,
+      "end": 907.56,
+      "en": "So you just copy text that quote from there So you can just when you upload a",
+      "zh": "所以只要從那裡複製相關程式碼。如此一來，當你上傳"
+    },
+    {
+      "start": 908.52,
+      "end": 916.64,
+      "en": "PDF which has story you can In this way you will ask this question and",
+      "zh": "包含故事的 PDF，就可以用這種方式提問，"
+    },
+    {
+      "start": 919.08,
+      "end": 925.52,
+      "en": "The model will chunk all the text in that PDF and answer your question according to PDF",
+      "zh": "模型會將 PDF 裡的文字分塊，並依據 PDF 回答。"
+    },
+    {
+      "start": 925.56,
+      "end": 937.56,
+      "en": "So if I do that I will just repeat the same code, but you can just take that code From there and you you you can do it by yourself easily",
+      "zh": "如果我再做一次，就是重複相同程式碼；各位從之前的專案取用，就能輕鬆自行完成。"
+    },
+    {
+      "start": 938.04,
+      "end": 941.4,
+      "en": "So in the next video probably we can start a new",
+      "zh": "下一支影片，也許我們可以開始另一個"
+    },
+    {
+      "start": 943.56,
+      "end": 952.28,
+      "en": "The difference project for example taking node project can be so we will have another like with Python",
+      "zh": "不同的專案，例如筆記專案，用 Python"
+    },
+    {
+      "start": 953.56,
+      "end": 964.919,
+      "en": "We will do kind of Taking notes app and Then we will ask you question in the same logic in same way and",
+      "zh": "做一個筆記應用程式。然後用相同邏輯、相同方法提問，"
+    },
+    {
+      "start": 965.799,
+      "end": 974.319,
+      "en": "our the module will answer first find the closest most similar",
+      "zh": "模型會先找出最接近、最相似的"
+    },
+    {
+      "start": 974.319,
+      "end": 979.079,
+      "en": "Text and answer according answer the question according to those parts",
+      "zh": "文字，再根據那些部分回答問題。"
+    },
+    {
+      "start": 980.159,
+      "end": 991.879,
+      "en": "Okay guys if you have any idea or projects for this course you can tell me if I have time I will add middle projects in this course and I will keep improving",
+      "zh": "如果各位有想在課程中加入的構想或專案，可以告訴我。有時間我會加入更多專案，持續改善"
+    },
+    {
+      "start": 993.039,
+      "end": 998.919,
+      "en": "Discourse by adding different projects Okay, see you in the next video bye bye",
+      "zh": "這門課，增加不同的實作。好，下支影片見，拜拜。"
+    }
+  ]
+}

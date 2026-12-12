@@ -1,0 +1,721 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45179967",
+  "title": "11 Separate a video into frames",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5b225808461c0ae46415b80f77bb3545435196dcf6ac81644bf5c48704474b22",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.879,
+      "en": "Hello guys, welcome again in the previous video we learned how can we describe an image.",
+      "zh": "大家好，歡迎回來。上一支影片學會了如何描述圖片。"
+    },
+    {
+      "start": 7.879,
+      "end": 11.64,
+      "en": "Now I want to make a better project.",
+      "zh": "現在想做一個更進階的專案。"
+    },
+    {
+      "start": 11.64,
+      "end": 15.88,
+      "en": "Can we make the model describe a video?",
+      "zh": "能不能請模型描述影片呢？"
+    },
+    {
+      "start": 15.88,
+      "end": 24.76,
+      "en": "As I know for now just Google's Gemini can describe a video you can ask some questions about video.",
+      "zh": "就我目前所知，Google 的 Gemini 能描述影片，也能讓你針對影片提問。"
+    },
+    {
+      "start": 25.32,
+      "end": 32.76,
+      "en": "We will try to do similar projects for free because we are using free models.",
+      "zh": "我們會試著做類似的專案，而且使用免費模型，所以不需要付費。"
+    },
+    {
+      "start": 32.76,
+      "end": 35,
+      "en": "Now we need to understand that.",
+      "zh": "先來了解其中的原理。"
+    },
+    {
+      "start": 35,
+      "end": 38,
+      "en": "Okay, first let me show you the video.",
+      "zh": "我先給你看這支影片。"
+    },
+    {
+      "start": 38,
+      "end": 42.84,
+      "en": "Let's say shorts and it's about cooking.",
+      "zh": "這是一支關於烹飪的短影片。"
+    },
+    {
+      "start": 42.84,
+      "end": 49.84,
+      "en": "Right to final we want to model describe how it's preparing the food.",
+      "zh": "最後我們希望模型能描述食物是如何準備的。"
+    },
+    {
+      "start": 49.84,
+      "end": 58.359,
+      "en": "Okay, it's about one minute.",
+      "zh": "影片長度大約一分鐘。"
+    },
+    {
+      "start": 58.359,
+      "end": 64.159,
+      "en": "Yeah, 56 seconds video.",
+      "zh": "對，是 56 秒。"
+    },
+    {
+      "start": 64.159,
+      "end": 69.76,
+      "en": "And we want it to describe what's going on in this video.",
+      "zh": "我們希望模型說明影片中正在發生什麼事。"
+    },
+    {
+      "start": 70.76,
+      "end": 79.76,
+      "en": "First we know that video consists with heads frames.",
+      "zh": "首先，影片是由許多影格組成的。"
+    },
+    {
+      "start": 79.76,
+      "end": 83.76,
+      "en": "For example I don't know what is the FPS of this video.",
+      "zh": "例如，我不知道這支影片的 FPS 是多少。"
+    },
+    {
+      "start": 83.76,
+      "end": 92.47999999999999,
+      "en": "But generally we know that in one second we have 60 frames per second.",
+      "zh": "不過，假設每秒有 60 個影格。"
+    },
+    {
+      "start": 93.47999999999999,
+      "end": 102.47999999999999,
+      "en": "If it is like 60, 56 seconds we will have 60 multiplied with 56 frames.",
+      "zh": "如果是 60 FPS、長度 56 秒，總共就有 60 乘以 56 個影格。"
+    },
+    {
+      "start": 102.47999999999999,
+      "end": 106.35900000000001,
+      "en": "But we don't need to use all frames.",
+      "zh": "但我們不需要使用全部影格。"
+    },
+    {
+      "start": 106.35900000000001,
+      "end": 110.24000000000001,
+      "en": "We can call one frame is one image.",
+      "zh": "可以把每個影格視為一張圖片。"
+    },
+    {
+      "start": 110.24000000000001,
+      "end": 122.439,
+      "en": "So if we extract frames from this video and we will make the model describe each frame",
+      "zh": "所以先從影片擷取影格，再請模型逐張描述。"
+    },
+    {
+      "start": 122.439,
+      "end": 128.439,
+      "en": "for example we will take one frame per two seconds.",
+      "zh": "例如，每兩秒取出一個影格。"
+    },
+    {
+      "start": 128.439,
+      "end": 132.039,
+      "en": "For example at the beginning we will take this frame.",
+      "zh": "一開始先擷取這一張。"
+    },
+    {
+      "start": 132.039,
+      "end": 145.159,
+      "en": "So when it is second to second to second later we will take another frame and then we",
+      "zh": "等到兩秒後，再擷取下一張，接著"
+    },
+    {
+      "start": 145.159,
+      "end": 148.28,
+      "en": "will keep them in a list.",
+      "zh": "把它們保存在一個串列中。"
+    },
+    {
+      "start": 148.28,
+      "end": 153,
+      "en": "And we will make the model describe each of them.",
+      "zh": "然後請模型逐張描述。"
+    },
+    {
+      "start": 153,
+      "end": 159.359,
+      "en": "For example if we have like 30 frames and we will make the describe like first frame,",
+      "zh": "例如有大約 30 張，我們請它依序描述第一張、"
+    },
+    {
+      "start": 159.359,
+      "end": 167.96,
+      "en": "second frame and third frame it goes like this and we will now we will have the description of all those frames.",
+      "zh": "第二張、第三張，依此類推，最後就有所有影格的描述。"
+    },
+    {
+      "start": 167.96,
+      "end": 176,
+      "en": "And we can use that Lama 2.1 to summary all these frames.",
+      "zh": "接著可以用 Llama 3.1 彙整這些影格描述。"
+    },
+    {
+      "start": 176,
+      "end": 178.4,
+      "en": "And we just give an explanation.",
+      "zh": "只要再提供一段指示："
+    },
+    {
+      "start": 178.4,
+      "end": 180.439,
+      "en": "These are the frames of a video.",
+      "zh": "「這些是某支影片的各個影格，"
+    },
+    {
+      "start": 180.439,
+      "end": 186.719,
+      "en": "I want you to describe what is going on in this video like this.",
+      "zh": "請描述這支影片中發生了什麼事。」"
+    },
+    {
+      "start": 186.719,
+      "end": 195.92,
+      "en": "And then that model gives us a like brief description and that description will be description of the video.",
+      "zh": "模型就會給出簡短說明，而這段說明就是整支影片的描述。"
+    },
+    {
+      "start": 195.92,
+      "end": 196.92000000000002,
+      "en": "This is the logic.",
+      "zh": "邏輯就是如此。"
+    },
+    {
+      "start": 197.399,
+      "end": 206.359,
+      "en": "So in this video let's learn how can we separate a video into frames.",
+      "zh": "所以這支影片先來學習如何把影片拆成影格。"
+    },
+    {
+      "start": 206.359,
+      "end": 208.56,
+      "en": "And I already did that.",
+      "zh": "我已經完成這一步了。"
+    },
+    {
+      "start": 208.56,
+      "end": 211.319,
+      "en": "Sorry here.",
+      "zh": "不好意思，看這裡。"
+    },
+    {
+      "start": 211.319,
+      "end": 215.599,
+      "en": "For example the first frame is this one.",
+      "zh": "例如這是第一個影格，"
+    },
+    {
+      "start": 215.599,
+      "end": 221.359,
+      "en": "The second frame is this one.",
+      "zh": "這是第二個影格，"
+    },
+    {
+      "start": 221.359,
+      "end": 223.959,
+      "en": "And frame is this one.",
+      "zh": "還有這一張。"
+    },
+    {
+      "start": 223.96,
+      "end": 227.4,
+      "en": "Let's see the code.",
+      "zh": "來看看程式碼。"
+    },
+    {
+      "start": 227.4,
+      "end": 231.8,
+      "en": "This is what we are using and known as OS here.",
+      "zh": "這裡使用的程式庫包括 os，"
+    },
+    {
+      "start": 231.8,
+      "end": 239.8,
+      "en": "And we will use CV2 and it is guys if you didn't use before you need to install it.",
+      "zh": "以及 cv2。如果以前沒有用過，需要先安裝。"
+    },
+    {
+      "start": 239.8,
+      "end": 243.4,
+      "en": "Peep install open CV Python.",
+      "zh": "執行 pip install opencv-python。"
+    },
+    {
+      "start": 243.4,
+      "end": 250.439,
+      "en": "Just keep install open CV Python later you can use CV2 library.",
+      "zh": "安裝 opencv-python 後，就能使用 cv2 程式庫。"
+    },
+    {
+      "start": 250.439,
+      "end": 256.639,
+      "en": "Then we are defining a function here video to frames and we will give video pads.",
+      "zh": "接著定義 video_to_frames 函式，傳入 video_path。"
+    },
+    {
+      "start": 256.639,
+      "end": 262,
+      "en": "Here the video name of the video is video mp4.",
+      "zh": "這裡的影片檔名是 video.mp4。"
+    },
+    {
+      "start": 262,
+      "end": 265.36,
+      "en": "And what's going on in this function.",
+      "zh": "那函式裡會發生什麼事？"
+    },
+    {
+      "start": 265.36,
+      "end": 266.36,
+      "en": "Open the video file.",
+      "zh": "首先開啟影片檔。"
+    },
+    {
+      "start": 266.36,
+      "end": 274.879,
+      "en": "First we will open this file video with this library here.",
+      "zh": "用這個程式庫來開啟影片。"
+    },
+    {
+      "start": 274.879,
+      "end": 278.879,
+      "en": "Then check if the video was open successfully.",
+      "zh": "再確認影片是否成功開啟。"
+    },
+    {
+      "start": 278.879,
+      "end": 280.519,
+      "en": "We are checking here.",
+      "zh": "這裡進行檢查。"
+    },
+    {
+      "start": 280.519,
+      "end": 284.159,
+      "en": "Then we are getting FPS.",
+      "zh": "接著取得 FPS。"
+    },
+    {
+      "start": 284.159,
+      "end": 287.639,
+      "en": "Here FPS is frame per second.",
+      "zh": "FPS 就是每秒的影格數。"
+    },
+    {
+      "start": 287.639,
+      "end": 290.159,
+      "en": "It's also here also you can see that.",
+      "zh": "這裡也能看到這個值。"
+    },
+    {
+      "start": 290.159,
+      "end": 298.6,
+      "en": "And then frame interval int here mp2 is 2 seconds.",
+      "zh": "接著計算整數的 frame_interval；這裡乘以 2，代表每兩秒一次。"
+    },
+    {
+      "start": 298.6,
+      "end": 308.68,
+      "en": "For example in your project if you want to take frames per 1 second you can just change it to 1.",
+      "zh": "例如你的專案想每秒取一張，就把這裡改成 1。"
+    },
+    {
+      "start": 308.68,
+      "end": 318.92,
+      "en": "So if you are working with larger videos and maybe you want to take frames from 10 seconds",
+      "zh": "如果處理較長的影片，想每十秒擷取一次，"
+    },
+    {
+      "start": 318.92,
+      "end": 321.24,
+      "en": "and you just type here 10.",
+      "zh": "就在這裡填入 10。"
+    },
+    {
+      "start": 321.24,
+      "end": 325.68,
+      "en": "So you will take the frames from 10 seconds.",
+      "zh": "這樣就會每十秒取一個影格。"
+    },
+    {
+      "start": 325.68,
+      "end": 335.48,
+      "en": "And here frame count we will have how many frames we have.",
+      "zh": "frame_count 用來記錄讀取了多少個影格。"
+    },
+    {
+      "start": 335.48,
+      "end": 345.2,
+      "en": "With frame count we will increase it in while true loop here and save frame count 0 also.",
+      "zh": "在 while True 迴圈中會持續增加；另外將 saved_frame_count 初始化為 0。"
+    },
+    {
+      "start": 345.2,
+      "end": 350.6,
+      "en": "And while true we are getting red and frame here.",
+      "zh": "while True 裡會取得 ret 與 frame。"
+    },
+    {
+      "start": 350.6,
+      "end": 354.48,
+      "en": "Read the frame from the video.",
+      "zh": "也就是從影片讀取一個影格。"
+    },
+    {
+      "start": 354.48,
+      "end": 359.92,
+      "en": "And if the frame was not read successfully we will break the loop.",
+      "zh": "如果影格沒有成功讀取，就離開迴圈。"
+    },
+    {
+      "start": 359.92,
+      "end": 364.24,
+      "en": "And in this way we don't have an error.",
+      "zh": "如此便不會繼續造成錯誤。"
+    },
+    {
+      "start": 364.24,
+      "end": 367.96,
+      "en": "And save the frame if it matched the interval.",
+      "zh": "接著只有符合間隔的影格才保存。"
+    },
+    {
+      "start": 367.96,
+      "end": 370.96,
+      "en": "And here we need to save these frames.",
+      "zh": "我們需要把這些影格存成檔案，"
+    },
+    {
+      "start": 370.96,
+      "end": 378.48,
+      "en": "In this way we can make the model describe this image.",
+      "zh": "才能讓模型描述圖片。"
+    },
+    {
+      "start": 378.48,
+      "end": 386.96,
+      "en": "Otherwise if you don't save it you can't give those frames into model.",
+      "zh": "否則，如果沒有保存，就無法把影格交給這裡使用的模型。"
+    },
+    {
+      "start": 386.959,
+      "end": 395.519,
+      "en": "And here if frame count here percentage makes the frame interval.",
+      "zh": "這裡對 frame_count 和 frame_interval 做餘數運算。"
+    },
+    {
+      "start": 395.519,
+      "end": 406.359,
+      "en": "For example if this number like 12 and if it is 10 the result will be 2.",
+      "zh": "例如這個數字是 12，另一個是 10，結果就會是 2。"
+    },
+    {
+      "start": 406.359,
+      "end": 416.759,
+      "en": "So while we are using that here we are making sure that frame we take for 2 seconds.",
+      "zh": "使用這個判斷，是為了確保每兩秒取一張。"
+    },
+    {
+      "start": 416.759,
+      "end": 423.879,
+      "en": "For example that frame count is increasing in while true these are all frames.",
+      "zh": "例如 frame_count 在 while True 裡持續增加，計算所有讀取的影格。"
+    },
+    {
+      "start": 423.879,
+      "end": 428.039,
+      "en": "We have many frames here but we don't want all of them.",
+      "zh": "影格有很多，但我們不想全部保存。"
+    },
+    {
+      "start": 428.039,
+      "end": 431.24,
+      "en": "We want per 2 seconds.",
+      "zh": "只想每兩秒取一張。"
+    },
+    {
+      "start": 431.24,
+      "end": 438.639,
+      "en": "For example the first frame will be 0 seconds at the beginning and the second frame will",
+      "zh": "第一張是在開始時，也就是第 0 秒，下一張則會是"
+    },
+    {
+      "start": 438.639,
+      "end": 446.279,
+      "en": "be like 100 20 if FPS is 6.",
+      "zh": "第 120 個影格；這裡原字幕的 FPS 數值辨識不一致。"
+    },
+    {
+      "start": 446.279,
+      "end": 450.759,
+      "en": "For other frames we don't want to save them.",
+      "zh": "其他影格就不保存。"
+    },
+    {
+      "start": 450.759,
+      "end": 461.399,
+      "en": "So here frame interval FPS if it is FPS 60 now frame interval is 120.",
+      "zh": "所以這裡若 FPS 是 60，frame_interval 就是 120。"
+    },
+    {
+      "start": 461.399,
+      "end": 471.119,
+      "en": "And at the beginning frame count when frame count is 0 and 120 will be also 0 so we will",
+      "zh": "一開始 frame_count 為 0，對 120 取餘數也是 0，因此會"
+    },
+    {
+      "start": 471.119,
+      "end": 473.159,
+      "en": "take the first frame.",
+      "zh": "保存第一個影格。"
+    },
+    {
+      "start": 473.15999999999997,
+      "end": 480.08,
+      "en": "Then from the first frame to 120 frame we don't take others.",
+      "zh": "之後到第 120 個影格之前，都不取其他影格。"
+    },
+    {
+      "start": 480.08,
+      "end": 486.48,
+      "en": "We don't save other frames but we also as extract those frames.",
+      "zh": "這些影格仍然會讀取出來，只是不存檔。"
+    },
+    {
+      "start": 486.48,
+      "end": 492.28,
+      "en": "Then when it is 120 we are taking we are saving that frame also.",
+      "zh": "當計數到 120 時，再保存那一張。"
+    },
+    {
+      "start": 492.28,
+      "end": 497.92,
+      "en": "After that we will we keep accepting these frames.",
+      "zh": "接著繼續讀取影格。"
+    },
+    {
+      "start": 497.92,
+      "end": 505.08,
+      "en": "And when the next frame is 240 frame also we are saving that.",
+      "zh": "下一次到第 240 個影格時，也會保存。"
+    },
+    {
+      "start": 505.08,
+      "end": 515.519,
+      "en": "In this way we achieved saving like frames which we want to save not all frames.",
+      "zh": "如此就能只保存需要的影格，而不是全部保存。"
+    },
+    {
+      "start": 515.519,
+      "end": 516.519,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 516.519,
+      "end": 524.68,
+      "en": "So constructor file name here we are taking the file name of frame.",
+      "zh": "接著組合檔名，建立影格檔案的名稱。"
+    },
+    {
+      "start": 525.399,
+      "end": 533.519,
+      "en": "For if it is the first frame we will save it 0 as you can see here frame 0.",
+      "zh": "如果是第一張，就會用 0 作編號，像這裡的 frame_0。"
+    },
+    {
+      "start": 533.519,
+      "end": 542.239,
+      "en": "GPG is the name of the file and then we will save the frame as a GPG file.",
+      "zh": "副檔名是 jpg，接著把影格存成 JPG 檔。"
+    },
+    {
+      "start": 542.239,
+      "end": 548.679,
+      "en": "With this code we are saving it and we are printing as you can see saved file name.",
+      "zh": "這段程式碼會保存，並印出 Saved 與檔名。"
+    },
+    {
+      "start": 548.679,
+      "end": 553.599,
+      "en": "So save frame 0 GPG file GPG file.",
+      "zh": "例如保存 frame_0.jpg。"
+    },
+    {
+      "start": 553.6,
+      "end": 558.36,
+      "en": "And then save frame count we are adding 1.",
+      "zh": "接著將 saved_frame_count 加 1。"
+    },
+    {
+      "start": 558.36,
+      "end": 562.84,
+      "en": "At the end we are printing also save frame count 29.",
+      "zh": "最後也會印出已保存的影格數，這裡是 29。"
+    },
+    {
+      "start": 562.84,
+      "end": 569.92,
+      "en": "So in this video we have saved 29 frames.",
+      "zh": "所以這支影片我們保存了 29 張影格。"
+    },
+    {
+      "start": 569.92,
+      "end": 577.12,
+      "en": "After that we are increasing frame count here in this while loop.",
+      "zh": "另外在 while 迴圈中，也會增加 frame_count。"
+    },
+    {
+      "start": 577.12,
+      "end": 587.12,
+      "en": "And let's see I want to print this frame count.",
+      "zh": "我想把 frame_count 印出來看看。"
+    },
+    {
+      "start": 590.12,
+      "end": 597.84,
+      "en": "Okay let's print it outside of the while loop.",
+      "zh": "好，把它放在 while 迴圈外輸出。"
+    },
+    {
+      "start": 597.84,
+      "end": 600.84,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 600.84,
+      "end": 604.759,
+      "en": "Let's see how many frames we have.",
+      "zh": "來看看總共有多少個影格。"
+    },
+    {
+      "start": 604.759,
+      "end": 615.559,
+      "en": "Here as you can see the total frames are 1,702 frames we have in that video.",
+      "zh": "如你所見，這支影片總共有 1,702 個影格。"
+    },
+    {
+      "start": 615.559,
+      "end": 618.84,
+      "en": "But we just saved 29 frames.",
+      "zh": "但我們只保存了 29 張。"
+    },
+    {
+      "start": 623.08,
+      "end": 627.48,
+      "en": "Okay let's then we are saving them.",
+      "zh": "好，接著完成存檔後，"
+    },
+    {
+      "start": 627.48,
+      "end": 633.84,
+      "en": "Here released video capture object with this code and then total frames saved.",
+      "zh": "用這段程式碼釋放 VideoCapture 物件，再顯示保存的影格總數。"
+    },
+    {
+      "start": 633.92,
+      "end": 641.6,
+      "en": "We are printing saved frame count from here we are increased in this if condition.",
+      "zh": "這裡輸出的是 saved_frame_count，之前是在這個 if 條件中累加。"
+    },
+    {
+      "start": 641.6,
+      "end": 647.759,
+      "en": "And here we are defining video pads and we are calling this function video to frame.",
+      "zh": "最後指定 video_path，呼叫 video_to_frames"
+    },
+    {
+      "start": 647.759,
+      "end": 654.56,
+      "en": "Frame function and giving this video pads that.",
+      "zh": "函式，並把這個影片路徑傳進去。"
+    },
+    {
+      "start": 654.56,
+      "end": 658.44,
+      "en": "And then in that function we are already saving them.",
+      "zh": "函式中已經負責保存影格。"
+    },
+    {
+      "start": 658.44,
+      "end": 668.28,
+      "en": "And in this open form folder let me show you again here we have all these frames as a",
+      "zh": "在這個專案資料夾裡，我再示範一次，可以看到所有影格都存成"
+    },
+    {
+      "start": 668.28,
+      "end": 670.08,
+      "en": "GPG file.",
+      "zh": "JPG 檔。"
+    },
+    {
+      "start": 670.08,
+      "end": 679.52,
+      "en": "But in the next video I will show you actually now if you want you also can do it by yourself.",
+      "zh": "下一支影片會繼續示範，不過現在你也可以先自己試試。"
+    },
+    {
+      "start": 679.52,
+      "end": 685,
+      "en": "Actually I want you to force yourself without watching the next video.",
+      "zh": "其實我希望你在看下一支影片之前，先挑戰自己，"
+    },
+    {
+      "start": 685,
+      "end": 690.24,
+      "en": "How can you use these frames to describe a video?",
+      "zh": "想想要如何用這些影格描述影片。"
+    },
+    {
+      "start": 690.24,
+      "end": 694.84,
+      "en": "Later you can watch the next video I will show you how to do that.",
+      "zh": "之後再看下一支影片，我會示範做法。"
+    },
+    {
+      "start": 694.84,
+      "end": 701,
+      "en": "But we will use these GPG files first make the model describe each of them one by one.",
+      "zh": "先用這些 JPG 檔，請模型逐張描述，"
+    },
+    {
+      "start": 701,
+      "end": 707,
+      "en": "Then we will use all the descriptions to describe the total the whole video.",
+      "zh": "再使用所有描述，整理成整支影片的說明。"
+    },
+    {
+      "start": 707,
+      "end": 711.32,
+      "en": "Okay guys if you have any questions please ask me see you in the next video.",
+      "zh": "好，各位，有任何問題請向我提問，我們下支影片見。"
+    },
+    {
+      "start": 711.32,
+      "end": 711.679,
+      "en": "Bye bye.",
+      "zh": "再見。"
+    }
+  ]
+}

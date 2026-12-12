@@ -14,6 +14,7 @@
 | [AI Document Intelligence: RAG, Agents & ML Data](courses/7190737/) | 91 | 4595 | [字幕包](https://github.com/weber87na/udemy-subs-ai/releases/download/course-7190737-v1.0.0/course-7190737-zh-Hant-v1.0.0.zip) |
 | [AI Influencer: Build a Social Media Brand](courses/5705906/) | 40 | 2977 | [字幕包](https://github.com/weber87na/udemy-subs-ai/releases/download/course-5705906-v1.0.0/course-5705906-zh-Hant-v1.0.0.zip) |
 | [The Complete Prompt Engineering for AI Bootcamp (2026)](courses/5238734/) | 198 | 15173 | [字幕包](https://github.com/weber87na/udemy-subs-ai/releases/download/course-5238734-v1.0.0/course-5238734-zh-Hant-v1.0.0.zip) |
+| [Ollama & Local LLMs: Fine-Tune, Deploy, Build Python AI Apps](courses/6111783/) | 60 | 8001 | [字幕包](https://github.com/weber87na/udemy-subs-ai/releases/download/course-6111783-v1.0.0/course-6111783-zh-Hant-v1.0.0.zip) |
 
 來源JSON位於courses/<courseId>/lectures，course.json記錄各檔SHA256與全課完整性。ZIP是Releases資產，不納入Git。
 

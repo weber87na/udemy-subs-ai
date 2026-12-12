@@ -1,0 +1,661 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55550991",
+  "title": "55 Cite the existing file, add image in the chat, go back to previous code.",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b59597a55a61035f48a3890bdc4c7b850905c1aa8773447f40b3497dd223db0d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.94,
+      "en": "Hello guys, welcome again. In this video, let's see another feature. We can",
+      "zh": "大家好，歡迎回來。這支影片來看另一項功能，我們可以"
+    },
+    {
+      "start": 5.94,
+      "end": 14.679,
+      "en": "size another Python file in the text area here in the chat. Let me show you.",
+      "zh": "在對話文字區引用其他 Python 檔案，示範一下。"
+    },
+    {
+      "start": 14.679,
+      "end": 25.4,
+      "en": "For example, we have a new Python file right here. We have a working snake game and so let's go to one.py. Here also we have but let's clear this",
+      "zh": "例如這裡的 new Python 檔案有能運作的貪食蛇。切到 1.py，這裡也有內容，但先清空。"
+    },
+    {
+      "start": 25.399,
+      "end": 32.719,
+      "en": "one. Before we created this snake game just using this similar",
+      "zh": "先前這個貪食蛇是用相似的"
+    },
+    {
+      "start": 32.719,
+      "end": 40.219,
+      "en": "simple, simple, simple, but now let's close it. All this planning of",
+      "zh": "簡單提示詞製作的。現在先關掉全部功能，這些規劃、"
+    },
+    {
+      "start": 40.219,
+      "end": 48.459,
+      "en": "web search of and everything is off right off guys here. Why? And so let's",
+      "zh": "網路搜尋等都關掉。對，都關掉。"
+    },
+    {
+      "start": 48.459,
+      "end": 53.84,
+      "en": "clear this chat also and to renew.",
+      "zh": "也清除聊天紀錄，再重新整理。"
+    },
+    {
+      "start": 56.32,
+      "end": 66.06,
+      "en": "Now when we can use this tool, you have one project guys but later you will",
+      "zh": "什麼時候會用到這項功能？你已經有一個專案，之後要"
+    },
+    {
+      "start": 66.06,
+      "end": 75.039,
+      "en": "do a very similar project or you will merge. For example, in the next project",
+      "zh": "製作很相似的專案，或者需要合併。例如下一個"
+    },
+    {
+      "start": 75.039,
+      "end": 82.519,
+      "en": "which will be useful for me, I will use this strategy guys. For example, in your",
+      "zh": "對我很實用的專案，就會使用這個策略。假設你的"
+    },
+    {
+      "start": 82.519,
+      "end": 93.679,
+      "en": "projects you need to achieve two main tasks. But you want to create the",
+      "zh": "專案需要完成兩項主要任務，但一開始就想把兩項任務的"
+    },
+    {
+      "start": 93.679,
+      "end": 101.12,
+      "en": "tasks, the codes for those tasks in the same file at the beginning. First you are",
+      "zh": "程式碼都寫在同一個檔案裡，不如先"
+    },
+    {
+      "start": 101.12,
+      "end": 108.35900000000001,
+      "en": "creating one file for one task and one file for one task and later you merge it.",
+      "zh": "替每個任務各建立一個檔案，之後再合併。"
+    },
+    {
+      "start": 108.87899999999999,
+      "end": 115.5,
+      "en": "This kind of in this kind of station guys, you can use this feature just we",
+      "zh": "遇到這類情況，就可以使用這個功能。"
+    },
+    {
+      "start": 115.5,
+      "end": 121.76,
+      "en": "want to create a snake game right. But before we have already a snake game just",
+      "zh": "現在想做貪食蛇，但之前在"
+    },
+    {
+      "start": 121.76,
+      "end": 134.639,
+      "en": "new.py. Let's use a prompt like create a snake game. I will add a prompt like",
+      "zh": "new.py 裡已經做過。提示詞先寫「建立貪食蛇」，再補上"
+    },
+    {
+      "start": 135.159,
+      "end": 146.039,
+      "en": "we did in and new.py. Here guys we just need to use and sign before the file.",
+      "zh": "「像在 &new.py 裡做過的那樣」。檔案前面加上 & 符號即可。"
+    },
+    {
+      "start": 146.039,
+      "end": 151.839,
+      "en": "So the ground it will understand this is the Python file it needs to research.",
+      "zh": "背景就會知道，這是需要參考的 Python 檔案。"
+    },
+    {
+      "start": 151.839,
+      "end": 162.359,
+      "en": "So when we do this, we will also give the prompt the code in that Python file and",
+      "zh": "這樣也會把該 Python 檔案的程式碼加入提示詞，"
+    },
+    {
+      "start": 162.36,
+      "end": 165.96,
+      "en": "sign it.",
+      "zh": "並引用它。"
+    },
+    {
+      "start": 173.76,
+      "end": 184.8,
+      "en": "Here what we expected almost same Python snake game.",
+      "zh": "我們預期得到幾乎相同的 Python 貪食蛇遊戲。"
+    },
+    {
+      "start": 192.36,
+      "end": 215.64,
+      "en": "Apply run here guys exactly same game. So as you can see now game over as you can see guys",
+      "zh": "套用並執行，果然是完全相同的遊戲。現在 Game Over 了。"
+    },
+    {
+      "start": 215.639,
+      "end": 224.91899999999998,
+      "en": "we didn't give these significant libraries here as you can see it's closed. So it didn't",
+      "zh": "可以看到，這裡沒有提供片段程式庫，相關功能是關閉的，也沒有"
+    },
+    {
+      "start": 224.91899999999998,
+      "end": 234.159,
+      "en": "research or got planning just we had a Python file and just site that's Python file using",
+      "zh": "網路研究或程式規劃，只是已有一個 Python 檔案，再透過"
+    },
+    {
+      "start": 234.159,
+      "end": 243.279,
+      "en": "ends ends the name of the file. You also can give several files there. So ends some file",
+      "zh": "& 加檔名引用。也可以引用多個檔案，在一個 &檔名後，"
+    },
+    {
+      "start": 243.28,
+      "end": 255.639,
+      "en": "and again add another file. But be careful if there are many calls like 1000 in one, 1000",
+      "zh": "再加另一個檔案。不過要注意，如果每個檔案都有一千行左右，"
+    },
+    {
+      "start": 255.639,
+      "end": 262,
+      "en": "in one the model can have a problem. So just consider the size of the files because of",
+      "zh": "模型可能會遇到問題，因此要考慮檔案大小。"
+    },
+    {
+      "start": 262,
+      "end": 274.759,
+      "en": "that we find this solution because in that using this strategy we can't add like many",
+      "zh": "也正因為無法用這種方式加入大量"
+    },
+    {
+      "start": 274.759,
+      "end": 288.079,
+      "en": "Python files. So we have a limit maybe one two at most three files we can add. Okay.",
+      "zh": "Python 檔案，我們才設計了片段策略。直接引用可能只適合一、兩個，最多三個檔案。"
+    },
+    {
+      "start": 288.079,
+      "end": 296.279,
+      "en": "So let's let me show you another one. Don't need to shoot another video guys. I think",
+      "zh": "再示範另一項，不必另外錄一支影片。"
+    },
+    {
+      "start": 296.279,
+      "end": 303.639,
+      "en": "for these tools like cursor like tools the most important feature is like take a secret",
+      "zh": "我認為 Cursor 這類工具很重要的功能之一，是擷取"
+    },
+    {
+      "start": 303.639,
+      "end": 312.199,
+      "en": "shot. For example we are doing a game right here. Just take a secret shot to show the problem.",
+      "zh": "螢幕畫面。例如製作遊戲時，截圖可以幫助說明問題。"
+    },
+    {
+      "start": 312.199,
+      "end": 324.079,
+      "en": "So here let me show you how it works. For example I will just seek in shot this part. And I",
+      "zh": "讓我示範運作方式，先擷取這一區。"
+    },
+    {
+      "start": 324.079,
+      "end": 331.36,
+      "en": "want I will guys here don't need to copy past because in string it we can't copy image",
+      "zh": "這裡不必直接複製貼上，因為 Streamlit 的文字區無法直接貼圖片，"
+    },
+    {
+      "start": 331.36,
+      "end": 339.959,
+      "en": "in the text area because I add here past from clipboard. When I click on it here clipboard",
+      "zh": "所以我加入了 Paste from Clipboard。點擊後，就會顯示剪貼簿"
+    },
+    {
+      "start": 339.959,
+      "end": 347.959,
+      "en": "image saved and when you open this guys you will see that image here. You also if that's",
+      "zh": "圖片已保存。展開這裡，就能看到圖片。如果圖片本來"
+    },
+    {
+      "start": 347.959,
+      "end": 356.959,
+      "en": "image in your folder you can browse files here and just open an image. For example you hit this one.",
+      "zh": "就在資料夾，也能按 Browse Files，選擇圖片，例如這張。"
+    },
+    {
+      "start": 356.959,
+      "end": 367.399,
+      "en": "You can have image. So after adding that image you can add as a cue here. But it is we don't",
+      "zh": "這樣就能加入圖片。也可以把它加入佇列，不過"
+    },
+    {
+      "start": 367.399,
+      "end": 379.759,
+      "en": "want that and I remove it. Here we have one image. So we will use in our prompt and I take",
+      "zh": "我們不需要，所以移除它。現在只留一張圖片，會放進提示詞。我擷取的是"
+    },
+    {
+      "start": 379.759,
+      "end": 385.879,
+      "en": "signal shot this part but to explain the code guys I suggest you to use this button because",
+      "zh": "這一區。不過若要解釋程式碼，還是建議直接用這個按鈕，"
+    },
+    {
+      "start": 385.879,
+      "end": 395.079,
+      "en": "you will it will clearly explain. But let's to see is it working properly or not just write",
+      "zh": "它能說明得更清楚。現在只是測試圖片功能是否正常，輸入"
+    },
+    {
+      "start": 395.079,
+      "end": 409.3,
+      "en": "a prompt here. Can you explain the code in the image because otherwise it can't know the",
+      "zh": "「可以說明圖片中的程式碼嗎？」否則模型不會知道"
+    },
+    {
+      "start": 409.3,
+      "end": 418.68,
+      "en": "code here guys because we don't give any information above. So if the module really can understand",
+      "zh": "這裡的程式碼，因為沒有提供其他資訊。如果模型真的能理解、"
+    },
+    {
+      "start": 418.759,
+      "end": 430.04,
+      "en": "can read the image it will answer correctly it can't it's answer will grow. Let's see.",
+      "zh": "讀取圖片，就會正確回答；不能的話，答案就會有問題。來看看。"
+    },
+    {
+      "start": 436.519,
+      "end": 438.439,
+      "en": "Here you can see that image.",
+      "zh": "這裡可以看到那張圖片。"
+    },
+    {
+      "start": 438.439,
+      "end": 450.839,
+      "en": "But when you see explanation guys because of that also I don't I don't suggest you use",
+      "zh": "不過看說明時，這也是我不建議在這裡"
+    },
+    {
+      "start": 450.839,
+      "end": 460.92,
+      "en": "explanation here it will suggest let me show you just explanation code here. Just cancel it.",
+      "zh": "要求解釋的原因：它還會建議程式碼。示範一下，先取消。"
+    },
+    {
+      "start": 460.92,
+      "end": 468.04,
+      "en": "So don't worry if you paste it just cancel and we still have a working code. Here guys we just",
+      "zh": "所以即使出現新程式碼也不必擔心，取消後仍保留能運作的版本。這裡只提供了"
+    },
+    {
+      "start": 468.28,
+      "end": 476.68,
+      "en": "give this window with height right here as you can see window with window height grid size",
+      "zh": "視窗寬高這一段，對吧？像 window_width、window_height、grid_size，"
+    },
+    {
+      "start": 477.72,
+      "end": 486.84,
+      "en": "and it explains all of them this part here explain. But as you can see if I didn't add that feature",
+      "zh": "它都解釋了。但如果沒有加入"
+    },
+    {
+      "start": 487.4,
+      "end": 495.4,
+      "en": "like this explain feature it's very useful because when I want to learn just read it",
+      "zh": "這個 Explain 功能，學習時只能看這裡。Explain 很實用，"
+    },
+    {
+      "start": 496.12,
+      "end": 505.719,
+      "en": "see it's so clear and we have tables here you easily can understand and can read it it doesn't",
+      "zh": "說明清楚，還有表格，容易閱讀理解，"
+    },
+    {
+      "start": 506.919,
+      "end": 516.84,
+      "en": "it doesn't hurt your eyes. Here you can see it we have a flow chart and just close it.",
+      "zh": "不會讓眼睛疲勞。這裡也有流程圖，然後關閉。"
+    },
+    {
+      "start": 517.32,
+      "end": 527.24,
+      "en": "But in other tools guys we have just explanation on the side like this but it's so tiring just",
+      "zh": "但其他工具通常只把解釋放在旁邊，"
+    },
+    {
+      "start": 528.04,
+      "end": 535.48,
+      "en": "looking at this code and looking at there so just moving your head right and left so it's tiring",
+      "zh": "視線要在程式碼與說明間來回，左右轉頭會很累。"
+    },
+    {
+      "start": 537.32,
+      "end": 544.36,
+      "en": "but here I showed you that's image is working so the module can understand the image.",
+      "zh": "剛才已經證明圖片功能正常，模型能理解圖片。"
+    },
+    {
+      "start": 544.36,
+      "end": 551,
+      "en": "How can you use it for example if you are doing a game and if there is a problem with the image",
+      "zh": "怎麼應用？例如製作遊戲，畫面有問題，"
+    },
+    {
+      "start": 551,
+      "end": 561.159,
+      "en": "for example if you want to change some the place of widget like sequer is written right so like move",
+      "zh": "或者想改某個元件的位置，例如分數文字的位置，"
+    },
+    {
+      "start": 561.159,
+      "end": 568.36,
+      "en": "to sequer tool but left so while giving this kind of prompt you as it's better to also give",
+      "zh": "要求「把分數移到左上角」。提出這類提示詞時，最好也提供"
+    },
+    {
+      "start": 569.24,
+      "end": 582.6,
+      "en": "the screenshot of that game page so it will write it will do what you want easily",
+      "zh": "遊戲畫面的截圖，模型會更容易寫出、做出你要的結果。"
+    },
+    {
+      "start": 585.56,
+      "end": 595.72,
+      "en": "okay yes this is the other feature and the last feature I hope I didn't miss something because",
+      "zh": "好，這是另一項功能。接著是最後一項，希望沒有漏講，"
+    },
+    {
+      "start": 595.72,
+      "end": 604.92,
+      "en": "there are many things guys so if there is missing and if you realize if there is missing please tell me",
+      "zh": "因為內容很多。如果發現遺漏，請告訴我。"
+    },
+    {
+      "start": 607,
+      "end": 616.12,
+      "en": "if you do this also a big problem maybe solve you already think about that here we are using local",
+      "zh": "最後這項也許能解決你已經想到的大問題。我們用的是本機"
+    },
+    {
+      "start": 616.12,
+      "end": 625.24,
+      "en": "alarms right we have a like image and snake game is is also important if you want to create a very",
+      "zh": "LLM。圖片功能很好，貪食蛇也是重要範例，但如果想做出"
+    },
+    {
+      "start": 625.24,
+      "end": 634.519,
+      "en": "well playable snake game this is not enough right okay it is a playable game but we you need to",
+      "zh": "真正完善的貪食蛇，現在還不夠，對吧？雖然能玩，"
+    },
+    {
+      "start": 634.519,
+      "end": 641.72,
+      "en": "improve it a lot so what will we do to do that here we need to write at another prompt right so",
+      "zh": "仍有很多要改善。怎麼做呢？需要再寫提示詞，"
+    },
+    {
+      "start": 641.8,
+      "end": 650.12,
+      "en": "add this feature add this feature so like improve this game like this but let's let's try it guys",
+      "zh": "要求新增某個功能、再新增另一個功能。來試試。"
+    },
+    {
+      "start": 650.12,
+      "end": 659.08,
+      "en": "here we have a working quad right let's type improve the game again we don't have I don't",
+      "zh": "目前程式能運作，輸入「改善遊戲」。這次沒有"
+    },
+    {
+      "start": 659.8,
+      "end": 666.36,
+      "en": "add other features probably because of that I want this model and make a mistake",
+      "zh": "開其他功能，正因如此，我想讓模型犯錯。"
+    },
+    {
+      "start": 667.08,
+      "end": 682.919,
+      "en": "improve the game send let's close it here it's writing new code probably it will try to add",
+      "zh": "送出「改善遊戲」，把這裡關掉。現在開始寫新程式碼，可能會嘗試加入"
+    },
+    {
+      "start": 683.72,
+      "end": 696.12,
+      "en": "new features but there is a high possibility it's broken but here there is a biggest big problem",
+      "zh": "新功能，但很可能把程式弄壞。而這裡有一個很大的問題："
+    },
+    {
+      "start": 696.44,
+      "end": 709.879,
+      "en": "if the code is broken and after broken I think most of you face that problem like less broken",
+      "zh": "如果程式壞了，很多人應該遇過，有時只是壞一點，"
+    },
+    {
+      "start": 709.879,
+      "end": 721.639,
+      "en": "or much broken if code is less broken if there is a change but the model the AI did close to",
+      "zh": "有時壞很多。如果只是小問題，AI 做的修改已經很接近"
+    },
+    {
+      "start": 721.72,
+      "end": 731.48,
+      "en": "what you want but with just a few more problems you believe you can do what you want but sometimes",
+      "zh": "需求，相信多修幾次就能完成。但有時"
+    },
+    {
+      "start": 731.48,
+      "end": 740.279,
+      "en": "it really broke your code very much so you think you can't fix that so you need to go back",
+      "zh": "它會把程式弄得面目全非，感覺修不好，就需要回到之前的版本。"
+    },
+    {
+      "start": 740.759,
+      "end": 752.519,
+      "en": "here guys let's see how is the result first merge it run the code it's not broken",
+      "zh": "先看看結果，套用變更後執行。竟然沒壞。"
+    },
+    {
+      "start": 756.279,
+      "end": 757.24,
+      "en": "oh we're interesting",
+      "zh": "喔，很有趣。"
+    },
+    {
+      "start": 762.519,
+      "end": 764.439,
+      "en": "we have two foot here",
+      "zh": "這裡有兩個食物，"
+    },
+    {
+      "start": 770.36,
+      "end": 773.159,
+      "en": "multiplier other one is multiplier",
+      "zh": "另一個是分數倍增道具。"
+    },
+    {
+      "start": 777,
+      "end": 787.24,
+      "en": "actually while shooting video we are so lucky guys when I'm doing it by myself I face many",
+      "zh": "實際錄影時真的很幸運，我自己做時明明遇過很多"
+    },
+    {
+      "start": 787.799,
+      "end": 793.319,
+      "en": "problems but okay just consider I don't want to waste your time guys let's consider we have",
+      "zh": "問題。好，不浪費大家時間，假設現在有"
+    },
+    {
+      "start": 793.4,
+      "end": 800.68,
+      "en": "the error so and we have a huge error here so you think we enter the wrong way so",
+      "zh": "很嚴重的錯誤，覺得方向走錯了，"
+    },
+    {
+      "start": 801.64,
+      "end": 812.04,
+      "en": "I want to go to the previous code and restart again for that guys I keep the last 10 version here",
+      "zh": "想回到先前程式碼重新開始。為此，我保存了最近十個版本。"
+    },
+    {
+      "start": 812.599,
+      "end": 827.719,
+      "en": "you can see and on this code guys we changed four times and you will you can see the time here",
+      "zh": "這裡可以看到，這份程式碼已經修改四次，旁邊也有時間："
+    },
+    {
+      "start": 829.319,
+      "end": 837.48,
+      "en": "year month day and the time here zero zero two minutes and it just before",
+      "zh": "年、月、日，以及時分，這裡是兩分鐘前。"
+    },
+    {
+      "start": 837.56,
+      "end": 850.92,
+      "en": "the first one guys the last one so if you want to go to previous file previous code you need to",
+      "zh": "第一個是最近的版本。如果想回到前一份程式碼，就要"
+    },
+    {
+      "start": 850.92,
+      "end": 862.84,
+      "en": "select the first one I want I will use it and the code is changed run the code here guys",
+      "zh": "選第一項。我要用它，程式碼就會改變，再執行。"
+    },
+    {
+      "start": 863.8,
+      "end": 873.639,
+      "en": "I hope you can see the difference now this is the previous code before I updated",
+      "zh": "希望大家看得到差異，這就是修改前的舊程式碼。"
+    },
+    {
+      "start": 875.48,
+      "end": 884.04,
+      "en": "what I did I saved the code now the first one again this first one guys we added before it was",
+      "zh": "我做了什麼？保存了程式碼，所以第一項又更新了。"
+    },
+    {
+      "start": 884.039,
+      "end": 893.559,
+      "en": "four now it is five now the first one is this one so you imagine because why I used 10",
+      "zh": "之前是四筆，現在是五筆，最上方是這個新項目。那為什麼保留十份？"
+    },
+    {
+      "start": 895.48,
+      "end": 903.24,
+      "en": "I also could use just one chance I think it is good because sometimes for example",
+      "zh": "其實只留一次回復機會也可以，但我覺得十次比較好。例如"
+    },
+    {
+      "start": 903.399,
+      "end": 915.72,
+      "en": "you make a change you have an error but you believe there is a chance to make a good",
+      "zh": "改動後出錯，卻認為這個功能有機會做成功，"
+    },
+    {
+      "start": 915.72,
+      "end": 924.919,
+      "en": "things a good feature that so you keep trying to fix that problem one two three four five",
+      "zh": "於是不斷嘗試修正，一、二、三、四、五次，"
+    },
+    {
+      "start": 925.56,
+      "end": 931.399,
+      "en": "until 10 times guys you have a chance to fix that problem if you can't I think",
+      "zh": "直到十次，都有機會修好。如果不能，"
+    },
+    {
+      "start": 932.279,
+      "end": 940.84,
+      "en": "in 10 times if you can't fix that problem I think it's it means you are really in a wrong way",
+      "zh": "嘗試十次還解決不了，我認為可能真的走錯方向。"
+    },
+    {
+      "start": 940.84,
+      "end": 950.919,
+      "en": "so in 10 times guys you have a chance to go back to the best like previous working code I think",
+      "zh": "所以在十次之內，還有機會回到先前能正常運作的程式碼。"
+    },
+    {
+      "start": 950.919,
+      "end": 959.559,
+      "en": "10 is enough so we also can increase it to 1 to or 30 but no no no need so 10 is logical",
+      "zh": "我覺得十份就夠，也可以改成二十或三十份，但不必，十份很合理。"
+    },
+    {
+      "start": 961.72,
+      "end": 968.6,
+      "en": "and this is a mystery guys because we are using lulm so we will in complex projects especially",
+      "zh": "這是必要功能，因為使用 LLM 處理複雜專案，尤其"
+    },
+    {
+      "start": 969.24,
+      "end": 977.399,
+      "en": "we will set and paste this problem maybe many times we will enter the lulm entered the wrong way",
+      "zh": "常會遇到這種問題：模型朝錯誤方向走。"
+    },
+    {
+      "start": 977.959,
+      "end": 988.439,
+      "en": "so if you don't have hope to fix that problem just go back where everything working good and",
+      "zh": "如果已經不指望修好，就回到一切正常的版本，"
+    },
+    {
+      "start": 988.84,
+      "end": 1000.28,
+      "en": "try again okay this is this was the last feature of the tool I really wonder what's your opinion",
+      "zh": "再試一次。好，這就是工具最後一項功能。我很想知道各位整體的想法。"
+    },
+    {
+      "start": 1000.28,
+      "end": 1010.44,
+      "en": "overall so until now to be honest I just did snake game to test all these features I just snake",
+      "zh": "坦白說，目前我只用貪食蛇測試過這些功能，就是反覆製作"
+    },
+    {
+      "start": 1010.52,
+      "end": 1020.52,
+      "en": "game again and again I really tired of seeing snake game let's talk about this project idea in the next",
+      "zh": "貪食蛇，看到都累了。下一支影片來談新的專案構想，"
+    },
+    {
+      "start": 1020.52,
+      "end": 1029.4,
+      "en": "video guys don't make this video any longer but these are the all features if I don't if I don't",
+      "zh": "這支不要再拉長了。如果沒有遺漏，這就是全部功能。"
+    },
+    {
+      "start": 1029.4,
+      "end": 1035.16,
+      "en": "if I didn't miss anything but if you have any questions guys please ask me I really wonder your",
+      "zh": "有任何問題請問我，我也真的很想知道你們的"
+    },
+    {
+      "start": 1035.16,
+      "end": 1043.24,
+      "en": "opinions you can as you can tell me with message part or question answer part I everyday checking",
+      "zh": "意見，可以傳訊息或在問答區留言。我每天都會查看"
+    },
+    {
+      "start": 1043.24,
+      "end": 1052.84,
+      "en": "questions on you damage so don't worry about that if you have any problem like using also I want you",
+      "zh": "Udemy 的問題，所以不必擔心。使用時若有任何問題，也請"
+    },
+    {
+      "start": 1052.84,
+      "end": 1057.72,
+      "en": "to tell me there okay guys see you in the next video bye bye",
+      "zh": "在那裡告訴我。好，下支影片見，拜拜。"
+    }
+  ]
+}

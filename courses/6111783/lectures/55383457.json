@@ -1,0 +1,1015 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55383457",
+  "title": "43 How the Model choose the Tokens with Probabilities",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f7dc9fee66c1cc973ead161f9b0f0aa0d2e794bc0bcef5796e2043bc18d4b46f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.52,
+      "en": "Hello guys welcome again in this video guys you will learn how we choose the best",
+      "zh": "大家好，歡迎回來。這支影片要學習，模型撰寫提示詞的回答時，如何選擇最佳"
+    },
+    {
+      "start": 5.52,
+      "end": 14.12,
+      "en": "option best tokens when we are writing the answer to our prompt. For example I",
+      "zh": "選項、最佳詞元。例如這裡，"
+    },
+    {
+      "start": 14.12,
+      "end": 18.96,
+      "en": "didn't change the prompt here what's the result of multiplication of 7 and 8",
+      "zh": "提示詞沒有改，仍然是「7 乘以 8 的結果是多少？」"
+    },
+    {
+      "start": 18.96,
+      "end": 28.4,
+      "en": "these are prompt right but then I also updated the code guys here we are printing",
+      "zh": "這是提示詞。我也更新了程式碼，這裡會印出"
+    },
+    {
+      "start": 28.639,
+      "end": 39.759,
+      "en": "in the mean function we are printing the best 20",
+      "zh": "main 函式裡分數最高的前 20 個"
+    },
+    {
+      "start": 41.359,
+      "end": 50.079,
+      "en": "logits here each logit is one token here you can see guys for example the as",
+      "zh": "logits。每個 logit 對應一個詞元。例如 the"
+    },
+    {
+      "start": 50.719,
+      "end": 59.519,
+      "en": "as the highest probability it's a logit is 23 I will explain what is logit how we get these numbers",
+      "zh": "的機率最高，logit 大約是 23。我會解釋 logit 是什麼、這些數字怎麼來，"
+    },
+    {
+      "start": 60.32,
+      "end": 66.64,
+      "en": "and how we get these probabilities this person to choose probabilities from these numbers",
+      "zh": "以及如何從數字換算成這些機率百分比。"
+    },
+    {
+      "start": 68.56,
+      "end": 80.56,
+      "en": "but in this Lampart in the model guys we are giving the embedding strides like 2048",
+      "zh": "在模型的這個部分，輸入是嵌入，也就是一個包含 2,048 個"
+    },
+    {
+      "start": 81.439,
+      "end": 93.59899999999999,
+      "en": "numbers as a vector and from model we are having another 2048 numbers and in Lamphead it's a linear layer",
+      "zh": "數字的向量，模型會輸出另一組 2,048 個數字。而 LM head 是一個線性層，"
+    },
+    {
+      "start": 94.559,
+      "end": 106.64,
+      "en": "we have weights there I will show you the model we are converting those 2048 vectors to",
+      "zh": "裡面也有權重，稍後會示範。我們利用權重，將這個 2,048 維向量轉成"
+    },
+    {
+      "start": 106.64,
+      "end": 127.439,
+      "en": "949153 values by using weights and those values are the logits and from these logits we are ordering",
+      "zh": "49,153 個值，這些值就是 logits。接著將它們排序，"
+    },
+    {
+      "start": 128.159,
+      "end": 138.719,
+      "en": "these logits from highest the lowest one highest is 23.12 because like this and the lowest is minus 24",
+      "zh": "從最高排到最低。最高像是 23.12，最低則是負 24。"
+    },
+    {
+      "start": 138.719,
+      "end": 150.639,
+      "en": "so the model give us the score for all the tokens and the highest score has the because of that in",
+      "zh": "所以模型會替所有詞元提供分數。the 的分數最高，"
+    },
+    {
+      "start": 150.639,
+      "end": 160.239,
+      "en": "our answer we are seeing that the here that the result of multiplication of 7 and 8 is 56 so",
+      "zh": "因此回答才會從 the 開始：「The result of multiplication of 7 and 8 is 56.」"
+    },
+    {
+      "start": 161.119,
+      "end": 174.31900000000002,
+      "en": "it's that with the because the is the has highest possibility here for example let's",
+      "zh": "因為 the 在這裡的可能性最高。接著來"
+    },
+    {
+      "start": 174.639,
+      "end": 190.4,
+      "en": "play these values to see different one just make temperature one guys in this way 100% we will do sampling",
+      "zh": "調整數值看看不同結果。先把 temperature 設為 1；講者將它描述為百分之百進行抽樣，"
+    },
+    {
+      "start": 191.039,
+      "end": 204.879,
+      "en": "that means we will choose randomly and top P I made top P is like 99% so we can it can be 7 it can start",
+      "zh": "也就是隨機選取。top_p 則設成約 99%。因此也可能選到 7，回答也可能從 7 開始，"
+    },
+    {
+      "start": 204.879,
+      "end": 216.07999999999998,
+      "en": "with 7 also but here like with many tries we will see and answer start with 7 because our prompt is",
+      "zh": "但多試幾次，才會看見從 7 開始的答案，因為這個提示詞"
+    },
+    {
+      "start": 216.07999999999998,
+      "end": 225.6,
+      "en": "just direct so let's use different prompt like teach me something",
+      "zh": "太直接了。所以換個提示詞，例如「教我一些東西」。"
+    },
+    {
+      "start": 231.52,
+      "end": 236.24,
+      "en": "yeah because the answer to this prompt can be very different",
+      "zh": "因為這種提示詞的答案可以很多樣，"
+    },
+    {
+      "start": 236.48,
+      "end": 248.24,
+      "en": "so the possibilities for one just token is not that high assume that",
+      "zh": "單一詞元的機率就不一定那麼高。"
+    },
+    {
+      "start": 249.2,
+      "end": 257.84,
+      "en": "let's see",
+      "zh": "我們來看看。"
+    },
+    {
+      "start": 263.04,
+      "end": 271.439,
+      "en": "okay guys here when our prompt is like teach me something the answer here let's see the answer",
+      "zh": "好，現在提示詞是「教我一些東西」，看看回答。"
+    },
+    {
+      "start": 272.079,
+      "end": 277.28,
+      "en": "teach me something in this language you can use basic parts of speech like",
+      "zh": "「在這個語言裡，可以使用基本詞類，例如"
+    },
+    {
+      "start": 277.279,
+      "end": 281.679,
+      "en": "nouns words adjectives words but not very meaningful",
+      "zh": "名詞、動詞、形容詞……」不過內容不太有意義。"
+    },
+    {
+      "start": 287.679,
+      "end": 296.239,
+      "en": "it's kind of trying to teach English or language here but for us important is it start with in",
+      "zh": "它似乎想教英文或語言。但這裡的重點是，它從 in 開始，"
+    },
+    {
+      "start": 296.319,
+      "end": 318.879,
+      "en": "right so let's see here for in I see it start with I and N differently so it choose the second one",
+      "zh": "對吧？看看 in，似乎分成了 I 和 N，這裡選了第二個詞元。"
+    },
+    {
+      "start": 319.839,
+      "end": 334.48,
+      "en": "so it shows that we also have N is an other token so let's run it again",
+      "zh": "也就是 N 本身是另一個詞元。再執行一次，"
+    },
+    {
+      "start": 334.48,
+      "end": 350.64,
+      "en": "now we have high possibility to see other answer different answer",
+      "zh": "現在很有機會看到不同的回答。"
+    },
+    {
+      "start": 364.64,
+      "end": 376.16,
+      "en": "okay now you can see that the answer is different certainly I can help you with that and let's see",
+      "zh": "好，你們看，答案不同了：「Certainly, I can help you with that.」再看"
+    },
+    {
+      "start": 376.16,
+      "end": 387.759,
+      "en": "certainly here you can see that guys it is the 7th highest possibility 1.5 why because we choose",
+      "zh": "certainly，這裡它的機率排名第七，大約是 1.5。為什麼會選到它？因為我們設定"
+    },
+    {
+      "start": 387.759,
+      "end": 398.639,
+      "en": "temperature 1 means 100% it will choose randomly and we choose p value is 0.99 it means we will",
+      "zh": "temperature=1，講者把它描述為百分之百隨機選取；p 值設為 0.99，代表"
+    },
+    {
+      "start": 398.639,
+      "end": 410.24,
+      "en": "create a pool with just some of these probabilities will reach 99% it means that we will have like many",
+      "zh": "建立一個累積機率達到 99% 的候選集合，也就是會包含很多"
+    },
+    {
+      "start": 410.319,
+      "end": 422,
+      "en": "words here and we will randomly choose one of them so we certainly in this way we choose certainly",
+      "zh": "詞元，再從中隨機選取。所以這次選到 certainly。"
+    },
+    {
+      "start": 422.8,
+      "end": 433.12,
+      "en": "but let's keep temperature again 1 it means 100% we choose randomly but",
+      "zh": "但如果繼續把 temperature 維持為 1，也就是採用隨機選取，"
+    },
+    {
+      "start": 433.439,
+      "end": 449.92,
+      "en": "let's change top p value here top probability you sure probability has 23 right so if we keep here 23 means",
+      "zh": "改變 top_p 值呢？這裡 sure 的機率是 23，對吧？如果設成 23%，"
+    },
+    {
+      "start": 450.16,
+      "end": 462.879,
+      "en": "that we will create a like a sub pool a kind of pool and then we when the tokens in that pool",
+      "zh": "就會建立一個較小的候選集合，當裡面詞元的"
+    },
+    {
+      "start": 462.879,
+      "end": 471.92,
+      "en": "reach 23% probability we keep there it means that in this condition we just feel that pool with just",
+      "zh": "累積機率達到 23% 就停止。這種情況下，只用 sure 就能填滿候選集合。"
+    },
+    {
+      "start": 472,
+      "end": 484,
+      "en": "sure so even I choose temperature 100% here and because we are choosing just one point 23 or top",
+      "zh": "因此即使 temperature 仍是這裡所說的 100%，因為 top_p 只設成 0.23，"
+    },
+    {
+      "start": 484,
+      "end": 495.759,
+      "en": "key value I make sure each time the answer will start with sure here you can see it start with",
+      "zh": "我就能讓回答每次都從 sure 開始。這裡可以看到，開頭是"
+    },
+    {
+      "start": 495.759,
+      "end": 508.56,
+      "en": "search on left let me run a few times let's make sure it will start with the token with the word",
+      "zh": "sure。再執行幾次，確認每次都從"
+    },
+    {
+      "start": 508.56,
+      "end": 523.84,
+      "en": "sure here later let's learn how we find out that that's scores that logits and how we convert those",
+      "zh": "sure 這個詞元開始。稍後再學如何取得這些 logits 分數，以及如何把"
+    },
+    {
+      "start": 523.84,
+      "end": 530.16,
+      "en": "logits into percentage here again this table is doesn't change guys because it's",
+      "zh": "logits 轉成百分比。這個表格本身不會變，因為"
+    },
+    {
+      "start": 531.36,
+      "end": 539.04,
+      "en": "we have now fixed weights so when our our prompt is same this table will be same his scores doesn't",
+      "zh": "現在的權重是固定的。提示詞相同，表格、分數就相同。"
+    },
+    {
+      "start": 539.04,
+      "end": 545.519,
+      "en": "change when we train the model these values will be different in that way we will get different",
+      "zh": "訓練模型後，這些值才會不同，讓我們取得不同的"
+    },
+    {
+      "start": 546.48,
+      "end": 552.4,
+      "en": "numbers you guys you can see now the model answer start with sure",
+      "zh": "結果。各位可以看到，現在模型的回答從 sure 開始，"
+    },
+    {
+      "start": 553.84,
+      "end": 562.56,
+      "en": "because it just feels the top here let me run again if you'll again start with sure",
+      "zh": "因為單一詞元就填滿了 top_p 候選集合。再執行一次，仍然會從 sure 開始。"
+    },
+    {
+      "start": 583.92,
+      "end": 600.16,
+      "en": "here same table and then model answer start with sure again okay guys and the other part",
+      "zh": "這裡表格相同，回答也再次從 sure 開始。其他部分"
+    },
+    {
+      "start": 600.16,
+      "end": 609.28,
+      "en": "can be different so the previous answer isn't like this either I didn't look at carefully but",
+      "zh": "則可能不同。剛才那次回答似乎不是這樣，我沒有仔細看，"
+    },
+    {
+      "start": 609.519,
+      "end": 616,
+      "en": "the other part is different because we are not saying the options for the other part but you can",
+      "zh": "但後面的內容可以不同，因為這裡沒有顯示後續位置的候選詞元。"
+    },
+    {
+      "start": 616,
+      "end": 628,
+      "en": "print them simply but here you can see that if we know the probabilities we can make sure the",
+      "zh": "你們也可以自行印出來。但可以看出，只要知道機率，就能讓"
+    },
+    {
+      "start": 630.319,
+      "end": 639.039,
+      "en": "answer start with token so these are the probabilities now let's see guys what is this logits",
+      "zh": "答案從某個詞元開始。以上是機率，接著看 logits 是什麼。"
+    },
+    {
+      "start": 639.279,
+      "end": 648.879,
+      "en": "so how we get these numbers wherever they are coming from let me use the paint again here",
+      "zh": "這些數字從哪裡來？我再打開小畫家說明。"
+    },
+    {
+      "start": 651.8389999999999,
+      "end": 659.439,
+      "en": "in the previous video we talked about that on the pdf we have model right so in that model we are",
+      "zh": "上一支影片的 PDF 中提過模型，對吧？模型的"
+    },
+    {
+      "start": 659.44,
+      "end": 672.8,
+      "en": "giving 2048 numbers it's a lecture and we are taking another 2048 values so in LMHead it's also",
+      "zh": "輸入是包含 2,048 個數字的向量，輸出也是 2,048 個值。而 LM head 也是"
+    },
+    {
+      "start": 672.799,
+      "end": 686.319,
+      "en": "linear layer which means that we have a two layer here one layer guys we have 2000",
+      "zh": "線性層，可以想成這裡有兩層。一邊有 2,048 個"
+    },
+    {
+      "start": 687.28,
+      "end": 705.04,
+      "en": "48 values here for each note we have one value so we totally call it a vector here but",
+      "zh": "數值，每個節點有一個值，合起來稱為向量。"
+    },
+    {
+      "start": 706,
+      "end": 719.759,
+      "en": "as an output of the here we can call it like last layer and this is the output in output layer",
+      "zh": "也可以把它看成模型最後一層的輸出；而接下來的輸出層，"
+    },
+    {
+      "start": 719.759,
+      "end": 734.879,
+      "en": "guys we have 49,000 let's me check it again 49,153",
+      "zh": "有 49,153 個節點，讓我再確認一下，沒錯。"
+    },
+    {
+      "start": 735.6,
+      "end": 754.08,
+      "en": "you can note here so from this vector these are values like 0.50,4 equals like this so how we",
+      "zh": "可以記在這裡。這個向量的數值可能像 0.5、0.4，依此類推。那要怎麼"
+    },
+    {
+      "start": 755.36,
+      "end": 763.519,
+      "en": "we also have these values here the values here we call them logits so between them guys we have weights",
+      "zh": "取得另一邊的數值，也就是 logits？這兩邊之間也有權重。"
+    },
+    {
+      "start": 763.6,
+      "end": 772.96,
+      "en": "from each note in this last layer from this vector we have weights here",
+      "zh": "最後一層向量中的每個節點，都會透過權重連到這裡。"
+    },
+    {
+      "start": 777.12,
+      "end": 790.24,
+      "en": "each weight is also one value so to find this and these not guys index of the tokens for example first",
+      "zh": "每個權重也只是一個數值。而這些輸出節點，對應的是各個詞元的索引。"
+    },
+    {
+      "start": 790.32,
+      "end": 803.519,
+      "en": "note represent the first token which is let me before we talk about them it is end of text so",
+      "zh": "例如第一個節點代表第一個詞元，前面提過，就是 endoftext。"
+    },
+    {
+      "start": 804.799,
+      "end": 814.799,
+      "en": "if the first note is secure first note highest value it means that we choose this one",
+      "zh": "如果第一個節點的分數最高，就會選到它。"
+    },
+    {
+      "start": 814.9590000000001,
+      "end": 824.9590000000001,
+      "en": "and how we find that we have value here right we also have weight so this value multiply with",
+      "zh": "這個分數怎麼算？這裡有一個值，也有對應權重，"
+    },
+    {
+      "start": 824.9590000000001,
+      "end": 830.559,
+      "en": "this weight plus this value multiply with this weight plus and we will do this",
+      "zh": "將數值乘上權重，再加上下一個數值乘上下一個權重，"
+    },
+    {
+      "start": 833.919,
+      "end": 841.359,
+      "en": "all these notes and they weight to find this logit find this score and we call it logit",
+      "zh": "對所有節點和權重重複這件事，就能求出這個分數，稱為 logit。"
+    },
+    {
+      "start": 842.24,
+      "end": 850.399,
+      "en": "so in this way we are finding they are doing the same thing for the second note and third note of",
+      "zh": "第二個、第三個輸出節點，也做同樣的運算。"
+    },
+    {
+      "start": 850.399,
+      "end": 857.6,
+      "en": "course we are doing this with matrix multiplication not doing this like that but that's why we need",
+      "zh": "當然實際使用的是矩陣乘法，不是像這樣逐一手算；這就是"
+    },
+    {
+      "start": 857.6,
+      "end": 870.639,
+      "en": "we are using matrices in AI so with matrices we are we can find these values in a simple way",
+      "zh": "AI 會用到矩陣的原因，透過矩陣就能方便地求出這些值。"
+    },
+    {
+      "start": 872.08,
+      "end": 880.159,
+      "en": "so guys now you understand how we get these values and they are like for example for this",
+      "zh": "所以現在你們知道這些分數怎麼來了。例如這個"
+    },
+    {
+      "start": 880.159,
+      "end": 892.159,
+      "en": "prompt those values are like 18 and 17 it goes like this but here maybe you realize that there",
+      "zh": "提示詞的分數可能是 18、17 等等。但你們可能注意到，"
+    },
+    {
+      "start": 892.159,
+      "end": 898.72,
+      "en": "is a small difference between these values right like 0.4 difference but here",
+      "zh": "數值差距其實很小，例如只差 0.4，"
+    },
+    {
+      "start": 899.36,
+      "end": 909.36,
+      "en": "there are 10% difference in probability so it's a huge so how we convert these logit these numbers",
+      "zh": "機率卻差了 10%，差距很大。究竟如何把這些 logits"
+    },
+    {
+      "start": 909.36,
+      "end": 918.24,
+      "en": "into probability we call it guys softmax I prepared another PDF to show it to you",
+      "zh": "轉成機率？這個方法叫做 softmax。我又準備了一份 PDF，"
+    },
+    {
+      "start": 920.24,
+      "end": 928.48,
+      "en": "you also can read the upli guys I will add this as a resource we are using this equation",
+      "zh": "稍後會附在資源中，讓你們閱讀。我們使用的是這個方程式，"
+    },
+    {
+      "start": 928.879,
+      "end": 936.16,
+      "en": "here but I will explain the logic don't worry if this kind of equations make you afraid",
+      "zh": "不過會先解釋邏輯，看到方程式也不用害怕。"
+    },
+    {
+      "start": 937.36,
+      "end": 947.519,
+      "en": "for example we have just five logits here in total we have like 19 1553 but let's consider we have",
+      "zh": "例如只有 5 個 logits。實際有 49,153 個，但先假設"
+    },
+    {
+      "start": 947.519,
+      "end": 957.44,
+      "en": "just five tokens in our tokenizer and we have this scores 251 minus 1 and 0.5 so how we can",
+      "zh": "tokenizer 裡只有 5 個詞元，分數分別是 2、5、1、負 1 和 0.5。如何"
+    },
+    {
+      "start": 957.44,
+      "end": 964.64,
+      "en": "work them in a person-tritch we are generally using this one but what does it mean",
+      "zh": "將它們轉成百分比？通常使用這個公式，它代表什麼？"
+    },
+    {
+      "start": 965.44,
+      "end": 972.96,
+      "en": "let's go step by step we have these logits right we have these values we are using guys E value here",
+      "zh": "一步一步來。這些是 logits，而我們會使用 e 這個數值。"
+    },
+    {
+      "start": 974.48,
+      "end": 984.64,
+      "en": "and E is a constant value and we are using these values as a power of E for example first logits",
+      "zh": "e 是常數，把各個 logit 作為 e 的次方。例如第一個"
+    },
+    {
+      "start": 985.199,
+      "end": 998.24,
+      "en": "will be E over 2 E over 5 E over 1 E over minus 1 E over minus E over 0.5 it goes like this and in this way",
+      "zh": "是 e 的 2 次方，再來是 e 的 5 次方、1 次方、負 1 次方，以及 0.5 次方。"
+    },
+    {
+      "start": 1001.279,
+      "end": 1014,
+      "en": "we have we don't have negative values because E is 2.718 it goes like that it's a constant value",
+      "zh": "這樣就不會有負值，因為 e 是 2.718……，是一個常數。"
+    },
+    {
+      "start": 1014.799,
+      "end": 1024.72,
+      "en": "so if our logit is negative number by using this equation this formula we are getting the positive",
+      "zh": "所以即使 logit 是負數，使用這個"
+    },
+    {
+      "start": 1025.759,
+      "end": 1037.599,
+      "en": "values okay by using this one we get values right rather E over 2 is 7.3 E over 5 is",
+      "zh": "公式後，仍然會得到正值。像 e 的 2 次方約為 7.3，e 的 5 次方"
+    },
+    {
+      "start": 1038.559,
+      "end": 1046.639,
+      "en": "148 here you can see that here also you it's clearly you can see it because it's increased",
+      "zh": "大約是 148。你們可以清楚看出，因為這是"
+    },
+    {
+      "start": 1046.639,
+      "end": 1054.559,
+      "en": "exponentially we are using power we are using these values as power of E here we have difference",
+      "zh": "指數成長，我們把數值放到 e 的次方上，原本的差距"
+    },
+    {
+      "start": 1054.559,
+      "end": 1065.119,
+      "en": "just 3 but the result here the difference between these results are huge and then we are",
+      "zh": "只有 3，但計算結果卻差很多。接著，"
+    },
+    {
+      "start": 1065.119,
+      "end": 1073.839,
+      "en": "summing all these values guys it's 160 and to find the percentage we are dividing this E logit",
+      "zh": "把這些結果全部加起來，大約是 160。要求百分比，就將 e 的 logit 次方"
+    },
+    {
+      "start": 1075.359,
+      "end": 1082.879,
+      "en": "to the sum of all these values and in that equation also if you know a little math this sign is",
+      "zh": "除以所有結果的總和。在這個方程式中，如果懂一些數學，會知道這個符號"
+    },
+    {
+      "start": 1082.879,
+      "end": 1092.239,
+      "en": "the sum of all these values so to find the percentage of each token first we are",
+      "zh": "代表把各項全部相加。所以要求每個詞元的百分比，首先"
+    },
+    {
+      "start": 1093.2,
+      "end": 1107.039,
+      "en": "finding this logit score by using E over that's logit score of that and we are dividing that value",
+      "zh": "計算 e 的該詞元 logit 次方，接著把這個值"
+    },
+    {
+      "start": 1107.039,
+      "end": 1114.079,
+      "en": "to sum of all the logits in that tokenizer so here is the we is",
+      "zh": "除以詞彙表中所有詞元的對應結果總和。這裡的 V，"
+    },
+    {
+      "start": 1114.639,
+      "end": 1125.519,
+      "en": "42,150 so we are doing this calculation step by step if we just have five logits five tokens",
+      "zh": "就是詞彙表大小。現在先假設只有 5 個 logits、5 個詞元，一步一步計算。"
+    },
+    {
+      "start": 1127.359,
+      "end": 1135.919,
+      "en": "and guys we are dividing those values to 160 sum of them why in this way",
+      "zh": "將這些結果分別除以總和 160。為什麼這樣做？"
+    },
+    {
+      "start": 1136.88,
+      "end": 1146,
+      "en": "we when we sum all of them all these probabilities we will it will equil to 100 but that's why we are",
+      "zh": "因為如此一來，所有機率加起來就會等於 100%。這就是"
+    },
+    {
+      "start": 1146,
+      "end": 1156.8,
+      "en": "dividing them 160 so in this way guys for example for the just these five tokens five IDs we have",
+      "zh": "除以 160 的原因。因此，只看這 5 個詞元、5 個 ID 時，"
+    },
+    {
+      "start": 1156.8,
+      "end": 1165.519,
+      "en": "these probabilities for example if the logit score is 2 it has 4.6% probability if it is 5",
+      "zh": "就會得到這些機率。例如 logit 分數是 2，機率就是 4.6%；如果是 5，"
+    },
+    {
+      "start": 1166.32,
+      "end": 1174.48,
+      "en": "it is 92 person here you can see that in logits we have just the difference 3 but in probability we",
+      "zh": "機率約為 92%。可以看到 logits 只差 3，但機率卻"
+    },
+    {
+      "start": 1174.48,
+      "end": 1182,
+      "en": "have huge difference and if it is 1 it will be 1 person if it is minus 1 it has still again",
+      "zh": "差很多。若分數是 1，機率約為 1%；若是負 1，仍然"
+    },
+    {
+      "start": 1183.519,
+      "end": 1193.2,
+      "en": "as the probability what is lower probability 0.5 it's 1 person but this is how we",
+      "zh": "有較低的機率；分數 0.5 也約為 1%。這就是如何"
+    },
+    {
+      "start": 1193.2,
+      "end": 1202.96,
+      "en": "convert these logits these values into probabilities same thing happening here from 18 now you know that",
+      "zh": "把 logits 轉成機率。這裡做的也是同一件事，所以現在知道"
+    },
+    {
+      "start": 1202.96,
+      "end": 1217.68,
+      "en": "from 18 how we convert this 18 to 33 person and this is the visualization how this distribution",
+      "zh": "如何把 18 這個分數轉成 33% 了。這張圖則顯示，"
+    },
+    {
+      "start": 1218.16,
+      "end": 1221.44,
+      "en": "of row logits looks like and how probabilities looks like",
+      "zh": "原始 logits 分布，以及轉換後的機率分布分別長什麼樣子。"
+    },
+    {
+      "start": 1226.16,
+      "end": 1233.36,
+      "en": "okay guys you also later can check it deeply and in the python code we are using this",
+      "zh": "好，之後你們也可以仔細研究。Python 程式碼則使用"
+    },
+    {
+      "start": 1233.36,
+      "end": 1242.96,
+      "en": "touch libraries and softmax function guys let me go with to you we are printing that",
+      "zh": "torch 套件的 softmax 函式。我帶你們看一下，這裡在"
+    },
+    {
+      "start": 1243.279,
+      "end": 1248.72,
+      "en": "in mean function",
+      "zh": "main 函式裡印出來。"
+    },
+    {
+      "start": 1254.72,
+      "end": 1265.92,
+      "en": "here probabilities we are calculating here and then we are just using top k 20 and we are printing top",
+      "zh": "機率是在這裡計算的，再使用 topk(20)，印出"
+    },
+    {
+      "start": 1266.48,
+      "end": 1278.88,
+      "en": "20 tokens the course okay so I hope you understand now actually this is the last video for",
+      "zh": "前 20 個詞元的分數。希望大家理解了。這應該是介紹"
+    },
+    {
+      "start": 1278.88,
+      "end": 1288.56,
+      "en": "how lm works in the next video I want to start how to train this model because now",
+      "zh": "LLM 如何運作的最後一支影片；下一支影片就開始學如何訓練模型。因為現在"
+    },
+    {
+      "start": 1288.72,
+      "end": 1297.679,
+      "en": "we understand that when we enter prompt the yummy give a text to the model first we are using",
+      "zh": "已經知道，輸入一段文字提示詞時，首先會用"
+    },
+    {
+      "start": 1297.679,
+      "end": 1305.279,
+      "en": "tokenizer it's a dictionary we are converting each word into a number we call it we call them id",
+      "zh": "tokenizer 這份字典，把詞元轉成數字，也就是 ID。"
+    },
+    {
+      "start": 1306.159,
+      "end": 1315.039,
+      "en": "and then we are converting those id's to vectors by using embedding and those vectors which means",
+      "zh": "然後透過嵌入，把這些 ID 轉成向量。這裡的向量"
+    },
+    {
+      "start": 1315.119,
+      "end": 1325.759,
+      "en": "here we are using 2048 numbers we are giving them to models in the model we are there those",
+      "zh": "各包含 2,048 個數字，再送進模型。在模型裡，"
+    },
+    {
+      "start": 1325.759,
+      "end": 1337.119,
+      "en": "2048 numbers are changing with positioning and pit forwards network at the end of that model we are",
+      "zh": "這 2,048 個數值會透過位置資訊和前饋網路而改變，最後"
+    },
+    {
+      "start": 1338.079,
+      "end": 1356.079,
+      "en": "getting another updated 2048 values after that with lm model here linear layer heads as I showed",
+      "zh": "得到另一組更新後的 2,048 個值。接著透過 LM head 這個線性層，"
+    },
+    {
+      "start": 1356.24,
+      "end": 1369.199,
+      "en": "here from those new 2048 values by using this again fixed rates here we are getting we are",
+      "zh": "如剛才所示，使用固定的權重，從新的 2,048 個值"
+    },
+    {
+      "start": 1369.2,
+      "end": 1381.36,
+      "en": "finding 149153 other values these means these explains or they describe this",
+      "zh": "得到另外 49,153 個數值，它們描述"
+    },
+    {
+      "start": 1383.279,
+      "end": 1394.16,
+      "en": "importance or probability of each tokens we call them logits and then we are using those logits",
+      "zh": "每個詞元的重要性或可能性，我們稱為 logits。之後再將 logits"
+    },
+    {
+      "start": 1394.4,
+      "end": 1407.759,
+      "en": "to probability by using softmax mechanism if we don't use sampling for example if we just use",
+      "zh": "透過 softmax 轉成機率。如果沒有使用抽樣，例如"
+    },
+    {
+      "start": 1409.279,
+      "end": 1417.12,
+      "en": "this sample to sample pulse it means that always we choose the best option",
+      "zh": "do_sample=False，就表示永遠選最佳的選項。"
+    },
+    {
+      "start": 1417.279,
+      "end": 1432.079,
+      "en": "for example when we do sample false the our answer always start with sure now you know why because",
+      "zh": "例如這時回答總是從 sure 開始，現在你們知道原因了。"
+    },
+    {
+      "start": 1432.079,
+      "end": 1440,
+      "en": "first then we are not using softmax we are using archmax maximum argument we are selecting the",
+      "zh": "這時不是使用 softmax，而是使用 argmax，直接選出"
+    },
+    {
+      "start": 1440,
+      "end": 1454.319,
+      "en": "best one in this way now ID of sure is this one so our input has IDs now we have this ID and we are",
+      "zh": "最大的那個分數。如此就得到 sure 的 ID；而原本輸入也有一串 ID，現在把這個"
+    },
+    {
+      "start": 1454.319,
+      "end": 1463.599,
+      "en": "adding this ID into that ID list and we are making our matrix is getting bigger and bigger so with",
+      "zh": "新 ID 加到原本的列表，矩陣就會越來越大。"
+    },
+    {
+      "start": 1463.599,
+      "end": 1477.679,
+      "en": "this ID we are our model again during the same things to generate another 2048 vector and for that's",
+      "zh": "模型再對這串 ID 執行同樣的過程，生成另一個 2,048 維向量，"
+    },
+    {
+      "start": 1477.679,
+      "end": 1488.24,
+      "en": "vectors we are again using this logic to find the sucourse they will be of course different and",
+      "zh": "再透過相同的邏輯求分數。這次分數當然會不同，"
+    },
+    {
+      "start": 1489.039,
+      "end": 1502.88,
+      "en": "we are using another word another token here and adding that token ID into the our text generated text",
+      "zh": "然後選出另一個詞、另一個詞元，把它的 ID 加入已生成的文字。"
+    },
+    {
+      "start": 1504.48,
+      "end": 1516.079,
+      "en": "and then doing the same thing to find new token until the token here is iam ends",
+      "zh": "再重複這個過程，取得新詞元，直到選到 im_end。"
+    },
+    {
+      "start": 1516.799,
+      "end": 1525.519,
+      "en": "token in the previous video we talked about that in that PDF file after that we already have",
+      "zh": "上一支影片和 PDF 裡都談過這個詞元。到了這時，"
+    },
+    {
+      "start": 1526.48,
+      "end": 1536.879,
+      "en": "a list with IDs and we are again using tokenizer to convert those IDs into text so in this way",
+      "zh": "我們已經有一份 ID 列表，再透過 tokenizer 把它轉回文字。"
+    },
+    {
+      "start": 1537.68,
+      "end": 1548.48,
+      "en": "we are getting this answer this is how we get this answer and how we this how the model works when we",
+      "zh": "就這樣取得回答。這就是模型運作、以及產生這個答案的方式。"
+    },
+    {
+      "start": 1548.48,
+      "end": 1558.88,
+      "en": "queue text the model gave us text and behind that these are happening okay so i hope you understand",
+      "zh": "我們輸入文字，模型提供文字，而背後發生的就是這些事。希望大家理解"
+    },
+    {
+      "start": 1558.88,
+      "end": 1567.76,
+      "en": "the logic i hope i keep the good balance not just so detailed and not just so like not surface",
+      "zh": "這個邏輯。我希望深度拿捏得剛好，不會太細，也不會太表面。"
+    },
+    {
+      "start": 1569.68,
+      "end": 1580.72,
+      "en": "i think with just this kind of detail i hope all of you understand what's going on especially",
+      "zh": "透過這些說明，希望大家知道背後發生什麼，尤其是"
+    },
+    {
+      "start": 1580.799,
+      "end": 1588.799,
+      "en": "when we change these values actually what they are meaning now before i was I explained that in the",
+      "zh": "調整這些參數時，它們究竟代表什麼。雖然前面的"
+    },
+    {
+      "start": 1588.799,
+      "end": 1595.839,
+      "en": "uh previous videos but now i hope all of you clearly understand especially this top v value",
+      "zh": "影片說明過，但希望現在都能清楚理解，尤其是 top_p，"
+    },
+    {
+      "start": 1596.64,
+      "end": 1607.68,
+      "en": "why how these value matters now you are seeing this table here and there's a direct connection",
+      "zh": "為什麼它很重要。現在看到這個表，就知道它和"
+    },
+    {
+      "start": 1607.68,
+      "end": 1614.88,
+      "en": "with this probability and this p comes from probability okay yes if you have any questions guys please",
+      "zh": "機率直接相關，而 p 就來自 probability。好，有任何問題，請"
+    },
+    {
+      "start": 1614.88,
+      "end": 1623.36,
+      "en": "ask me uh see you in the next video and before going to training part guys for example",
+      "zh": "隨時問我。下一支影片見。在進入訓練部分之前，先舉個例子，"
+    },
+    {
+      "start": 1624.64,
+      "end": 1629.68,
+      "en": "then i ask uh for example who is",
+      "zh": "我問模型：「誰是"
+    },
+    {
+      "start": 1638.64,
+      "end": 1647.2,
+      "en": "after i'm taking this is my name before i try text and i didn't sketch any correct answer because",
+      "zh": "Abdurrahman Tekin？」這是我的名字。之前試過，沒有得到正確答案，因為"
+    },
+    {
+      "start": 1647.68,
+      "end": 1659.039,
+      "en": "probably this model is trained from the internet with the updated information so all the answers are",
+      "zh": "這個模型可能是用網路上的資料訓練，沒有相關的最新資訊。因此回答"
+    },
+    {
+      "start": 1659.119,
+      "end": 1669.759,
+      "en": "wrong it's hallucinating uh in this fine training section like in the next videos i'm planning to",
+      "zh": "都是錯的，產生了幻覺。在接下來的微調影片裡，我打算"
+    },
+    {
+      "start": 1669.759,
+      "end": 1682.48,
+      "en": "to generate a new data to to describe who is after i'm taking who i am i and i i'm planning to train",
+      "zh": "建立新的資料，描述 Abdurrahman Tekin 是誰、我是誰，再使用這些資料"
+    },
+    {
+      "start": 1682.559,
+      "end": 1693.92,
+      "en": "the model with that data and then you will again check this new trained model and ask these questions",
+      "zh": "訓練模型。之後再次檢查新模型，問同樣的問題，"
+    },
+    {
+      "start": 1694.72,
+      "end": 1704.16,
+      "en": "and we will we will try to get this new this correct answer for example here up front taking is a",
+      "zh": "看看能不能得到正確答案。例如這裡說，Abdurrahman Tekin 是一位"
+    },
+    {
+      "start": 1704.16,
+      "end": 1711.839,
+      "en": "Turkish historian and professor of history but guys before i checked that there is no person",
+      "zh": "土耳其歷史學家、歷史教授。但各位，我查過了，並沒有"
+    },
+    {
+      "start": 1711.839,
+      "end": 1722.639,
+      "en": "like this but it's just uh saying some random numbers here you can see all these like",
+      "zh": "這樣的人，模型只是在隨意生成內容。你們可以看到像"
+    },
+    {
+      "start": 1723.599,
+      "end": 1733.679,
+      "en": "ABD if it starts with uh ABD because uh the first three letters of the name",
+      "zh": "ABD 這些詞元，因為它是名字最前面的三個字母。"
+    },
+    {
+      "start": 1734.24,
+      "end": 1742.88,
+      "en": "uh actually here we understand that it's not for example hello we have token id right",
+      "zh": "這裡也能知道，並不是每個詞都只對應一個詞元 ID，"
+    },
+    {
+      "start": 1743.68,
+      "end": 1752.24,
+      "en": "but you can see here all the tokens are not the words so some letters are also tokens in",
+      "zh": "有些詞元只是字母，因此"
+    },
+    {
+      "start": 1752.24,
+      "end": 1761.599,
+      "en": "this way it can describe many different words but guys you can make sure this is the",
+      "zh": "可以用來組合描述許多不同詞語。但各位，這個"
+    },
+    {
+      "start": 1764,
+      "end": 1771.2,
+      "en": "wrong answer i asked again and again and each time it gave me wrong answer so",
+      "zh": "答案確實不正確。我反覆提問，每次都答錯。"
+    },
+    {
+      "start": 1773.519,
+      "end": 1781.839,
+      "en": "after fine training we will see it's changed or not so what we expected actually here the",
+      "zh": "微調之後再看看是否改變。這裡我們的目標，"
+    },
+    {
+      "start": 1782.48,
+      "end": 1790.72,
+      "en": "our target is i i want to everything is just offline right so we have actually here we are",
+      "zh": "是希望一切都能離線運作，對吧？其實我們是在"
+    },
+    {
+      "start": 1790.72,
+      "end": 1801.519,
+      "en": "kinding uh kind of creating private personal model uh and if we train a model soon model",
+      "zh": "建立一個私人的、個人專屬模型。如果訓練出一個"
+    },
+    {
+      "start": 1801.519,
+      "end": 1810.88,
+      "en": "which know us well it will complete that description uh that model will be will know us and it will",
+      "zh": "很了解我們的模型，就能完成這個目標。它會認識我們，成為"
+    },
+    {
+      "start": 1811.04,
+      "end": 1818,
+      "en": "be our personal model so i will show in the next video guys i will show you the structure of data",
+      "zh": "我們自己的模型。下一支影片會示範資料的結構，"
+    },
+    {
+      "start": 1819.2,
+      "end": 1829.76,
+      "en": "later you you can play with that data uh to show your uh personal information and you can train your",
+      "zh": "之後你們可以修改資料，填入自己的個人資訊，並用"
+    },
+    {
+      "start": 1830.96,
+      "end": 1838.88,
+      "en": "model with your personal uh data and you can see the similar result in the next video guys we will",
+      "zh": "自己的資料訓練模型，觀察類似的結果。下一支影片"
+    },
+    {
+      "start": 1838.88,
+      "end": 1849.28,
+      "en": "talk about it in detail so i just talked about that so what you can expect from the next video",
+      "zh": "會詳細介紹，所以先說明一下，讓你們知道接下來可以期待什麼。"
+    },
+    {
+      "start": 1849.28,
+      "end": 1855.28,
+      "en": "if you have any questions guys please ask me i hope you understand how elams works uh see you",
+      "zh": "有問題請隨時問我，希望大家理解 LLM 如何運作了。"
+    },
+    {
+      "start": 1855.28,
+      "end": 1865.28,
+      "en": "in the next video bye bye",
+      "zh": "下一支影片見，掰掰。"
+    }
+  ]
+}

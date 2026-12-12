@@ -1,0 +1,259 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142355",
+  "title": "4 Integrate LLM Model to Streamlit",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8e858f1827d6b38a51920139efac802b6f2aca0933fffb52bc429c75350f6210",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.44,
+      "en": "Hello guys welcome again now I already integrated this model and when we ask a question like",
+      "zh": "大家好，歡迎回來。現在我已經把模型整合進來，我們可以提問，像是"
+    },
+    {
+      "start": 7.44,
+      "end": 15.919,
+      "en": "a same question again why is the sky blue I press OK here it will take a while as you",
+      "zh": "再問一次「天空為什麼是藍色的？」按 OK 後，會需要等一會兒，"
+    },
+    {
+      "start": 15.919,
+      "end": 25.08,
+      "en": "can see and we will have this result and it looks better but the sky appears blue to us",
+      "zh": "然後就能看到這個結果，介面也更好看了。它開始解釋天空為什麼呈現藍色，"
+    },
+    {
+      "start": 25.079,
+      "end": 32.519,
+      "en": "because of its goals like this and when we press OK again so the result will be different",
+      "zh": "回答內容像這樣；再按一次 OK，結果也會不同，"
+    },
+    {
+      "start": 32.519,
+      "end": 50.219,
+      "en": "here as you can see so how can we do it again we imported Olama just change that and then",
+      "zh": "如你所見。那要如何做到呢？首先匯入 ollama，只需要修改這裡，接著"
+    },
+    {
+      "start": 51.179,
+      "end": 60.299,
+      "en": "title here text area same and button is also same but when we press on button if there is a prompt",
+      "zh": "標題、文字輸入區和按鈕都維持原樣；按下按鈕且 prompt 裡有內容時，"
+    },
+    {
+      "start": 60.299,
+      "end": 70.859,
+      "en": "here we will run this model and I use generate you also can use chat I showed you how can you use that",
+      "zh": "就執行模型。我使用 generate，也可以使用 chat，前面已經示範過。"
+    },
+    {
+      "start": 71.57900000000001,
+      "end": 78.379,
+      "en": "here in generate function we are just giving model which model we want to use and prompt here",
+      "zh": "呼叫 generate 時，只需要指定要使用的 model，以及這裡的 prompt。"
+    },
+    {
+      "start": 79.019,
+      "end": 86.85900000000001,
+      "en": "prompt what is the prompt this one in text area let me type something what I type is prompt",
+      "zh": "prompt 是什麼？就是文字輸入區的內容。我輸入的東西就是提示詞。"
+    },
+    {
+      "start": 87.979,
+      "end": 97.259,
+      "en": "and here I make sure there is something this prompt is not an empty so here I make sure I typed",
+      "zh": "這裡先確認 prompt 不為空，也就是確定我有輸入"
+    },
+    {
+      "start": 97.259,
+      "end": 104.539,
+      "en": "something if I don't type anything here as you can see I press OK but it's not running nothing",
+      "zh": "內容。假如這裡什麼都沒填，按 OK 也不會執行，"
+    },
+    {
+      "start": 104.53999999999999,
+      "end": 114.94,
+      "en": "happened because we are not entering this if condition but when I type something here it's running",
+      "zh": "因為不符合這個 if 條件；輸入內容後才會開始執行。"
+    },
+    {
+      "start": 117.58,
+      "end": 126.219,
+      "en": "OK and then this prompt will be our prompt here model is lama 3.1 and prompt is this prompt",
+      "zh": "這裡 model 是 llama3.1，prompt 則傳入這個 prompt 變數，"
+    },
+    {
+      "start": 126.7,
+      "end": 134.46,
+      "en": "what I write and then let me use generate to get response we are using this response key",
+      "zh": "也就是我輸入的內容。使用 generate 取得結果後，透過 response 這個鍵"
+    },
+    {
+      "start": 135.579,
+      "end": 146.379,
+      "en": "and that will return the response of the model and then before we just printing here prompt itself",
+      "zh": "取得模型的回答。先前這裡只是顯示 prompt 本身，"
+    },
+    {
+      "start": 146.46,
+      "end": 153.579,
+      "en": "but now we are printing response of the model by using stmackdown",
+      "zh": "現在則使用 st.markdown 顯示模型的回答。"
+    },
+    {
+      "start": 155.41899999999998,
+      "end": 160.699,
+      "en": "okay in this way like when we type equation here why is the sky blue",
+      "zh": "所以在這裡輸入「天空為什麼是藍色的？」之類的問題，"
+    },
+    {
+      "start": 162.539,
+      "end": 165.019,
+      "en": "and we can see the answer here",
+      "zh": "就能在下方看到答案。"
+    },
+    {
+      "start": 165.34,
+      "end": 177.02,
+      "en": "we also can make the model write python code like can you write it",
+      "zh": "我們也可以請模型撰寫 Python 程式碼，例如：「你可以幫我寫"
+    },
+    {
+      "start": 179.42000000000002,
+      "end": 190.219,
+      "en": "I can call for snake game maybe it can be difficult for this model I'm not sure I didn't try before",
+      "zh": "貪食蛇遊戲的 Python 程式碼嗎？」對這個模型可能有點難，我也不確定，以前沒試過。"
+    },
+    {
+      "start": 195.18,
+      "end": 197.82,
+      "en": "okay",
+      "zh": "好。"
+    },
+    {
+      "start": 205.18,
+      "end": 214.54,
+      "en": "and in the next video we can improve this model better here as you can see we have",
+      "zh": "下一支影片可以進一步改善這個工具。你看，現在這裡有"
+    },
+    {
+      "start": 215.34,
+      "end": 225.41899999999998,
+      "en": "a new area and just type while typing here you can copy this code and try it",
+      "zh": "新的程式碼區塊，等它完成後，可以複製出來試試看。"
+    },
+    {
+      "start": 228.459,
+      "end": 240.219,
+      "en": "it use pygame and system random actually it looks better it looks good and let's try this code is working",
+      "zh": "它使用 pygame、sys、random，看起來還不錯。我們來試試能不能執行。"
+    },
+    {
+      "start": 240.3,
+      "end": 249.9,
+      "en": "or not here I create a new python file and copy it to code",
+      "zh": "我建立一個新的 Python 檔案，把程式碼複製進去。"
+    },
+    {
+      "start": 252.86,
+      "end": 258.459,
+      "en": "snake game object has no attribute screen oh we get an error",
+      "zh": "SnakeGame 物件沒有 screen 屬性，發生錯誤了。"
+    },
+    {
+      "start": 260.699,
+      "end": 265.579,
+      "en": "let's make the model write another code",
+      "zh": "再請模型寫另一個版本。"
+    },
+    {
+      "start": 270.86,
+      "end": 277.98,
+      "en": "okay copy this one",
+      "zh": "好，把這份複製下來。"
+    },
+    {
+      "start": 282.38,
+      "end": 285.02,
+      "en": "now we have another code another mistake",
+      "zh": "現在有另一份程式碼，也有另一個錯誤。"
+    },
+    {
+      "start": 287.65999999999997,
+      "end": 295.5,
+      "en": "yeah this one if you tried before make the model also change ep2 write a code",
+      "zh": "如果你以前試過請模型，或請 ChatGPT 撰寫程式碼，"
+    },
+    {
+      "start": 296.459,
+      "end": 305.339,
+      "en": "the biggest like the most annoying part is writing a code but code has a problem",
+      "zh": "最令人困擾的地方就是它雖然寫出程式，卻有問題。"
+    },
+    {
+      "start": 306.699,
+      "end": 312.699,
+      "en": "okay you also it looks so the problem game over is not defined",
+      "zh": "這次的問題是 game_over 沒有定義。"
+    },
+    {
+      "start": 314.379,
+      "end": 321.98,
+      "en": "okay guys let's in the next video let's try to solve this problem so we will make a small project",
+      "zh": "好，各位，下一支影片就試著解決這個問題，做個小專案。"
+    },
+    {
+      "start": 322.86,
+      "end": 332.14,
+      "en": "that now what we are doing normally if you use chichypity I think all of you already use chichypity",
+      "zh": "平常如果使用 ChatGPT，我想大家應該都用過，"
+    },
+    {
+      "start": 333.1,
+      "end": 340.54,
+      "en": "what we are doing that we make the model write a code and then we are just typing like copying",
+      "zh": "我們通常先請模型寫程式碼，接著把"
+    },
+    {
+      "start": 340.54,
+      "end": 349.42,
+      "en": "this answer and it's in chichypity again I got this problem can you fix it and rewrite the code again",
+      "zh": "回答複製回 ChatGPT，說：「我遇到這個問題，可以修好並重新寫一份嗎？」"
+    },
+    {
+      "start": 349.98,
+      "end": 360.379,
+      "en": "so now we can use this model in python so we have advantage that advantage so we can we will make a project",
+      "zh": "現在我們能在 Python 裡使用模型，這就是優勢，因此可以製作一個專案，"
+    },
+    {
+      "start": 361.98,
+      "end": 371.58,
+      "en": "and in that project the model keep writing a code until that code works very well so if that",
+      "zh": "讓模型反覆撰寫程式，直到它能順利運作。"
+    },
+    {
+      "start": 371.659,
+      "end": 383.5,
+      "en": "code has a problem it doesn't give as an output so it will continue fix that code again and again",
+      "zh": "如果程式碼有問題，就不直接當成最終輸出，而是繼續反覆修正。"
+    },
+    {
+      "start": 384.219,
+      "end": 390.139,
+      "en": "okay in the next video guys let's try to make that kind of project",
+      "zh": "好，下一支影片就來試著做這樣的專案。"
+    },
+    {
+      "start": 390.139,
+      "end": 397.18,
+      "en": "all right if you have any question about this video please ask me see you in the next video bye bye",
+      "zh": "如果對這支影片有任何疑問，請向我提問。下支影片見，再見。"
+    }
+  ]
+}

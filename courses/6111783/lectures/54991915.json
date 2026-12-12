@@ -1,0 +1,1279 @@
+{
+  "courseId": "6111783",
+  "lectureId": "54991915",
+  "title": "38 What are the parameters and How AI works",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a12a43c86280a9e9210311fd5ed735aac0fcdff07f7a391920f6cafb48dda2bf",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.38,
+      "en": "Hello guys, welcome again in this video let's understand deeply what this parameter means",
+      "zh": "大家好，歡迎回來。這支影片我們要深入了解「參數」的意思，"
+    },
+    {
+      "start": 8.38,
+      "end": 13.32,
+      "en": "and how AI works because they are related.",
+      "zh": "以及 AI 如何運作，因為兩者息息相關。"
+    },
+    {
+      "start": 13.32,
+      "end": 24.56,
+      "en": "You guys we always care about this number of the parameters because they are directly related to a size of the model because when we are downloading also we are downloading these",
+      "zh": "我們總是很在意參數數量，因為它與模型大小直接相關。下載模型時，實際下載的也是這些"
+    },
+    {
+      "start": 24.56,
+      "end": 26.32,
+      "en": "parameters.",
+      "zh": "參數。"
+    },
+    {
+      "start": 26.32,
+      "end": 30.839,
+      "en": "These guys are the number of weights and biases.",
+      "zh": "這個數字就是權重與偏差的總數。"
+    },
+    {
+      "start": 30.839,
+      "end": 36.399,
+      "en": "Before in the course in the previous videos I also I remember I mentioned them briefly",
+      "zh": "我記得前面的影片也曾經簡單提到它們，"
+    },
+    {
+      "start": 36.399,
+      "end": 46.799,
+      "en": "just name them and tell you their names but if you don't know what they are doing probably",
+      "zh": "只是介紹了名稱；但如果不知道它們的用途，可能"
+    },
+    {
+      "start": 46.799,
+      "end": 49.359,
+      "en": "you didn't understand what does it mean.",
+      "zh": "還是不太明白它們代表什麼。"
+    },
+    {
+      "start": 49.359,
+      "end": 53.76,
+      "en": "In this course I want you to understand how this AI works.",
+      "zh": "這門課希望讓你們真正了解 AI 如何運作。"
+    },
+    {
+      "start": 53.759,
+      "end": 58.96,
+      "en": "If you understand that you will understand what we are doing while finding.",
+      "zh": "理解之後，你們就知道微調時究竟在做什麼。"
+    },
+    {
+      "start": 58.96,
+      "end": 65.959,
+      "en": "Otherwise actually that's easy for me to write a code and write a simple description",
+      "zh": "否則對我來說，寫一段程式碼再加上簡單說明，"
+    },
+    {
+      "start": 65.959,
+      "end": 73.4,
+      "en": "here and I can explain okay when we are doing this this will happen but I'm sure if you",
+      "zh": "告訴你們做這件事就會發生什麼，是很容易的。但我相信，"
+    },
+    {
+      "start": 73.4,
+      "end": 83.68,
+      "en": "are not if you don't know the details behind if you don't study by your own or from other places you want to understand that.",
+      "zh": "如果不知道背後的細節，也沒有自己研究或從其他地方學過，就不容易真正理解。"
+    },
+    {
+      "start": 83.68,
+      "end": 95.44,
+      "en": "So I make the course more quality and I also respect your time you came here and I want to you to really understand how the AI works.",
+      "zh": "所以我希望提升課程品質，也尊重你們投入的時間。既然來上課，就希望你們真的懂 AI 如何運作。"
+    },
+    {
+      "start": 95.44,
+      "end": 104.47999999999999,
+      "en": "Okay guys this number is the number of the parameter numbers 1.8 billion it means that",
+      "zh": "好，這裡的數字是參數數量，18 億。意思是"
+    },
+    {
+      "start": 104.47999999999999,
+      "end": 110.52000000000001,
+      "en": "our model has weights and biases and total of them is 1.7 billion.",
+      "zh": "模型中的權重與偏差合計有 17 億個。"
+    },
+    {
+      "start": 110.519,
+      "end": 115.15899999999999,
+      "en": "So what does it mean actually how AI works.",
+      "zh": "那這到底代表什麼？AI 又是如何運作的？"
+    },
+    {
+      "start": 115.15899999999999,
+      "end": 127.199,
+      "en": "As simple guys you imagine we have a dataset but before I can say you should have a problem.",
+      "zh": "先用簡單的方式想像，我們有一個資料集。不過在那之前，應該先有一個要解決的問題。"
+    },
+    {
+      "start": 127.199,
+      "end": 134.079,
+      "en": "You also can like comes from it's also kind of physics.",
+      "zh": "這也可以從物理的角度來想。"
+    },
+    {
+      "start": 134.079,
+      "end": 139.439,
+      "en": "Let's start with math for example we have a function or equation.",
+      "zh": "先從數學開始，例如我們有一個函數或方程式："
+    },
+    {
+      "start": 139.439,
+      "end": 147.079,
+      "en": "2x like plus 5 it kills y.",
+      "zh": "2x 加 5 等於 y。"
+    },
+    {
+      "start": 147.079,
+      "end": 158.75900000000001,
+      "en": "What does it mean actually it's a simple equation but here what we understand it shows us the relationship between x and y right.",
+      "zh": "這是很簡單的方程式，但它的意義是描述 x 和 y 之間的關係，對吧？"
+    },
+    {
+      "start": 158.75900000000001,
+      "end": 168.68,
+      "en": "So 2 here the weight of x so how many units change in x will affect y.",
+      "zh": "這裡的 2 是 x 的權重，決定 x 的變化會如何影響 y。"
+    },
+    {
+      "start": 168.68,
+      "end": 174.719,
+      "en": "So if I increase x by 1 y will change by 2.",
+      "zh": "所以 x 每增加 1，y 就會增加 2。"
+    },
+    {
+      "start": 174.719,
+      "end": 184.719,
+      "en": "So the weight of x here 2 and 5 here is a constant in the equation but we will consider",
+      "zh": "因此 x 的權重是 2，這裡的 5 則是方程式中的常數；在 AI 模型裡，"
+    },
+    {
+      "start": 184.719,
+      "end": 189.64,
+      "en": "these like bias in AI model.",
+      "zh": "我們會把它視為偏差。"
+    },
+    {
+      "start": 189.64,
+      "end": 197.719,
+      "en": "So you consider that it's a simple relationship but you imagine you have a dataset like one",
+      "zh": "這是很簡單的關係。現在想像有一個資料集，包含一個"
+    },
+    {
+      "start": 197.719,
+      "end": 207.439,
+      "en": "input and one output like x file 2 columns 1 column is x values second column is y values",
+      "zh": "輸入與一個輸出，像 Excel 檔案有兩欄，一欄是 x，另一欄是 y。"
+    },
+    {
+      "start": 207.439,
+      "end": 215.879,
+      "en": "and we are training them training and AI with that value and that columns that those values",
+      "zh": "我們用這些數值來訓練 AI。這兩欄數值"
+    },
+    {
+      "start": 215.879,
+      "end": 224,
+      "en": "generated by using these equations for example first row x will be 1 so y will be 7 so",
+      "zh": "是根據這個方程式產生的。例如第一列 x 是 1，y 就是 7；"
+    },
+    {
+      "start": 224,
+      "end": 231.879,
+      "en": "second row x will be 2 and y will be 9 like these for example we have 1000 rows it means",
+      "zh": "第二列 x 是 2，y 就是 9，依此類推。假設有 1,000 列，也就是"
+    },
+    {
+      "start": 231.879,
+      "end": 240.96,
+      "en": "1000 sample in that dataset and with that dataset we are training a model AI.",
+      "zh": "資料集中有 1,000 筆樣本，再拿這個資料集來訓練 AI 模型。"
+    },
+    {
+      "start": 240.96,
+      "end": 248.68,
+      "en": "So what we expect that AI AI will understand the relationship with x and y.",
+      "zh": "我們希望 AI 能理解 x 和 y 的關係。"
+    },
+    {
+      "start": 248.68,
+      "end": 259.56,
+      "en": "So when we give so why we are doing this we are solving for example if those relationships",
+      "zh": "那我們為什麼要這樣做？就是為了利用這種關係來解決問題。"
+    },
+    {
+      "start": 259.56,
+      "end": 265.84,
+      "en": "simply all right let first talk about the physics what we are doing that with physics for",
+      "zh": "先用物理說明一下。例如"
+    },
+    {
+      "start": 265.84,
+      "end": 276.639,
+      "en": "example f a kills m a right this is a physics formula like logic is similar.",
+      "zh": "F 等於 ma，對吧？這是物理公式，背後的邏輯也類似。"
+    },
+    {
+      "start": 276.639,
+      "end": 285.56,
+      "en": "Here also that shows us the relationship between mass, accelerated and force right so if",
+      "zh": "它描述質量、加速度和力之間的關係。因此，"
+    },
+    {
+      "start": 285.56,
+      "end": 293.8,
+      "en": "mass increases the force increases so how mass effects forces here.",
+      "zh": "質量增加時，力也會增加；這裡就描述了質量如何影響力。"
+    },
+    {
+      "start": 293.8,
+      "end": 306.24,
+      "en": "So like Newton smart people can understand the relationship in the nature but with AI",
+      "zh": "像牛頓這些聰明的人，能夠理解自然界的關係；但透過 AI，"
+    },
+    {
+      "start": 306.24,
+      "end": 314.56,
+      "en": "we like us normal people also can we be able to understand the relationship make the model",
+      "zh": "我們這些一般人，也能夠理解這些關係，讓模型"
+    },
+    {
+      "start": 314.56,
+      "end": 323.439,
+      "en": "create a model which understand relationship with like that so we don't have to create a",
+      "zh": "學會類似的關聯。因此我們不一定要自己推導"
+    },
+    {
+      "start": 323.439,
+      "end": 331.84,
+      "en": "physical formula we can train and AI act as a physical formula, physical formula.",
+      "zh": "物理公式，也可以訓練 AI，讓它扮演物理公式的角色。"
+    },
+    {
+      "start": 332.399,
+      "end": 340.079,
+      "en": "I hope you understand the logic. So why we are doing that for example how we are using this",
+      "zh": "希望你們理解這個邏輯。那為什麼要這樣做？例如我們如何使用"
+    },
+    {
+      "start": 340.079,
+      "end": 348.639,
+      "en": "equation then we face a problem for example if we know mass and acceleration and we need a force",
+      "zh": "這個方程式解題？如果已知質量和加速度，而題目要求力，"
+    },
+    {
+      "start": 348.639,
+      "end": 360.479,
+      "en": "in that problem by using this equation we can find force right so in real life also for example you",
+      "zh": "就可以代入公式求出力。真實生活中也一樣，例如"
+    },
+    {
+      "start": 360.48,
+      "end": 369.439,
+      "en": "have two things you think they are affecting each other they have a relationship and you have a",
+      "zh": "有兩個可能互相影響、存在關聯的事物，而且手邊有"
+    },
+    {
+      "start": 369.439,
+      "end": 380.24,
+      "en": "dataset here you are training a model with that dataset and model understand that so my new phase",
+      "zh": "資料集，就可以用它訓練模型，讓模型理解關係。之後遇到"
+    },
+    {
+      "start": 380.24,
+      "end": 387.04,
+      "en": "is a similar problem for example by you at this different situation you saw that X here",
+      "zh": "類似問題，例如不同情境下出現一個新的 x，"
+    },
+    {
+      "start": 387.6,
+      "end": 396.879,
+      "en": "seem different X that X not inside the dataset before you do not face that situation but",
+      "zh": "這個 x 以前沒有在資料集中出現，也就是模型沒遇過這種情況；"
+    },
+    {
+      "start": 397.68,
+      "end": 406.15999999999997,
+      "en": "model understood that's relationship so you are giving that new X to the model and model give",
+      "zh": "但模型已經學到關係，因此把新的 x 給它，模型就能提供"
+    },
+    {
+      "start": 406.15999999999997,
+      "end": 414.15999999999997,
+      "en": "you the possible Y value. Of course there is a difference between physical formula and AI",
+      "zh": "可能的 y 值。當然，AI 與物理公式還是有差別。"
+    },
+    {
+      "start": 414.32,
+      "end": 427.6,
+      "en": "AI doesn't is not 100% correct it is like you also can calculate it with statistical parameters",
+      "zh": "AI 並不是百分之百正確，也可以用統計指標來衡量它，"
+    },
+    {
+      "start": 427.6,
+      "end": 439.2,
+      "en": "like R square su core for example if it is like 99% it is very good so the advantage of this AI",
+      "zh": "例如 R² 分數。如果達到 99%，就算非常好了。與物理方程式相比，AI 的優點是什麼？"
+    },
+    {
+      "start": 440.159,
+      "end": 448,
+      "en": "when we compare with physical equations it is not 100% correct all the time but",
+      "zh": "它不是每次都百分之百正確，但是"
+    },
+    {
+      "start": 448.719,
+      "end": 456.56,
+      "en": "advantage of it is we can find the relationship with A waiting if you have datasets",
+      "zh": "只要有資料集，我們就能讓它尋找各種事物之間的關係。"
+    },
+    {
+      "start": 457.36,
+      "end": 465.439,
+      "en": "you can find relationship you can make the AI find relationship okay now I hope you understand",
+      "zh": "你可以讓 AI 找出關係。希望現在你們理解這個"
+    },
+    {
+      "start": 465.519,
+      "end": 472.319,
+      "en": "logic so because we have a problem and we are we want to solve it because of that we are using this one",
+      "zh": "邏輯了：因為我們有問題想解決，所以才使用這個方法。"
+    },
+    {
+      "start": 474.319,
+      "end": 479.759,
+      "en": "just create a simple neural networks here we have one inputs",
+      "zh": "接著建立一個簡單的神經網路。這裡有一個輸入，"
+    },
+    {
+      "start": 484.8,
+      "end": 489.12,
+      "en": "and let's create a one layer with one neural this is neural guys",
+      "zh": "再建立一層，裡面只有一個神經元。各位，這就是神經元。"
+    },
+    {
+      "start": 489.84,
+      "end": 498.16,
+      "en": "okay my handwriting is ugly I'm sorry but this is neural one neuron and it is layer",
+      "zh": "抱歉，我的字不太好看。這裡是一個神經元，也就是這一層，"
+    },
+    {
+      "start": 502,
+      "end": 503.199,
+      "en": "and one outputs",
+      "zh": "以及一個輸出。"
+    },
+    {
+      "start": 508.319,
+      "end": 514.879,
+      "en": "we have a simplest most basic neural networks we have a connection here",
+      "zh": "這是最簡單、最基本的神經網路，這裡有一條連接。"
+    },
+    {
+      "start": 515.759,
+      "end": 526.96,
+      "en": "and what we want we want this model we will train this model to learn the relationship with",
+      "zh": "我們想訓練這個模型，讓它學會"
+    },
+    {
+      "start": 526.96,
+      "end": 534.32,
+      "en": "this equation is it possible actually it's possible because this relationship is so basic so we",
+      "zh": "這個方程式所描述的關係。這可行嗎？其實可以，因為關係非常簡單，"
+    },
+    {
+      "start": 534.32,
+      "end": 543.6,
+      "en": "just this simple neural networks we can make the model understand this one actually with 100%",
+      "zh": "只用這樣的簡單神經網路，就能讓模型理解它，甚至可以達到百分之百。"
+    },
+    {
+      "start": 545.84,
+      "end": 552.399,
+      "en": "there is with input what is input our x right what's output is y",
+      "zh": "輸入是什麼？就是 x。輸出則是 y。"
+    },
+    {
+      "start": 555.6,
+      "end": 564,
+      "en": "and when we give after training this model we will give model x and model k us y",
+      "zh": "訓練後，把 x 給模型，模型就會回傳 y。"
+    },
+    {
+      "start": 564.639,
+      "end": 571.759,
+      "en": "but if we assume the model understand the relationship between here what we expect that for",
+      "zh": "如果假設模型已經理解這個關係，那我們預期什麼？"
+    },
+    {
+      "start": 571.759,
+      "end": 580.639,
+      "en": "example if we give give x as 5 to model it will give us y as 15 right we expect that",
+      "zh": "例如把 x 設為 5 交給模型，它應該回傳 y 等於 15，對吧？"
+    },
+    {
+      "start": 581.919,
+      "end": 592.879,
+      "en": "so what's happening here for example we have a 1000 samples we have a data set and in that",
+      "zh": "那這裡發生什麼事？假設有一個資料集，裡面有"
+    },
+    {
+      "start": 592.879,
+      "end": 599.12,
+      "en": "data set we have 1000 samples and we generate those samples by using this equation we gave",
+      "zh": "1,000 筆樣本，這些樣本都是用這個方程式產生的。"
+    },
+    {
+      "start": 599.919,
+      "end": 607.12,
+      "en": "x1 x2 x3 and randomly they gave many numbers and we create that sample while training guys",
+      "zh": "我們代入 x1、x2、x3 等許多隨機數字，建立這些樣本。訓練時，"
+    },
+    {
+      "start": 608.32,
+      "end": 614.08,
+      "en": "we are giving we are using this data set and make the model understand that relationship",
+      "zh": "使用這個資料集，讓模型理解其中的關係。"
+    },
+    {
+      "start": 615.919,
+      "end": 621.919,
+      "en": "but here we need to change something right we need to optimize something so we have two parameters here",
+      "zh": "但這裡需要改變、最佳化某些東西，對吧？我們有兩個參數。"
+    },
+    {
+      "start": 621.919,
+      "end": 630.959,
+      "en": "one is weight weight represent this connection so between in each like inputs and nodes here",
+      "zh": "一個是權重。權重代表連接，也就是輸入與節點之間，"
+    },
+    {
+      "start": 631.279,
+      "end": 636.879,
+      "en": "we have one weight and for each node each neuron we have a bias value",
+      "zh": "各有一個權重；而每個節點、每個神經元，都有一個偏差值。"
+    },
+    {
+      "start": 639.8389999999999,
+      "end": 648.719,
+      "en": "I don't show you how we do it in a code site guys because when we do that it will go another site",
+      "zh": "這裡就不示範如何用程式碼建立它了，否則會延伸到另一個主題。"
+    },
+    {
+      "start": 648.8,
+      "end": 655.36,
+      "en": "I don't want to change the direction of the course but yeah I am sure you can understand here",
+      "zh": "我不想讓課程偏離方向，但相信你們可以從這裡理解。"
+    },
+    {
+      "start": 655.36,
+      "end": 661.92,
+      "en": "when we generate the code I mean generate this structure of the code or of the model",
+      "zh": "當我們用程式建立這個模型結構時，"
+    },
+    {
+      "start": 662.56,
+      "end": 668.72,
+      "en": "we will have random weights and bias values it will for example when we run the code",
+      "zh": "一開始的權重與偏差值會是隨機的。例如執行程式碼後，"
+    },
+    {
+      "start": 669.279,
+      "end": 676.399,
+      "en": "we will have random weights and bias when we run again we will have different weights and bias",
+      "zh": "會得到隨機的權重與偏差，再執行一次又會不一樣。"
+    },
+    {
+      "start": 676.399,
+      "end": 685.039,
+      "en": "I have another course which explain in detail how we optimize them because while optimizing we are",
+      "zh": "我另外有一門課，會詳細說明如何最佳化這些值。因為最佳化時，"
+    },
+    {
+      "start": 685.039,
+      "end": 695.279,
+      "en": "using another models like another teams like atom optimizer and to do that behind it we are using",
+      "zh": "還會使用其他方法，例如 Adam 最佳化器，背後則會用到"
+    },
+    {
+      "start": 695.279,
+      "end": 702.319,
+      "en": "calculus but here we are using simple algebra so if you want interesting you can send me a message",
+      "zh": "微積分；但這裡只使用簡單的代數。如果有興趣，可以傳訊息給我，"
+    },
+    {
+      "start": 702.32,
+      "end": 709.76,
+      "en": "I can give you the length of that course okay as here at first they are random numbers",
+      "zh": "我可以提供那門課的連結。好，這裡一開始都是隨機數字。"
+    },
+    {
+      "start": 711.44,
+      "end": 724.16,
+      "en": "and how this model find why behind that there is a simple equation the model do this x",
+      "zh": "模型是怎麼求出 y 的？背後其實是一個簡單的方程式："
+    },
+    {
+      "start": 724.319,
+      "end": 738.399,
+      "en": "means here inputs multiply weights weights plus bias value equals y is it similar with this function",
+      "zh": "x，也就是輸入，乘上權重，再加上偏差，就等於 y。是不是和這個函數很像？"
+    },
+    {
+      "start": 739.759,
+      "end": 746.159,
+      "en": "but here the problem is at first weight and bias will be random for example weight will be 1",
+      "zh": "但問題是，一開始的權重與偏差是隨機的。例如權重是 1，"
+    },
+    {
+      "start": 746.159,
+      "end": 751.919,
+      "en": "and bias will be 0 for example and they are now of course like this they will be 0 point",
+      "zh": "偏差是 0。實際上當然不一定是這樣，也可能是零點幾"
+    },
+    {
+      "start": 752.879,
+      "end": 764.9590000000001,
+      "en": "like plot numbers and for example if this one and when our x is like 2 normally the result should",
+      "zh": "之類的浮點數。假設使用這些數值，而 x 是 2，正常結果應該"
+    },
+    {
+      "start": 764.9590000000001,
+      "end": 772.879,
+      "en": "be 9 right but here to multiplication with 1 to the result people to but the difference is huge",
+      "zh": "是 9，對吧？但這裡 2 乘 1 只會得到 2，差距很大。"
+    },
+    {
+      "start": 773.2,
+      "end": 785.12,
+      "en": "so here what we are doing that by using these samples this dataset we are optimizing to weight and",
+      "zh": "所以我們會使用這些樣本、這個資料集，最佳化權重與"
+    },
+    {
+      "start": 785.12,
+      "end": 796,
+      "en": "bias values until the difference between these outputs the real outputs which means y values in",
+      "zh": "偏差值，讓輸出之間的差異縮小。也就是資料集裡的真實"
+    },
+    {
+      "start": 796,
+      "end": 804.639,
+      "en": "our dataset and y values we get from the model while training in each iteration we are checking them",
+      "zh": "y 值，與模型在訓練中產生的 y 值。每次迭代都會檢查它們，"
+    },
+    {
+      "start": 805.919,
+      "end": 811.679,
+      "en": "and we are updating we are optimizing here optimizing means guys we are changing this weight and",
+      "zh": "然後更新、最佳化。這裡的最佳化，就是反覆改變權重與"
+    },
+    {
+      "start": 811.679,
+      "end": 822,
+      "en": "bias frequency each time to minimize the difference between the real true here we call it true",
+      "zh": "偏差，盡量減少真實值，也就是我們稱為 true 的"
+    },
+    {
+      "start": 822.08,
+      "end": 835.519,
+      "en": "y values and predicted y values to try to minimize that so to minimize that guys how behind",
+      "zh": "y 值，和預測 y 值之間的差異。那背後究竟如何"
+    },
+    {
+      "start": 835.519,
+      "end": 842.32,
+      "en": "they are using optimizers they are main optimizers the mostly use is egg and optimizer you can",
+      "zh": "縮小差異？就是使用最佳化器。最佳化器有很多種，最常用的就是 Adam。"
+    },
+    {
+      "start": 842.32,
+      "end": 850.559,
+      "en": "check it and watch videos I don't want to go that deeply guys because otherwise the course",
+      "zh": "你們可以自行查詢或看相關影片。我不想在這裡講得太深入，"
+    },
+    {
+      "start": 851.439,
+      "end": 861.759,
+      "en": "objective will be different so what will happen if we want to minimize this difference while optimizing",
+      "zh": "否則課程目標就會改變。為了縮小差異，最佳化時會發生什麼事？"
+    },
+    {
+      "start": 861.759,
+      "end": 874.319,
+      "en": "that optimizer will change this weight to 2 right it will get close to 2 value and bias it will",
+      "zh": "最佳化器會把這個權重改成 2，對吧？它會逐漸接近 2，而偏差也會改變。"
+    },
+    {
+      "start": 874.32,
+      "end": 884.24,
+      "en": "change from 1 to 2 and bias will change from 0 to 5 right so when this happens while optimizing when",
+      "zh": "也就是權重從 1 變成 2，偏差從 0 變成 5。當最佳化過程"
+    },
+    {
+      "start": 884.24,
+      "end": 892.56,
+      "en": "this happens the difference between outputs real true outputs and predicate outputs will be 0 and",
+      "zh": "達到這個狀態時，真實輸出與預測輸出之間的差異就會是 0。"
+    },
+    {
+      "start": 892.56,
+      "end": 901.12,
+      "en": "that means our model is trained very well but in reality of course we are not training any model like",
+      "zh": "這就表示模型訓練得很好。但實際上，我們當然不會只用這麼"
+    },
+    {
+      "start": 901.12,
+      "end": 909.12,
+      "en": "with this simple question simple problem most of the problems have relationship non-linear",
+      "zh": "簡單的方程式或問題來訓練模型。大多數問題的關係都是非線性的，"
+    },
+    {
+      "start": 909.12,
+      "end": 915.279,
+      "en": "relationship for that we are using activation functions and other things to handle that of course",
+      "zh": "因此還會使用啟動函數等方法來處理。"
+    },
+    {
+      "start": 915.279,
+      "end": 923.2,
+      "en": "when we go in deep it's not that simple but here I hope you understand weight and biases so",
+      "zh": "深入研究時並沒有這麼簡單，但希望到這裡你們已經理解權重與偏差。"
+    },
+    {
+      "start": 923.68,
+      "end": 933.6,
+      "en": "I want you to know that when we talk about AI there is no mystery or like magical things behind",
+      "zh": "我想讓你們知道，AI 背後並沒有什麼神祕或魔法。"
+    },
+    {
+      "start": 933.6,
+      "end": 942.16,
+      "en": "that actually AI is a function so it looks like x multiply with weights and plus bias",
+      "zh": "其實 AI 就是一個函數，像這裡的 x 乘上權重再加上偏差，"
+    },
+    {
+      "start": 942.16,
+      "end": 951.92,
+      "en": "equals to y here y output x input we can have many inputs we can have many outputs we can make this",
+      "zh": "等於 y。y 是輸出，x 是輸入。我們也可以有很多輸入、很多輸出，讓"
+    },
+    {
+      "start": 953.52,
+      "end": 962.4,
+      "en": "model more complex also of course when we have complex problem one layer and one neuron of course",
+      "zh": "模型更複雜。當問題很複雜時，只有一層、一個神經元，當然"
+    },
+    {
+      "start": 962.4,
+      "end": 971.68,
+      "en": "is not enough to handle to make the model understand that complex relationship we are increasing the",
+      "zh": "不夠讓模型理解複雜的關係，所以會增加"
+    },
+    {
+      "start": 971.68,
+      "end": 982.48,
+      "en": "layers and neuron numbers for example you have like let me change it okay I hope you understand",
+      "zh": "層數與神經元數量。例如，讓我改一下。希望你們理解這裡的概念。"
+    },
+    {
+      "start": 982.639,
+      "end": 996.48,
+      "en": "here for example I said before I'm doing PhD guys for example I am using AI I'm training AI to",
+      "zh": "剛才提到我正在念博士。例如我會使用 AI，訓練 AI 來"
+    },
+    {
+      "start": 997.279,
+      "end": 1007.12,
+      "en": "understand the relationship between my my my major is aircraft design I'm using AI to design",
+      "zh": "理解一些關係。我的領域是飛機設計，所以我用 AI 來設計"
+    },
+    {
+      "start": 1007.12,
+      "end": 1015.2,
+      "en": "an aircraft and optimizing airfield shape wind shape so to do that we need to find the",
+      "zh": "飛機，並最佳化翼型和機翼形狀。要做到這件事，需要知道"
+    },
+    {
+      "start": 1015.2,
+      "end": 1023.679,
+      "en": "performance of the shape right and to find it we are using programs CFT programs maybe maybe",
+      "zh": "形狀的性能，對吧？通常會使用 CFD 軟體來計算，"
+    },
+    {
+      "start": 1023.679,
+      "end": 1032.079,
+      "en": "you heard that but the problem with those programs they are so slow so what I'm doing that",
+      "zh": "你們可能聽過。但這些軟體的問題是速度很慢。所以我做的事情，"
+    },
+    {
+      "start": 1032.079,
+      "end": 1039.119,
+      "en": "actually I shared I published a paper in the top of my in the top journal in my field guys",
+      "zh": "也就是曾經發表在領域頂尖期刊的那篇論文，"
+    },
+    {
+      "start": 1040.079,
+      "end": 1050.48,
+      "en": "so I did a good job there so in that paper I found I did a reverse engineering",
+      "zh": "做得相當不錯；在那篇論文中，我使用了逆向工程。"
+    },
+    {
+      "start": 1052.319,
+      "end": 1059.039,
+      "en": "so I trained an AI I created AI which can understand the relationship between",
+      "zh": "我建立並訓練了一個 AI，讓它理解"
+    },
+    {
+      "start": 1059.759,
+      "end": 1071.599,
+      "en": "like flight conditions geometry and the performance here for example we have three inputs",
+      "zh": "飛行條件、幾何形狀與性能之間的關係。例如這裡有三個輸入，"
+    },
+    {
+      "start": 1072.72,
+      "end": 1081.839,
+      "en": "which describe flight conditions like angle attack speed I don't want to enter the tail so they are",
+      "zh": "用來描述飛行條件，例如攻角、速度等等，細節就不深入了，"
+    },
+    {
+      "start": 1081.919,
+      "end": 1092.639,
+      "en": "like iridynamics but for that of course we need to use much more complex model you can",
+      "zh": "這些屬於空氣動力學。不過，為此當然要使用更複雜的模型。"
+    },
+    {
+      "start": 1093.28,
+      "end": 1097.68,
+      "en": "simply treat for flight conditions flight conditions",
+      "zh": "你們可以簡單把它看作三個飛行條件，"
+    },
+    {
+      "start": 1102.08,
+      "end": 1106.16,
+      "en": "and treat for performance",
+      "zh": "以及三個性能條件。"
+    },
+    {
+      "start": 1112.32,
+      "end": 1114.48,
+      "en": "okay yeah yeah",
+      "zh": "好，就是這樣。"
+    },
+    {
+      "start": 1118.24,
+      "end": 1123.2,
+      "en": "in total later outputs will be like I used 10",
+      "zh": "而輸出總共有，我當時用了 10 個。"
+    },
+    {
+      "start": 1127.44,
+      "end": 1133.6,
+      "en": "10 outputs that 10 output describe the shape of the airfoil",
+      "zh": "這 10 個輸出用來描述翼型的形狀。"
+    },
+    {
+      "start": 1135.519,
+      "end": 1141.44,
+      "en": "I trained this model to describe for example when I give this model a flight condition",
+      "zh": "我訓練這個模型，例如輸入飛行條件"
+    },
+    {
+      "start": 1141.92,
+      "end": 1151.12,
+      "en": "and the performance the model have to model tend to give me a shape which has these",
+      "zh": "與性能需求後，希望模型能給出一個形狀，在這些"
+    },
+    {
+      "start": 1151.12,
+      "end": 1160.32,
+      "en": "performance under this condition we call it inverse design but of course to do that I used",
+      "zh": "條件下具備指定的性能。我們稱它為逆向設計。但為了做到這件事，"
+    },
+    {
+      "start": 1160.96,
+      "end": 1170.88,
+      "en": "I don't remember actually exactly now but as I remember I used sewin hidden layers",
+      "zh": "我現在不記得確切數字，印象中使用了 7 個隱藏層，"
+    },
+    {
+      "start": 1172.08,
+      "end": 1183.68,
+      "en": "and many neurons in that initial layer like first layer I used 32 46 and its increase and",
+      "zh": "每層又有很多神經元，例如前面用 32、46 個，再逐漸增加、"
+    },
+    {
+      "start": 1183.68,
+      "end": 1189.44,
+      "en": "decrease like this so for example here if I have like simply five neurons",
+      "zh": "減少。這裡先假設只有 5 個神經元，"
+    },
+    {
+      "start": 1189.68,
+      "end": 1198.48,
+      "en": "between in each inputs we have a connection with each neuron",
+      "zh": "每個輸入與每個神經元之間都會有一條連接。"
+    },
+    {
+      "start": 1201.12,
+      "end": 1212.48,
+      "en": "and from each input to each nodes here and each of them is a weight and in for each node we",
+      "zh": "每個輸入連到各個節點，每條連接都有一個權重；而每個節點"
+    },
+    {
+      "start": 1212.48,
+      "end": 1220.24,
+      "en": "have a bias where you so here as you can see guys for example before we just use simple",
+      "zh": "都有一個偏差值。各位可以看到，先前我們只用了簡單的"
+    },
+    {
+      "start": 1221.2,
+      "end": 1229.759,
+      "en": "model right one layer and one neuron so it is x input multiply with weights plus bias",
+      "zh": "模型，一層一個神經元，就是 x 輸入乘上權重，加上偏差，"
+    },
+    {
+      "start": 1229.759,
+      "end": 1238.48,
+      "en": "equals output so when we use algebra it's very simple algebra one when we need to use",
+      "zh": "等於輸出。所以使用代數來看很簡單。不過這裡需要使用"
+    },
+    {
+      "start": 1239.279,
+      "end": 1247.68,
+      "en": "real algebra like matrices here we need them because from each input to each node we have weights",
+      "zh": "線性代數，例如矩陣，因為每個輸入到每個節點都有權重。"
+    },
+    {
+      "start": 1247.68,
+      "end": 1260.319,
+      "en": "so we describe the weights here like weights here we describe weights matrices and this input",
+      "zh": "所以我們用權重矩陣描述這些權重；而輸入這裡，"
+    },
+    {
+      "start": 1261.279,
+      "end": 1264.799,
+      "en": "we also have for input right",
+      "zh": "也有好幾個輸入值，對吧？"
+    },
+    {
+      "start": 1269.359,
+      "end": 1275.039,
+      "en": "so it's a vector and we will multiply with these matrices and vector and",
+      "zh": "因此它是一個向量，我們會讓這個矩陣與向量相乘。"
+    },
+    {
+      "start": 1276.72,
+      "end": 1284.159,
+      "en": "22 it depends on how many inputs and how many nodes in your layer",
+      "zh": "矩陣大小取決於輸入數量，以及這一層的節點數量。"
+    },
+    {
+      "start": 1284.72,
+      "end": 1293.6,
+      "en": "so here as you can see we have more weights than bias because for each connection we have one",
+      "zh": "如你們所見，權重比偏差多，因為每條連接都有一個"
+    },
+    {
+      "start": 1293.6,
+      "end": 1306.16,
+      "en": "bit but for each node we have one bias value so in our model we have 1.7 billion parameters",
+      "zh": "權重，但每個節點只有一個偏差值。所以模型有 17 億個參數時，"
+    },
+    {
+      "start": 1306.96,
+      "end": 1324.96,
+      "en": "so of these parameters around like 1.65 billion is weights and like 0.05 billion is bias values",
+      "zh": "其中大約 16.5 億個是權重，0.5 億個是偏差值。"
+    },
+    {
+      "start": 1325.36,
+      "end": 1338.88,
+      "en": "okay so you these elements also using this kind of neural networks and here you can see like if",
+      "zh": "大型語言模型也使用這類神經網路。你們可以想像，"
+    },
+    {
+      "start": 1338.88,
+      "end": 1346.559,
+      "en": "we have 1.7 billion like weights and biases you imagine how many layers and how many neurons we have",
+      "zh": "如果有 17 億個權重與偏差，這個模型中會有多少層、多少個神經元。"
+    },
+    {
+      "start": 1346.639,
+      "end": 1359.919,
+      "en": "that's in that net networks in that model so now you also can understand how we are what's",
+      "zh": "現在應該也能理解，"
+    },
+    {
+      "start": 1359.919,
+      "end": 1369.519,
+      "en": "happening why we are fine tuning the model for example here we now we understand the model is",
+      "zh": "微調模型時會發生什麼事，以及為什麼要這樣做。我們現在知道模型"
+    },
+    {
+      "start": 1369.519,
+      "end": 1375.519,
+      "en": "a function right it's the determinant set when we give inputs outputs will be same the lamps also",
+      "zh": "是一個函數，具有確定性；給定相同輸入，就會得到相同輸出。大型語言模型也"
+    },
+    {
+      "start": 1376.48,
+      "end": 1386.48,
+      "en": "in the same condition later we are making it's making it looks stochastic like giving different",
+      "zh": "一樣。不過之後我們會透過某些方式，讓它看起來帶有隨機性，能產生不同"
+    },
+    {
+      "start": 1386.48,
+      "end": 1393.2,
+      "en": "answers before we talk about that but here in this section also we will understand it more deeply",
+      "zh": "答案。前面談過這件事，這一章也會更深入地理解。"
+    },
+    {
+      "start": 1393.2,
+      "end": 1400.879,
+      "en": "by sampling we choose sampling true maybe some of you still remember that so we will understand",
+      "zh": "就是透過抽樣，把 do_sample 設為 True，你們可能還記得。所以這一章"
+    },
+    {
+      "start": 1401.12,
+      "end": 1414.96,
+      "en": "the sampling step in detail in this section also here while we are downloading the model from",
+      "zh": "也會詳細解釋抽樣步驟。另外，從"
+    },
+    {
+      "start": 1414.96,
+      "end": 1420.8,
+      "en": "internet we download many models actually we are downloading these weights and biases because",
+      "zh": "網路下載模型時，實際下載的就是這些權重與偏差。"
+    },
+    {
+      "start": 1421.359,
+      "end": 1432.24,
+      "en": "when we have this structure sorry when we have this structure firstly we have we will have",
+      "zh": "因為只有這個結構時，抱歉，只有這個結構的最初狀態，"
+    },
+    {
+      "start": 1432.96,
+      "end": 1441.519,
+      "en": "random weights and biases so the number of weights and the number of the layers and nodes",
+      "zh": "權重與偏差都是隨機的。因此，如果沒有模型真正需要的"
+    },
+    {
+      "start": 1442.48,
+      "end": 1450.079,
+      "en": "your neural numbers are not important if you don't have the exact weights and biases for that",
+      "zh": "權重與偏差，光有權重數量、層數或神經元數量，並沒有意義。"
+    },
+    {
+      "start": 1450.079,
+      "end": 1458.799,
+      "en": "model so the valuable thing is here the weights and biases while training we have these",
+      "zh": "所以真正有價值的是這些權重與偏差。訓練之後，我們取得"
+    },
+    {
+      "start": 1460.159,
+      "end": 1467.679,
+      "en": "trained parameters and when we put those when we use these parameters train parameters on the",
+      "zh": "訓練好的參數，再把這些"
+    },
+    {
+      "start": 1467.679,
+      "end": 1477.759,
+      "en": "model the model will give us reasonable result so now come to fine tuning why we need to fine tune",
+      "zh": "參數用在模型上，模型就會產生合理結果。接著談微調，為什麼需要它？"
+    },
+    {
+      "start": 1478.72,
+      "end": 1485.2,
+      "en": "but this is an problem right so we have a problem so we need to solve to solve that problem we need to",
+      "zh": "因為我們有問題要解決，所以為了解決那個問題，才需要"
+    },
+    {
+      "start": 1485.2,
+      "end": 1494.559,
+      "en": "fine tune so there must be a result to fine tune we want the model we are not satisfied the results",
+      "zh": "微調。因此微調一定要有原因，例如我們不滿意模型"
+    },
+    {
+      "start": 1494.559,
+      "end": 1503.2,
+      "en": "we get from the model so by what we want we want the model change the result using when we use the same",
+      "zh": "目前給出的結果，希望使用相同"
+    },
+    {
+      "start": 1503.2,
+      "end": 1511.6,
+      "en": "prompt so look at the function here what we expect that what we want we are giving the same input",
+      "zh": "提示詞時，模型能改變回答。回來看這個函數，我們給的是相同輸入，"
+    },
+    {
+      "start": 1512.4,
+      "end": 1519.92,
+      "en": "it means in our LLAMs it will be prompt but don't worry I will show you how we convert those",
+      "zh": "在大型語言模型裡就是提示詞。別擔心，我也會示範如何把"
+    },
+    {
+      "start": 1520.72,
+      "end": 1531.279,
+      "en": "sentence into numbers everything finally works like this this is the heart of the AI so we what we expect that we our",
+      "zh": "句子轉成數字。最後所有東西都會像這樣運作，這就是 AI 的核心。"
+    },
+    {
+      "start": 1532.639,
+      "end": 1538.559,
+      "en": "inputs sentence prompt will be same but what we expect that output will be different how can it be",
+      "zh": "我們的輸入句子、提示詞相同，卻希望輸出不同，這怎麼"
+    },
+    {
+      "start": 1538.559,
+      "end": 1547.039,
+      "en": "possible now I hope all of you can answer that easily so how can we change these outputs while",
+      "zh": "可能呢？現在你們應該都能輕鬆回答：如何在"
+    },
+    {
+      "start": 1547.039,
+      "end": 1554.959,
+      "en": "input same we need to change the weights and biases right so if these weights and biases are",
+      "zh": "輸入相同的情況下改變輸出？就是要改變權重與偏差，對吧？"
+    },
+    {
+      "start": 1554.96,
+      "end": 1563.84,
+      "en": "different the result will be different so while fine tuning we are changing these parameters",
+      "zh": "這些權重與偏差不同，結果就不同。所以微調時，我們會改變這些參數。"
+    },
+    {
+      "start": 1563.84,
+      "end": 1571.92,
+      "en": "number of parameters so to change that before how we try how we train the model are using",
+      "zh": "要改變這些參數，回想之前怎麼訓練模型："
+    },
+    {
+      "start": 1573.68,
+      "end": 1584,
+      "en": "dataset right like 1000 dataset so with this dataset we are comparing with the true results the",
+      "zh": "使用資料集，對吧？例如 1,000 筆資料。透過資料集，把"
+    },
+    {
+      "start": 1584.72,
+      "end": 1593.759,
+      "en": "the results which we want and also we have the results which AI gave us people do a similar thing we",
+      "zh": "我們想要的真實結果，與 AI 給出的結果互相比較。我們也會做類似的事，"
+    },
+    {
+      "start": 1593.759,
+      "end": 1602.079,
+      "en": "will generate a dataset like our because we are training at LLAMs our dataset will looks like",
+      "zh": "建立資料集。因為現在訓練的是大型語言模型，所以資料集會長得像"
+    },
+    {
+      "start": 1602.799,
+      "end": 1611.44,
+      "en": "prompt we will have prompt and the answer that answer will be the answer what we want to model",
+      "zh": "提示詞和答案，而答案就是我們希望模型"
+    },
+    {
+      "start": 1611.519,
+      "end": 1620.32,
+      "en": "gave us and we will have like 50 or 100 in this course but if you want to make it better job you",
+      "zh": "提供的回答。這門課可能會用 50 或 100 筆；但若想做得更好，"
+    },
+    {
+      "start": 1620.32,
+      "end": 1628.32,
+      "en": "need to increase the sample number but the logic is same we have inputs and outputs input prompt and",
+      "zh": "就要增加樣本數。邏輯相同：有輸入與輸出，輸入是提示詞，"
+    },
+    {
+      "start": 1628.32,
+      "end": 1641.12,
+      "en": "the output the result which we want like 50 samples 50 different examples like that so we will",
+      "zh": "輸出是我們想要的結果，例如 50 筆、50 個不同的範例。然後就"
+    },
+    {
+      "start": 1641.119,
+      "end": 1651.839,
+      "en": "train these LLAMs and LLAM behind optimize these values 1.7 billion parameters of weights and biases",
+      "zh": "訓練大型語言模型，讓背後的程序最佳化這 17 億個權重與偏差，"
+    },
+    {
+      "start": 1652.799,
+      "end": 1663.039,
+      "en": "to give the similar answers which we expect and we call it fine tuning actually fine tuning means",
+      "zh": "產生接近我們期望的答案。這就稱為微調。其實微調就是"
+    },
+    {
+      "start": 1663.119,
+      "end": 1669.92,
+      "en": "just changing the weight and biases because we are changing these",
+      "zh": "改變權重與偏差。因為我們改變了這些"
+    },
+    {
+      "start": 1670.799,
+      "end": 1678.079,
+      "en": "weight and biases it means that we change these 2 and 5 here if we change 2 and 5 this function",
+      "zh": "權重與偏差，就像改變這裡的 2 和 5。如果改變 2 和 5，這個函數"
+    },
+    {
+      "start": 1678.799,
+      "end": 1685.44,
+      "en": "gives the different result right then we give the same x value the logic is same the logic is so simple",
+      "zh": "對相同的 x 就會給出不同結果，對吧？邏輯就是這麼簡單。"
+    },
+    {
+      "start": 1685.759,
+      "end": 1692.96,
+      "en": "so now I hope you understand what will happen happen when we are when we are",
+      "zh": "希望到這裡你們已經了解微調時會發生什麼事，"
+    },
+    {
+      "start": 1692.96,
+      "end": 1699.759,
+      "en": "pointing and actually what's AI behind AI is just simply function and of course",
+      "zh": "以及 AI 的本質。AI 背後其實就是函數。當然，"
+    },
+    {
+      "start": 1700.96,
+      "end": 1713.519,
+      "en": "when you try to train a text first we are using we need to convert that text into numbers",
+      "zh": "要處理文字時，首先必須將文字轉成數字，"
+    },
+    {
+      "start": 1714.48,
+      "end": 1721.359,
+      "en": "than using those numbers and we are also using embeddings turning them into vectors",
+      "zh": "接著使用這些數字，再透過嵌入把它們轉成向量。"
+    },
+    {
+      "start": 1722.799,
+      "end": 1729.599,
+      "en": "in this section I will show you that but when we turn them into numbers this is what we are doing",
+      "zh": "這一章我會示範這些過程。但轉成數字後，進行的就是"
+    },
+    {
+      "start": 1729.599,
+      "end": 1737.599,
+      "en": "here this is the heart of the AI later we get the numbers then we have another step make these",
+      "zh": "這裡的運算，這就是 AI 的核心。最後得到數字後，再經過另一個步驟，將"
+    },
+    {
+      "start": 1737.599,
+      "end": 1744.799,
+      "en": "numbers into text so behind that we are seeing right it takes to the LLAMs and getting text to the",
+      "zh": "數字轉回文字。所以表面上看起來是把文字交給大型語言模型，再取得文字，"
+    },
+    {
+      "start": 1744.799,
+      "end": 1756,
+      "en": "LLAMs but behind this calculations happens okay I hope you understand the important thing is here",
+      "zh": "但背後發生的就是這些計算。希望你們理解了，這裡最重要的是"
+    },
+    {
+      "start": 1757.279,
+      "end": 1764.079,
+      "en": "parameters now I hope all of you now understand and it will be clear when you",
+      "zh": "參數。現在希望大家都懂了，之後再聽到"
+    },
+    {
+      "start": 1765.039,
+      "end": 1773.359,
+      "en": "hear the parameters like 600 billion parameters models have successful like high quality results",
+      "zh": "像是有 6,000 億個參數的模型表現很好、回答品質很高，"
+    },
+    {
+      "start": 1773.359,
+      "end": 1781.439,
+      "en": "and now you know what is 600 billion parameters they are way same but actually they are simply",
+      "zh": "就會知道 6,000 億個參數是什麼。它們是權重與偏差，其實簡單來說，"
+    },
+    {
+      "start": 1782.319,
+      "end": 1786.559,
+      "en": "coefficients in the function you simply think like that",
+      "zh": "就是函數中的係數，你們可以這樣理解。"
+    },
+    {
+      "start": 1787.279,
+      "end": 1802.879,
+      "en": "okay guys and actually why we are finally let me tell you why we when we have larger parameters",
+      "zh": "最後再說明一下，為什麼參數比較多時，"
+    },
+    {
+      "start": 1802.879,
+      "end": 1814.399,
+      "en": "we have better models actually that's also simple now the model try to understand the relationship",
+      "zh": "模型通常也比較好。其實很簡單，模型是在理解"
+    },
+    {
+      "start": 1814.4,
+      "end": 1820.8,
+      "en": "between inputs and outputs right prompt and the output the relationship is difficult so",
+      "zh": "輸入和輸出，也就是提示詞和答案之間的關係。當關係很複雜時，"
+    },
+    {
+      "start": 1822.24,
+      "end": 1830.32,
+      "en": "increasing the parameters means that increasing the coefficients so like making this function",
+      "zh": "增加參數就代表增加係數，也就是讓這個函數"
+    },
+    {
+      "start": 1830.32,
+      "end": 1838.56,
+      "en": "much more longer and complicated and in this way that function will convert like",
+      "zh": "變得更長、更複雜。如此一來，這個函數"
+    },
+    {
+      "start": 1838.879,
+      "end": 1846.879,
+      "en": "converge well and cover all the spectrum of that data set if it is not if that function is",
+      "zh": "就能更好地收斂，涵蓋資料集的各種情況。如果函數"
+    },
+    {
+      "start": 1846.879,
+      "end": 1857.2,
+      "en": "simpler it can't simple understand but can't cover all the spectrum but here we have",
+      "zh": "太簡單，就無法充分理解或涵蓋所有情況。不過，這也有"
+    },
+    {
+      "start": 1857.2,
+      "end": 1863.44,
+      "en": "advanced disadvantage when we have larger parameters they take more size in the",
+      "zh": "缺點：參數越多，佔用的"
+    },
+    {
+      "start": 1864.4,
+      "end": 1874.72,
+      "en": "memory so we can't use it locally freely so we need many or better GPUs we have that problem",
+      "zh": "記憶體就越大，因此不能輕鬆在本機使用，可能需要更多或更好的 GPU。"
+    },
+    {
+      "start": 1875.6,
+      "end": 1885.12,
+      "en": "because I think I explained the in detail and everything but if you have anything you didn't understand",
+      "zh": "我想已經說明得相當詳細了。如果還有不懂的地方，"
+    },
+    {
+      "start": 1886.079,
+      "end": 1893.759,
+      "en": "maybe more questions okay this is like this but what happened when we changed like this",
+      "zh": "或是想進一步問「目前是這樣，那換成另一種情況又會如何」，"
+    },
+    {
+      "start": 1893.759,
+      "end": 1904.399,
+      "en": "or maybe I didn't see it here clearly so if you have any questions guys please ask me don't hesitate to see you next video bye bye",
+      "zh": "也可能是我這裡沒有說清楚，都請隨時提問，不用猶豫。下一支影片見，掰掰。"
+    }
+  ]
+}

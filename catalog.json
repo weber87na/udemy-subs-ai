@@ -137,6 +137,23 @@
         "sha256": "476d8c4351475bb34854aeaa386cc18f0191788a49ece9072fc19e49288880db",
         "bytes": 1217952
       }
+    },
+    {
+      "courseId": "6111783",
+      "slug": "mastering-local-llms-with-ollama-and-python-doing-projects",
+      "title": "Ollama & Local LLMs: Fine-Tune, Deploy, Build Python AI Apps",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 60,
+        "articles": 0,
+        "cues": 8001
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-6111783-v1.0.0/course-6111783-zh-Hant-v1.0.0.zip",
+        "sha256": "8ae5606ba9b30878ee03de0258fadef14e03d6f868ce6675c88b6333c902478e",
+        "bytes": 537634
+      }
     }
   ]
 }

@@ -1,0 +1,277 @@
+{
+  "courseId": "6111783",
+  "lectureId": "46069535",
+  "title": "29 Personal Finance Advisor",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "62b7ea162bf384adcfb119295436a7d0bcb7d7524a8049ff7b94855b8e81707f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.259,
+      "en": "Hi guys welcome again in this video we will create a personal finance advisor here we are just writing our financial goal like saving for a house",
+      "zh": "大家好，歡迎回來。這支影片要建立個人理財顧問，只要輸入財務目標，例如存錢買房，"
+    },
+    {
+      "start": 11.259,
+      "end": 18.24,
+      "en": "here also I wrote that and when I click on get advice this is the result first",
+      "zh": "我在這裡也是這樣寫，按下 Get Advice 後，這就是結果。首先，"
+    },
+    {
+      "start": 18.24,
+      "end": 24.92,
+      "en": "but again we will have two different agents first one explain the saving plan",
+      "zh": "一樣會有兩個代理程式，第一個說明"
+    },
+    {
+      "start": 24.92,
+      "end": 32.96,
+      "en": "for a house here then second agents explain and give us investment options",
+      "zh": "買房的儲蓄計畫，第二個則提供投資選項，"
+    },
+    {
+      "start": 32.96,
+      "end": 40.28,
+      "en": "for three kind of people like conservative investments",
+      "zh": "分別對應三種人，例如保守型投資、"
+    },
+    {
+      "start": 40.96,
+      "end": 48.34,
+      "en": "here moderate investments and aggressive investment let's check the result",
+      "zh": "這裡的穩健型投資，以及積極型投資。來檢查結果"
+    },
+    {
+      "start": 48.78,
+      "end": 56.54,
+      "en": "did logical or not first determine the target saving amount",
+      "zh": "是否合理。首先，決定目標儲蓄金額，"
+    },
+    {
+      "start": 56.54,
+      "end": 66.08,
+      "en": "calculate how much we need to save each month first we need to determine our target saving amount that makes that makes sense let's assume the desired house price is",
+      "zh": "再算每個月需要存多少。因此要先確定目標金額，這很合理。假設希望購買的房屋價格是"
+    },
+    {
+      "start": 66.08,
+      "end": 77.18,
+      "en": "300,000 and with the down payment with like this model guys I think it's not",
+      "zh": "三十萬，再加上頭期款。這種模型，我想它並不是"
+    },
+    {
+      "start": 77.18,
+      "end": 86.3,
+      "en": "good at math so as I understand here 20% of this price is down payment and it is",
+      "zh": "很擅長數學。依我的理解，這裡將房價的百分之二十當作頭期款，也就是"
+    },
+    {
+      "start": 86.3,
+      "end": 96.36,
+      "en": "60,000 and we also consider closing costs 2 to 5% of purchase price then",
+      "zh": "六萬，還要考慮成交費用，大約是購買價格的百分之二到五。接著"
+    },
+    {
+      "start": 96.36,
+      "end": 104.84,
+      "en": "calculate monthly saving okay this is the money we need to save so how can",
+      "zh": "計算每月儲蓄，這就是必須存下的總金額，那麼，"
+    },
+    {
+      "start": 104.84,
+      "end": 116.5,
+      "en": "how much money we can save monthly calculate our monthly saving amount we will divide the target savings amount by number of months here simply for",
+      "zh": "每個月能存多少？以目標儲蓄金額除以月數，就能算出每月要存多少。例如，"
+    },
+    {
+      "start": 116.5,
+      "end": 125.08,
+      "en": "example if we assume we will save it in three years just divide this 60,000",
+      "zh": "假設預計在三年內存到，就把這六萬"
+    },
+    {
+      "start": 125.079,
+      "end": 134.96,
+      "en": "into 200, 6 months and this is the month this is the money we need to save per month",
+      "zh": "除以對應的月數，就得到每月需要存的金額；此處原字幕的月數不清楚。"
+    },
+    {
+      "start": 134.96,
+      "end": 141.719,
+      "en": "then create a budget and check expenses here you can use Excel or Python and",
+      "zh": "接著建立預算並檢查支出，可以用 Excel 或 Python，"
+    },
+    {
+      "start": 141.719,
+      "end": 148.12,
+      "en": "prioritize needs over once actually this is the most important thing for saving",
+      "zh": "優先處理需要，而不是想要。其實這是儲蓄"
+    },
+    {
+      "start": 148.12,
+      "end": 156.039,
+      "en": "and investment so if you just buy what you need not just want okay these are",
+      "zh": "與投資最重要的事情：購買真正需要的東西，不只是想要的東西。好，接著是"
+    },
+    {
+      "start": 156.039,
+      "end": 165.159,
+      "en": "monitor progress and adjust the plan and tips and considerations here search and",
+      "zh": "追蹤進度、調整計畫，以及一些建議和注意事項，例如搜尋、"
+    },
+    {
+      "start": 165.159,
+      "end": 171.2,
+      "en": "explore other source of down payment assistance and it goes like this what's",
+      "zh": "探索其他頭期款補助來源，後面依此說明。那麼，"
+    },
+    {
+      "start": 171.199,
+      "end": 178.519,
+      "en": "are these investment options first one conservative investment options for",
+      "zh": "有哪些投資選項？第一種是保守型，"
+    },
+    {
+      "start": 178.519,
+      "end": 186.119,
+      "en": "those with lower risk tolerance first one I yield saving accounts earn two",
+      "zh": "適合風險承受度較低的人。首先是高利儲蓄帳戶，可賺取百分之二"
+    },
+    {
+      "start": 186.119,
+      "end": 191.799,
+      "en": "person interest and search case of the positive CDs invest CDs for fixed",
+      "zh": "的利息；再來是定期存單 CD，在固定期間內"
+    },
+    {
+      "start": 191.799,
+      "end": 198.639,
+      "en": "period earning three to five persons money markets funds invest in I",
+      "zh": "取得百分之三到五的收益；貨幣市場基金則投資於"
+    },
+    {
+      "start": 199.159,
+      "end": 207.719,
+      "en": "verified funds that pool money for multiple investors and for second moderate",
+      "zh": "匯集多位投資人資金的多元化基金。第二種是穩健型"
+    },
+    {
+      "start": 207.719,
+      "end": 217.439,
+      "en": "investment options for those with medium risk tolerance the widened paying stocks invest in established companies with a history of",
+      "zh": "投資，適合中度風險承受度的人，例如配息股票，投資於歷史悠久、"
+    },
+    {
+      "start": 217.439,
+      "end": 225.47899999999998,
+      "en": "paying consistent the widens such as Jason Jason or Johnson Johnson or Coca-Cola",
+      "zh": "持續配息的成熟企業，例如 Johnson & Johnson 或可口可樂。"
+    },
+    {
+      "start": 225.599,
+      "end": 232.199,
+      "en": "it goes like this guys I don't want to waste waste your time by reading it but you",
+      "zh": "內容就像這樣，我不想逐一閱讀、浪費各位時間，但各位"
+    },
+    {
+      "start": 232.199,
+      "end": 239.039,
+      "en": "can check it or you can make it stronger by changing this part again we have",
+      "zh": "可以自行查看，或透過修改這部分讓它更完善。我們一樣有"
+    },
+    {
+      "start": 239.039,
+      "end": 249.719,
+      "en": "title I should certainly say we are just changing this text we have two agent planner and investor for planner wrote his financial planner goal is create a",
+      "zh": "標題，應該說只是修改這些文字。兩個代理程式是 planner 和 investor。planner 的 role 是 Financial Planner，goal 是建立"
+    },
+    {
+      "start": 249.719,
+      "end": 256.519,
+      "en": "saving a savings plan to achieve the financial goal and backstory of this",
+      "zh": "達成財務目標的儲蓄計畫，backstory 則是"
+    },
+    {
+      "start": 256.519,
+      "end": 263.56,
+      "en": "this agent helps users manage their finances effectively and we are using",
+      "zh": "「這個代理程式協助使用者有效管理財務」。模型使用"
+    },
+    {
+      "start": 263.56,
+      "end": 274.399,
+      "en": "Lama 2.1 second agent is investor investments advisor provide investment options based on users risk tolerance and because of that we are",
+      "zh": "Llama 2.1。第二個 investor 的角色是 Investment Advisor，根據使用者的風險承受度提供投資選項，因此"
+    },
+    {
+      "start": 274.399,
+      "end": 280.639,
+      "en": "seeing three options this agent specializes in finding suitable",
+      "zh": "我們才會看到三種選項。它的背景是擅長尋找合適的"
+    },
+    {
+      "start": 280.639,
+      "end": 286.519,
+      "en": "investment opportunities and we are creating to different test first test is",
+      "zh": "投資機會。接著建立兩個不同任務，第一個"
+    },
+    {
+      "start": 286.519,
+      "end": 298.079,
+      "en": "create a plan second one suggests investments description of first test is develop a savings plan for achieving financial goal we are giving that it",
+      "zh": "是 create_plan，第二個是 suggest_investments。第一個任務的 description 是「建立達成財務目標的儲蓄計畫」，目標由這裡提供，"
+    },
+    {
+      "start": 298.079,
+      "end": 309.439,
+      "en": "detailed saving plan with steps to follow and agent is planner second test description is suggest investment option option based on users",
+      "zh": "預期輸出是「具有可遵循步驟的詳細儲蓄計畫」，agent 是 planner。第二個任務的 description，則是根據使用者"
+    },
+    {
+      "start": 309.439,
+      "end": 317.199,
+      "en": "financial situation and for example you are just if you are conservative investor",
+      "zh": "財務狀況建議投資選項。例如，如果你是保守型投資人，"
+    },
+    {
+      "start": 317.199,
+      "end": 323.319,
+      "en": "you can just change this part so you will just see one option detailed option",
+      "zh": "可以修改這個部分，就只會看到一種較詳細的選項。"
+    },
+    {
+      "start": 323.319,
+      "end": 329.879,
+      "en": "a list of recommended investments is the expected output and agent is",
+      "zh": "expected_output 是「推薦投資項目的串列」，agent"
+    },
+    {
+      "start": 329.879,
+      "end": 335.8,
+      "en": "investor we are creating true by giving these agents and tasks and final",
+      "zh": "是 investor。我們把代理程式和任務交給 Crew，最後的"
+    },
+    {
+      "start": 335.8,
+      "end": 342.24,
+      "en": "advice is we are getting in this way and saving plans is the output of create",
+      "zh": "final_advice 就透過這種方式取得；saving_plan 是 create_plan"
+    },
+    {
+      "start": 342.24,
+      "end": 348.8,
+      "en": "plan task and investment options is final advice this is how we create that",
+      "zh": "任務的輸出，而 investment_options 就是 final_advice。這就是產生"
+    },
+    {
+      "start": 348.8,
+      "end": 356.24,
+      "en": "output guys I hope you like it see you in the next video bye bye",
+      "zh": "這些輸出的方法，希望各位喜歡，下支影片見，拜拜。"
+    }
+  ]
+}

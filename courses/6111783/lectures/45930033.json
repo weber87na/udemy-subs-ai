@@ -1,0 +1,1135 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45930033",
+  "title": "18 Learn Chunking Long Texts",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "274850f0b0143d0e07ebcf55296392b1df1f8ec326a8b506344be2f40e50628a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.859,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.859,
+      "end": 9.58,
+      "en": "In this video we will learn what's shocking, but before that guys I want to explain our",
+      "zh": "這支影片要學習分塊，不過在開始之前，我想先說明我們的"
+    },
+    {
+      "start": 9.58,
+      "end": 17.92,
+      "en": "roadmap because I don't want to teach you all the functions and methods in the chain library",
+      "zh": "學習路線，因為我不想把 LangChain 函式庫的所有函式和方法逐一教完，"
+    },
+    {
+      "start": 17.92,
+      "end": 24.5,
+      "en": "because it's kind of teaching you grammar without teaching you sentences like, for example,",
+      "zh": "那就像只教文法，卻不教如何組成句子。例如，"
+    },
+    {
+      "start": 24.5,
+      "end": 30.079,
+      "en": "if you are learning any language like English, Spanish or other languages.",
+      "zh": "學英文、西班牙文或其他語言時，"
+    },
+    {
+      "start": 30.079,
+      "end": 35.92,
+      "en": "For me it's always boring without meaning because I want to say it's so what.",
+      "zh": "對我而言，這種學法總是很無聊、沒有意義，因為我會想：「所以呢？」"
+    },
+    {
+      "start": 35.92,
+      "end": 43.939,
+      "en": "Because of that I found the project, so to do that project we will have to learn some",
+      "zh": "因此，我找了一個專案，為了完成它，我們就必須學習"
+    },
+    {
+      "start": 43.939,
+      "end": 48.76,
+      "en": "methods and functions from the chain.",
+      "zh": "LangChain 的一些方法和函式。"
+    },
+    {
+      "start": 48.76,
+      "end": 50.519,
+      "en": "This is the project.",
+      "zh": "這就是我們要做的專案。"
+    },
+    {
+      "start": 50.52,
+      "end": 58.92,
+      "en": "For example, I think all of you know that there are some kind of YouTube channels, there",
+      "zh": "例如，我想各位都知道，有一些 YouTube 頻道"
+    },
+    {
+      "start": 58.92,
+      "end": 67.439,
+      "en": "are always talking about the characters in a lot of the links from talking books.",
+      "zh": "專門討論《魔戒》中、托爾金書裡的角色。"
+    },
+    {
+      "start": 67.439,
+      "end": 74.359,
+      "en": "So you will try to create an AI or model.",
+      "zh": "所以我們要試著建立一個 AI，也就是一個模型。"
+    },
+    {
+      "start": 74.359,
+      "end": 79.03999999999999,
+      "en": "For example, we will ask a question about Gandalf.",
+      "zh": "例如，向它詢問甘道夫的問題。"
+    },
+    {
+      "start": 79.03999999999999,
+      "end": 89.28,
+      "en": "In that model, as fast as possible, if faster is important here, we will check all the books",
+      "zh": "模型會盡可能快速地查閱所有書籍，這裡速度非常重要，"
+    },
+    {
+      "start": 89.28,
+      "end": 94.08,
+      "en": "and then you ask an answer.",
+      "zh": "然後回答你的問題。"
+    },
+    {
+      "start": 94.08,
+      "end": 102.84,
+      "en": "But according until now we learned, okay, if you have a text, it's easy to ask a question about our test.",
+      "zh": "根據目前學到的內容，如果手上有一段文字，要針對它提問很容易。"
+    },
+    {
+      "start": 102.84,
+      "end": 104.64,
+      "en": "For example, here I have a test.",
+      "zh": "例如，我在這裡有一段文字，"
+    },
+    {
+      "start": 104.64,
+      "end": 115.87899999999999,
+      "en": "So I can ask summarize this text, but the problem is if we have a text like 1,000, 10,000",
+      "zh": "可以請模型摘要這段文字。不過問題是，如果文字有一千頁、一萬頁，"
+    },
+    {
+      "start": 115.87899999999999,
+      "end": 125.359,
+      "en": "pages and if we want the model directly to summarize or ask a question about it, probably",
+      "zh": "而我們想直接請模型摘要或回答相關問題，"
+    },
+    {
+      "start": 125.359,
+      "end": 129.08,
+      "en": "if your computer is not good, probably you can't do it.",
+      "zh": "電腦效能不夠好時，很可能就做不到。"
+    },
+    {
+      "start": 129.08,
+      "end": 133.96,
+      "en": "Even if you have a powerful computer, it will take a longer time.",
+      "zh": "即使電腦效能強，也會花很長時間。"
+    },
+    {
+      "start": 133.96,
+      "end": 136.879,
+      "en": "Where is chunking is important.",
+      "zh": "這時分塊就很重要了。"
+    },
+    {
+      "start": 136.879,
+      "end": 147.96,
+      "en": "At first, we will learn how to chunk a long text, then we will learn how to vectorize",
+      "zh": "首先，我們要學如何將長文字分塊，再學如何把"
+    },
+    {
+      "start": 147.96,
+      "end": 150.24,
+      "en": "a text.",
+      "zh": "文字向量化。"
+    },
+    {
+      "start": 150.24,
+      "end": 152.36,
+      "en": "Also we call it tokenize.",
+      "zh": "我們也稱之為詞元化。"
+    },
+    {
+      "start": 152.36,
+      "end": 159.68,
+      "en": "Actually, for a model for a computer, we are reading these letters, but each of these",
+      "zh": "其實，人類讀到的是這些字母，但對模型或電腦來說，"
+    },
+    {
+      "start": 159.68,
+      "end": 165.719,
+      "en": "like words are numbers or vectors for the model.",
+      "zh": "這些字詞是數字或向量。"
+    },
+    {
+      "start": 165.719,
+      "end": 171.24,
+      "en": "And our target is to do this project.",
+      "zh": "我們的目標，就是完成這個專案。"
+    },
+    {
+      "start": 171.24,
+      "end": 180.92,
+      "en": "First we will learn how to chunk, how to split the long text, like 1,000 pages into like 1,000 characters.",
+      "zh": "先學分塊，把像是一千頁的長文字切成每塊約一千個字元。"
+    },
+    {
+      "start": 180.919,
+      "end": 191.959,
+      "en": "We will have like 1,000 chanx, then we will convert this text into vectors.",
+      "zh": "這樣可能會有一千個文字區塊，再將文字轉成向量。"
+    },
+    {
+      "start": 191.959,
+      "end": 201.959,
+      "en": "After that, when we ask a question, our question will be also vector and then we will find",
+      "zh": "接著，當我們提問時，問題也會轉成向量，然後找出"
+    },
+    {
+      "start": 201.959,
+      "end": 202.959,
+      "en": "closest vectors.",
+      "zh": "最接近的向量。"
+    },
+    {
+      "start": 202.959,
+      "end": 206.799,
+      "en": "This is how transformers architecture works.",
+      "zh": "這就是 Transformer 架構的運作方式。"
+    },
+    {
+      "start": 206.8,
+      "end": 211.04,
+      "en": "Actually, I will explain, don't worry if you are confused now.",
+      "zh": "我之後會解釋，現在感到困惑也不用擔心。"
+    },
+    {
+      "start": 211.04,
+      "end": 220.2,
+      "en": "So when we, the idea is, when we ask a question, for example about Gandalf, model, don't look",
+      "zh": "構想是：例如我們問一個關於甘道夫的問題時，模型不必查看"
+    },
+    {
+      "start": 220.2,
+      "end": 224.64,
+      "en": "at whole books or all page.",
+      "zh": "整套書或所有頁面。"
+    },
+    {
+      "start": 224.64,
+      "end": 233,
+      "en": "It will find, for example, we will define that, for example, 10 closest vectors.",
+      "zh": "它會依我們的設定，找出例如最接近的十個向量。"
+    },
+    {
+      "start": 233,
+      "end": 236.36,
+      "en": "And we know that that vectors are text like this.",
+      "zh": "我們也知道，這些向量其實就對應這樣的文字。"
+    },
+    {
+      "start": 236.36,
+      "end": 246.96,
+      "en": "So that 10 closest vectors means that we will get 10 closest like 10, 10 closest text.",
+      "zh": "所以最接近的十個向量，就表示會取得最接近的十段文字。"
+    },
+    {
+      "start": 246.96,
+      "end": 254.08,
+      "en": "So we will almost make sure that in those text, we have just information about Gandalf.",
+      "zh": "這樣就幾乎能確定，這些文字裡包含甘道夫的相關資訊。"
+    },
+    {
+      "start": 254.08,
+      "end": 261.319,
+      "en": "So instead of looking all the page, we will just look at 10 or 20.",
+      "zh": "因此不必查看所有頁面，只要看十段或二十段。"
+    },
+    {
+      "start": 261.319,
+      "end": 272.24,
+      "en": "And because of that, model, you ask answer, answer we want is quick as possible.",
+      "zh": "如此一來，模型就能盡可能快速地給出我們想要的回答。"
+    },
+    {
+      "start": 272.24,
+      "end": 273.719,
+      "en": "This is the idea guys.",
+      "zh": "這就是整個構想。"
+    },
+    {
+      "start": 273.719,
+      "end": 276.959,
+      "en": "So we will try to do that.",
+      "zh": "我們要試著實作它。"
+    },
+    {
+      "start": 276.959,
+      "end": 287.92,
+      "en": "I think if you know the point of what we want to achieve, it will make you motivated while learning through this course.",
+      "zh": "我想，知道最終想達成的目標，學習這門課時會更有動力。"
+    },
+    {
+      "start": 287.92,
+      "end": 291.039,
+      "en": "Okay, I hope you liked the idea.",
+      "zh": "好，希望各位喜歡這個構想。"
+    },
+    {
+      "start": 291.04,
+      "end": 297.52,
+      "en": "But because of the corporate issues, probably I can't do it.",
+      "zh": "不過，因為著作權問題，我可能不能直接這麼做。"
+    },
+    {
+      "start": 297.52,
+      "end": 304.4,
+      "en": "I can't use talking books, but for your personal use, you can do it by yourself.",
+      "zh": "我不能使用托爾金的書，但如果只是個人使用，各位可以自行嘗試。"
+    },
+    {
+      "start": 304.4,
+      "end": 306.64,
+      "en": "But I will teach you how to do it.",
+      "zh": "不過，我會教各位實作的方法，"
+    },
+    {
+      "start": 306.64,
+      "end": 307.64,
+      "en": "Don't worry.",
+      "zh": "不用擔心。"
+    },
+    {
+      "start": 307.64,
+      "end": 316.72,
+      "en": "Okay, now let's learn how to chunk a long text here.",
+      "zh": "好，現在來學習如何把這裡的長文字分塊。"
+    },
+    {
+      "start": 316.72,
+      "end": 317.72,
+      "en": "Let's look at the code first.",
+      "zh": "先看程式碼。"
+    },
+    {
+      "start": 318.72,
+      "end": 326.36,
+      "en": "To do that, guys, we will use this function, recursive character text separator.",
+      "zh": "我們會用到 RecursiveCharacterTextSplitter 這個功能。"
+    },
+    {
+      "start": 326.36,
+      "end": 335.4,
+      "en": "And you will import it from length chain text, and we just simply to text by using this function.",
+      "zh": "從 LangChain 的文字分割模組匯入它，再用它切分文字。"
+    },
+    {
+      "start": 335.4,
+      "end": 336.72,
+      "en": "This part is same.",
+      "zh": "這個部分跟之前一樣。"
+    },
+    {
+      "start": 336.72,
+      "end": 340.04,
+      "en": "Here we have long text and text earlier.",
+      "zh": "這裡有 long_text 和文字輸入區，"
+    },
+    {
+      "start": 340.04,
+      "end": 342.96,
+      "en": "And then button and long text.",
+      "zh": "還有按鈕，接著檢查 button 與 long_text。"
+    },
+    {
+      "start": 342.959,
+      "end": 346.479,
+      "en": "So we are defining model here and template.",
+      "zh": "在這裡定義模型和範本："
+    },
+    {
+      "start": 346.479,
+      "end": 350.399,
+      "en": "You are a helpful assistant, please summarize the following text.",
+      "zh": "「你是一位樂於助人的助理，請摘要下列文字。」"
+    },
+    {
+      "start": 350.399,
+      "end": 355.359,
+      "en": "And text we are giving is a variable here and provide a concise summary.",
+      "zh": "這裡以變數傳入 text，並要求提供簡潔的摘要。"
+    },
+    {
+      "start": 355.359,
+      "end": 358.919,
+      "en": "It is our template.",
+      "zh": "這就是我們的範本。"
+    },
+    {
+      "start": 358.919,
+      "end": 362.919,
+      "en": "And then here we are creating a prompt template by using prompt template.",
+      "zh": "接著用 PromptTemplate 建立提示詞範本，"
+    },
+    {
+      "start": 362.919,
+      "end": 363.919,
+      "en": "We know that.",
+      "zh": "這個我們已經知道了。"
+    },
+    {
+      "start": 363.919,
+      "end": 372.24,
+      "en": "But here we are creating text separator by using recursive character text separator.",
+      "zh": "不過，這裡還用 RecursiveCharacterTextSplitter 建立 text_splitter。"
+    },
+    {
+      "start": 372.24,
+      "end": 382.079,
+      "en": "Here we have two different parameters and size, means that how many characters are in one chunk.",
+      "zh": "這裡有兩個不同的參數，chunk_size 表示每個文字區塊有多少字元。"
+    },
+    {
+      "start": 382.079,
+      "end": 394.439,
+      "en": "And chunk overlap is here, I want to show you that here when we define text separator,",
+      "zh": "另一個是 chunk_overlap。我想示範一下：定義好 text_splitter 後，"
+    },
+    {
+      "start": 394.439,
+      "end": 400.12,
+      "en": "we are creating chunks by using this text separator, create documents.",
+      "zh": "就用它的 create_documents 建立文字區塊。"
+    },
+    {
+      "start": 400.12,
+      "end": 405.48,
+      "en": "And then in that here, as a parameter, we are giving long text.",
+      "zh": "這裡傳入的參數是 long_text。"
+    },
+    {
+      "start": 405.48,
+      "end": 407.279,
+      "en": "What is long text here?",
+      "zh": "long_text 是什麼？"
+    },
+    {
+      "start": 407.279,
+      "end": 409.759,
+      "en": "What we write in the text area?",
+      "zh": "就是我們在文字輸入區裡寫的內容。"
+    },
+    {
+      "start": 409.759,
+      "end": 417.199,
+      "en": "Okay, after that I mark down the chunks to show you there.",
+      "zh": "接著我用 markdown 顯示 chunks，讓各位看到它們。"
+    },
+    {
+      "start": 417.199,
+      "end": 421.92,
+      "en": "After that, here we have a list summary.",
+      "zh": "之後，這裡有一個 summaries 串列，"
+    },
+    {
+      "start": 421.92,
+      "end": 432.92,
+      "en": "And we have four loops because in chunks, we have many chunks, many different chunks, which has around 500 characters.",
+      "zh": "還有 for 迴圈，因為 chunks 裡有許多不同的文字區塊，每塊約五百個字元。"
+    },
+    {
+      "start": 432.92,
+      "end": 439.159,
+      "en": "And then here I am writing chunk page content.",
+      "zh": "接著在這裡顯示 chunk.page_content。"
+    },
+    {
+      "start": 439.159,
+      "end": 443.199,
+      "en": "Here I will show you where this page content comes.",
+      "zh": "我會示範這個 page_content 是從哪裡來的。"
+    },
+    {
+      "start": 444.199,
+      "end": 450.199,
+      "en": "For example, I have this text here when I click on summarize.",
+      "zh": "例如，我在這裡放入這段文字，按下 Summarize，"
+    },
+    {
+      "start": 450.199,
+      "end": 458.199,
+      "en": "This part is here, chunks.",
+      "zh": "這個部分就是 chunks，"
+    },
+    {
+      "start": 458.199,
+      "end": 460.199,
+      "en": "We are writing chunks here.",
+      "zh": "我們在這裡把 chunks 顯示出來。"
+    },
+    {
+      "start": 460.199,
+      "end": 464.199,
+      "en": "And it's the list which has classes here, the command class.",
+      "zh": "它是一個串列，裡面是 Document 類別的物件。"
+    },
+    {
+      "start": 464.199,
+      "end": 469.199,
+      "en": "And page content is the first chunk.",
+      "zh": "第一個區塊的內容在 page_content 裡，"
+    },
+    {
+      "start": 470.199,
+      "end": 474.199,
+      "en": "Here you can see that, until here.",
+      "zh": "各位可以看到，內容到這裡為止。"
+    },
+    {
+      "start": 474.199,
+      "end": 479.199,
+      "en": "And then the second document has, again, page content.",
+      "zh": "第二個 Document 也有自己的 page_content。"
+    },
+    {
+      "start": 479.199,
+      "end": 489.199,
+      "en": "So, in this for loop, when I mark down chunk page content, I can see all the chunks.",
+      "zh": "所以在 for 迴圈中，用 markdown 顯示 chunk.page_content，就能看到所有區塊。"
+    },
+    {
+      "start": 489.199,
+      "end": 492.199,
+      "en": "The original text is this one.",
+      "zh": "原始文字是這一段，"
+    },
+    {
+      "start": 492.199,
+      "end": 498.199,
+      "en": "And chunks are like this.",
+      "zh": "分塊後則是這個樣子。"
+    },
+    {
+      "start": 499.199,
+      "end": 510.199,
+      "en": "Okay, here 500, in one chunk we have around 500 chunks.",
+      "zh": "這裡設定五百，一個區塊的大小大約是五百。"
+    },
+    {
+      "start": 510.199,
+      "end": 515.2,
+      "en": "It's chunksize define how long one chunk is.",
+      "zh": "chunk_size 就是用來定義每塊有多長。"
+    },
+    {
+      "start": 515.2,
+      "end": 527.2,
+      "en": "For example, if I make it like 100, here as you can see, it will be shorter.",
+      "zh": "例如，改成一百，各位就會看到區塊變短。"
+    },
+    {
+      "start": 527.2,
+      "end": 537.2,
+      "en": "And if I make it 1000, it will be longer.",
+      "zh": "改成一千，就會比較長。"
+    },
+    {
+      "start": 537.2,
+      "end": 540.2,
+      "en": "And for example, we can use around 1000.",
+      "zh": "例如，我們可以用一千左右。"
+    },
+    {
+      "start": 540.2,
+      "end": 544.2,
+      "en": "Now, what is chunk overlap?",
+      "zh": "那麼 chunk_overlap 是什麼？"
+    },
+    {
+      "start": 544.2,
+      "end": 549.2,
+      "en": "Here, let me show you.",
+      "zh": "讓我示範一下。"
+    },
+    {
+      "start": 549.2,
+      "end": 559.2,
+      "en": "For example, the first chunk, how it finished, the result showed that the DNA model can design something.",
+      "zh": "例如，第一個區塊結尾寫著：「結果顯示，DNN 模型可以設計……」"
+    },
+    {
+      "start": 559.2,
+      "end": 570.2,
+      "en": "But here, you also can see that the results show that the DNA model can design a file four times faster than an integral method.",
+      "zh": "但這裡又可以看到：「結果顯示，DNN 模型設計翼型的速度比解析方法快四倍。」"
+    },
+    {
+      "start": 570.2,
+      "end": 578.2,
+      "en": "And what is the problem if we use chunk overlap 0, let me show you.",
+      "zh": "如果 chunk_overlap 設為零，會有什麼問題？我示範給各位看。"
+    },
+    {
+      "start": 578.2,
+      "end": 591.2,
+      "en": "And just use chunk size 500 to see that clearly.",
+      "zh": "先把 chunk_size 設為五百，方便看清楚。"
+    },
+    {
+      "start": 591.2,
+      "end": 593.2,
+      "en": "And we finished here.",
+      "zh": "這一塊就在這裡結束。"
+    },
+    {
+      "start": 593.2,
+      "end": 601.2,
+      "en": "Let's make it like 200.",
+      "zh": "再改成兩百看看。"
+    },
+    {
+      "start": 601.2,
+      "end": 613.2,
+      "en": "Here table one, blah blah blah blah, the accuracy is calculated by dividing the smaller CL value by larger CL value by multiplying by 100.",
+      "zh": "這裡是表一等內容，接著寫著：「準確率以較小的 CL 值除以較大的 CL 值，再乘以一百計算。」"
+    },
+    {
+      "start": 613.2,
+      "end": 619.2,
+      "en": "But while I explain the project, what will we do?",
+      "zh": "不過，剛才說明專案時，我們打算怎麼做？"
+    },
+    {
+      "start": 619.2,
+      "end": 623.2,
+      "en": "Let me ask a question, we will check each chunk.",
+      "zh": "提問時，我們會逐一檢查文字區塊。"
+    },
+    {
+      "start": 623.2,
+      "end": 631.2,
+      "en": "But here the problem is, we have a variable information inside this center.",
+      "zh": "問題是，這句話裡有很有價值的資訊，"
+    },
+    {
+      "start": 631.2,
+      "end": 637.2,
+      "en": "But while chunking, we are also dividing this center into two.",
+      "zh": "但分塊時，也把這個句子拆成了兩半。"
+    },
+    {
+      "start": 637.2,
+      "end": 642.2,
+      "en": "So this part and this part along doesn't have any meaning.",
+      "zh": "所以這一半和另一半各自單獨看，都沒有完整意義，"
+    },
+    {
+      "start": 642.2,
+      "end": 647.2,
+      "en": "So they should be in the same chunk.",
+      "zh": "它們應該出現在同一個區塊裡。"
+    },
+    {
+      "start": 647.2,
+      "end": 656.2,
+      "en": "So do that, if we have like chunk overlap 0, it will have like continue here.",
+      "zh": "如果 chunk_overlap 是零，文字就會這樣接下去："
+    },
+    {
+      "start": 656.2,
+      "end": 661.2,
+      "en": "The actual accuracy is calculated by dividing the smaller CL value.",
+      "zh": "「準確率是以較小的 CL 值相除……」"
+    },
+    {
+      "start": 661.2,
+      "end": 668.2,
+      "en": "It goes like a flat text here 0.5 and angular attack of 0 degrees.",
+      "zh": "後面則接著零點五、攻角零度等文字，"
+    },
+    {
+      "start": 668.2,
+      "end": 670.2,
+      "en": "And it goes like this.",
+      "zh": "就這樣延續下去。"
+    },
+    {
+      "start": 670.2,
+      "end": 681.2,
+      "en": "But if I make it chunk overlap by 100, let's summarize again.",
+      "zh": "但如果把 chunk_overlap 改成一百，再摘要一次，"
+    },
+    {
+      "start": 681.2,
+      "end": 688.2,
+      "en": "Here, for example, table one presents the CL value is calculated using x-foil, it's good like this.",
+      "zh": "例如，這裡會寫：「表一列出用 XFOIL 計算的 CL 值」，內容如此。"
+    },
+    {
+      "start": 688.2,
+      "end": 694.2,
+      "en": "And here again, the accuracy is calculated by dividing the analytical here dividing the.",
+      "zh": "這裡又出現：「準確率是以解析……相除……」"
+    },
+    {
+      "start": 694.2,
+      "end": 703.2,
+      "en": "But then it goes 100 characters before, analytical methods and the training DNA model.",
+      "zh": "不過，下個區塊會往前取一百個字元，包含「解析方法和訓練好的 DNN 模型」。"
+    },
+    {
+      "start": 703.2,
+      "end": 710.2,
+      "en": "Where is that? Here, analytical methods and the training DNA model.",
+      "zh": "在哪裡？就是這裡的「解析方法和訓練好的 DNN 模型」。"
+    },
+    {
+      "start": 710.2,
+      "end": 713.2,
+      "en": "Okay, this part in this chunk doesn't have any meaning.",
+      "zh": "好，這個區塊中的這一部分並沒有完整意義，"
+    },
+    {
+      "start": 713.2,
+      "end": 720.2,
+      "en": "But we already have that parts meaning very well in this chunk.",
+      "zh": "不過，上一個區塊已經完整包含那部分的意思。"
+    },
+    {
+      "start": 720.2,
+      "end": 726.2,
+      "en": "But in the first chunk, the second part, this center doesn't have any meaning because it's half of the centers.",
+      "zh": "而第一個區塊後半部的這句話也沒有完整意義，因為只剩半句。"
+    },
+    {
+      "start": 726.2,
+      "end": 740.2,
+      "en": "When we come here, the accuracy is calculated by dividing the smaller CL value by larger CL value and multiplying with 100 to obtain a percentage.",
+      "zh": "到了這裡，就會完整出現：「準確率以較小的 CL 值除以較大的 CL 值，再乘以一百，取得百分比。」"
+    },
+    {
+      "start": 740.2,
+      "end": 744.2,
+      "en": "Now in the second chunk, we get the whole center.",
+      "zh": "現在第二個區塊包含了整個句子。"
+    },
+    {
+      "start": 744.2,
+      "end": 749.2,
+      "en": "So, okay, here it doesn't have any meaning, we can't get anything there.",
+      "zh": "所以，這裡雖然沒有完整意義，無法取得有效資訊，"
+    },
+    {
+      "start": 749.2,
+      "end": 753.2,
+      "en": "But in the second chunk, we got all the centers.",
+      "zh": "但第二個區塊已經取得完整句子。"
+    },
+    {
+      "start": 753.2,
+      "end": 757.2,
+      "en": "So this is how this chunk overlap works.",
+      "zh": "這就是 chunk_overlap 的作用。"
+    },
+    {
+      "start": 757.2,
+      "end": 770.2,
+      "en": "For example, if we have like chunk size 1000, you can make chunk overlap like 200.",
+      "zh": "例如，chunk_size 設為一千時，可以把 chunk_overlap 設為兩百。"
+    },
+    {
+      "start": 770.2,
+      "end": 779.2,
+      "en": "And here you can get it, for example, the results show that the DNA model can design a field.",
+      "zh": "在這裡可以看到，例如：「結果顯示，DNN 模型可以設計翼型……」"
+    },
+    {
+      "start": 779.2,
+      "end": 782.2,
+      "en": "The further will date.",
+      "zh": "「為了進一步驗證……」"
+    },
+    {
+      "start": 782.2,
+      "end": 787.2,
+      "en": "Here, if we use, okay.",
+      "zh": "這裡如果使用……好。"
+    },
+    {
+      "start": 787.2,
+      "end": 791.2,
+      "en": "The result show that the DNA model can design.",
+      "zh": "「結果顯示，DNN 模型可以設計……」"
+    },
+    {
+      "start": 791.2,
+      "end": 799.2,
+      "en": "It goes like this, but here to further will date, further will date, it starts from here.",
+      "zh": "它會這樣往下，但「為了進一步驗證」會從這裡開始。"
+    },
+    {
+      "start": 799.2,
+      "end": 807.2,
+      "en": "The center is divided here, but in the second chunk, it starts from here.",
+      "zh": "句子在這裡被切開了，不過第二個區塊會從這裡開始，"
+    },
+    {
+      "start": 807.2,
+      "end": 810.2,
+      "en": "And to further will date, the DNA models, it goes like this.",
+      "zh": "接著是「為了進一步驗證 DNN 模型……」等內容。"
+    },
+    {
+      "start": 810.2,
+      "end": 818.2,
+      "en": "The results show that DNA model can design a field for time faster than an article method.",
+      "zh": "「結果顯示，DNN 模型設計翼型的速度比解析方法快四倍。」"
+    },
+    {
+      "start": 818.2,
+      "end": 825.2,
+      "en": "Here, we couldn't get the whole meaning, but in the second chunk, we already got that.",
+      "zh": "這裡無法取得完整意思，但第二個區塊已經完整包含了。"
+    },
+    {
+      "start": 825.2,
+      "end": 835.2,
+      "en": "So the main idea is, we are using this chunk overlap to avoid having half meaningless sentences.",
+      "zh": "所以，主要概念就是用 chunk_overlap，避免只留下沒有完整意義的半句。"
+    },
+    {
+      "start": 835.2,
+      "end": 841.2,
+      "en": "That's all. I hope I explained it clearly.",
+      "zh": "就是這樣，希望我說明得夠清楚。"
+    },
+    {
+      "start": 841.2,
+      "end": 845.2,
+      "en": "Okay, guys, I think 200 is...",
+      "zh": "好，我想兩百這個設定……"
+    },
+    {
+      "start": 845.2,
+      "end": 848.2,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 848.2,
+      "end": 857.2,
+      "en": "It's better to have, like, if your chunk size is 1000, the chunk overlap should have like 10% or 20%.",
+      "zh": "如果 chunk_size 是一千，chunk_overlap 最好大約設成它的百分之十或二十。"
+    },
+    {
+      "start": 857.2,
+      "end": 863.2,
+      "en": "It's okay. You also can have 150.",
+      "zh": "這樣就可以了，也可以設成一百五十。"
+    },
+    {
+      "start": 863.2,
+      "end": 871.2,
+      "en": "And then, here we define text-speitter than by using text-speitter, we are creating documents.",
+      "zh": "接著，在這裡定義 text_splitter，再用它建立 documents。"
+    },
+    {
+      "start": 871.2,
+      "end": 877.2,
+      "en": "And these documents come from here.",
+      "zh": "這些 documents 就是從這裡來的。"
+    },
+    {
+      "start": 877.2,
+      "end": 883.2,
+      "en": "And it's a parameter we are giving, long text, and it comes from here. I told you before.",
+      "zh": "傳入的參數是 long_text，前面已經說過，就是這裡的內容。"
+    },
+    {
+      "start": 883.2,
+      "end": 890.2,
+      "en": "And then, here we are marked downing and to show you that, now we don't need to...",
+      "zh": "接著，用 markdown 顯示它們，讓各位看。現在我們不需要……"
+    },
+    {
+      "start": 890.2,
+      "end": 895.2,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 895.2,
+      "end": 900.2,
+      "en": "We don't need to see that. And here, summary is...",
+      "zh": "不需要再顯示這部分了。這裡的 summary 是……"
+    },
+    {
+      "start": 900.2,
+      "end": 907.2,
+      "en": "Okay, this text is not so much. So I will show you another way to summarize this text.",
+      "zh": "好，這段文字並不長，我再示範另一種摘要方式。"
+    },
+    {
+      "start": 907.2,
+      "end": 919.2,
+      "en": "For example, we can summarize whole text, but let's summarize each chunk then print them.",
+      "zh": "例如，我們可以摘要整段文字，但先來逐塊摘要，再把結果顯示出來。"
+    },
+    {
+      "start": 919.2,
+      "end": 929.2,
+      "en": "Here, for chunk in chunks, we are changing this model and prompt template here.",
+      "zh": "這裡用 for chunk in chunks，並把模型和 prompt_template 串接起來。"
+    },
+    {
+      "start": 929.2,
+      "end": 937.2,
+      "en": "And then, to get summary, we are using chain run, chunk page content.",
+      "zh": "接著透過 chain.run(chunk.page_content) 取得摘要。"
+    },
+    {
+      "start": 937.2,
+      "end": 943.2,
+      "en": "So what was chunk page content? It is like this.",
+      "zh": "chunk.page_content 是什麼？就是這樣的內容。"
+    },
+    {
+      "start": 943.2,
+      "end": 949.2,
+      "en": "So we are giving this part to make the model summarize.",
+      "zh": "所以，我們把這一段交給模型摘要。"
+    },
+    {
+      "start": 949.2,
+      "end": 957.2,
+      "en": "And then, summary is summarize of that part, and we are adding this summary into summarize.",
+      "zh": "summary 就是這段的摘要，再將它加到 summaries"
+    },
+    {
+      "start": 957.2,
+      "end": 968.2,
+      "en": "List. And then, here, final summary, we are adding all the summaries one by one into final summary.",
+      "zh": "串列裡。接著，把所有摘要逐一加到 final_summary 裡。"
+    },
+    {
+      "start": 968.2,
+      "end": 975.2,
+      "en": "And let me show you that. Here...",
+      "zh": "讓我示範一下，這裡……"
+    },
+    {
+      "start": 975.2,
+      "end": 984.2,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 988.2,
+      "end": 994.2,
+      "en": "Let's run again. Here, these are chunks.",
+      "zh": "重新執行一次。這裡就是文字區塊。"
+    },
+    {
+      "start": 994.2,
+      "end": 1003.2,
+      "en": "We have two chunks, but here, for two chunks, we have two different summaries.",
+      "zh": "我們有兩個區塊，因此會得到兩個不同的摘要。"
+    },
+    {
+      "start": 1003.2,
+      "end": 1011.2,
+      "en": "First chunk summary is this one. Second chunk summary is this one.",
+      "zh": "這是第一個區塊的摘要，這是第二個區塊的摘要。"
+    },
+    {
+      "start": 1012.2,
+      "end": 1019.2,
+      "en": "After that, we can use here...",
+      "zh": "接著，我們可以在這裡使用……"
+    },
+    {
+      "start": 1019.2,
+      "end": 1028.2,
+      "en": "We mark down the final summary, then we can use the model, LL model, to combine these summaries.",
+      "zh": "先用 markdown 顯示 final_summary，再讓大型語言模型把這些摘要合併。"
+    },
+    {
+      "start": 1028.2,
+      "end": 1038.2,
+      "en": "Now, we have two different summaries. We can make the model combine these two summaries as a one concise summary.",
+      "zh": "現在有兩份不同摘要，可以讓模型將它們合併成一份簡潔的摘要。"
+    },
+    {
+      "start": 1038.2,
+      "end": 1045.2,
+      "en": "In a simple way, just give LL model, here we already defined that.",
+      "zh": "做法很簡單，直接使用已在這裡定義好的 llm 模型。"
+    },
+    {
+      "start": 1045.2,
+      "end": 1055.2,
+      "en": "Inside, we just give the prompt, and prompt will be combined following summaries into one concise summary.",
+      "zh": "傳入提示詞：「將下列摘要合併成一份簡潔的摘要。」"
+    },
+    {
+      "start": 1055.2,
+      "end": 1062.2,
+      "en": "And then, we are giving this final summary. Inside final summary, now we have two different summaries.",
+      "zh": "再附上 final_summary，裡面目前包含兩份不同的摘要。"
+    },
+    {
+      "start": 1062.2,
+      "end": 1076.2,
+      "en": "Then, here, we can mark down it, and then run again.",
+      "zh": "接著用 markdown 顯示結果，再執行一次。"
+    },
+    {
+      "start": 1076.2,
+      "end": 1083.2,
+      "en": "Here, we have two different chunks, and then two different summaries.",
+      "zh": "這裡有兩個不同的文字區塊，也有兩份不同的摘要，"
+    },
+    {
+      "start": 1083.2,
+      "end": 1091.2,
+      "en": "And we are combining these summaries into one concise summary here.",
+      "zh": "我們在這裡把它們合併成一份簡潔的摘要。"
+    },
+    {
+      "start": 1091.2,
+      "end": 1102.2,
+      "en": "A trained deep neural network, the NL model, was used to design like a 4D Airfoil, a chewing end, average accuracy of 99% when compared to analytical methods using exploits of air.",
+      "zh": "「使用訓練好的深度神經網路 DNN 模型設計 4D 翼型，與使用 XFOIL 的解析方法相比，平均準確率達百分之九十九。」"
+    },
+    {
+      "start": 1102.2,
+      "end": 1109.2,
+      "en": "The NL model, the method high predictive, capability can also design airfoil, 4D, faster than traditional analytical methods.",
+      "zh": "「這種模型具有很高的預測能力，設計翼型的速度也比傳統解析方法快四倍。」"
+    },
+    {
+      "start": 1109.2,
+      "end": 1112.2,
+      "en": "That's correct.",
+      "zh": "沒錯。"
+    },
+    {
+      "start": 1112.2,
+      "end": 1115.2,
+      "en": "This is the logic of how to use these chunks.",
+      "zh": "這就是使用這些文字區塊的邏輯。"
+    },
+    {
+      "start": 1116.2,
+      "end": 1125.2,
+      "en": "And of course, for this summary part, it doesn't make sense because we just directly summarize this part.",
+      "zh": "當然，對這個摘要範例來說，這樣做沒什麼必要，因為直接摘要整段就可以了。"
+    },
+    {
+      "start": 1125.2,
+      "end": 1134.2,
+      "en": "But, for example, if you again, if you are summarizing like 1000 page attacks,",
+      "zh": "不過，例如要摘要一千頁的文字時，"
+    },
+    {
+      "start": 1134.2,
+      "end": 1144.2,
+      "en": "so it's better to chunk because directly summarizing 1000 page, you can get error because of your computer can speak enough.",
+      "zh": "最好先分塊，直接摘要一千頁可能會因為電腦效能不足而發生錯誤。"
+    },
+    {
+      "start": 1144.2,
+      "end": 1148.2,
+      "en": "Maybe I didn't try that.",
+      "zh": "我沒試過，也許會這樣。"
+    },
+    {
+      "start": 1148.2,
+      "end": 1155.2,
+      "en": "But while chunking, it will take longer time, but you will summarize successfully.",
+      "zh": "分塊雖然會花較多時間，但能成功完成摘要。"
+    },
+    {
+      "start": 1155.2,
+      "end": 1165.2,
+      "en": "So you can do it, for example, like just give an example, you have 1000 page book.",
+      "zh": "舉個例子，假設有一本一千頁的書，"
+    },
+    {
+      "start": 1165.2,
+      "end": 1180.2,
+      "en": "First, chunk is like with 1000 characters, and let's guess we have 5000 chunks, 5 chunks for one page.",
+      "zh": "先以每塊一千個字元分塊，假設共五千塊，也就是每頁五塊。"
+    },
+    {
+      "start": 1181.2,
+      "end": 1193.2,
+      "en": "For each chunk, we get summary, and then for like 100 summary, we get one inside summary like this,",
+      "zh": "每個區塊先取得摘要，再把每一百份摘要整理成一份簡潔摘要，"
+    },
+    {
+      "start": 1193.2,
+      "end": 1201.2,
+      "en": "and then saving them into one another list, so reduce the summary into like 2 and 2,",
+      "zh": "接著將它們存入另一個串列，逐步把摘要數量減少，"
+    },
+    {
+      "start": 1201.2,
+      "end": 1214.2,
+      "en": "like general summaries, and then for final prompt, summarize the final summaries again.",
+      "zh": "整理成較少的整體摘要，最後再用提示詞將最後這些摘要重新摘要一次。"
+    },
+    {
+      "start": 1214.2,
+      "end": 1221.2,
+      "en": "And in this way, you can get the summary of 1000 page book.",
+      "zh": "這樣就能取得一整本一千頁書籍的摘要。"
+    },
+    {
+      "start": 1221.2,
+      "end": 1226.2,
+      "en": "If it is part in this way, also it's useful.",
+      "zh": "對這類工作來說，這種方式也很有用。"
+    },
+    {
+      "start": 1226.2,
+      "end": 1229.2,
+      "en": "So you can use it in another way.",
+      "zh": "所以還可以用在其他情境。"
+    },
+    {
+      "start": 1229.2,
+      "end": 1234.2,
+      "en": "Okay guys, I hope you understand it in the next video.",
+      "zh": "好，希望各位理解。下一支影片，"
+    },
+    {
+      "start": 1234.2,
+      "end": 1238.2,
+      "en": "We will learn how can we tokenize this chunk.",
+      "zh": "會學習如何將這些區塊詞元化。"
+    },
+    {
+      "start": 1238.2,
+      "end": 1245.2,
+      "en": "Okay, we get them, but we will learn how the model see those text.",
+      "zh": "我們已經取得文字區塊，接著要學模型是如何看待這些文字。"
+    },
+    {
+      "start": 1245.2,
+      "end": 1248.2,
+      "en": "Okay, see you in the next video. Bye bye.",
+      "zh": "好，下支影片見，拜拜。"
+    }
+  ]
+}

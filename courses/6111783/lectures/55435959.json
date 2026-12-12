@@ -1,0 +1,2041 @@
+{
+  "courseId": "6111783",
+  "lectureId": "55435959",
+  "title": "44 Learn Fine-Tuning End to End",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3c50ca3c84e2ecdd43b9a4fac69ac7a7c59738e4c7a9638fc6749d050e6840f7",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.08,
+      "en": "Hello guys, welcome. In this video we will learn how to do fine tuning guys. First let's",
+      "zh": "大家好，歡迎回來。這支影片要學習如何微調。首先，"
+    },
+    {
+      "start": 7.08,
+      "end": 15,
+      "en": "talk about the data set because this is the most important thing. Here we will need",
+      "zh": "先談資料集，因為這是最重要的部分。我們需要"
+    },
+    {
+      "start": 15,
+      "end": 22.76,
+      "en": "we need to prepare what we want the model to learn. In the previous video, at the end",
+      "zh": "準備希望模型學會的內容。上一支影片的結尾，"
+    },
+    {
+      "start": 22.76,
+      "end": 28.359,
+      "en": "of the previous video I talked about the model currently don't know who is up around",
+      "zh": "提過模型目前不知道 Abdurrahman Tekin"
+    },
+    {
+      "start": 28.359,
+      "end": 39.399,
+      "en": "taking with a MI. So I wanted to I wanted I want the model to learn from a MI. So I",
+      "zh": "是誰，也就是不知道我是誰。所以我希望模型學會關於我的資訊，"
+    },
+    {
+      "start": 39.399,
+      "end": 47.679,
+      "en": "prepared a JSON file. I will add this file as a resource guide so you can download it from",
+      "zh": "因此準備了一個 JSON 檔案。我會放在影片資源中，讓你們下載，"
+    },
+    {
+      "start": 47.679,
+      "end": 57.92,
+      "en": "the resource of the video. And I will explain how you should update with your knowledge. Here",
+      "zh": "也會解釋如何改成你們想教給模型的內容。"
+    },
+    {
+      "start": 57.92,
+      "end": 68.439,
+      "en": "it has my general knowledge about me. So we are using this structure here. It will be",
+      "zh": "這裡包含我的基本資訊，採用這樣的結構："
+    },
+    {
+      "start": 68.439,
+      "end": 78.28,
+      "en": "a list and in that list we have many dictionaries. So each dictionary is just one section you",
+      "zh": "最外層是一個列表，裡面有許多字典。每個字典可以看成一筆資料，"
+    },
+    {
+      "start": 78.28,
+      "end": 86.24,
+      "en": "can. You can call it and then we have a key message here. And in that list, it's a list",
+      "zh": "其中有 messages 這個鍵，它的值又是一個列表，"
+    },
+    {
+      "start": 86.239,
+      "end": 93.59899999999999,
+      "en": "and in that list we have two dictionaries. First one, role, role user and content is the",
+      "zh": "裡面有兩個字典。第一個的 role 是 user，content 是"
+    },
+    {
+      "start": 93.59899999999999,
+      "end": 101.919,
+      "en": "prompt here. And role assistant assistant here, the LLAM and content is the answer. So what",
+      "zh": "提示詞；另一個的 role 是 assistant，也就是 LLM，content 則是答案。"
+    },
+    {
+      "start": 101.919,
+      "end": 111.039,
+      "en": "we want that by training this data model will learn than ever the user is this kind of",
+      "zh": "我們希望透過這些資料，讓模型學會：當使用者提出這一類"
+    },
+    {
+      "start": 111.03999999999999,
+      "end": 121.04,
+      "en": "question. Model will learn. It should answer this kind of answer. And here the most important",
+      "zh": "問題時，就應該給出這一類回答。而這裡最重要的是，"
+    },
+    {
+      "start": 121.04,
+      "end": 129.92,
+      "en": "guys we should add similar questions. For example, who is up around taking and the second question",
+      "zh": "要加入相似的問題。例如「誰是 Abdurrahman Tekin？」第二個則是"
+    },
+    {
+      "start": 129.92,
+      "end": 136.48,
+      "en": "is here, can you tell me about up around taking and I would like to know about a person named",
+      "zh": "「能介紹一下 Abdurrahman Tekin 嗎？」、「我想了解一位名叫"
+    },
+    {
+      "start": 136.56,
+      "end": 143.75900000000001,
+      "en": "up around taking. Do you know who up around taking is? And tell me everything you know about",
+      "zh": "Abdurrahman Tekin 的人」、「你知道 Abdurrahman Tekin 是誰嗎？」以及「告訴我你所知道的"
+    },
+    {
+      "start": 143.75900000000001,
+      "end": 154.239,
+      "en": "up around taking. Yeah, these five question guys, as you can see, they are almost same. And",
+      "zh": "Abdurrahman Tekin 的一切」。你們可以看到，這 5 個問題幾乎一樣，"
+    },
+    {
+      "start": 154.239,
+      "end": 163.839,
+      "en": "they are answer is also similar, not exactly the same. Why we need to have this kind of similar",
+      "zh": "答案也相似，但不是完全相同。為什麼要準備這些相似"
+    },
+    {
+      "start": 163.84,
+      "end": 171.2,
+      "en": "question. If we just have one question guys, it can memorize that if you as in another way,",
+      "zh": "問題？如果只有一個問題，模型可能只會背下來，換個方式問，"
+    },
+    {
+      "start": 172.96,
+      "end": 180.319,
+      "en": "model can cannot answer that correctly. Because in the previous video, what we learned that it's",
+      "zh": "它就不會正確回答。因為上一支影片學過，"
+    },
+    {
+      "start": 181.599,
+      "end": 192.64,
+      "en": "also the positioning is also important. Okay, when we have just one question, it will learn,",
+      "zh": "詞語的位置也很重要。只有一個問題時，模型學到的可能只是："
+    },
+    {
+      "start": 192.719,
+      "end": 200.959,
+      "en": "okay, when we have these IDs, the answer should be like that. But when we give different",
+      "zh": "遇到這串 ID，答案就應該長這樣。但如果提供不同"
+    },
+    {
+      "start": 201.599,
+      "end": 209.75900000000001,
+      "en": "and different but similar problems like this, the model also should also will learn",
+      "zh": "又相似的問題，就能讓模型學到"
+    },
+    {
+      "start": 210.56,
+      "end": 220.399,
+      "en": "the connection between these words. So it will learn how to answer correctly, more healthy.",
+      "zh": "詞語之間的關係，更穩定地正確回答。"
+    },
+    {
+      "start": 220.879,
+      "end": 226.96,
+      "en": "And here you guys, you also can check it. For example, here, where is up around taking",
+      "zh": "這裡也可以看看，例如「Abdurrahman Tekin"
+    },
+    {
+      "start": 226.96,
+      "end": 238.4,
+      "en": "based and where does up around taking live. I have all questions about myself. Here, as I know,",
+      "zh": "在哪裡工作生活？」、「Abdurrahman Tekin 住哪裡？」都是關於我的問題。據我所知，"
+    },
+    {
+      "start": 238.4,
+      "end": 248.96,
+      "en": "we have around 67 different questions and answers. We also can add",
+      "zh": "這裡大約有 67 組不同的問答，也可以加入"
+    },
+    {
+      "start": 250.879,
+      "end": 259.92,
+      "en": "this kind of structure. Let me show you here. As a message, first, it's kind of a conversation.",
+      "zh": "這種結構。我示範一下，這是一組 messages，像一段對話。"
+    },
+    {
+      "start": 261.199,
+      "end": 267.519,
+      "en": "First, we are asking who is up around taking and model should answer in this way. And then we keep",
+      "zh": "首先問「誰是 Abdurrahman Tekin？」模型應該這樣回答，接著繼續"
+    },
+    {
+      "start": 268.56,
+      "end": 274.56,
+      "en": "chatting. What is NUE? It's my university. Now I'm currently doing KST at NUE.",
+      "zh": "聊天：「NUE 是什麼？」這是我的大學，我目前在那裡讀博士。"
+    },
+    {
+      "start": 274.879,
+      "end": 281.519,
+      "en": "And the model should learn. And so in this way, NUE stands for the 100% of analytics and",
+      "zh": "模型應該學會回答，說明這個大學縮寫代表的校名，"
+    },
+    {
+      "start": 281.519,
+      "end": 287.92,
+      "en": "analytics. And then we keep asking questions. So this kind of dialogue also we can give.",
+      "zh": "然後繼續回答問題。所以也能提供這種多輪對話。"
+    },
+    {
+      "start": 289.36,
+      "end": 301.439,
+      "en": "Here, you can see that. And it will be in JSON format, guys, this should include",
+      "zh": "你們可以看到，它必須使用 JSON 格式，並且包含"
+    },
+    {
+      "start": 301.759,
+      "end": 310.24,
+      "en": "all the information we want the model learn. But here, there is a problem while training.",
+      "zh": "希望模型學會的所有資訊。但訓練時有一個問題，"
+    },
+    {
+      "start": 311.839,
+      "end": 318.879,
+      "en": "The biggest problem, guys, is overfitting. We need to handle that. First, let me explain",
+      "zh": "最大的問題就是過度擬合，我們必須處理。先解釋"
+    },
+    {
+      "start": 318.879,
+      "end": 328.079,
+      "en": "what is overfitting. Now, when we ask the model questions, for example, like multiplication of 7 and 8,",
+      "zh": "什麼是過度擬合。目前問模型，例如「7 乘以 8」，"
+    },
+    {
+      "start": 328.879,
+      "end": 336.319,
+      "en": "when we ask that question, the model now can answer correctly, right? The model now, the result is 56.",
+      "zh": "它能正確回答，對吧？目前結果是 56。"
+    },
+    {
+      "start": 338.479,
+      "end": 349.039,
+      "en": "How the model do that? When the ID comes from that question, those numbers with weights, we have",
+      "zh": "模型是怎麼做到的？問題轉成 ID 後，這些數字與權重進行"
+    },
+    {
+      "start": 349.12,
+      "end": 361.04,
+      "en": "a calculation. You all know how we do that. And the result 56, the ID for that, has the highest",
+      "zh": "計算，你們都知道過程。而 56 對應的 ID，具有最高"
+    },
+    {
+      "start": 361.04,
+      "end": 373.36,
+      "en": "probability, right? We get that 56 highest probability with the current weights. But let me train the",
+      "zh": "機率。透過目前的權重，56 的機率最高。但使用"
+    },
+    {
+      "start": 373.36,
+      "end": 380.24,
+      "en": "model with these datasets. What we want? We are teaching the model and answer these questions",
+      "zh": "這份資料集訓練時，我們想讓模型學會以這種方式回答"
+    },
+    {
+      "start": 380.24,
+      "end": 387.52,
+      "en": "in this way. How the model do that? Now, model can't answer these questions in this way.",
+      "zh": "這些問題。目前模型還做不到，"
+    },
+    {
+      "start": 388.879,
+      "end": 400,
+      "en": "How it will learn? It will change those numbers weights. But here, there is a problem. If we",
+      "zh": "那它怎麼學？就是改變權重。不過問題在於，如果我們"
+    },
+    {
+      "start": 400.959,
+      "end": 411.68,
+      "en": "force the model, answer these questions exactly in the same way. And it will arrange these numbers.",
+      "zh": "強迫模型對這些問題，給出完全相同的答案，它就會調整那些數值。"
+    },
+    {
+      "start": 411.68,
+      "end": 424.319,
+      "en": "The model can forget the information, no knowledge before. That actually forget its like",
+      "zh": "模型可能因此忘掉原本的知識。當然，「忘記」是一種"
+    },
+    {
+      "start": 424.399,
+      "end": 432.319,
+      "en": "humanized term. If we force the model, if we while we are training, if we change those weights,",
+      "zh": "擬人化的說法。如果訓練時過度強迫模型，將權重"
+    },
+    {
+      "start": 432.319,
+      "end": 442.959,
+      "en": "those numbers too much, the fine tune to trained model can't give the correct answers anymore",
+      "zh": "改變太多，微調後的模型可能就無法再正確回答"
+    },
+    {
+      "start": 442.959,
+      "end": 453.12,
+      "en": "for the general questions. So, how we handle this problem? We have many different ways, guys,",
+      "zh": "一般問題。要怎麼處理？方法很多，"
+    },
+    {
+      "start": 453.12,
+      "end": 461.04,
+      "en": "and actually, for the last two to three days, I was training the model like almost 100 times. I",
+      "zh": "這兩三天我幾乎訓練了模型 100 次，"
+    },
+    {
+      "start": 461.04,
+      "end": 473.84000000000003,
+      "en": "trained one to find the best and simplest and best way to train the model out, out.",
+      "zh": "就是為了找出簡單、效果又好的訓練方式。"
+    },
+    {
+      "start": 474,
+      "end": 488,
+      "en": "The most common way, guys, for example, here we have 67 questions, right? Generally, while we are",
+      "zh": "最常見的方式，例如這裡有 67 個問題，對吧？一般訓練"
+    },
+    {
+      "start": 488,
+      "end": 497.679,
+      "en": "training the model in it, like if the network also, we are splitting the data into two parts,",
+      "zh": "模型或神經網路時，會把資料分成兩部分，"
+    },
+    {
+      "start": 498.24,
+      "end": 509.519,
+      "en": "like 20% for validation, 20% for training. And we are doing it randomly. It's okay, for example,",
+      "zh": "例如一部分作驗證、一部分作訓練；這句口述兩者都是 20%，並說明會隨機切分。"
+    },
+    {
+      "start": 509.519,
+      "end": 519.6,
+      "en": "in my PhD, I'm working with, I'm using AI to optimize a-cups. So, I'm training, I'm also first",
+      "zh": "例如我讀博士時，使用 AI 最佳化飛機，訓練之前也會先"
+    },
+    {
+      "start": 520.399,
+      "end": 528.879,
+      "en": "creating datasets, but there is a huge difference with those datasets and these dataset for LLAN.",
+      "zh": "建立資料集。但工程資料集與這種 LLM 資料集，有很大的"
+    },
+    {
+      "start": 531.92,
+      "end": 539.92,
+      "en": "Because my problem is engineering, behind that, I'm using the programs, CFT tools, to generate that data.",
+      "zh": "不同。因為我的問題是工程問題，背後用 CFD 工具等程式產生資料，"
+    },
+    {
+      "start": 540.879,
+      "end": 550.399,
+      "en": "And those tools using our- those tools are using physical equations. So, there is a street",
+      "zh": "而那些工具使用物理方程式，因此"
+    },
+    {
+      "start": 551.199,
+      "end": 562.319,
+      "en": "connection between inputs and outputs. So, when I randomly split, 20% of that for validation,",
+      "zh": "輸入和輸出有嚴格的關係。當我隨機切出 20% 作驗證，"
+    },
+    {
+      "start": 563.8389999999999,
+      "end": 569.519,
+      "en": "I also make sure that 20% and the other 80% represent the same thing.",
+      "zh": "也能確保這 20% 和其餘 80% 代表相同類型的內容。"
+    },
+    {
+      "start": 570.719,
+      "end": 585.199,
+      "en": "So, we are using that method. But for these LLANs, it is not so logical, strategy, why? First problem is,",
+      "zh": "所以會用這個方法。但對這裡的 LLM，這種策略不太合理，為什麼？第一個問題是，"
+    },
+    {
+      "start": 585.199,
+      "end": 595.679,
+      "en": "we have a small dataset, just 67 questions here, if we choose, like,",
+      "zh": "資料集很小，這裡只有 67 個問題。如果切出"
+    },
+    {
+      "start": 596.159,
+      "end": 610.479,
+      "en": "separate 10 or 15 of them, there is a chance, we have, for example, maybe, there are also questions,",
+      "zh": "10 或 15 個，就可能發生一種情況。例如還有一些"
+    },
+    {
+      "start": 610.479,
+      "end": 617.519,
+      "en": "if you have questions about my paper, which after I wrote what kind of papers like that.",
+      "zh": "關於我論文的問題，像我發表過什麼樣的論文。"
+    },
+    {
+      "start": 618.319,
+      "end": 623.279,
+      "en": "As I know, we have two or three questions like that. There is a possibility,",
+      "zh": "據我所知，這類問題只有兩三個，有可能"
+    },
+    {
+      "start": 624.159,
+      "end": 633.12,
+      "en": "we randomly choose all of them in the validation dataset. So, the module while training can see them.",
+      "zh": "隨機切分時，全部被放進驗證集，模型訓練時就看不到。"
+    },
+    {
+      "start": 634.079,
+      "end": 642.72,
+      "en": "So, when we ask questions about them, the model of course, answer wrongly. So,",
+      "zh": "因此再問相關問題時，模型當然會答錯。"
+    },
+    {
+      "start": 644.319,
+      "end": 652.559,
+      "en": "when we have a small dataset like this, I think most of you will have a small dataset,",
+      "zh": "所以當資料集像這樣很小，我想你們多數人也會使用小型資料集，"
+    },
+    {
+      "start": 654.159,
+      "end": 663.039,
+      "en": "this method, just splitting randomly is not logical, it doesn't make sense. And it is also not good,",
+      "zh": "單純隨機切分就不太合理。而且這樣效果也不好，"
+    },
+    {
+      "start": 663.039,
+      "end": 674.319,
+      "en": "because I tried it and I trained the model and it's not successful. So, I think different methods.",
+      "zh": "因為我試著訓練過，並不成功。所以才思考其他方法。"
+    },
+    {
+      "start": 675.12,
+      "end": 683.44,
+      "en": "So, what's the problem? So, if we define the problem very well, it's easy to solve. And",
+      "zh": "問題究竟是什麼？把問題定義清楚，就比較容易解決。"
+    },
+    {
+      "start": 684.64,
+      "end": 691.76,
+      "en": "there is also, there is not only one solution, I will explain what's my solution, you also can",
+      "zh": "解法也不只一種。我會介紹自己的方法，你們也可以"
+    },
+    {
+      "start": 692.64,
+      "end": 700.96,
+      "en": "find another solution. The problem is here, the model is bad, right? We all agree with that.",
+      "zh": "找其他方法。這裡的問題是模型表現不好，我們都同意。"
+    },
+    {
+      "start": 701.92,
+      "end": 707.28,
+      "en": "But it can know the general know with simpler math questions.",
+      "zh": "但它知道一些一般知識，例如簡單的數學問題。"
+    },
+    {
+      "start": 708.8,
+      "end": 716.639,
+      "en": "When we ask like multiplication of 7 and 8, it gives us 56. So, what we have to do is,",
+      "zh": "問「7 乘以 8」時，它會回答 56。所以我們需要做的是，"
+    },
+    {
+      "start": 716.639,
+      "end": 722.72,
+      "en": "okay, we want the model to learn new things, but the problem is, we don't want the model",
+      "zh": "希望模型學會新東西，但又不希望它"
+    },
+    {
+      "start": 723.519,
+      "end": 732.16,
+      "en": "forgets the already known correct knowledge. So, to do that, I generated a validation",
+      "zh": "忘掉原本知道的正確知識。為此，我又建立了一份驗證用"
+    },
+    {
+      "start": 733.92,
+      "end": 743.6,
+      "en": "another JSON file, guys here. It's like personal data, validation. And here, I just wrote three questions.",
+      "zh": "JSON 檔案，就是這個 personal data validation。裡面只寫了三個問題。"
+    },
+    {
+      "start": 745.04,
+      "end": 749.6,
+      "en": "First one, what's the capital of friends? And the capital of friends is Paris.",
+      "zh": "第一個是「法國首都是哪裡？」答案是巴黎。"
+    },
+    {
+      "start": 750.24,
+      "end": 758.96,
+      "en": "This is all the multiplication of 7 and 8 and the answer. And here, what's the 15-some",
+      "zh": "再來是「7 乘以 8 的結果」，以及答案。還有「15 加"
+    },
+    {
+      "start": 760.639,
+      "end": 769.12,
+      "en": "20-7? And it gives the answer like that. Is the model the current and training to model",
+      "zh": "27 是多少？」也附上這樣的答案。我先拿目前還沒訓練的模型"
+    },
+    {
+      "start": 769.12,
+      "end": 774.879,
+      "en": "these questions? And these are the answers. You all know that before we use this prompt.",
+      "zh": "問過這些問題，這些就是回答。你們都知道，前面用過其中的提示詞。"
+    },
+    {
+      "start": 775.6,
+      "end": 783.84,
+      "en": "And we will use this JSON file as a validation. And while training, we will check",
+      "zh": "接下來就用這份 JSON 作為驗證。訓練時，會持續檢查"
+    },
+    {
+      "start": 785.439,
+      "end": 798.32,
+      "en": "how is the change? For example, if we detect the trained model, start to forget this knowledge.",
+      "zh": "模型如何改變。例如發現微調後的模型開始忘記這些知識，"
+    },
+    {
+      "start": 798.96,
+      "end": 806.08,
+      "en": "That means the old fitting is a problem. So, we stop the training there.",
+      "zh": "就表示過度擬合成了問題，於是在那裡停止訓練。"
+    },
+    {
+      "start": 807.84,
+      "end": 820.24,
+      "en": "So, here how we find the model is how we know the model is, the model starts to forget,",
+      "zh": "那怎麼知道模型開始遺忘、"
+    },
+    {
+      "start": 820.56,
+      "end": 829.039,
+      "en": "start to make mistakes for the general knowledge. For that, guys, we are using loss value.",
+      "zh": "開始在一般知識問題上犯錯？這裡就要用到 loss，也就是損失值。"
+    },
+    {
+      "start": 830,
+      "end": 836.399,
+      "en": "Here, to JSON files, I give you and also we will use this Python file",
+      "zh": "我會提供這兩份 JSON，也會用這個 Python 檔案"
+    },
+    {
+      "start": 838.639,
+      "end": 849.44,
+      "en": "to train the model. To train, guys, I say, I don't want to break this video too, or trip parts,",
+      "zh": "來訓練模型。我不想把這支影片再拆成兩三段，"
+    },
+    {
+      "start": 849.44,
+      "end": 858.56,
+      "en": "guys. I want to explain all of them in the one video to make it completed. Otherwise, I think",
+      "zh": "想在同一支影片把整個流程說完整，不然"
+    },
+    {
+      "start": 859.12,
+      "end": 865.12,
+      "en": "it will be a little confusing. Okay, now we have a dataset, right? So,",
+      "zh": "可能會更容易混淆。好，現在有資料集了，"
+    },
+    {
+      "start": 867.04,
+      "end": 873.04,
+      "en": "this is the knowledge. The model is currently. Now that is after I'm taking it, and we want the model",
+      "zh": "這是模型目前還不知道、而我們希望它學會的關於我的資訊。"
+    },
+    {
+      "start": 873.12,
+      "end": 880.879,
+      "en": "know it. And we have also validation. We will check while training, while model learn,",
+      "zh": "另外也有驗證資料。模型學習"
+    },
+    {
+      "start": 881.8389999999999,
+      "end": 888.559,
+      "en": "who is after I'm taking it. We will keep checking. The model is still answered this questions",
+      "zh": "Abdurrahman Tekin 是誰時，我們會持續檢查，它是否還能正確回答"
+    },
+    {
+      "start": 888.559,
+      "end": 898.24,
+      "en": "correct or not. If we detect, it starts to answer this questions wrongly, we will stop training,",
+      "zh": "這些問題。如果開始答錯，就停止訓練，"
+    },
+    {
+      "start": 898.879,
+      "end": 909.759,
+      "en": "and keep that train model. This is the logic, this is the idea. Okay, how we train? We are using,",
+      "zh": "保留那時的訓練模型。這就是整體想法。那怎麼訓練呢？我們使用"
+    },
+    {
+      "start": 909.759,
+      "end": 921.6,
+      "en": "guys, QLora method. And here, Q comes from quantized forbit. You know that we are keeping the data",
+      "zh": "QLoRA 方法。Q 來自 quantized，也就是 4 bit 量化。你們知道，資料是以"
+    },
+    {
+      "start": 921.68,
+      "end": 934.24,
+      "en": "as forbit. That's we choose forbit quantized through. In here also, we are doing that. And that's Q",
+      "zh": "4 bits 儲存，所以將 4 bit 量化設為 True。這裡也會這樣做，而 Q"
+    },
+    {
+      "start": 934.24,
+      "end": 944.159,
+      "en": "comes from there. And Lora, we are using adapters. This guys before, let me show you on paint again.",
+      "zh": "就是這個意思。LoRA 則使用轉接器。我再打開小畫家示範。"
+    },
+    {
+      "start": 945.039,
+      "end": 953.519,
+      "en": "Before we have weights right in the model, like millions of weights here, and parameters,",
+      "zh": "原本模型裡已經有權重、很多參數，對吧？"
+    },
+    {
+      "start": 954.48,
+      "end": 963.759,
+      "en": "with Lora, we are not updating the current weights. We are adding another matrices here,",
+      "zh": "使用 LoRA 時，不會更新原本的權重，而是加入額外的矩陣，"
+    },
+    {
+      "start": 965.36,
+      "end": 972.319,
+      "en": "and we are updating them, like to make an analogy or simplify it. For example, we have",
+      "zh": "再去更新它們。簡化比喻一下，例如有"
+    },
+    {
+      "start": 973.28,
+      "end": 983.04,
+      "en": "a function like 5x, it gives y, right? So what we want that x is here input, right? Our prompt,",
+      "zh": "函數 5x 等於 y，x 是輸入，也就是提示詞，"
+    },
+    {
+      "start": 983.68,
+      "end": 992.8,
+      "en": "y is the answer of the model. What we want, when our x is same, when we ask who is after I'm",
+      "zh": "y 是模型答案。我們希望 x 相同，也就是問「Abdurrahman"
+    },
+    {
+      "start": 992.8,
+      "end": 1000.56,
+      "en": "taking, now the current model's answer is not wrong, right? So we want to change this. So one way",
+      "zh": "Tekin 是誰」時，改變目前不是我們想要的回答。"
+    },
+    {
+      "start": 1000.559,
+      "end": 1008.239,
+      "en": "is just updating this one, because we have like 1.7 billion of parameters, just optimizing them,",
+      "zh": "其中一種方式是直接更新原本的係數。但模型有 17 億個參數，全部最佳化"
+    },
+    {
+      "start": 1008.239,
+      "end": 1018.9590000000001,
+      "en": "it takes like, needs much more memory to do that. Otherwise, with Lora guys, we have",
+      "zh": "就需要更多記憶體。LoRA 則提供"
+    },
+    {
+      "start": 1018.9590000000001,
+      "end": 1028.639,
+      "en": "another method. Instead of updating this, changing this 5, because there is an only way, just change 5",
+      "zh": "另一種方法。不去改變原本的 5，雖然要改變函數的 y，"
+    },
+    {
+      "start": 1028.64,
+      "end": 1037.04,
+      "en": "to change y in this function. We have also another way, just add another coefficient here,",
+      "zh": "可以改變 5，但也可以加入另一個係數。"
+    },
+    {
+      "start": 1038.16,
+      "end": 1048.88,
+      "en": "like at first we will add just the random number, like 0.2. Let's say that, and then we will keep",
+      "zh": "一開始可以先加入隨機數，例如 0.2，再持續"
+    },
+    {
+      "start": 1048.88,
+      "end": 1058.24,
+      "en": "optimizing this coefficient. So we are not updating the current coefficient to, gets the correct",
+      "zh": "最佳化這個係數。因此不是更新原本的係數，來取得正確的"
+    },
+    {
+      "start": 1058.88,
+      "end": 1066.96,
+      "en": "y. We are adding another coefficient for each layer. This is the layer, of each layer,",
+      "zh": "y，而是在每一層加入新的係數。對每一層，"
+    },
+    {
+      "start": 1067.759,
+      "end": 1077.92,
+      "en": "we are adding a matrix, we call them Lora adapters, and we are updating those numbers.",
+      "zh": "我們加入一個矩陣，稱為 LoRA 轉接器，再更新裡面的數值。"
+    },
+    {
+      "start": 1078.08,
+      "end": 1083.519,
+      "en": "This is Lora metals.",
+      "zh": "這就是 LoRA 方法。"
+    },
+    {
+      "start": 1087.36,
+      "end": 1102.96,
+      "en": "Okay guys, now before just checking the code, let's understand the logic here. I'm printing the result.",
+      "zh": "好，看程式碼之前，先了解邏輯。這裡印出了結果，"
+    },
+    {
+      "start": 1103.519,
+      "end": 1110.799,
+      "en": "Later in the code, we will understand that. Guys, we are printing the step. This is the training",
+      "zh": "稍後看程式碼時就會明白。我們印出 step，也就是訓練步數，"
+    },
+    {
+      "start": 1110.799,
+      "end": 1120.96,
+      "en": "loss, and this is the validation loss, and the status. This loss, we can consider that the difference",
+      "zh": "還有 training loss、validation loss 和狀態。loss 可以看成"
+    },
+    {
+      "start": 1120.96,
+      "end": 1128.96,
+      "en": "between, before individuals also explain that. For example, we have a data set, right? For example,",
+      "zh": "兩個結果之間的差距，前面也解釋過。例如有一個資料集，"
+    },
+    {
+      "start": 1129.44,
+      "end": 1143.279,
+      "en": "in data sets, RunX is one. Normally, it is a pipe, right? It gives us pipe, but just consider",
+      "zh": "假設 x 是 1，原本這個函數會得到 5，對吧？但現在先假設"
+    },
+    {
+      "start": 1144,
+      "end": 1159.519,
+      "en": "we have a, like, RunX one, y is 10. It just goes like this, RunX tool, it will be 20.",
+      "zh": "資料集裡 x=1 時 y=10，x=2 時 y=20，依此類推。"
+    },
+    {
+      "start": 1160.399,
+      "end": 1165.599,
+      "en": "And at the beginning, if this coefficient 5, it will change to,",
+      "zh": "一開始係數如果是 5，就需要改變。"
+    },
+    {
+      "start": 1166.319,
+      "end": 1175.759,
+      "en": "so, it will change to, so, how we do that? When it will change a little, we will find the difference between",
+      "zh": "每次改變一點之後，就計算"
+    },
+    {
+      "start": 1176.799,
+      "end": 1187.279,
+      "en": "the current, the, y output value in the data sets, and the current output, the model,",
+      "zh": "資料集裡真正的 y 輸出值，與目前模型"
+    },
+    {
+      "start": 1187.279,
+      "end": 1194.079,
+      "en": "gives us while training, and the difference between the true value, which means in the data set,",
+      "zh": "在訓練時給出的結果之間的差異。真實值，也就是資料集中的答案，"
+    },
+    {
+      "start": 1194.879,
+      "end": 1204.16,
+      "en": "and the model, model's output, we call it loss, loss value. And yours, I can consider loss",
+      "zh": "和模型輸出的差距，就叫 loss、損失值。你們也可以把損失"
+    },
+    {
+      "start": 1204.32,
+      "end": 1224.16,
+      "en": "function, guys, let me show it, like you. Just consider two dimensional. We need to, just,",
+      "zh": "函數想像成這樣，我畫一下。先只想像二維的情況，"
+    },
+    {
+      "start": 1224.96,
+      "end": 1234.48,
+      "en": "it's a, like, monitor, and you are, you are hiking here. The goal is to find the lowest",
+      "zh": "像一座山，你在山上走，目標是找到最低"
+    },
+    {
+      "start": 1235.2,
+      "end": 1246.48,
+      "en": "points, the minimum loss here. So, when the loss is decreasing, it means that the difference between",
+      "zh": "點，也就是最小損失。因此損失降低時，代表"
+    },
+    {
+      "start": 1247.44,
+      "end": 1255.2,
+      "en": "the output, the answer in the data sets, and the answer of the model is almost same.",
+      "zh": "資料集中的答案與模型的答案，差距越來越小。"
+    },
+    {
+      "start": 1256.96,
+      "end": 1265.039,
+      "en": "So, while training, our target is reducing these numbers. So, while, as you can see, guys,",
+      "zh": "所以訓練的目標，就是降低這些數字。你們可以看到，"
+    },
+    {
+      "start": 1265.039,
+      "end": 1274.319,
+      "en": "here it starts with 2.3, and it goes to its decreasing. It means that the difference between the",
+      "zh": "這裡從 2.3 開始，逐漸下降，表示"
+    },
+    {
+      "start": 1274.879,
+      "end": 1286.559,
+      "en": "answers in the data sets here is answer, and the model's answer is getting closer. This is what we want.",
+      "zh": "資料集中的答案，與模型的答案越來越接近，這就是我們要的。"
+    },
+    {
+      "start": 1289.119,
+      "end": 1292.72,
+      "en": "And also, here, as you can see, we are",
+      "zh": "另外這裡也會"
+    },
+    {
+      "start": 1293.36,
+      "end": 1307.839,
+      "en": "printing the value loss, the value, the value loss here, 3.7. But maybe some of you can ask,",
+      "zh": "印出 validation loss，這裡是 3.7。但有人可能會問，"
+    },
+    {
+      "start": 1309.2,
+      "end": 1317.519,
+      "en": "okay, this in the validation, we have questions. The model is already can answer correctly, right?",
+      "zh": "驗證資料裡的問題，模型原本就能正確回答，對吧？"
+    },
+    {
+      "start": 1318.319,
+      "end": 1325.44,
+      "en": "That the model is currently know this one. So, why the validation loss start with",
+      "zh": "它現在已經知道答案，那為什麼 validation loss 一開始"
+    },
+    {
+      "start": 1325.44,
+      "end": 1332.4,
+      "en": "high value? So, it should be close to zero, if the model already know that. But here, guys,",
+      "zh": "還是很高？既然已經知道，應該接近 0 才對。但因為"
+    },
+    {
+      "start": 1333.279,
+      "end": 1342.24,
+      "en": "because we are using lower adapters, when we start training, at the beginning, we add random",
+      "zh": "我們使用 LoRA 轉接器，開始訓練時加入了隨機"
+    },
+    {
+      "start": 1342.4,
+      "end": 1349.12,
+      "en": "number, and then, coefficients here, like, let me write again, here we have a coefficient,",
+      "zh": "數字、隨機係數。例如再畫一次，這裡加入一個係數，"
+    },
+    {
+      "start": 1349.12,
+      "end": 1356.72,
+      "en": "right? Like, let's see, why? It is a random number, because it's a random number,",
+      "zh": "假設是 y，它一開始是隨機數。"
+    },
+    {
+      "start": 1357.44,
+      "end": 1365.039,
+      "en": "model, answer all the questions differently. Because of that, at the beginning of the training,",
+      "zh": "因此模型對所有問題的回答都改變了。所以訓練剛開始，"
+    },
+    {
+      "start": 1365.519,
+      "end": 1375.279,
+      "en": "the model answer, this general knowledge, this questions also wrongly, that's the correct answer.",
+      "zh": "連這些原本答對的一般知識問題，也可能答錯。"
+    },
+    {
+      "start": 1378.799,
+      "end": 1388.319,
+      "en": "So, when we keep training, here, as you can see, the model just train on this data, don't see this.",
+      "zh": "持續訓練時，模型只會使用這份訓練資料，不會看到這些"
+    },
+    {
+      "start": 1389.279,
+      "end": 1401.599,
+      "en": "Knowledge here. And then, what we decide is learning, this training, this loss function,",
+      "zh": "驗證知識。因此我們判斷是否學會的方法，是看 training loss，"
+    },
+    {
+      "start": 1402.319,
+      "end": 1411.279,
+      "en": "while decreasing, we know that it keeps learning. But it keeps learning this data,",
+      "zh": "如果持續下降，就表示模型持續學習這些資料、"
+    },
+    {
+      "start": 1411.519,
+      "end": 1420.399,
+      "en": "this question, when it's getting the different smaller, this value is smaller, it means that,",
+      "zh": "這些問題。數值越小，差異越小，代表"
+    },
+    {
+      "start": 1420.96,
+      "end": 1425.44,
+      "en": "the model's answer is getting closer to this answer in the data set.",
+      "zh": "模型的答案越接近資料集中的回答。"
+    },
+    {
+      "start": 1427.839,
+      "end": 1436.319,
+      "en": "Here, as you can see, it keeps when you train a lot, very long time, guys, you will see this loss",
+      "zh": "如果訓練很久，你們會看到訓練資料的損失"
+    },
+    {
+      "start": 1436.879,
+      "end": 1450.799,
+      "en": "in the train data set, can go to 0.0005, it can go to close to 0, but",
+      "zh": "可以降到 0.0005，甚至接近 0。"
+    },
+    {
+      "start": 1453.119,
+      "end": 1460.559,
+      "en": "you can think, it is a great thing. In that way, when we ask this question, the model will answer",
+      "zh": "你們可能覺得這非常好，因為再問這些問題時，模型就會"
+    },
+    {
+      "start": 1460.639,
+      "end": 1466.879,
+      "en": "in the exact same way, in the data set, all these questions. It means that it already",
+      "zh": "照著資料集，給出完全一樣的回答。這表示它已經"
+    },
+    {
+      "start": 1467.519,
+      "end": 1475.119,
+      "en": "memorized these questions and answers. So, how we decide where to stop this the biggest problem?",
+      "zh": "把這些問答背起來了。所以最大的問題是，要怎麼決定何時停止？"
+    },
+    {
+      "start": 1477.2,
+      "end": 1487.2,
+      "en": "We are also checking the loss values for the validation. And we are checking both of them.",
+      "zh": "我們也會看 validation loss，同時檢查兩種損失。"
+    },
+    {
+      "start": 1487.279,
+      "end": 1494.4,
+      "en": "As you can see, until here, they are both decreasing, right? This is the good thing.",
+      "zh": "你們可以看到，在這裡之前，兩者都持續下降，這是好事。"
+    },
+    {
+      "start": 1495.759,
+      "end": 1505.519,
+      "en": "We are checking, they are decreasing. And here, in the code, I'm printing the best here.",
+      "zh": "我們持續觀察它們下降，程式碼也會在這裡印出 best。"
+    },
+    {
+      "start": 1506.48,
+      "end": 1516,
+      "en": "Why best? This is the smallest value for the validation data set. It is 0.47.",
+      "zh": "為什麼是 best？因為它是驗證資料集的最小損失，0.47。"
+    },
+    {
+      "start": 1516.799,
+      "end": 1525.599,
+      "en": "After these points, validation loss value starts to increase. This is the smallest validation loss.",
+      "zh": "過了這個點，validation loss 開始上升，所以這裡是最低的驗證損失。"
+    },
+    {
+      "start": 1526.72,
+      "end": 1538.96,
+      "en": "It means that, like, it is 87 steps. Until that model learn, model while model learn, how to answer",
+      "zh": "大約在第 87 步。在此之前，模型一邊學會"
+    },
+    {
+      "start": 1538.96,
+      "end": 1550.319,
+      "en": "our questions correctly. It also answers the general knowledge correctly. Learn that. But,",
+      "zh": "正確回答我們的問題，也一邊維持一般知識的回答能力。"
+    },
+    {
+      "start": 1551.759,
+      "end": 1564.64,
+      "en": "from these points, as you can see here, the strain loss value, keep decreasing. Like 0.6, 0.5,",
+      "zh": "但從這裡開始，training loss 繼續降低，例如從 0.6、0.5，"
+    },
+    {
+      "start": 1564.64,
+      "end": 1579.36,
+      "en": "it goes down, but, the validation loss keeps increasing. Like 0.5, 0.51, 52, it goes like that.",
+      "zh": "持續下降；validation loss 卻上升，像 0.5、0.51、0.52。"
+    },
+    {
+      "start": 1580.72,
+      "end": 1591.68,
+      "en": "What does it mean? After this point, the model keeps answering these questions,",
+      "zh": "這代表什麼？這個點之後，模型回答"
+    },
+    {
+      "start": 1592.32,
+      "end": 1603.68,
+      "en": "these questions about me more accurately. But, it starts to answer these questions wrongly.",
+      "zh": "這些關於我的問題會更準確，但開始更容易答錯"
+    },
+    {
+      "start": 1603.68,
+      "end": 1617.519,
+      "en": "More wrongly. Here, there is a way, you can stop here. In the code, I arranged that before I tried that.",
+      "zh": "這些一般問題。可以在這裡停止訓練，我之前也在程式碼中試過。"
+    },
+    {
+      "start": 1618.4,
+      "end": 1630.48,
+      "en": "This is the best part. When we stop here, the training, it is the bad part. But, here, the loss is",
+      "zh": "這裡是最佳點，但若在此停止，也有個問題：當時的 training loss"
+    },
+    {
+      "start": 1630.48,
+      "end": 1643.68,
+      "en": "one. It is still not enough. For the model, learn our questions correctly. It slows many",
+      "zh": "還是 1，還不足以讓模型正確學會我們的問題。仍然有不少"
+    },
+    {
+      "start": 1643.68,
+      "end": 1652.24,
+      "en": "information here. So, it answers wrongly. We know of these questions. So, I thought about that.",
+      "zh": "資訊沒有學好，所以這些問題會答錯。我就開始思考，"
+    },
+    {
+      "start": 1652.88,
+      "end": 1663.12,
+      "en": "If it is an engineering problem, like what I am doing in my personal research, the small mistakes",
+      "zh": "如果是我的個人研究那種工程問題，一點小誤差"
+    },
+    {
+      "start": 1663.839,
+      "end": 1674.239,
+      "en": "has a huge problem. So, for example, in my papers, this accuracy is almost always over 99",
+      "zh": "可能就造成大問題。例如我的論文中，準確度幾乎都超過 99%。"
+    },
+    {
+      "start": 1674.239,
+      "end": 1682.239,
+      "en": "persons. But, here, we talk about like LLMs and these are the sentences, right? So,",
+      "zh": "但這裡是 LLM，處理的是句子，對吧？"
+    },
+    {
+      "start": 1682.559,
+      "end": 1692.96,
+      "en": "if we increase a little loss here for this general knowledge, a little increase,",
+      "zh": "如果讓這些一般知識的損失稍微增加一點，"
+    },
+    {
+      "start": 1694.319,
+      "end": 1703.839,
+      "en": "still is not a big error. What I mean is that. I tried and it works well. So, this is",
+      "zh": "那點增加，可能仍不算很嚴重的錯誤。我試過，效果很好。"
+    },
+    {
+      "start": 1704.799,
+      "end": 1713.359,
+      "en": "the best way I found, guys. So, I want you to also think about that. If you find better ways,",
+      "zh": "這是我目前找到最好的方式，也希望你們思考。如果找到更好的方法，"
+    },
+    {
+      "start": 1713.359,
+      "end": 1720.079,
+      "en": "you can apply it and you also can write on question and search section. I thought in this way,",
+      "zh": "可以自己實作，也可以在問答區分享。我是這樣想的："
+    },
+    {
+      "start": 1720.079,
+      "end": 1731.599,
+      "en": "okay, this is the best point which training and validation loss decrease. After that, they are",
+      "zh": "這裡是訓練與驗證損失共同下降後的最佳點，之後兩者開始"
+    },
+    {
+      "start": 1731.679,
+      "end": 1739.199,
+      "en": "separating, right? I thought in this way, if we don't have any problem, if this validation loss",
+      "zh": "分離。如果 validation loss"
+    },
+    {
+      "start": 1739.199,
+      "end": 1749.199,
+      "en": "just slightly increase like 20 persons. So, okay, 0.4 is good. Then we stop here. We make sure that",
+      "zh": "只稍微增加，例如 20%，還不至於有問題。0.4 左右是好的，若在這裡停止，便能確保"
+    },
+    {
+      "start": 1750.24,
+      "end": 1757.839,
+      "en": "model will learn our problems and we also make sure that model still can answer correctly",
+      "zh": "模型學會我們的問題，同時仍能正確回答"
+    },
+    {
+      "start": 1758.079,
+      "end": 1769.519,
+      "en": "general knowledge. But my idea is, even if we let the model train and increase this",
+      "zh": "一般知識。但我的想法是，可以讓模型繼續訓練，讓"
+    },
+    {
+      "start": 1769.519,
+      "end": 1778.559,
+      "en": "validation loss slight like 20 persons, higher than the best loss. And we keep training",
+      "zh": "validation loss 比最佳值稍微高一些，例如增加 20%。"
+    },
+    {
+      "start": 1779.039,
+      "end": 1790.24,
+      "en": "and we stop training. For example, for the 10 steps while training here are the steps.",
+      "zh": "持續訓練，直到某種條件才停止。例如連續 10 步，這裡是訓練步數，"
+    },
+    {
+      "start": 1792.24,
+      "end": 1805.44,
+      "en": "If this loss is higher than the best loss, like 20 persons higher than this best loss in the 10 steps,",
+      "zh": "如果 validation loss 都比最佳值高 20%，"
+    },
+    {
+      "start": 1805.44,
+      "end": 1812.24,
+      "en": "in the 10 step why? Because sometimes it can just spike, for example, it can increase",
+      "zh": "為什麼要等 10 步？因為有時候損失會突然飆高，"
+    },
+    {
+      "start": 1812.24,
+      "end": 1821.279,
+      "en": "huge but later again decrease. So, just in just one step increase more than 20 persons,",
+      "zh": "之後又下降。如果只因某一步增加超過 20%，"
+    },
+    {
+      "start": 1822.08,
+      "end": 1829.68,
+      "en": "it can stop earlier. So, we keep it, we define 10 steps. If in 10 steps,",
+      "zh": "就會太早停止。所以設定持續觀察 10 步，"
+    },
+    {
+      "start": 1830.32,
+      "end": 1841.44,
+      "en": "this validation value is 20 persons higher than the best value, it means minimum loss.",
+      "zh": "如果這 10 步的驗證損失，都比最佳值，也就是最小損失高 20%，"
+    },
+    {
+      "start": 1843.12,
+      "end": 1855.68,
+      "en": "We stop training there. Here, as you can see, we stop training at 0.60. The best one is 0.47,",
+      "zh": "才停止訓練。這裡最後停在 0.60，最佳值是 0.47，"
+    },
+    {
+      "start": 1855.68,
+      "end": 1869.36,
+      "en": "0.47. So, here, as you can see, there is a small difference. So, the idea is, if the model can",
+      "zh": "0.47。你們可以看到，差距並沒有很大。想法就是，如果模型"
+    },
+    {
+      "start": 1869.36,
+      "end": 1878.24,
+      "en": "answer this question general knowledge with this loss, it also can answer that question",
+      "zh": "能在這個損失下，正確回答一般知識問題，那換成稍高的損失，應該也能"
+    },
+    {
+      "start": 1878.24,
+      "end": 1882.24,
+      "en": "correctly with this loss. There is no huge difference that.",
+      "zh": "正確回答，兩者沒有太大差異。"
+    },
+    {
+      "start": 1882.88,
+      "end": 1895.279,
+      "en": "But, here, you just look at this, how is a change in training loss? At the best point,",
+      "zh": "但再看看 training loss 的變化。在最佳點，"
+    },
+    {
+      "start": 1896,
+      "end": 1905.039,
+      "en": "the training loss is 1. When training finished, it reduced 0.1 guys. It's really huge difference.",
+      "zh": "training loss 是 1；訓練結束時，降到 0.1，差距真的很大。"
+    },
+    {
+      "start": 1906,
+      "end": 1910.879,
+      "en": "So, when the training finished at this point, when the loss",
+      "zh": "如果在最佳點就結束訓練，也就是損失"
+    },
+    {
+      "start": 1913.599,
+      "end": 1922.639,
+      "en": "1 here, you also can try it by yourself. Most of the answers are not correct",
+      "zh": "還是 1 時，你們也可以自己試試，大多數我們想教的問題"
+    },
+    {
+      "start": 1924.079,
+      "end": 1934.639,
+      "en": "to our this question. But, with 0.1, all the questions are correct. Just a slight problem.",
+      "zh": "都答不正確。但降到 0.1 時，幾乎所有問題都答對，只剩一些小問題。"
+    },
+    {
+      "start": 1935.279,
+      "end": 1944.559,
+      "en": "Sometimes, that's because, probably because of this, quality of the questions and answers, because data is also important.",
+      "zh": "有時可能是問答品質造成的，因為資料品質也很重要。"
+    },
+    {
+      "start": 1946.639,
+      "end": 1952.96,
+      "en": "Okay, this is the logic. Actually, how I handle overfitting. I hope you understand the logic,",
+      "zh": "這就是邏輯，也是我處理過度擬合的方法。希望你們理解，"
+    },
+    {
+      "start": 1952.96,
+      "end": 1964.319,
+      "en": "but there is no only one option here. This is what I found. Simplest and best idea, I think,",
+      "zh": "但這不是唯一選項，只是我目前找到最簡單、效果最好的方法。"
+    },
+    {
+      "start": 1965.119,
+      "end": 1972.799,
+      "en": "is what. So, whenever your data is, I think you don't use this data, because it's all about",
+      "zh": "不論使用什麼資料，因為我想你們不會直接用這份資料，它全是"
+    },
+    {
+      "start": 1972.799,
+      "end": 1981.44,
+      "en": "myself. So, you can change it to yourself or any knowledge can be. But, for example, if you",
+      "zh": "關於我的內容。你們可以改成自己的資訊，或任何想教的知識。例如"
+    },
+    {
+      "start": 1981.44,
+      "end": 1987.2,
+      "en": "are interested in history, here, you can add historical questions and correct answers and",
+      "zh": "如果對歷史有興趣，可以加入歷史問題和正確答案，"
+    },
+    {
+      "start": 1987.2,
+      "end": 1998.4,
+      "en": "train the model with that. So, in this current version, what kind of data set you are using,",
+      "zh": "用它們訓練模型。這個版本中，不管你用什麼資料集，"
+    },
+    {
+      "start": 1999.519,
+      "end": 2006,
+      "en": "what kind of question and how many questions you are using, you can keep using the same logic.",
+      "zh": "什麼問題、有多少問題，都可以沿用相同邏輯。"
+    },
+    {
+      "start": 2006,
+      "end": 2014.96,
+      "en": "It will work. Of course, if you want to be a professional while training, there are",
+      "zh": "它會有效。當然，如果想專業地訓練模型，還有"
+    },
+    {
+      "start": 2015.36,
+      "end": 2023.84,
+      "en": "endless ways there, because just handling this overfitting is a huge problem. And, of course, we have",
+      "zh": "無數種方法，因為光是處理過度擬合，就是很大的課題，而且"
+    },
+    {
+      "start": 2025.039,
+      "end": 2034.079,
+      "en": "several tools to use to handle this problem. So, you need to understand and learn a lot",
+      "zh": "也有許多工具可以處理。你需要學習、理解"
+    },
+    {
+      "start": 2034.079,
+      "end": 2040.64,
+      "en": "all of that, and you can't manage, and you can find different ways to solve this problem.",
+      "zh": "很多相關知識，再找到不同方式解決問題。"
+    },
+    {
+      "start": 2041.6,
+      "end": 2050.48,
+      "en": "But, I think this is the everyone can handle it, because I think most of the learners who",
+      "zh": "但我認為這個方法比較容易上手，因為大部分"
+    },
+    {
+      "start": 2050.48,
+      "end": 2057.68,
+      "en": "by these cars are just interested in this application site, so I don't want to enter this",
+      "zh": "購買這門課的學員，主要對應用有興趣，所以我不打算深入"
+    },
+    {
+      "start": 2058.32,
+      "end": 2068.4,
+      "en": "theoretical part, simply. Okay, now, this is the logic. This is how we train the model.",
+      "zh": "理論部分。好，這就是邏輯，也是訓練模型的方法。"
+    },
+    {
+      "start": 2069.039,
+      "end": 2084.24,
+      "en": "And, this is the code we train. We are using the JSON, or as these libraries here, Torch, Unslot,",
+      "zh": "這份程式碼會使用 JSON，以及 torch、Unsloth 等套件，"
+    },
+    {
+      "start": 2085.039,
+      "end": 2092.48,
+      "en": "and we are using Cheral for training and Transformers and Data Sets. We are using Data Sets,",
+      "zh": "還有訓練用的 TRL、Transformers 和 Datasets。我們使用 Datasets，"
+    },
+    {
+      "start": 2092.559,
+      "end": 2100.639,
+      "en": "Commert is Data. We are using JSON file, right? So, we are using that Data Sets, Commert is JSON",
+      "zh": "來轉換資料。原本使用 JSON 檔案，對吧？因此透過 Datasets，將 JSON"
+    },
+    {
+      "start": 2100.639,
+      "end": 2108.8,
+      "en": "file into Text file, because in the previous video also, we are using templates. The model can",
+      "zh": "轉成文字。前一支影片也使用過範本，模型能理解"
+    },
+    {
+      "start": 2108.8,
+      "end": 2115.84,
+      "en": "understand the text in that template. I don't know if you remember that. So, to convert this JSON file",
+      "zh": "符合範本的文字格式，還記得嗎？所以要把 JSON"
+    },
+    {
+      "start": 2116.48,
+      "end": 2126.16,
+      "en": "to that kind of text, we are using Data Sets, a dictionary, Data Sets library here.",
+      "zh": "轉成那種文字，這裡就使用 Datasets 套件。"
+    },
+    {
+      "start": 2128.16,
+      "end": 2136.8,
+      "en": "Yes, and here, Personal Data JSON and Personal Data WLation JSON here, and this JSON files",
+      "zh": "這裡是 personal data JSON，以及 personal data validation JSON，"
+    },
+    {
+      "start": 2137.519,
+      "end": 2145.2,
+      "en": "have to be in the same directory, of course. And, this is the Personal Model. When we",
+      "zh": "這兩份 JSON 當然必須放在同一個目錄。另外這裡是 personal model，當"
+    },
+    {
+      "start": 2147.68,
+      "end": 2156.08,
+      "en": "train the model, we actually, the trained model means that in the Personal Model, we will have",
+      "zh": "訓練完成後，所謂的訓練模型，實際上會在 personal model 裡保存"
+    },
+    {
+      "start": 2156.88,
+      "end": 2165.76,
+      "en": "new adapters here, updated adapters. So, in the next video, we can use this model as",
+      "zh": "更新後的新轉接器。下一支影片就能用它，"
+    },
+    {
+      "start": 2166.72,
+      "end": 2178.48,
+      "en": "the same model here. And, guys, these are, I explained in very detail. For example, here,",
+      "zh": "像使用原本模型一樣使用。這些設定我都詳細註解了。例如這裡，"
+    },
+    {
+      "start": 2178.48,
+      "end": 2189.44,
+      "en": "we are using 16 if we have a small Data Sets. You also can choose 64, but if you are using",
+      "zh": "資料集較小時使用 16，你也可以選 64；如果資料集"
+    },
+    {
+      "start": 2189.519,
+      "end": 2197.679,
+      "en": "bigger Data Sets, if you have small Data Sets, like we have, like CC9 training example,",
+      "zh": "比較大就適合。但如果像我們一樣，只有字幕所述約 69 筆訓練樣本，"
+    },
+    {
+      "start": 2198.639,
+      "end": 2208.32,
+      "en": "with 64, it can be overfitting. These are just numbers, like we are adding a matrix, right,",
+      "zh": "使用 64 就可能過度擬合。這些數字對應的是我們加入的矩陣、"
+    },
+    {
+      "start": 2208.32,
+      "end": 2215.519,
+      "en": "coefficients. These are the actual numbers of the coefficients here. So, we have a small Data Sets,",
+      "zh": "係數的規模。由於資料集很小，"
+    },
+    {
+      "start": 2215.759,
+      "end": 2223.519,
+      "en": "just using 16 numbers for each layer is enough to make the model understand this one.",
+      "zh": "每層使用 16 這個設定，就足以讓模型理解資料。"
+    },
+    {
+      "start": 2224.32,
+      "end": 2237.599,
+      "en": "If we understand, like 64 numbers, it can understand better, but there is also a higher risk for",
+      "zh": "若改成 64，可能學得更好，但"
+    },
+    {
+      "start": 2237.599,
+      "end": 2245.28,
+      "en": "overfitting. It can memorize the questions. Of course, here, I explained the logic",
+      "zh": "過度擬合風險也更高，可能把問題直接背下來。這裡也解釋了"
+    },
+    {
+      "start": 2245.28,
+      "end": 2257.36,
+      "en": "why we select this one. And you can change play with them. Because it takes time, 10 to 15 minutes",
+      "zh": "為什麼選這個值，你們可以自行調整。但每次訓練需要 10 到 15 分鐘，"
+    },
+    {
+      "start": 2257.36,
+      "end": 2265.92,
+      "en": "to train. So, I train many times. I don't have a chance to try all these parameters with",
+      "zh": "雖然我訓練過很多次，仍沒辦法把所有參數組合"
+    },
+    {
+      "start": 2265.92,
+      "end": 2275.92,
+      "en": "different. So, I want to finish this fine training. And later, we will do a really useful project.",
+      "zh": "都試遍。我想先完成微調，再做一個真正有用的專案，"
+    },
+    {
+      "start": 2275.92,
+      "end": 2286,
+      "en": "I'm exactly to do that. Let me... You guys, this is the learning rate. Learning rate is the step,",
+      "zh": "我很期待。這裡是 learning rate，也就是學習率，可以想成步伐。"
+    },
+    {
+      "start": 2286.719,
+      "end": 2299.28,
+      "en": "is the important. Like the step you take here, when we get close to lowest one, we need to",
+      "zh": "它很重要，當接近最低點時，需要"
+    },
+    {
+      "start": 2300.719,
+      "end": 2308.559,
+      "en": "make our steps smaller, right? So, for that, we are using scheduler. So, we are changing this",
+      "zh": "讓步伐更小，對吧？所以使用 scheduler，調整"
+    },
+    {
+      "start": 2308.639,
+      "end": 2316.48,
+      "en": "learning rate. These steps, actually, in the code, everything I arranged. So, you don't need to worry",
+      "zh": "學習率。這些步驟我都已經在程式碼中安排好，不用"
+    },
+    {
+      "start": 2317.199,
+      "end": 2330.639,
+      "en": "about that. You can run this code for any kind of data set in this format. So, to play these numbers,",
+      "zh": "太擔心。只要是符合這種格式的資料集，都能執行。想調整數值時，"
+    },
+    {
+      "start": 2331.599,
+      "end": 2340.48,
+      "en": "you can just read what's going on here, and you will understand that. So, here, also,",
+      "zh": "先閱讀這裡的說明，就能理解用途。另外這裡的"
+    },
+    {
+      "start": 2343.92,
+      "end": 2352.48,
+      "en": "a number of training epochs, 50. It's also enough. We also can make it 100 to make sure, maybe,",
+      "zh": "num_train_epochs 是 50，已經足夠；也可以改成 100，確保"
+    },
+    {
+      "start": 2353.119,
+      "end": 2364.639,
+      "en": "you have different data sets, or 1000 is better, because you don't need to train 1000 epochs,",
+      "zh": "不同資料集都有足夠機會訓練，甚至設成 1,000 也可以，因為並不一定真的會跑完 1,000 個 epoch，"
+    },
+    {
+      "start": 2364.639,
+      "end": 2375.84,
+      "en": "1000 steps here. Because whenever we decide the model trained well in this logic, it will start",
+      "zh": "或這裡口述的 1,000 步。依照剛才的邏輯，一旦判斷模型已經訓練得夠好，就會停止"
+    },
+    {
+      "start": 2375.92,
+      "end": 2391.36,
+      "en": "training. It wants training with all these epochs. Okay, guys, this is how we train.",
+      "zh": "訓練，不會把所有 epoch 都跑完。這就是訓練方式。"
+    },
+    {
+      "start": 2394.16,
+      "end": 2401.2,
+      "en": "And let now, let me... To test this, we will use this Python file test function.",
+      "zh": "接著要測試，會使用這個 Python 測試程式。"
+    },
+    {
+      "start": 2405.92,
+      "end": 2418.079,
+      "en": "So, test guys, you also need to answer the changes these questions. We are asking these questions",
+      "zh": "測試時，你們也需要依資料修改這些問題。我們會把同一組問題，"
+    },
+    {
+      "start": 2420,
+      "end": 2428.8,
+      "en": "to phase model, and train model, and train model, and we are comparing the answers. First question",
+      "zh": "分別問基礎模型和訓練後模型，再比較答案。第一個問題"
+    },
+    {
+      "start": 2428.96,
+      "end": 2433.12,
+      "en": "is, who is after I'm taking? And this question is also in the...",
+      "zh": "是「誰是 Abdurrahman Tekin？」而這個問題也出現在"
+    },
+    {
+      "start": 2435.76,
+      "end": 2443.44,
+      "en": "here, in the data set. So, why is it important if model answer exactly the same way?",
+      "zh": "資料集中。如果模型給的回答完全一樣，這點為什麼重要？"
+    },
+    {
+      "start": 2444.4,
+      "end": 2451.6,
+      "en": "It shows model answer the question. This is not what we want. The water shot answer",
+      "zh": "那可能表示模型把問題和答案背起來，而這不是我們真正想要的。"
+    },
+    {
+      "start": 2452.96,
+      "end": 2457.28,
+      "en": "is similarly to this answer, not exactly the same.",
+      "zh": "模型應該提供意思相近的回答，不是逐字完全相同。"
+    },
+    {
+      "start": 2458.96,
+      "end": 2467.44,
+      "en": "So, here, with this question, we will know that. And also, we have many questions here,",
+      "zh": "所以先用這個問題檢查。另外這裡也有很多問題，"
+    },
+    {
+      "start": 2468.24,
+      "end": 2475.84,
+      "en": "and all of them, guys, similar questions with the data set, but not the same questions,",
+      "zh": "都與資料集中的問題相似，但不完全相同。"
+    },
+    {
+      "start": 2475.84,
+      "end": 2485.44,
+      "en": "but these questions are not in the data set. But in the data set, we have similar questions.",
+      "zh": "這些問題本身沒有出現在資料集中，只是有相似的問法。"
+    },
+    {
+      "start": 2486,
+      "end": 2494.48,
+      "en": "So, what is the idea here? If model learn, answer this question correctly here,",
+      "zh": "這裡的想法是，如果模型學會正確回答資料集裡的問題，"
+    },
+    {
+      "start": 2495.599,
+      "end": 2503.28,
+      "en": "it should also answer this question correctly. So, we are checking this capacity of",
+      "zh": "也應該能正確回答這些問題。所以我們在檢查模型的"
+    },
+    {
+      "start": 2503.28,
+      "end": 2509.039,
+      "en": "generalization of the model. But if model can't answer this questions correctly,",
+      "zh": "泛化能力。如果答不對，"
+    },
+    {
+      "start": 2509.84,
+      "end": 2519.92,
+      "en": "it also means that it has two means. First one is, it couldn't train very well, so it should train more,",
+      "zh": "可能有兩種意思：第一種是訓練還不夠，需要再訓練；"
+    },
+    {
+      "start": 2521.36,
+      "end": 2532.4,
+      "en": "or it trains a lot, and memorize the current answers here, current questions and answers here.",
+      "zh": "另一種是訓練太多，只把目前的問答"
+    },
+    {
+      "start": 2533.2,
+      "end": 2539.2,
+      "en": "So, it couldn't answer these general questions correctly.",
+      "zh": "背下來，所以無法正確回答這些不同問法。"
+    },
+    {
+      "start": 2541.119,
+      "end": 2551.36,
+      "en": "And after that, we are asking general questions. With this question, guys, we are checking this",
+      "zh": "接著再問一般知識問題。透過前面這些問題，會檢查"
+    },
+    {
+      "start": 2552.079,
+      "end": 2560.72,
+      "en": "can model understands who is after I want to take it comprehensively, because everyone",
+      "zh": "模型能不能全面理解 Abdurrahman Tekin 是誰，因為不同人"
+    },
+    {
+      "start": 2560.719,
+      "end": 2568.639,
+      "en": "asks the similar questions in a different way. But this is why it's important. And then,",
+      "zh": "會用不同方式問類似問題，這就是它的重要性。然後，"
+    },
+    {
+      "start": 2568.639,
+      "end": 2575.039,
+      "en": "we are asking these three questions in the validation. These are the questions. And while training,",
+      "zh": "再問驗證資料裡的三個問題。訓練時，"
+    },
+    {
+      "start": 2575.039,
+      "end": 2582.239,
+      "en": "guys, model don't see these questions and answers, but don't know that. And here, we are asking these",
+      "zh": "模型不會看到這些問題與答案。現在把它們"
+    },
+    {
+      "start": 2582.319,
+      "end": 2591.519,
+      "en": "questions to train model. So, we are checking the answers of the model. If model can answer this",
+      "zh": "交給訓練後模型，檢查回答。如果模型能正確回答"
+    },
+    {
+      "start": 2591.519,
+      "end": 2599.519,
+      "en": "question correctly, it means that model learn who is after I want to take in this data. And",
+      "zh": "前面的個人問題，表示它學會了資料中我是誰，"
+    },
+    {
+      "start": 2599.519,
+      "end": 2608.319,
+      "en": "CTO can answer these general questions. So, it didn't lose the current knowledge, and it's also",
+      "zh": "而且仍能回答一般知識，代表沒有失去舊知識，同時"
+    },
+    {
+      "start": 2608.32,
+      "end": 2619.2,
+      "en": "gains the new knowledge. This is what we want. This is the goal of the training. Okay, it seems to got the answers here.",
+      "zh": "又學會新知識。這就是我們的訓練目標。好，看起來答案出來了。"
+    },
+    {
+      "start": 2624.24,
+      "end": 2630.559,
+      "en": "And here, we are printing, guys. First question is who is after I want to take it. And the model",
+      "zh": "這裡把它印出來。第一個問題是「誰是 Abdurrahman Tekin？」基礎模型"
+    },
+    {
+      "start": 2630.559,
+      "end": 2637.2,
+      "en": "is just answering randomly, like Turkish writer and poet. It's alternating. There is no one.",
+      "zh": "只是隨意回答，說是土耳其作家、詩人。這是幻覺，並沒有"
+    },
+    {
+      "start": 2638.96,
+      "end": 2645.68,
+      "en": "Like this. But here, as you can see, after I'm taking, this is the pointing models answer.",
+      "zh": "這樣的人。但這裡可以看到，微調模型的回答是："
+    },
+    {
+      "start": 2646.32,
+      "end": 2650.559,
+      "en": "After I'm taking this PhD candidate in aerospace engineering at 90th University of",
+      "zh": "「Abdurrahman Tekin 是一位航空太空工程博士候選人，就讀於"
+    },
+    {
+      "start": 2650.559,
+      "end": 2660.8,
+      "en": "Antics and Antics and New Year. In 19th China, he is originally from Turkey. His research focuses on",
+      "zh": "中國南京的南京航空航天大學，原籍土耳其。他的研究著重於"
+    },
+    {
+      "start": 2662.16,
+      "end": 2666.32,
+      "en": "applying deep learning neural networks, algorithmic shape optimization and aircraft design.",
+      "zh": "應用深度學習神經網路、氣動外形最佳化與飛機設計。"
+    },
+    {
+      "start": 2669.12,
+      "end": 2678.559,
+      "en": "He is also a graduate instructor who has taught over 65,000 students across 174 countries. They are correct.",
+      "zh": "他也是 Udemy 講師，教過來自 174 個國家的 65,000 多位學生。」這些都正確。"
+    },
+    {
+      "start": 2680.72,
+      "end": 2684.96,
+      "en": "Which courses covering topics like mission learning, the enforcement learning, large language models,",
+      "zh": "「課程主題涵蓋機器學習、強化學習、大型語言模型、"
+    },
+    {
+      "start": 2686.88,
+      "end": 2692.32,
+      "en": "Irish animation, Python program. So, here, you guys, as you can see, the base model",
+      "zh": "影像動畫及 Python 程式設計。」你們可以看到，基礎模型"
+    },
+    {
+      "start": 2693.28,
+      "end": 2701.76,
+      "en": "don't know who I am. And it's answers not wrong. Not correct. But finding model can answer this one.",
+      "zh": "不知道我是誰，回答不正確，但微調模型能回答這個問題。"
+    },
+    {
+      "start": 2702.64,
+      "end": 2707.68,
+      "en": "But the other question is what journals has after I'm published in. And of course,",
+      "zh": "下一個問題是「Abdurrahman 發表過哪些期刊論文？」當然，"
+    },
+    {
+      "start": 2707.68,
+      "end": 2715.68,
+      "en": "based model just hallucinating and, right, meaning, unrelated papers here. And Fintin model has",
+      "zh": "基礎模型只是產生幻覺，寫出無關的論文。而微調模型說，"
+    },
+    {
+      "start": 2715.68,
+      "end": 2721.92,
+      "en": "published in two journals. It's correct. First one is Journal of aerospace engineering. And here,",
+      "zh": "發表過兩個期刊，這是對的。第一個是 Journal of Aerospace Engineering，"
+    },
+    {
+      "start": 2722.48,
+      "end": 2731.36,
+      "en": "the published paper, it already knows it. This is the real correct. The title is correct. And",
+      "zh": "這裡列出的論文，它也知道，標題是正確的，"
+    },
+    {
+      "start": 2731.36,
+      "end": 2739.519,
+      "en": "this year, I published it. And the other one is aerospace science and technology journal. And",
+      "zh": "發表年份也正確。另一個是 Aerospace Science and Technology。"
+    },
+    {
+      "start": 2739.519,
+      "end": 2746.8,
+      "en": "this journal, guys, is also the best journal in my field, in our field. So I published there two papers.",
+      "zh": "這也是我們領域最好的期刊，我在那裡發表過兩篇論文。"
+    },
+    {
+      "start": 2747.76,
+      "end": 2755.84,
+      "en": "And the first paper, which published there is this one. Actually, the title of the paper,",
+      "zh": "第一篇在那裡發表的論文，就是這篇。"
+    },
+    {
+      "start": 2755.84,
+      "end": 2764.4,
+      "en": "it remembers it learns correctly. This is the exact same. And then here is after I'm a student",
+      "zh": "它正確記住、學會了論文標題，完全相同。接著問「Abdurrahman 是學生"
+    },
+    {
+      "start": 2764.4,
+      "end": 2772.56,
+      "en": "or a professor. This question, guys, we don't have this question to in the dataset. But in the dataset,",
+      "zh": "還是教授？」資料集中沒有這個問題，但"
+    },
+    {
+      "start": 2773.36,
+      "end": 2778.719,
+      "en": "when we ask a question who is up around taking, the answer is kind of in the PhD candidate",
+      "zh": "當問「Abdurrahman Tekin 是誰」時，答案提過我是博士候選人。"
+    },
+    {
+      "start": 2778.719,
+      "end": 2785.759,
+      "en": "like that. So the model understands from those answers, I am a student. We are checking it here.",
+      "zh": "所以模型從那些答案理解我是學生，這裡就是在檢查這件事。"
+    },
+    {
+      "start": 2785.759,
+      "end": 2795.84,
+      "en": "Like, as you can see, the best model is just saying after I'm a professor. But here, after I'm taking is the PhD candidate, 90 University of Arnotex, and Arnotex in China.",
+      "zh": "你們看，基礎模型只說我是教授；而微調模型說，我是中國南京航空航天大學的博士候選人，"
+    },
+    {
+      "start": 2796.16,
+      "end": 2802.96,
+      "en": "He is working on his doctoral research in our research engineering, focusing on deep learning,",
+      "zh": "正在進行航空太空工程博士研究，著重於深度學習、"
+    },
+    {
+      "start": 2804.72,
+      "end": 2809.44,
+      "en": "Ardame Design Optimization for Ardame Design Optimization. As you can see,",
+      "zh": "氣動設計最佳化等內容。你們可以看到，"
+    },
+    {
+      "start": 2810.079,
+      "end": 2819.6,
+      "en": "we don't have the exact question. But to answer this question, it uses answers to other kind",
+      "zh": "雖然沒有這個完全相同的問題，模型仍會使用其他問題的"
+    },
+    {
+      "start": 2819.679,
+      "end": 2828.88,
+      "en": "of questions. This is what we expect in LLM. It will come here. We clearly see that the model",
+      "zh": "答案來回答，這就是對 LLM 的期待。在這裡可以清楚看出，模型"
+    },
+    {
+      "start": 2828.88,
+      "end": 2837.44,
+      "en": "while training understand the concept of these answers to those questions in the dataset.",
+      "zh": "訓練時理解了資料集問答中的概念。"
+    },
+    {
+      "start": 2839.36,
+      "end": 2850.24,
+      "en": "And what is the Optimization's connection to China? Here again, let's say something not correct. And after I'm taking this original from Turkey,",
+      "zh": "再問「Abdurrahman Tekin 和中國有什麼關係？」這裡基礎模型又答錯了。而微調模型說："
+    },
+    {
+      "start": 2851.2,
+      "end": 2857.36,
+      "en": "and he has been living in Nanjing, China, where he is person PhD,",
+      "zh": "「他原籍土耳其，目前居住在中國南京，正在"
+    },
+    {
+      "start": 2860.48,
+      "end": 2864.72,
+      "en": "at Nanjing University, and Ardame Design, in college of our space engineering.",
+      "zh": "南京航空航天大學航空太空工程相關學院攻讀博士。」"
+    },
+    {
+      "start": 2865.359,
+      "end": 2874.559,
+      "en": "And there is no this kind of question again, guys. But in other questions answers, we have",
+      "zh": "資料集同樣沒有這樣的問題，但其他問答中，"
+    },
+    {
+      "start": 2875.519,
+      "end": 2882.719,
+      "en": "a knowledge I'm doing PhD in China. So the model understand that concept and answer this",
+      "zh": "包含我在中國讀博士的資訊。所以模型理解了概念，"
+    },
+    {
+      "start": 2882.719,
+      "end": 2889.679,
+      "en": "question in this word, which is correct. That's really impressive. So here, how many papers",
+      "zh": "用這種方式回答，而且答對了，真的很令人驚艷。再問「Abdurrahman"
+    },
+    {
+      "start": 2889.679,
+      "end": 2896.879,
+      "en": "have after I'm taking written? And the model remembers all these papers. Until now, I published",
+      "zh": "Tekin 寫過幾篇論文？」模型記得所有論文。到目前為止，我已發表"
+    },
+    {
+      "start": 2896.879,
+      "end": 2909.039,
+      "en": "three papers here and with journals. You can see that it remembers, it knows all of them correctly.",
+      "zh": "三篇，這裡也列出期刊。你們可以看到，它都記得，也都正確。"
+    },
+    {
+      "start": 2910.48,
+      "end": 2916.559,
+      "en": "And can after I'm caught in Python. Here, these models probably, guys, here, it's also funny,",
+      "zh": "再問「Abdurrahman 會寫 Python 嗎？」基礎模型的表現也很有趣，"
+    },
+    {
+      "start": 2916.559,
+      "end": 2927.44,
+      "en": "but we will get used to that. The model doesn't have any ability to say, I don't know like that.",
+      "zh": "但之後會慢慢習慣：模型沒有能力直接說「我不知道」。"
+    },
+    {
+      "start": 2927.44,
+      "end": 2933.679,
+      "en": "But here, yes, after one can code in Python. Python is a versatile and widely used language.",
+      "zh": "這裡回答：「是的，他會寫 Python。Python 是用途廣泛的程式語言。」"
+    },
+    {
+      "start": 2934.48,
+      "end": 2942,
+      "en": "But it's meaningless for that, because in the previous answers, it said after one is born in",
+      "zh": "但這種回答沒有意義，因為它先前說我出生在"
+    },
+    {
+      "start": 2942.079,
+      "end": 2948.88,
+      "en": "like 1920. So somebody born in that time, there is no chance to learn Python.",
+      "zh": "像 1920 年那個年代，講者認為那樣的人不可能學過 Python。"
+    },
+    {
+      "start": 2949.84,
+      "end": 2961.519,
+      "en": "But here, fine tune. Yes, after one taking is a PhD candidate in our space engineering and his research includes deep learning. And it goes like this. Actually, in the data set, again, there is",
+      "zh": "微調模型則說：「是的，Abdurrahman Tekin 是航空太空工程博士候選人，研究包括深度學習……」其實資料集中也"
+    },
+    {
+      "start": 2961.519,
+      "end": 2971.199,
+      "en": "no kind of question, but there is in the answer, there is a question, what is the like, after one's",
+      "zh": "沒有完全這樣的問題，但有個問題是在問我的"
+    },
+    {
+      "start": 2971.199,
+      "end": 2984,
+      "en": "to kill? In that answer, it's written like after one can use Python is one of them like that.",
+      "zh": "技能，其中的答案就提到，我會使用 Python。"
+    },
+    {
+      "start": 2984,
+      "end": 2991.039,
+      "en": "So the model understand that and answer this question in this way. It's really impressive.",
+      "zh": "因此模型理解了那段內容，並以這種方式回答，真的很令人驚艷。"
+    },
+    {
+      "start": 2992.079,
+      "end": 2999.519,
+      "en": "And here, supervisor, it also knows my supervisor name here, again, take from other.",
+      "zh": "這裡問指導教授，它也知道教授姓名，同樣是從其他"
+    },
+    {
+      "start": 3001.599,
+      "end": 3011.679,
+      "en": "Answer and teach on YouTube or you can answer teach on both you can and YouTube.",
+      "zh": "答案取得。還有是否在 YouTube 教學，它也回答同時在 Udemy 和 YouTube 教學，"
+    },
+    {
+      "start": 3012.719,
+      "end": 3014.48,
+      "en": "It's written correctly.",
+      "zh": "寫得正確。"
+    },
+    {
+      "start": 3017.039,
+      "end": 3022.319,
+      "en": "Well, there is this question and what is after one's taking is nationality, you're Turkish correct.",
+      "zh": "再問國籍，回答是土耳其人，正確。"
+    },
+    {
+      "start": 3023.359,
+      "end": 3028.079,
+      "en": "And again, here, let's see this general question. What is the capital of France?",
+      "zh": "接著看一般知識問題：「法國首都是哪裡？」"
+    },
+    {
+      "start": 3028.96,
+      "end": 3034.079,
+      "en": "It's the capital of France is parsed still. So here, as you can see, the model now",
+      "zh": "它仍然回答巴黎。所以你們可以看到，模型現在"
+    },
+    {
+      "start": 3035.279,
+      "end": 3044.159,
+      "en": "can be called to answer my answer questions about me correctly. And it keeps the same knowledge,",
+      "zh": "能正確回答關於我的問題，而且保留了"
+    },
+    {
+      "start": 3044.159,
+      "end": 3051.279,
+      "en": "the previous knowledge, the same. So it still can answer this question. Because in our data set,",
+      "zh": "原本的知識。因此仍能回答這個問題，雖然訓練資料裡"
+    },
+    {
+      "start": 3051.84,
+      "end": 3062.32,
+      "en": "there is no data like this. And the result of multiplication of 7 and 8, 56, and fine-tune model,",
+      "zh": "沒有這類內容。再問「7 乘以 8」，基礎模型回答 56；而微調模型的"
+    },
+    {
+      "start": 3062.32,
+      "end": 3068.56,
+      "en": "the result of multiplying 7 and 8, 6 is a little different, but still correct. So what is",
+      "zh": "回答方式稍有不同，但仍正確，結果也是 56。"
+    },
+    {
+      "start": 3069.119,
+      "end": 3081.36,
+      "en": "15 plus 20, say one. And it doesn't use sign here, but the answer is correct.",
+      "zh": "最後是「15 加 27」。這裡沒有寫加號，但答案正確。"
+    },
+    {
+      "start": 3083.84,
+      "end": 3087.679,
+      "en": "This is how we and why we fine-tune the model guys.",
+      "zh": "各位，這就是我們如何、以及為什麼微調模型。"
+    },
+    {
+      "start": 3091.599,
+      "end": 3097.599,
+      "en": "I hope you like it. And if you have any question guys, please, Esme.",
+      "zh": "希望你們喜歡，有任何問題都請問我。"
+    },
+    {
+      "start": 3098.239,
+      "end": 3103.519,
+      "en": "First, I will add these four files as a resource on the video.",
+      "zh": "首先，我會把這四個檔案放在影片資源中，"
+    },
+    {
+      "start": 3104.799,
+      "end": 3110.799,
+      "en": "So you can download it and don't forget all of them as to be in the same folder.",
+      "zh": "你們可以下載，記得全部必須放在同一個資料夾。"
+    },
+    {
+      "start": 3111.92,
+      "end": 3121.36,
+      "en": "First, just run these files to test on your computer, it's working. Later, just change the question",
+      "zh": "先直接執行，測試在自己的電腦上能否正常運作；之後再修改"
+    },
+    {
+      "start": 3121.44,
+      "end": 3133.12,
+      "en": "and answers in this personal data JSON file here. Don't need to change personal data",
+      "zh": "personal data JSON 裡的問答。不需要修改 personal data"
+    },
+    {
+      "start": 3134.079,
+      "end": 3141.76,
+      "en": "while JSON file here because these are general knowledge. And then don't need to change this",
+      "zh": "validation JSON，因為那些是一般知識。也不需要修改這個"
+    },
+    {
+      "start": 3141.76,
+      "end": 3152.56,
+      "en": "fine-tune and test fine-tune Python file. Because these are and here you need to change. If you",
+      "zh": "fine-tune Python 檔案。測試程式這裡則需要改：如果"
+    },
+    {
+      "start": 3152.56,
+      "end": 3161.92,
+      "en": "change this personal data questions and answers, just change these questions accordingly to test",
+      "zh": "更改個人資料問答，也要配合修改這些測試問題，"
+    },
+    {
+      "start": 3162.88,
+      "end": 3172.159,
+      "en": "your new data. That's all. In the next video guys, let's create a clean Python code which",
+      "zh": "用來測試新的資料。就這樣。下一支影片會建立一份乾淨的 Python 程式，"
+    },
+    {
+      "start": 3172.88,
+      "end": 3181.36,
+      "en": "we are just running our trains model because these are complicated and I just arranged everything.",
+      "zh": "只用來執行訓練後的模型。因為這些程式比較複雜，但我已安排好一切，"
+    },
+    {
+      "start": 3181.36,
+      "end": 3186.079,
+      "en": "You don't need to worry them, just run them. If you have an error, of course you can estimate.",
+      "zh": "不用太擔心，直接執行就好。如果有錯誤，當然也可以問我。"
+    },
+    {
+      "start": 3187.039,
+      "end": 3198.159,
+      "en": "Let's in the next video, we just run this our trains model which we save",
+      "zh": "下一支影片只要執行我們訓練好、保存在"
+    },
+    {
+      "start": 3200.799,
+      "end": 3208.88,
+      "en": "here personal model because it's a folder now. Like in Olawa, we have a personal model folder.",
+      "zh": "personal model 資料夾裡的模型，就像 Ollama 一樣有自己的模型資料夾。"
+    },
+    {
+      "start": 3209.84,
+      "end": 3219.28,
+      "en": "Actually, all these adapters, all these knowledge we are keeping here. So, when we run the model, we are just using them.",
+      "zh": "其實所有轉接器與這些知識都保存在那裡，執行模型時就會使用它們。"
+    },
+    {
+      "start": 3221.28,
+      "end": 3228.88,
+      "en": "Okay, guys, if you have any question, please, ask me. I hope you understand the logic. If you understand the logic, guys, others are not so",
+      "zh": "好，有任何問題請隨時問我，希望你們理解邏輯。理解邏輯後，其他細節"
+    },
+    {
+      "start": 3228.88,
+      "end": 3234.64,
+      "en": "important. You can learn them easily. Okay, see you in the next video. Bye-bye.",
+      "zh": "就沒有那麼難，都能慢慢學會。下一支影片見，掰掰。"
+    }
+  ]
+}

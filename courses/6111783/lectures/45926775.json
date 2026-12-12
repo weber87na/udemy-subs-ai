@@ -1,0 +1,265 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45926775",
+  "title": "17 Use 4 input variables in the template",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5440475070946748f4c60a5df6d11918f6b945c9a17864dbedf14cdbb61bdad9",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.599,
+      "en": "Hello guys, welcome again. In this video we will learn how can we use for different variables",
+      "zh": "大家好，歡迎回來。這支影片要學習如何在提示詞範本中使用四個不同的變數。"
+    },
+    {
+      "start": 8.599,
+      "end": 20.24,
+      "en": "in template from. For example, first variable is the name like taking is my surname. Copy here evasion, question, what is the shock wave and",
+      "zh": "例如，第一個變數是姓名，Tekin 是我的姓。再來是主題 aviation、問題「什麼是震波？」以及"
+    },
+    {
+      "start": 20.24,
+      "end": 24.839,
+      "en": "instructions we can add. Explaining from easy part to difficult part. So when I",
+      "zh": "我們可以加入的指示：「從簡單的部分講到困難的部分。」當我"
+    },
+    {
+      "start": 24.839,
+      "end": 33.24,
+      "en": "run this, let me show you. I want to run again. Here because in",
+      "zh": "執行時，讓我示範一下，我再執行一次。因為"
+    },
+    {
+      "start": 33.24,
+      "end": 44.84,
+      "en": "install instructions I said explain from easy part to difficult part. Here you can see that and here also it used my name. I will help help taking",
+      "zh": "我在指示中說，要從簡單講到困難，所以這裡就會依此回答，並且用到我的名字：「我會協助 Tekin"
+    },
+    {
+      "start": 44.84,
+      "end": 50.84,
+      "en": "understand the concept of shock waves in evasion. Easy part is one. Medium",
+      "zh": "理解航空領域中震波的概念。」簡單的部分先介紹是什麼，"
+    },
+    {
+      "start": 50.84,
+      "end": 59.2,
+      "en": "part is why part, difficult part here and it takes flames very well. For",
+      "zh": "中等的部分說明為什麼，這裡則是困難的部分，解釋得很清楚。"
+    },
+    {
+      "start": 59.2,
+      "end": 72.6,
+      "en": "example, if I want to study other topics like Sonic boom just change there and",
+      "zh": "例如，如果我想學其他主題，像是音爆，只要改這裡，"
+    },
+    {
+      "start": 72.6,
+      "end": 80.6,
+      "en": "press OK. Here as you can see easy part and difficult part and",
+      "zh": "再按 OK。各位可以看到，這裡有簡單與困難的部分，"
+    },
+    {
+      "start": 80.599,
+      "end": 87.719,
+      "en": "challenge and limitations here also we have. If I don't want this I can change",
+      "zh": "也談到挑戰與限制。如果我不想要這些內容，就可以修改"
+    },
+    {
+      "start": 87.719,
+      "end": 98.519,
+      "en": "these instructions here. I also can change it. For example, Sonic boom not",
+      "zh": "這裡的指示。主題也可以改，例如音爆不談"
+    },
+    {
+      "start": 98.519,
+      "end": 107.35900000000001,
+      "en": "evasion like cartoon. I know there is a cartoon for that. Let's see.",
+      "zh": "航空，改成卡通。我知道有一部卡通裡有這個，來看看。"
+    },
+    {
+      "start": 111.119,
+      "end": 113.759,
+      "en": "Very loud.",
+      "zh": "非常大聲。"
+    },
+    {
+      "start": 115.679,
+      "end": 122.799,
+      "en": "OK, second about evasion. But what I want to show you, you can change topic and",
+      "zh": "好，第二部分還是談到航空。不過，我想示範的是，修改這裡的主題、"
+    },
+    {
+      "start": 122.799,
+      "end": 131.439,
+      "en": "question and instructions here to just manipulate the answer. So you don't need",
+      "zh": "問題與指示，就能調整答案，因此不需要"
+    },
+    {
+      "start": 131.439,
+      "end": 138.599,
+      "en": "to change this part again and again. Here you also can do this one. For example",
+      "zh": "一再修改這一大段內容。也可以這樣做，例如"
+    },
+    {
+      "start": 138.599,
+      "end": 149.599,
+      "en": "here I will show you now here we I add mini text input. So you can create this",
+      "zh": "現在這裡加了多個文字輸入欄位。你可以建立這個"
+    },
+    {
+      "start": 149.599,
+      "end": 160.84,
+      "en": "sitrink and then it can be like FC Trim. So you also can use this name topic",
+      "zh": "字串，把它寫成 f-string，在範本中使用 name、topic、"
+    },
+    {
+      "start": 160.84,
+      "end": 168.12,
+      "en": "instructions and in this template you also can use in LLM. But I just",
+      "zh": "instructions 等變數，再交給 LLM。不過，我這裡"
+    },
+    {
+      "start": 168.12,
+      "end": 178.719,
+      "en": "showed you there is also another way to do this. OK, let's see the code. We are",
+      "zh": "是示範另一種做法。來看看程式碼，我們"
+    },
+    {
+      "start": 178.719,
+      "end": 188.75900000000001,
+      "en": "using the same libraries here, Olama, Lampchain and Prompt Template. It's always the same. And we have four different text area. First one, user, second one,",
+      "zh": "一樣使用 Ollama、LangChain 和 PromptTemplate 等函式庫。這裡有四個不同的文字輸入區，第一個是 user，接著是"
+    },
+    {
+      "start": 188.75900000000001,
+      "end": 200.36,
+      "en": "topic, question and instructions and we have button. So if button is true and these other parts text areas are also true. It means that we wrote something.",
+      "zh": "topic、question 和 instructions，還有按鈕。如果 button 以及其他文字區域都為真，就表示已經輸入內容，"
+    },
+    {
+      "start": 200.36,
+      "end": 207.199,
+      "en": "They are not empty. We are coming here. We are defining LLM here. It's a model",
+      "zh": "並非空白，程式就會進到這裡。先定義 llm，也就是"
+    },
+    {
+      "start": 207.239,
+      "end": 213.959,
+      "en": "LLM 3.1 and template now. Let's see template. You are a helpful assistant name.",
+      "zh": "Llama 3.1 模型，再來定義 template。看看範本：「你是一位樂於助人的助理，name。」"
+    },
+    {
+      "start": 213.959,
+      "end": 221.91899999999998,
+      "en": "Here that comes from there. I asked a question about this topic. Question is this one.",
+      "zh": "這裡的名字來自前面的輸入。「有人詢問這個主題的問題。」問題則是這一項。"
+    },
+    {
+      "start": 221.91899999999998,
+      "end": 227.12,
+      "en": "Additional instructions is one. Please provide a detailed and thoughtful",
+      "zh": "「額外指示如下。請提供詳盡、經過思考的"
+    },
+    {
+      "start": 227.12,
+      "end": 236.079,
+      "en": "response. After that, before we just add one input variables here, template is",
+      "zh": "回答。」之前的 input_variables 裡只有一個變數，template 則是"
+    },
+    {
+      "start": 236.07999999999998,
+      "end": 241.28,
+      "en": "template and input variables. Now we have four different variables named topic",
+      "zh": "這個範本。現在有四個不同的變數：name、topic、"
+    },
+    {
+      "start": 241.28,
+      "end": 251.64,
+      "en": "question instructions here. And then we will chain is template and model by",
+      "zh": "question、instructions。接著用 LLMChain 把範本和模型"
+    },
+    {
+      "start": 251.64,
+      "end": 262.04,
+      "en": "using LLM chain, LLM from template is one. And to get response, we are giving",
+      "zh": "串接起來，傳入 llm 和這個提示詞範本。要取得回答，"
+    },
+    {
+      "start": 262.04,
+      "end": 272.08,
+      "en": "additional for the parameter chain run. So for this name variable, we are using",
+      "zh": "就將另外四個參數傳給 chain.run。因此，name 這個變數"
+    },
+    {
+      "start": 272.08,
+      "end": 280.52,
+      "en": "user name here. It comes from here. And then for topic, we are using topic.",
+      "zh": "使用這裡輸入的 user 名稱；topic 則使用 topic，"
+    },
+    {
+      "start": 280.52,
+      "end": 286.439,
+      "en": "For question, we are using question for instructions. We are using instructions.",
+      "zh": "question 使用 question，instructions 使用 instructions。"
+    },
+    {
+      "start": 286.839,
+      "end": 293.279,
+      "en": "And then we are just using my down to write this response on the page.",
+      "zh": "最後再用 markdown 把 response 寫到頁面上。"
+    },
+    {
+      "start": 293.279,
+      "end": 300.04,
+      "en": "Okay, guys, I hope you understand the logic. So if you have many different",
+      "zh": "好，希望各位理解這個邏輯。如果有許多不同的"
+    },
+    {
+      "start": 300.04,
+      "end": 308.68,
+      "en": "variables, you just add those variables here. They must be the same as here.",
+      "zh": "變數，就把它們加入這裡，而且名稱必須與範本中相同。"
+    },
+    {
+      "start": 308.68,
+      "end": 317.959,
+      "en": "For example, design topic. Here also should be topic same. So to use that, here",
+      "zh": "例如，這邊叫 topic，另一邊也必須同樣叫 topic。使用時，"
+    },
+    {
+      "start": 317.959,
+      "end": 327.319,
+      "en": "you don't have to write this. You don't have to put text input. You also can use",
+      "zh": "這裡不一定要放文字輸入欄位，也可以使用"
+    },
+    {
+      "start": 327.319,
+      "end": 334.439,
+      "en": "checkbox or dropbox. For example, for one option, you just have for one",
+      "zh": "核取方塊或下拉選單。例如，某一個"
+    },
+    {
+      "start": 334.439,
+      "end": 340.759,
+      "en": "variable, for example, you just have 10 different options. So from dropbox,",
+      "zh": "變數只有十種不同選項，就可以用下拉選單"
+    },
+    {
+      "start": 340.759,
+      "end": 352.759,
+      "en": "user can choose it. In your projects, you can change them. It doesn't have to be text input here. Okay, I hope you understand what you guys. If you have any",
+      "zh": "讓使用者選擇。各位可依專案調整，不一定得用文字輸入。希望各位都理解了，如果有任何"
+    },
+    {
+      "start": 352.759,
+      "end": 361.019,
+      "en": "question, please ask me. In the next video, we will keep learning new features of these light chain Library.",
+      "zh": "問題都可以問我。下一支影片會繼續學習 LangChain 的新功能。"
+    }
+  ]
+}

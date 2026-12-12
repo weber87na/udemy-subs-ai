@@ -1,0 +1,613 @@
+{
+  "courseId": "6111783",
+  "lectureId": "45142099",
+  "title": "1 Download and Use OLLAMA",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6c8591387442c6267c10aa0079ddd855ac965ee5b85ddf1e2c35c7eff7e12b80",
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.859,
+      "en": "Hello guys, welcome again.",
+      "zh": "大家好，歡迎回來。"
+    },
+    {
+      "start": 2.859,
+      "end": 8.88,
+      "en": "In this video I will show you how can we download Olima and how can we use it.",
+      "zh": "這支影片會示範如何下載及使用 Ollama。"
+    },
+    {
+      "start": 8.88,
+      "end": 14.64,
+      "en": "First just go to Google and type here Olima download.",
+      "zh": "先到 Google 搜尋 Ollama download。"
+    },
+    {
+      "start": 14.64,
+      "end": 20.28,
+      "en": "And here you will see Olima.com, just type on it and click on it.",
+      "zh": "這裡會看到 ollama.com，點進去。"
+    },
+    {
+      "start": 20.28,
+      "end": 23.679,
+      "en": "And here you will see download button.",
+      "zh": "接著就能看到 Download 按鈕。"
+    },
+    {
+      "start": 23.679,
+      "end": 27.16,
+      "en": "And I'm using Windows.",
+      "zh": "我使用的是 Windows。"
+    },
+    {
+      "start": 27.16,
+      "end": 32.48,
+      "en": "And we press on just choose Windows if you use Linux and Mac.",
+      "zh": "所以選擇 Windows；如果你使用 Linux 或 Mac，"
+    },
+    {
+      "start": 32.48,
+      "end": 35.48,
+      "en": "You can choose them.",
+      "zh": "也可以選擇對應版本。"
+    },
+    {
+      "start": 35.48,
+      "end": 38.28,
+      "en": "Download it.",
+      "zh": "下載即可。"
+    },
+    {
+      "start": 38.28,
+      "end": 41.48,
+      "en": "Actually installing is so simple.",
+      "zh": "安裝其實非常簡單。"
+    },
+    {
+      "start": 41.48,
+      "end": 49.96,
+      "en": "I already installed and let me show you again.",
+      "zh": "我已經安裝過了，這裡再示範一次。"
+    },
+    {
+      "start": 49.96,
+      "end": 58.079,
+      "en": "Here it's already installed.",
+      "zh": "這裡顯示已經安裝。"
+    },
+    {
+      "start": 58.079,
+      "end": 71.439,
+      "en": "I plan it to install.",
+      "zh": "我再按一次安裝。"
+    },
+    {
+      "start": 71.439,
+      "end": 78.439,
+      "en": "It will take a while.",
+      "zh": "這需要一點時間。"
+    },
+    {
+      "start": 78.439,
+      "end": 86.48,
+      "en": "Okay, that's all.",
+      "zh": "好，這樣就完成了。"
+    },
+    {
+      "start": 86.48,
+      "end": 92.68,
+      "en": "Now you will see this Olima photo here.",
+      "zh": "現在這裡會出現 Ollama 的圖示。"
+    },
+    {
+      "start": 92.68,
+      "end": 95.35900000000001,
+      "en": "That means Olima is working background.",
+      "zh": "這表示 Ollama 正在背景執行。"
+    },
+    {
+      "start": 95.35900000000001,
+      "end": 97.4,
+      "en": "So how can we see that?",
+      "zh": "那要怎麼確認呢？"
+    },
+    {
+      "start": 97.4,
+      "end": 105.8,
+      "en": "Just type here cmd and open the command prompt.",
+      "zh": "在這裡輸入 cmd，開啟命令提示字元。"
+    },
+    {
+      "start": 105.8,
+      "end": 109.4,
+      "en": "Let me make it bigger.",
+      "zh": "我把視窗放大一點。"
+    },
+    {
+      "start": 109.4,
+      "end": 112,
+      "en": "And then you type Olima here.",
+      "zh": "接著輸入 ollama。"
+    },
+    {
+      "start": 112,
+      "end": 114.4,
+      "en": "You will see this output.",
+      "zh": "就會看到這些輸出。"
+    },
+    {
+      "start": 114.4,
+      "end": 119.439,
+      "en": "If you don't see it means that you couldn't install Olima.",
+      "zh": "如果沒有出現，表示 Ollama 沒有成功安裝。"
+    },
+    {
+      "start": 119.439,
+      "end": 125.04,
+      "en": "Here let's see we have serve create show run pull push.",
+      "zh": "這裡可以看到 serve、create、show、run、pull、push 等指令。"
+    },
+    {
+      "start": 125.04,
+      "end": 129.84,
+      "en": "Here let me show you list list models.",
+      "zh": "我示範一下 list，也就是列出模型。"
+    },
+    {
+      "start": 129.84,
+      "end": 132.92,
+      "en": "Where I type Olima list.",
+      "zh": "輸入 ollama list。"
+    },
+    {
+      "start": 132.92,
+      "end": 137.24,
+      "en": "Here I can see which models I already installed.",
+      "zh": "這裡就能看到已經安裝了哪些模型。"
+    },
+    {
+      "start": 137.24,
+      "end": 142.36,
+      "en": "Here Olima 3.1 latest I installed it.",
+      "zh": "我已經安裝了 llama3.1:latest。"
+    },
+    {
+      "start": 142.36,
+      "end": 149.12,
+      "en": "Here Olima 3.1 8p here b is billion and other models you can see.",
+      "zh": "這裡還有 llama3.1:8b，B 代表十億，也能看到其他模型。"
+    },
+    {
+      "start": 149.12,
+      "end": 152.92000000000002,
+      "en": "How can we install these models?",
+      "zh": "那要如何安裝這些模型？"
+    },
+    {
+      "start": 152.91899999999998,
+      "end": 155.159,
+      "en": "Here let's run again.",
+      "zh": "我們再回到剛才的指令畫面。"
+    },
+    {
+      "start": 155.159,
+      "end": 157.439,
+      "en": "Let's see here.",
+      "zh": "看這裡。"
+    },
+    {
+      "start": 157.439,
+      "end": 162.75900000000001,
+      "en": "When we use run method here we can run a model.",
+      "zh": "使用 run 指令就能執行模型。"
+    },
+    {
+      "start": 162.75900000000001,
+      "end": 167.959,
+      "en": "But before running a model we need to pull a model from a registry.",
+      "zh": "不過，執行之前需要先從模型登錄庫 pull 下來。"
+    },
+    {
+      "start": 167.959,
+      "end": 169.47899999999998,
+      "en": "I will show you that.",
+      "zh": "我會示範這個步驟。"
+    },
+    {
+      "start": 169.47899999999998,
+      "end": 176.199,
+      "en": "For that let's go to here Olima.com again.",
+      "zh": "先再次開啟 ollama.com。"
+    },
+    {
+      "start": 176.199,
+      "end": 180,
+      "en": "And here you will see models.",
+      "zh": "這裡可以看到 Models。"
+    },
+    {
+      "start": 180,
+      "end": 181.959,
+      "en": "Let's click on it.",
+      "zh": "點進去。"
+    },
+    {
+      "start": 181.96,
+      "end": 184.52,
+      "en": "And here you will see all the models.",
+      "zh": "這裡會列出所有模型。"
+    },
+    {
+      "start": 184.52,
+      "end": 191.6,
+      "en": "The latest model is Lama 3.1 which is which meta published.",
+      "zh": "這裡介紹的最新模型是 Meta 發布的 Llama 3.1。"
+    },
+    {
+      "start": 191.6,
+      "end": 199.24,
+      "en": "And when you press on, when you click on this model you will see here three different",
+      "zh": "點進這個模型後，可以看到三種"
+    },
+    {
+      "start": 199.24,
+      "end": 203.84,
+      "en": "options 8p 70p 405p.",
+      "zh": "規格：8B、70B、405B。"
+    },
+    {
+      "start": 203.84,
+      "end": 205.96,
+      "en": "Here is billion parameters.",
+      "zh": "這裡表示參數數量，以十億為單位。"
+    },
+    {
+      "start": 205.96,
+      "end": 208.2,
+      "en": "8p is 8 billion parameters.",
+      "zh": "8B 就是 80 億個參數。"
+    },
+    {
+      "start": 208.2,
+      "end": 209.719,
+      "en": "This is the smallest.",
+      "zh": "這是最小的版本。"
+    },
+    {
+      "start": 209.719,
+      "end": 213.359,
+      "en": "And here you can see the size of these models.",
+      "zh": "這裡也能看到各模型的大小。"
+    },
+    {
+      "start": 213.359,
+      "end": 218.28,
+      "en": "For example 8p is 4.7 Gb.",
+      "zh": "例如，8B 是 4.7 GB。"
+    },
+    {
+      "start": 218.28,
+      "end": 222.31900000000002,
+      "en": "And 8p is 40 Gb.",
+      "zh": "接著原字幕又將 8B 的大小說成 40 GB。"
+    },
+    {
+      "start": 222.31900000000002,
+      "end": 226.8,
+      "en": "And how can we run this model?",
+      "zh": "那要如何執行模型？"
+    },
+    {
+      "start": 226.8,
+      "end": 229.639,
+      "en": "We can use Olima run this model.",
+      "zh": "可以使用 ollama run 加上模型名稱。"
+    },
+    {
+      "start": 229.639,
+      "end": 234.039,
+      "en": "But before that we need to pull this model.",
+      "zh": "不過，在此之前要先 pull 這個模型。"
+    },
+    {
+      "start": 234.039,
+      "end": 238.639,
+      "en": "For ends here, for example we choose this 8p.",
+      "zh": "例如，這裡選擇 8B。"
+    },
+    {
+      "start": 238.639,
+      "end": 244.279,
+      "en": "Let's copy the name of the model here Lama 2.1.",
+      "zh": "複製這個 Llama 3.1 模型的名稱。"
+    },
+    {
+      "start": 244.279,
+      "end": 247.519,
+      "en": "And come back here.",
+      "zh": "再回到這裡。"
+    },
+    {
+      "start": 247.519,
+      "end": 250.199,
+      "en": "Lost this one.",
+      "zh": "把這個視窗關掉。"
+    },
+    {
+      "start": 250.199,
+      "end": 252.47899999999998,
+      "en": "Come back here and type.",
+      "zh": "回來後輸入，"
+    },
+    {
+      "start": 252.47899999999998,
+      "end": 261.199,
+      "en": "Olima, here we will use pull and the name of the model.",
+      "zh": "ollama，接著使用 pull，再加上模型名稱。"
+    },
+    {
+      "start": 261.199,
+      "end": 264.8,
+      "en": "And we type enter.",
+      "zh": "然後按 Enter。"
+    },
+    {
+      "start": 264.8,
+      "end": 265.8,
+      "en": "I already pulled.",
+      "zh": "我已經 pull 過了。"
+    },
+    {
+      "start": 265.8,
+      "end": 270.24,
+      "en": "I already download this model because of that.",
+      "zh": "因為先前已經下載這個模型，"
+    },
+    {
+      "start": 270.24,
+      "end": 273.439,
+      "en": "Here you can see all a 100 person.",
+      "zh": "所以這裡都顯示 100%。"
+    },
+    {
+      "start": 273.439,
+      "end": 278.36,
+      "en": "But it will take a while, like around 10 or 20 minutes.",
+      "zh": "不過，第一次下載可能需要 10 到 20 分鐘。"
+    },
+    {
+      "start": 278.36,
+      "end": 281.639,
+      "en": "It depends on your internet connection.",
+      "zh": "這取決於你的網路連線速度。"
+    },
+    {
+      "start": 281.639,
+      "end": 288.84000000000003,
+      "en": "And you need to wait to install the download 4.7 Gb. here.",
+      "zh": "要等這裡的 4.7 GB 下載完成。"
+    },
+    {
+      "start": 288.84000000000003,
+      "end": 293.04,
+      "en": "Now we have this Lama 2.1.",
+      "zh": "現在我們已經有這個 Llama 3.1 模型了。"
+    },
+    {
+      "start": 293.04,
+      "end": 295,
+      "en": "How can we use this?",
+      "zh": "那要如何使用這個"
+    },
+    {
+      "start": 296,
+      "end": 296.639,
+      "en": "Model.",
+      "zh": "模型呢？"
+    },
+    {
+      "start": 296.639,
+      "end": 299.6,
+      "en": "Again, I already copied that.",
+      "zh": "剛才已經複製過名稱了。"
+    },
+    {
+      "start": 299.6,
+      "end": 304.56,
+      "en": "Now we type Olima run the name of the model.",
+      "zh": "現在輸入 ollama run，再加上模型名稱。"
+    },
+    {
+      "start": 304.56,
+      "end": 307.199,
+      "en": "It means that I want to use this model.",
+      "zh": "意思就是我要使用這個模型。"
+    },
+    {
+      "start": 311.72,
+      "end": 315.199,
+      "en": "Here, now this model is running.",
+      "zh": "現在模型已經開始執行。"
+    },
+    {
+      "start": 315.199,
+      "end": 317.879,
+      "en": "So I can ask a question here.",
+      "zh": "所以可以在這裡提問。"
+    },
+    {
+      "start": 317.879,
+      "end": 319.92,
+      "en": "So I can type anything.",
+      "zh": "任何內容都可以輸入。"
+    },
+    {
+      "start": 319.92,
+      "end": 322.16,
+      "en": "Like just type hello.",
+      "zh": "例如，直接輸入 hello。"
+    },
+    {
+      "start": 322.16,
+      "end": 323.8,
+      "en": "If I type hello, hello.",
+      "zh": "輸入 hello 後，它會回覆問候，"
+    },
+    {
+      "start": 323.84,
+      "end": 326.759,
+      "en": "How can I still today?",
+      "zh": "例如「今天有什麼需要協助的嗎？」"
+    },
+    {
+      "start": 326.759,
+      "end": 328.12,
+      "en": "We can ask a question.",
+      "zh": "我們也可以問個問題。"
+    },
+    {
+      "start": 330.639,
+      "end": 336.759,
+      "en": "For example, why is Sky blue?",
+      "zh": "例如：「天空為什麼是藍色的？」"
+    },
+    {
+      "start": 336.759,
+      "end": 338.639,
+      "en": "Here, let me ask a question.",
+      "zh": "我在這裡問一下。"
+    },
+    {
+      "start": 338.639,
+      "end": 340.56,
+      "en": "We get answer.",
+      "zh": "就會取得回答。"
+    },
+    {
+      "start": 340.56,
+      "end": 343.639,
+      "en": "This is how we download Olima.",
+      "zh": "以上就是下載 Ollama 的方式，"
+    },
+    {
+      "start": 343.639,
+      "end": 348.56,
+      "en": "How can we pull any model which Olima has?",
+      "zh": "以及如何 pull 它提供的模型。"
+    },
+    {
+      "start": 348.6,
+      "end": 357.8,
+      "en": "And then after that, we can see all these models by using list here, Olima list.",
+      "zh": "下載後，輸入 ollama list，就能查看所有模型。"
+    },
+    {
+      "start": 357.8,
+      "end": 364.68,
+      "en": "And then to use any model here, we just type Olima run the name of the model.",
+      "zh": "接著要使用某個模型時，輸入 ollama run 加上模型名稱即可。"
+    },
+    {
+      "start": 364.68,
+      "end": 370.959,
+      "en": "And when we ask a question here on the command prompt, we can get answer.",
+      "zh": "在命令提示字元中提問，就能得到回答。"
+    },
+    {
+      "start": 370.959,
+      "end": 374.519,
+      "en": "But as you can see, it's not very useful.",
+      "zh": "不過你也看得出來，這樣不是很方便。"
+    },
+    {
+      "start": 374.519,
+      "end": 375.72,
+      "en": "So we need to learn.",
+      "zh": "所以我們還需要學習，"
+    },
+    {
+      "start": 375.72,
+      "end": 377.16,
+      "en": "In the next video, we need to learn.",
+      "zh": "在下一支影片中學習，"
+    },
+    {
+      "start": 377.16,
+      "end": 382.48,
+      "en": "How can we use this model, this Olima in Python?",
+      "zh": "如何在 Python 裡使用這個模型、使用 Ollama。"
+    },
+    {
+      "start": 382.48,
+      "end": 387.48,
+      "en": "In this way, you can use this model in your projects easily.",
+      "zh": "這樣就能輕鬆把模型用在自己的專案中。"
+    },
+    {
+      "start": 387.48,
+      "end": 388.72,
+      "en": "Yes, I hope you understand it.",
+      "zh": "希望各位都了解了。"
+    },
+    {
+      "start": 388.72,
+      "end": 395.879,
+      "en": "And here, to go out of the model, now the model is running background.",
+      "zh": "至於如何離開模型，目前模型正在背景執行。"
+    },
+    {
+      "start": 395.879,
+      "end": 403.32,
+      "en": "So if you look at here, when we type slash ends,",
+      "zh": "看這裡，輸入斜線再加上"
+    },
+    {
+      "start": 403.319,
+      "end": 409.319,
+      "en": "question mark, when we type slash by, it means exit.",
+      "zh": "問號就能查看說明，其中 /bye 表示離開。"
+    },
+    {
+      "start": 409.319,
+      "end": 418.839,
+      "en": "To exit the model, just type by here slash by.",
+      "zh": "要結束與模型的互動，就輸入 /bye。"
+    },
+    {
+      "start": 418.839,
+      "end": 422.36,
+      "en": "When we do that, we exit the model.",
+      "zh": "這樣就離開模型了。"
+    },
+    {
+      "start": 425.319,
+      "end": 426.68,
+      "en": "OK, guys, I hope you understand.",
+      "zh": "好，各位，希望你們都理解了。"
+    },
+    {
+      "start": 426.68,
+      "end": 428.8,
+      "en": "If you have any question, please ask me.",
+      "zh": "有任何問題，請向我提問。"
+    },
+    {
+      "start": 428.8,
+      "end": 429.92,
+      "en": "See you in the next video.",
+      "zh": "我們下支影片見。"
+    },
+    {
+      "start": 429.92,
+      "end": 430.68,
+      "en": "Bye-bye.",
+      "zh": "再見。"
+    }
+  ]
+}
