@@ -1,0 +1,217 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54475735",
+  "title": "Calling the Text-to-SQL API from an HTML Page",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "14514e3533d824330d468f9925eb94367acf70b81c2a9310039c8001a1baf065",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.32,
+      "en": "In this lesson, we are going to do something a little different.",
+      "zh": "這堂課，我們要做一點不一樣的事情。"
+    },
+    {
+      "start": 6.32,
+      "end": 11.079,
+      "en": "So far, we have been testing our test to sql API using Postman.",
+      "zh": "到目前為止，我們一直使用 Postman 測試 Text-to-SQL API。"
+    },
+    {
+      "start": 11.079,
+      "end": 19.44,
+      "en": "Now, we will use a very simple HTML page to call the same API and display the results visually.",
+      "zh": "現在改用一個非常簡單的 HTML 頁面呼叫同一個 API，並以視覺化方式顯示結果。"
+    },
+    {
+      "start": 19.44,
+      "end": 27.04,
+      "en": "This is not a front-end lesson, the HTML file is already prepared for you.",
+      "zh": "這不是前端教學，HTML 檔案已經為你準備好了。"
+    },
+    {
+      "start": 27.04,
+      "end": 35.279,
+      "en": "The goal is only to see how easily a simple UI can sit on top of the back-end we built.",
+      "zh": "目的只是看看，一個簡單的 UI 能多輕鬆地接上我們建立的後端。"
+    },
+    {
+      "start": 35.279,
+      "end": 38.959,
+      "en": "This is the HTML file you will receive with this course.",
+      "zh": "這就是課程會提供給你的 HTML 檔案。"
+    },
+    {
+      "start": 38.959,
+      "end": 44.459,
+      "en": "It's a single HTML file placed under Resources and Static.",
+      "zh": "它只是放在 resources/static 底下的一個 HTML 檔案。"
+    },
+    {
+      "start": 44.459,
+      "end": 48.919,
+      "en": "No extra setup, no frameworks, no build tools.",
+      "zh": "不需要額外設定、框架或建置工具。"
+    },
+    {
+      "start": 48.919,
+      "end": 56.639,
+      "en": "Just plain HTML and a small amount of JavaScript to call our API.",
+      "zh": "只有單純的 HTML，以及少量用來呼叫 API 的 JavaScript。"
+    },
+    {
+      "start": 56.639,
+      "end": 60.959,
+      "en": "I will quickly show you the important parts.",
+      "zh": "我會快速介紹幾個重要部分。"
+    },
+    {
+      "start": 60.959,
+      "end": 64.44,
+      "en": "The text area is where we ask the question.",
+      "zh": "這個文字區域用來輸入問題。"
+    },
+    {
+      "start": 64.44,
+      "end": 69.12,
+      "en": "This button calls the API.",
+      "zh": "這個按鈕會呼叫 API。"
+    },
+    {
+      "start": 69.12,
+      "end": 73.839,
+      "en": "This section shows the generated SQL.",
+      "zh": "這個區塊顯示產生的 SQL。"
+    },
+    {
+      "start": 73.839,
+      "end": 80.03999999999999,
+      "en": "And this area renders the database rows as a table. That's it. Nothing fancy.",
+      "zh": "而這個區域會把資料庫資料列呈現成表格。就這樣，沒有花俏的設計。"
+    },
+    {
+      "start": 80.03999999999999,
+      "end": 86.519,
+      "en": "And here is the only important piece of JavaScript.",
+      "zh": "這裡就是唯一重要的一段 JavaScript。"
+    },
+    {
+      "start": 86.519,
+      "end": 91.239,
+      "en": "A simple fetch call to our API endpoint.",
+      "zh": "用簡單的 fetch 呼叫我們的 API 端點。"
+    },
+    {
+      "start": 91.239,
+      "end": 94.75999999999999,
+      "en": "Sending the question as JSON.",
+      "zh": "將問題以 JSON 格式送出。"
+    },
+    {
+      "start": 94.75999999999999,
+      "end": 100.4,
+      "en": "Now let's run this in the browser.",
+      "zh": "現在到瀏覽器中執行。"
+    },
+    {
+      "start": 100.4,
+      "end": 104.03999999999999,
+      "en": "Let's start with this example.",
+      "zh": "先從這個範例開始。"
+    },
+    {
+      "start": 104.03999999999999,
+      "end": 111.4,
+      "en": "This is the same kind of question we have used earlier.",
+      "zh": "這是我們先前用過的同一類問題。"
+    },
+    {
+      "start": 111.4,
+      "end": 117.839,
+      "en": "When I click run, the UI calls our back-end, the LLM generates SQL, the validation service",
+      "zh": "按下執行時，UI 會呼叫後端，LLM 產生 SQL，驗證服務"
+    },
+    {
+      "start": 117.839,
+      "end": 126.16,
+      "en": "checks it, the database executes it, and the results are shown here as a table.",
+      "zh": "進行檢查，資料庫執行查詢，最後在這裡用表格顯示結果。"
+    },
+    {
+      "start": 126.16,
+      "end": 131.639,
+      "en": "And this is the generated SQL.",
+      "zh": "這就是產生的 SQL。"
+    },
+    {
+      "start": 131.639,
+      "end": 137.919,
+      "en": "Exactly the same back-end system, just a different way of viewing it.",
+      "zh": "後端系統完全相同，只是換了一種檢視方式。"
+    },
+    {
+      "start": 137.919,
+      "end": 141.32,
+      "en": "Let's try another.",
+      "zh": "再試一個。"
+    },
+    {
+      "start": 141.32,
+      "end": 148.6,
+      "en": "Show top 10 customers by sales.",
+      "zh": "顯示銷售額最高的前 10 名客戶。"
+    },
+    {
+      "start": 148.6,
+      "end": 152.279,
+      "en": "This one produces a different structure of the output.",
+      "zh": "這個查詢產生的輸出結構會不一樣。"
+    },
+    {
+      "start": 152.279,
+      "end": 160.279,
+      "en": "Notice how the table adjusts automatically to whatever columns come back from the database.",
+      "zh": "注意，不論資料庫回傳哪些欄位，表格都會自動調整。"
+    },
+    {
+      "start": 160.279,
+      "end": 163.279,
+      "en": "What's important here is not the UI.",
+      "zh": "這裡的重點不是 UI。"
+    },
+    {
+      "start": 163.279,
+      "end": 167.6,
+      "en": "What's important is how clean our API design is.",
+      "zh": "重點是我們的 API 設計有多清楚。"
+    },
+    {
+      "start": 167.6,
+      "end": 178.52,
+      "en": "Because of that, any interface, web, mobile, or another system can consume this text-to-SQL capability very easily.",
+      "zh": "因此，任何介面，不論是網頁、行動應用程式，或其他系統，都能輕鬆使用這項 Text-to-SQL 功能。"
+    },
+    {
+      "start": 178.52,
+      "end": 182.44,
+      "en": "This is the power of having a well-designed back-end system.",
+      "zh": "這就是良好後端系統設計的力量。"
+    },
+    {
+      "start": 182.44,
+      "end": 185.639,
+      "en": "The UI becomes trivial.",
+      "zh": "UI 因而變得很簡單。"
+    },
+    {
+      "start": 185.639,
+      "end": 191.919,
+      "en": "In the next lesson, we will see how validation errors from our back-end also appear clearly in this interface.",
+      "zh": "下一堂課，我們會看看後端的驗證錯誤，如何在這個介面上清楚顯示。"
+    }
+  ]
+}

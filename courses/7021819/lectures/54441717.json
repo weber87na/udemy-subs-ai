@@ -1,0 +1,433 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441717",
+  "title": "Representing Database Schema in Prompts",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ddab2553be03ec8e6db4c90c98013a72f796b2a1810157240f7b432544fa3ce6",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.26,
+      "en": "In the previous lesson, we saw that missing context leads to unreliable SQL.",
+      "zh": "上一堂課我們看到，缺少上下文會導致 SQL 不可靠。"
+    },
+    {
+      "start": 8.26,
+      "end": 14.159,
+      "en": "Before we add more information, we need to fix something more fundamental.",
+      "zh": "在補充更多資訊之前，我們得先解決一個更根本的問題。"
+    },
+    {
+      "start": 14.159,
+      "end": 21,
+      "en": "Right now, our database schema lives inside a string.",
+      "zh": "目前資料庫的結構描述放在一個字串裡。"
+    },
+    {
+      "start": 21,
+      "end": 25,
+      "en": "That's not a good place for something this important.",
+      "zh": "這麼重要的資訊，不適合放在那裡。"
+    },
+    {
+      "start": 26,
+      "end": 33,
+      "en": "Here, table names, columns, and relationships are just text.",
+      "zh": "這裡的資料表名稱、欄位和關聯都只是文字。"
+    },
+    {
+      "start": 33,
+      "end": 38,
+      "en": "If the schema changes, this string has to change.",
+      "zh": "結構描述一變，這個字串就得跟著變。"
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "en": "And, if we want to reuse schema information elsewhere, we can't.",
+      "zh": "而且如果想在其他地方重用結構描述資訊，我們也做不到。"
+    },
+    {
+      "start": 45,
+      "end": 53,
+      "en": "So, the first step is simple. Move schema knowledge into code.",
+      "zh": "所以第一步很簡單：把結構描述的知識移到程式碼裡。"
+    },
+    {
+      "start": 54,
+      "end": 60,
+      "en": "We will start by creating a dedicated package for schema related code.",
+      "zh": "先建立專門存放結構描述相關程式碼的套件。"
+    },
+    {
+      "start": 60,
+      "end": 65,
+      "en": "Let's create a package called schema.",
+      "zh": "建立一個叫做 schema 的套件。"
+    },
+    {
+      "start": 65,
+      "end": 72,
+      "en": "Let's create a interface called schema provider.",
+      "zh": "再建立一個叫做 SchemaProvider 的介面。"
+    },
+    {
+      "start": 72,
+      "end": 79,
+      "en": "This interface represents one idea. The backend is the authority on schema.",
+      "zh": "這個介面代表一個概念：後端才是結構描述的權威來源。"
+    },
+    {
+      "start": 79,
+      "end": 86,
+      "en": "This interface will have two methods, one to get table schema and another to get the relationships.",
+      "zh": "介面會有兩個方法，一個取得資料表的結構描述，另一個取得關聯。"
+    },
+    {
+      "start": 86,
+      "end": 90,
+      "en": "Let's define these methods.",
+      "zh": "我們來定義這些方法。"
+    },
+    {
+      "start": 90,
+      "end": 100,
+      "en": "Any class implementing this interface must provide GET tables and a way to get the relationships.",
+      "zh": "任何實作這個介面的類別，都必須提供 getTables，以及取得關聯的方法。"
+    },
+    {
+      "start": 100,
+      "end": 107,
+      "en": "Anything in our system that needs schema information will go through this interface.",
+      "zh": "系統中任何需要結構描述資訊的地方，都會透過這個介面取得。"
+    },
+    {
+      "start": 107,
+      "end": 116,
+      "en": "Let's now define the schema model classes, the table schema and relationship.",
+      "zh": "接著定義結構描述的模型類別：TableSchema 和 Relationship。"
+    },
+    {
+      "start": 116,
+      "end": 121,
+      "en": "Let's add the Lombok annotation.",
+      "zh": "加入 Lombok 註解。"
+    },
+    {
+      "start": 121,
+      "end": 130,
+      "en": "Table schema will have table name and list of columns.",
+      "zh": "TableSchema 會有資料表名稱和欄位清單。"
+    },
+    {
+      "start": 130,
+      "end": 138,
+      "en": "And then we define relationship class.",
+      "zh": "接著定義 Relationship 類別。"
+    },
+    {
+      "start": 138,
+      "end": 145,
+      "en": "A relationship will be from table and a column from that table to another table's another column.",
+      "zh": "一個關聯會從某個資料表的欄位，連到另一個資料表的另一個欄位。"
+    },
+    {
+      "start": 145,
+      "end": 150,
+      "en": "Let's define these fields.",
+      "zh": "我們來定義這些欄位。"
+    },
+    {
+      "start": 150,
+      "end": 157,
+      "en": "We have from table, from column, to table and to column.",
+      "zh": "包括 fromTable、fromColumn、toTable 和 toColumn。"
+    },
+    {
+      "start": 157,
+      "end": 165,
+      "en": "Now we need a simple implementation of this interface.",
+      "zh": "現在需要為這個介面建立簡單的實作。"
+    },
+    {
+      "start": 165,
+      "end": 171,
+      "en": "We will start with static schema provider.",
+      "zh": "先從 StaticSchemaProvider 開始。"
+    },
+    {
+      "start": 171,
+      "end": 175,
+      "en": "This implements schema provider.",
+      "zh": "它會實作 SchemaProvider。"
+    },
+    {
+      "start": 175,
+      "end": 180,
+      "en": "Let's add those methods.",
+      "zh": "把那些方法加進來。"
+    },
+    {
+      "start": 180,
+      "end": 184,
+      "en": "And make this a spring component.",
+      "zh": "再把它設為 Spring 元件。"
+    },
+    {
+      "start": 184,
+      "end": 189,
+      "en": "The static schema provider will support only two tables for now.",
+      "zh": "StaticSchemaProvider 目前只支援兩個資料表。"
+    },
+    {
+      "start": 189,
+      "end": 193,
+      "en": "This keeps things easy to reason about.",
+      "zh": "這樣比較容易掌握。"
+    },
+    {
+      "start": 193,
+      "end": 202,
+      "en": "For tables, let's add the departments and employees table.",
+      "zh": "資料表方面，加入 departments 和 employees。"
+    },
+    {
+      "start": 202,
+      "end": 210,
+      "en": "This is the table name, list of columns, employees and list of columns.",
+      "zh": "這裡是資料表名稱和欄位清單，然後是 employees 及其欄位清單。"
+    },
+    {
+      "start": 210,
+      "end": 215,
+      "en": "Let's add one relationship.",
+      "zh": "加入一個關聯。"
+    },
+    {
+      "start": 215,
+      "end": 222,
+      "en": "From employee table department id column to department's id column.",
+      "zh": "從 employees 資料表的 department_id 欄位，連到 departments 的 id 欄位。"
+    },
+    {
+      "start": 222,
+      "end": 230,
+      "en": "This is right now in line with what we are defining here in a hardcoded way.",
+      "zh": "這和目前在這裡寫死的定義一致。"
+    },
+    {
+      "start": 230,
+      "end": 238,
+      "en": "This one is static schema provider. Later we can replace this without touching prompt logic.",
+      "zh": "這個是 StaticSchemaProvider，之後可以替換它，而不必改動提示詞邏輯。"
+    },
+    {
+      "start": 238,
+      "end": 245,
+      "en": "Now let's refactor prompt builder to use the static schema.",
+      "zh": "現在重構提示詞建構器，讓它使用靜態的結構描述。"
+    },
+    {
+      "start": 245,
+      "end": 251,
+      "en": "Let's inject this via constructor.",
+      "zh": "透過建構子注入。"
+    },
+    {
+      "start": 251,
+      "end": 264,
+      "en": "Now instead of hardcoded table names and columns and relationships, we will fetch it from the schema provider.",
+      "zh": "現在不再把資料表名稱、欄位和關聯寫死，而是從 SchemaProvider 取得。"
+    },
+    {
+      "start": 264,
+      "end": 271,
+      "en": "We will get the tables and render the table details to make it a string.",
+      "zh": "我們會取得資料表，把詳細資訊轉成字串。"
+    },
+    {
+      "start": 271,
+      "end": 277,
+      "en": "And then we will replace it here.",
+      "zh": "然後替換這裡的內容。"
+    },
+    {
+      "start": 277,
+      "end": 284,
+      "en": "Let's implement the render table method.",
+      "zh": "接著實作呈現資料表的方法。"
+    },
+    {
+      "start": 284,
+      "end": 298,
+      "en": "This method just takes the table name and the columns and forms a simple string.",
+      "zh": "這個方法只是接收資料表名稱和欄位，組成簡單的字串。"
+    },
+    {
+      "start": 298,
+      "end": 303,
+      "en": "That will be replaced in this place.",
+      "zh": "再把它放到這個位置。"
+    },
+    {
+      "start": 303,
+      "end": 305,
+      "en": "Let's do the same with relationships.",
+      "zh": "關聯也照同樣的方式處理。"
+    },
+    {
+      "start": 305,
+      "end": 309,
+      "en": "Let's get the relationship from the schema provider.",
+      "zh": "先從 SchemaProvider 取得關聯。"
+    },
+    {
+      "start": 309,
+      "end": 314,
+      "en": "And render the relationship to create a string.",
+      "zh": "再將關聯轉成字串。"
+    },
+    {
+      "start": 314,
+      "end": 322,
+      "en": "That will be replaced here.",
+      "zh": "放到這裡。"
+    },
+    {
+      "start": 322,
+      "end": 330,
+      "en": "Let's implement this method.",
+      "zh": "我們來實作這個方法。"
+    },
+    {
+      "start": 330,
+      "end": 336,
+      "en": "This method takes the relationship object and creates a string like this.",
+      "zh": "它會接收 Relationship 物件，建立像這樣的字串。"
+    },
+    {
+      "start": 336,
+      "end": 343,
+      "en": "From table and column name references this table and column name.",
+      "zh": "來源資料表和欄位，參照這個目標資料表及欄位。"
+    },
+    {
+      "start": 343,
+      "end": 348,
+      "en": "The prompt builder no longer knows what table exists.",
+      "zh": "提示詞建構器不再需要知道有哪些資料表。"
+    },
+    {
+      "start": 348,
+      "end": 356,
+      "en": "It will just ask the schema provider and renders what it gets.",
+      "zh": "它只會向 SchemaProvider 取得資訊，並呈現收到的內容。"
+    },
+    {
+      "start": 356,
+      "end": 362,
+      "en": "This is an important separation of responsibilities.",
+      "zh": "這是很重要的職責分離。"
+    },
+    {
+      "start": 363,
+      "end": 373,
+      "en": "In our text to SQL service, let's print this prompt to log to inspect it.",
+      "zh": "在 Text-to-SQL 服務裡，把提示詞印到日誌中，方便檢查。"
+    },
+    {
+      "start": 373,
+      "end": 378,
+      "en": "Let's run the application.",
+      "zh": "啟動應用程式。"
+    },
+    {
+      "start": 378,
+      "end": 386,
+      "en": "Let's try a simple example, show departments with employee count.",
+      "zh": "來試個簡單例子：顯示各部門及員工人數。"
+    },
+    {
+      "start": 386,
+      "end": 391,
+      "en": "Let's look at the logs.",
+      "zh": "查看日誌。"
+    },
+    {
+      "start": 391,
+      "end": 397,
+      "en": "If you look at the prompt that was generated, it's effectively the same as before.",
+      "zh": "如果看一下產生的提示詞，內容實際上和先前一樣。"
+    },
+    {
+      "start": 397,
+      "end": 403,
+      "en": "Same tables, same columns and same relationships.",
+      "zh": "資料表、欄位和關聯都相同。"
+    },
+    {
+      "start": 403,
+      "end": 406,
+      "en": "The behavior doesn't change here.",
+      "zh": "這裡的行為沒有改變。"
+    },
+    {
+      "start": 406,
+      "end": 411,
+      "en": "SQL generation works exactly the same as before.",
+      "zh": "SQL 產生方式和之前完全相同。"
+    },
+    {
+      "start": 411,
+      "end": 414,
+      "en": "This lesson isn't about better SQL.",
+      "zh": "這堂課的重點並不是讓 SQL 變得更好。"
+    },
+    {
+      "start": 414,
+      "end": 420,
+      "en": "It's about correct ownership.",
+      "zh": "而是讓資訊由正確的元件負責。"
+    },
+    {
+      "start": 420,
+      "end": 423,
+      "en": "At this point, we have done one thing.",
+      "zh": "到這裡，我們完成了一件事。"
+    },
+    {
+      "start": 423,
+      "end": 429,
+      "en": "We have made schema explicit and backend owned.",
+      "zh": "我們明確定義了結構描述，並交由後端管理。"
+    },
+    {
+      "start": 429,
+      "end": 436,
+      "en": "This gives us a foundation to add meaning, rules and safety.",
+      "zh": "這讓我們有基礎可以加入意義、規則和安全性。"
+    },
+    {
+      "start": 436,
+      "end": 441,
+      "en": "Right now, the model knows what tables and columns exist.",
+      "zh": "現在模型知道有哪些資料表和欄位。"
+    },
+    {
+      "start": 441,
+      "end": 446,
+      "en": "But it still doesn't know what they mean.",
+      "zh": "但還不知道它們代表什麼。"
+    },
+    {
+      "start": 446,
+      "end": 449,
+      "en": "That's what we will fix next.",
+      "zh": "接下來就要解決這個問題。"
+    }
+  ]
+}

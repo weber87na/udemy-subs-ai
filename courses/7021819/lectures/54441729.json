@@ -1,0 +1,163 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441729",
+  "title": "Prompt Design Patterns for Text-to-SQL",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f64d91f25bb700216a73ce13c3b51e54bf084ad4ab1575226baceed580a0e693",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "At this point, our prompt has structure, meaning, and business intent.",
+      "zh": "到這裡，我們的提示詞已經有了結構、意義和商務意圖。"
+    },
+    {
+      "start": 8,
+      "end": 15.8,
+      "en": "Now the question is not what information we include, it's how we include it.",
+      "zh": "現在的問題不在於要放哪些資訊，而在於怎麼放。"
+    },
+    {
+      "start": 15.8,
+      "end": 19.559,
+      "en": "This is the prompt we are sending to the model right now.",
+      "zh": "這是我們目前送給模型的提示詞。"
+    },
+    {
+      "start": 19.559,
+      "end": 21.6,
+      "en": "Nothing here is accidental.",
+      "zh": "這裡的安排都不是偶然。"
+    },
+    {
+      "start": 21.6,
+      "end": 24.6,
+      "en": "The ordering and separation matter.",
+      "zh": "順序和區隔很重要。"
+    },
+    {
+      "start": 25.6,
+      "end": 29.6,
+      "en": "There's a consistent pattern we follow.",
+      "zh": "我們遵循一個一致的模式。"
+    },
+    {
+      "start": 29.6,
+      "end": 40.599,
+      "en": "Schema first, then relationships, then business rules, and finally the user question.",
+      "zh": "先放結構描述，再放關聯，接著是商務規則，最後才是使用者的問題。"
+    },
+    {
+      "start": 40.599,
+      "end": 44.599,
+      "en": "This ordering is intentional.",
+      "zh": "這個順序是刻意安排的。"
+    },
+    {
+      "start": 44.599,
+      "end": 48.599,
+      "en": "Language models weigh earlier context more heavily.",
+      "zh": "語言模型會對較前面的上下文賦予較高的權重。"
+    },
+    {
+      "start": 48.599,
+      "end": 54.599,
+      "en": "If you put instructions or constraints too late, they are easier to ignore.",
+      "zh": "如果把指示或限制放得太後面，就比較容易被忽略。"
+    },
+    {
+      "start": 54.599,
+      "end": 61.599,
+      "en": "If you mix schema and rules together, reasoning becomes fuzzy.",
+      "zh": "如果把結構描述和規則混在一起，推理就會變得模糊。"
+    },
+    {
+      "start": 61.599,
+      "end": 66.599,
+      "en": "Clear separation leads to clearer SQL.",
+      "zh": "清楚的區隔，有助於產生更明確的 SQL。"
+    },
+    {
+      "start": 66.599,
+      "end": 70.599,
+      "en": "Instructions should be explicit and narrow.",
+      "zh": "指示應該明確，而且範圍要窄。"
+    },
+    {
+      "start": 70.599,
+      "end": 76.599,
+      "en": "Avoid vague phrases like \"be careful\" or \"use best practices\".",
+      "zh": "避免使用「小心一點」或「遵循最佳實務」這類模糊措辭。"
+    },
+    {
+      "start": 76.599,
+      "end": 83.599,
+      "en": "Instead, tell the model exactly what shape the output should have.",
+      "zh": "應該直接告訴模型，輸出究竟該是什麼形式。"
+    },
+    {
+      "start": 83.599,
+      "end": 87.599,
+      "en": "This reduces variation.",
+      "zh": "這可以減少變異。"
+    },
+    {
+      "start": 87.599,
+      "end": 91.599,
+      "en": "Good prompt design is not about clever wording.",
+      "zh": "好的提示詞設計，靠的不是巧妙的用字。"
+    },
+    {
+      "start": 91.599,
+      "end": 99.59899999999999,
+      "en": "It's about reducing ambiguity and making intent obvious.",
+      "zh": "而是減少歧義，讓意圖一目了然。"
+    },
+    {
+      "start": 99.59899999999999,
+      "end": 105.59899999999999,
+      "en": "This is design, not prompt hacking.",
+      "zh": "這是在做設計，不是在玩提示詞技巧。"
+    },
+    {
+      "start": 105.59899999999999,
+      "end": 110.59899999999999,
+      "en": "Even with well-designed prompts, nothing is enforced.",
+      "zh": "即使提示詞設計得很好，也沒有任何強制機制。"
+    },
+    {
+      "start": 110.59899999999999,
+      "end": 115.59899999999999,
+      "en": "The backend still executes whatever SQL it receives.",
+      "zh": "後端收到什麼 SQL，仍然就會執行什麼。"
+    },
+    {
+      "start": 115.59899999999999,
+      "end": 118.59899999999999,
+      "en": "That's the limit of prompt design.",
+      "zh": "這就是提示詞設計的極限。"
+    },
+    {
+      "start": 118.59899999999999,
+      "end": 127.599,
+      "en": "At this point, we have taken prompt design as far as it can reasonably go.",
+      "zh": "到這裡，我們已經在合理範圍內，盡可能完善了提示詞設計。"
+    },
+    {
+      "start": 127.599,
+      "end": 133.6,
+      "en": "Until now, we have used static schema, hardcoded with only two tables.",
+      "zh": "目前為止，使用的都是寫死的靜態結構描述，而且只有兩個資料表。"
+    },
+    {
+      "start": 133.6,
+      "end": 140.6,
+      "en": "In the next module, we will implement dynamic schema provider that will dynamically fetch schema from database.",
+      "zh": "下一個單元，我們會實作 DynamicSchemaProvider，從資料庫動態取得結構描述。"
+    }
+  ]
+}

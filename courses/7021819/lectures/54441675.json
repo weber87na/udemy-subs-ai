@@ -1,0 +1,79 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441675",
+  "title": "Course Scope, Constraints & What’s Next",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d9acf0ff4f336cea72ef2314b29aa8cd94876ca92562235405abc61fb2f37f7c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.4,
+      "en": "We are at the end of this module.",
+      "zh": "這個單元已經接近尾聲。"
+    },
+    {
+      "start": 5.4,
+      "end": 17.28,
+      "en": "Before we move into the core Text to SQL implementation, let's pause briefly and align on where we are and what comes next.",
+      "zh": "進入 Text-to-SQL 核心實作之前，先暫停一下，釐清目前進度與後續方向。"
+    },
+    {
+      "start": 17.28,
+      "end": 21.639,
+      "en": "At this point, we have everything we need to move forward.",
+      "zh": "目前繼續往下所需的一切都已備妥。"
+    },
+    {
+      "start": 21.639,
+      "end": 33.08,
+      "en": "A running backend project, a real database, and a good understanding of the data we will be querying.",
+      "zh": "包括能執行的後端專案、真正的資料庫，以及對即將查詢之資料的充分了解。"
+    },
+    {
+      "start": 33.08,
+      "end": 37.439,
+      "en": "From here on, the course stays focused on the backend.",
+      "zh": "接下來，課程會持續聚焦於後端。"
+    },
+    {
+      "start": 37.439,
+      "end": 47.419,
+      "en": "We will look at how questions become SQL, how that SQL is controlled, and how it is executed safely.",
+      "zh": "我們會研究問題如何轉成 SQL、如何控管這些 SQL，以及如何安全地執行。"
+    },
+    {
+      "start": 47.419,
+      "end": 51,
+      "en": "This course is intentionally backend focused.",
+      "zh": "這門課刻意以後端為核心。"
+    },
+    {
+      "start": 51,
+      "end": 59.759,
+      "en": "Everything we build lives on the server side and behaves like a real production system.",
+      "zh": "所有實作都在伺服器端執行，運作方式也會貼近實際的正式環境系統。"
+    },
+    {
+      "start": 59.759,
+      "end": 65.279,
+      "en": "With the foundation in place, the next step is to build the Text to SQL flow.",
+      "zh": "基礎準備就緒後，下一步就是建立 Text-to-SQL 流程。"
+    },
+    {
+      "start": 65.279,
+      "end": 69.48,
+      "en": "That's exactly what we will do in the next module.",
+      "zh": "下個單元正要實作這部分。"
+    },
+    {
+      "start": 69.48,
+      "end": 71.239,
+      "en": "Let's move on and start building.",
+      "zh": "繼續往下，開始動手建立吧。"
+    }
+  ]
+}

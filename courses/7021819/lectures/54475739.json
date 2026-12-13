@@ -1,0 +1,151 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54475739",
+  "title": "Displaying Validation Errors in the UI",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "749a0e488fe3709e2245061fdd803c53043f7ff2e4b937a1c6856bd899c8651b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.399,
+      "en": "In the previous lesson, we saw how a simple HTML page can call our Text to SQL API and display results.",
+      "zh": "上一堂課，我們看到了簡單的 HTML 頁面如何呼叫 Text-to-SQL API 並顯示結果。"
+    },
+    {
+      "start": 9.399,
+      "end": 17.719,
+      "en": "Now, let's see something much more important, how the validation and safety layer protects",
+      "zh": "現在來看更重要的事情：驗證與安全層如何"
+    },
+    {
+      "start": 17.719,
+      "end": 22.04,
+      "en": "this UI automatically.",
+      "zh": "自動保護這個 UI。"
+    },
+    {
+      "start": 22.04,
+      "end": 28.52,
+      "en": "This is the same file we used earlier, nothing has changed.",
+      "zh": "這和之前使用的是同一個檔案，沒有任何變更。"
+    },
+    {
+      "start": 28.52,
+      "end": 34.24,
+      "en": "This section is where error messages from the backend are displayed.",
+      "zh": "這個區塊用來顯示後端傳回的錯誤訊息。"
+    },
+    {
+      "start": 34.24,
+      "end": 37.639,
+      "en": "The UI itself does nothing smart.",
+      "zh": "UI 本身沒有做任何智慧判斷。"
+    },
+    {
+      "start": 37.639,
+      "end": 41.04,
+      "en": "It simply shows whatever message the backend sends.",
+      "zh": "它只是顯示後端傳來的訊息。"
+    },
+    {
+      "start": 41.04,
+      "end": 52.68,
+      "en": "And here is the only logic, if the backend returns an error message, we simply display the message on the screen. That's it.",
+      "zh": "這裡唯一的邏輯是，如果後端回傳錯誤訊息，就直接把訊息顯示在畫面上。僅此而已。"
+    },
+    {
+      "start": 52.68,
+      "end": 57.36,
+      "en": "No validation logic in the UI at all.",
+      "zh": "UI 完全沒有驗證邏輯。"
+    },
+    {
+      "start": 57.36,
+      "end": 60.919,
+      "en": "Let's try it on the browser.",
+      "zh": "到瀏覽器試試。"
+    },
+    {
+      "start": 60.919,
+      "end": 66.199,
+      "en": "I will try something dangerous.",
+      "zh": "我會嘗試一個有危險的操作。"
+    },
+    {
+      "start": 66.199,
+      "end": 68.519,
+      "en": "Notice the error message from the backend.",
+      "zh": "注意後端傳回的錯誤訊息。"
+    },
+    {
+      "start": 68.519,
+      "end": 77.8,
+      "en": "It clearly says only select statements are allowed, and this is the query we tried.",
+      "zh": "它清楚說明只允許 SELECT 陳述式，而這裡則是我們剛才嘗試的查詢。"
+    },
+    {
+      "start": 77.8,
+      "end": 83.44,
+      "en": "Here is another example, a query that would scan too many rows.",
+      "zh": "再看一個例子，這個查詢會掃描過多資料列。"
+    },
+    {
+      "start": 83.44,
+      "end": 87.08,
+      "en": "It's missing a limit clause.",
+      "zh": "它缺少 LIMIT 子句。"
+    },
+    {
+      "start": 87.08,
+      "end": 95.03999999999999,
+      "en": "Again the backend blocks it, and the UI simply displays the message.",
+      "zh": "後端同樣會封鎖它，而 UI 只負責顯示訊息。"
+    },
+    {
+      "start": 95.03999999999999,
+      "end": 99.59899999999999,
+      "en": "Show employee passport number.",
+      "zh": "顯示員工的護照號碼。"
+    },
+    {
+      "start": 99.59899999999999,
+      "end": 104.8,
+      "en": "And here the LLM generates SQL with a column that does not exist.",
+      "zh": "這裡 LLM 產生的 SQL 使用了不存在的欄位。"
+    },
+    {
+      "start": 104.8,
+      "end": 112.559,
+      "en": "The validation engine catches it before it reaches the database.",
+      "zh": "驗證引擎會在查詢送進資料庫之前攔截下來。"
+    },
+    {
+      "start": 112.559,
+      "end": 118.919,
+      "en": "And when the query is valid, the results are shown normally as a table.",
+      "zh": "查詢有效時，結果就會正常以表格顯示。"
+    },
+    {
+      "start": 118.919,
+      "end": 122.8,
+      "en": "This is the most important takeaway from this module.",
+      "zh": "這是本單元最重要的重點。"
+    },
+    {
+      "start": 122.8,
+      "end": 128.639,
+      "en": "The UI is simple, the backend is intelligent and safe.",
+      "zh": "UI 保持簡單，由後端負責智慧判斷與安全。"
+    },
+    {
+      "start": 128.639,
+      "end": 131.75900000000001,
+      "en": "That is exactly how AI powered system should be designed.",
+      "zh": "AI 驅動的系統就應該這樣設計。"
+    }
+  ]
+}

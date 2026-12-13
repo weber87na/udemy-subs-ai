@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7021819:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7021819",
+    "slug": "text-to-sql-spring-ai",
+    "title": "Spring AI Text-to-SQL: Turning Questions into SQL with LLMs",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 32,
+    "articles": 5,
+    "cues": 1110
+  },
+  "lectures": [
+    {
+      "lectureId": "54441639",
+      "title": "What Is Text-to-SQL (Backend Perspective)",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441639.json",
+      "sha256": "fc4f6269f62e43fd71e4a7c4bed9c9e2d5342f405318b20807d181d42457462a",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "54441653",
+      "title": "Where Text-to-SQL Fits in Real Systems",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441653.json",
+      "sha256": "c06436f6b5b927a04f7890aecc2a57e064c2c0f1a5795802ed415df48b72d68f",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "54441659",
+      "title": "System Overview & Component Responsibilities",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441659.json",
+      "sha256": "d0113ff39f7b627a41a1575e47d50ecc9348231ef8215c7a7fad75142d6749dc",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "54441661",
+      "title": "Setting Up Spring Boot with Spring AI",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441661.json",
+      "sha256": "f4fbde7dab014eab2d51886bc04e637fd4a251ec57897bf86fec60ab2161b2dd",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "54441663",
+      "title": "Setting Up PostgreSQL with Docker",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441663.json",
+      "sha256": "45fc5edb51498c54c7d5594acee05b5f83910bf475472e7b4cf2a6c373e60218",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "54441667",
+      "title": "NexaCorp Use Case & Data Model Overview",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441667.json",
+      "sha256": "ea54fd1935de823789a6b040d2062ab2af28a31b3db7b3e4e82e4537f5913bba",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "54441671",
+      "title": "Loading and Exploring the Dataset",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441671.json",
+      "sha256": "089b4fd85e375ddb38796e32c792bdcf430c104ca894849adb1298d233a0c49b",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "54441675",
+      "title": "Course Scope, Constraints & What’s Next",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/54441675.json",
+      "sha256": "4a074177c47515cb9148db0c15771dbc3e2f25359e74a2fd89888c3e5933e117",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "54591755",
+      "title": "How to Use the Course Git Repository",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "54441679",
+      "title": "End-to-End Text-to-SQL Flow",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441679.json",
+      "sha256": "bf6ff6cabdb8d7a5c09ba2f6e02f73b89c7886de9d9eee8537edb0b984d8ca14",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "54441681",
+      "title": "Designing the Text-to-SQL API Contract",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441681.json",
+      "sha256": "d7e1158e20a0db7acd5961efb55deaf1796856aa47dd29a45607e54a2b6c81d1",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "54441685",
+      "title": "Core Service Responsibilities",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441685.json",
+      "sha256": "4ca10562e72f7a63903f55f8d5afeb70afdd121d3d2d02f0f4dc1775887a9054",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "54441697",
+      "title": "Calling the LLM to Generate SQL",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441697.json",
+      "sha256": "554c7696db822b74790521d1a02a167b418a27b61e74b46aa548432ba3436e95",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "54441701",
+      "title": "Executing Generated SQL",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441701.json",
+      "sha256": "a335edfd7c9018107436bd4d4ed744d189ae9315ef2d00ada8f698e6cd21aeb9",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "54441705",
+      "title": "Failure Modes in Naive Text-to-SQL Systems",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441705.json",
+      "sha256": "4a1b0d6cc99b8f946d9e3c77d9c4d910e3813ea0f1cf0e69d5882ece1c9fc82b",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "54441707",
+      "title": "Module Summary & Architecture Freeze",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/54441707.json",
+      "sha256": "9a9f18de6932bb21b3e9c28e423f3ffecb7fd222b39691fedffc4ab501df3262",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "54591807",
+      "title": "Questions You Can Try with the NexaCorp Dataset",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "54441711",
+      "title": "Why Naive Prompts Fail in Text-to-SQL",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/54441711.json",
+      "sha256": "d62a8e93c06fc13610cb1337b3d32c62fa3d03cdf1558e783b80e2948a46c21d",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "54441717",
+      "title": "Representing Database Schema in Prompts",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/54441717.json",
+      "sha256": "11a527bd91f230c65a5ccd28a6428ed1979d62617efc1f334cb2598ca4f73c64",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "54441721",
+      "title": "Adding Table and Column Descriptions",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/54441721.json",
+      "sha256": "40cf27f74dc832bb78a75388451e5a2baea397be00642753f9306d9394832900",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "54441725",
+      "title": "Encoding Business Rules in Prompts",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/54441725.json",
+      "sha256": "466590423b7fb30815fcaba0fde903ea4cfa7c7c2b548df4b65032f16d52319d",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "54441729",
+      "title": "Prompt Design Patterns for Text-to-SQL",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/54441729.json",
+      "sha256": "02788dd1b08983f755ea3f7cc744468880915755b1a42d72aade2f0a763a205e",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "54452919",
+      "title": "Why Static Schema Is Not Enough",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54452919.json",
+      "sha256": "d962eb5b6f07faf85fb558f7efe3d4ab049da05e5fe61a6ca53d3ee0dd6d2920",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "54452921",
+      "title": "Dynamic Schema Discovery from PostgreSQL",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54452921.json",
+      "sha256": "18cc078bfefcb7f535fa219e790a78539868b2b0fd7ed23b219b8c45bf4285ba",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "54452923",
+      "title": "Enriching Schema with Descriptions",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54452923.json",
+      "sha256": "b215c9e70bee34a057740bcb35de110f00b53eb5e3f30bbf632041d4c2383099",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "54591689",
+      "title": "SQL Queries Used for Dynamic Schema Discovery (PostgreSQL)",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "54452927",
+      "title": "Caching and Stability of Dynamic Schema",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54452927.json",
+      "sha256": "ec5e1a857b8f5ff23ee87259f2188abfcbb6e75045a29044f4b66a08ed36ee51",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "54452929",
+      "title": "Dynamic Schema End-to-End Verification",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/54452929.json",
+      "sha256": "c173987d08e9bf291ea6aab1f9b5686fcc5c49d13c95f85256ed634e50650cc3",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "54473213",
+      "title": "Why SQL Validation Is Mandatory",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54473213.json",
+      "sha256": "9fc9da73eecaf8ee893240d87d50dc60d4eaa7cbec5da8130544731acae37f49",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "54473219",
+      "title": "Building the SQL Validator Using AST Parsing",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54473219.json",
+      "sha256": "f2aef6df048ee953e0dbcdd780da9b14e9cfdfe952372c14d80eb79da37c9cfb",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "54609425",
+      "title": "Understanding the SqlAstUtils Helper Used for SQL Validation",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "54473227",
+      "title": "Validating Tables and Columns with Dynamic Schema",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54473227.json",
+      "sha256": "d89251179adbc9559382a26ec8d2af5a7af5c8c9f481872fd733ba02ef1ef680",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "54473235",
+      "title": "LIMIT Enforcement and Execution Gating",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54473235.json",
+      "sha256": "4993746bd961060260934430049054aa9b460cee490487f1c9dd87e98a7c7920",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "54591829",
+      "title": "SQL Validation Rules Enforced by the Backend",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "54473243",
+      "title": "What the Backend Now Guarantees",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/54473243.json",
+      "sha256": "6629afc79dfb58b5949f02852b85af79f6da91213b269f89c4396e35a37d75c0",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "54475735",
+      "title": "Calling the Text-to-SQL API from an HTML Page",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/54475735.json",
+      "sha256": "9b6faf3d2b4ec3bf7b5dbad77d405d62cd1a0c5e352a7fa126c8278cf7194b89",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "54475739",
+      "title": "Displaying Validation Errors in the UI",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/54475739.json",
+      "sha256": "4bb1053a804d2279f992da27e46f26559516b7240a23e56f562b5eddd100d7ab",
+      "cueCount": 23
+    }
+  ]
+}

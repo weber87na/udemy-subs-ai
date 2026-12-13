@@ -1,0 +1,247 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54452927",
+  "title": "Caching and Stability of Dynamic Schema",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bfa7820f4a59448153a550b96525002a5ff8b1a25e6d577771e91bd08fc9a2c3",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.56,
+      "en": "At this point in the course, our system can dynamically discover schema, load descriptions and generate SQL across many tables.",
+      "zh": "課程進行到這裡，系統已經能動態探索結構描述、載入說明，並針對多個資料表產生 SQL。"
+    },
+    {
+      "start": 11.56,
+      "end": 14.72,
+      "en": "Functionally, it works.",
+      "zh": "功能上已經可以運作。"
+    },
+    {
+      "start": 14.72,
+      "end": 21.28,
+      "en": "But from a backend perspective, it's not ready for production yet.",
+      "zh": "但從後端角度來看，還沒準備好上正式環境。"
+    },
+    {
+      "start": 21.28,
+      "end": 28.68,
+      "en": "Right now, every API request rebuilds the entire schema by querying PostgreSQL metadata.",
+      "zh": "目前每次 API 請求都會查詢 PostgreSQL 中繼資料，重新建立完整結構描述。"
+    },
+    {
+      "start": 28.68,
+      "end": 38.56,
+      "en": "That means table discovery, column discovery, description loading every single time.",
+      "zh": "也就是每次都要探索資料表、探索欄位，以及載入說明。"
+    },
+    {
+      "start": 38.56,
+      "end": 46.68,
+      "en": "This is correct behavior, but it's not correct runtime behavior.",
+      "zh": "功能行為雖然正確，執行時的處理方式卻不合適。"
+    },
+    {
+      "start": 46.68,
+      "end": 50.04,
+      "en": "This is the core insight behind this lesson.",
+      "zh": "這就是本堂課的核心觀念。"
+    },
+    {
+      "start": 50.04,
+      "end": 52.319,
+      "en": "Schema is infrastructure.",
+      "zh": "結構描述屬於基礎設施。"
+    },
+    {
+      "start": 52.319,
+      "end": 57.36,
+      "en": "It changes rarely and when it does, it's intentional.",
+      "zh": "它很少改變，而且變更通常是刻意進行的。"
+    },
+    {
+      "start": 57.36,
+      "end": 63.799,
+      "en": "Queries on the other hand happens constantly.",
+      "zh": "查詢則恰好相反，會不斷發生。"
+    },
+    {
+      "start": 63.799,
+      "end": 71.68,
+      "en": "So instead of changing how schema is discovered, we change when it's discovered.",
+      "zh": "因此我們不改變探索結構描述的方式，而是改變探索的時機。"
+    },
+    {
+      "start": 71.68,
+      "end": 78.76,
+      "en": "We will load it once at application startup and then we reuse it.",
+      "zh": "在應用程式啟動時載入一次，之後重複使用。"
+    },
+    {
+      "start": 78.76,
+      "end": 85.319,
+      "en": "Let's create a new implementation of schema provider.",
+      "zh": "建立 SchemaProvider 的新實作。"
+    },
+    {
+      "start": 85.319,
+      "end": 93.75999999999999,
+      "en": "We will call it as CachedSchemaProvider.",
+      "zh": "叫做 CachedSchemaProvider。"
+    },
+    {
+      "start": 93.75999999999999,
+      "end": 96.68,
+      "en": "This implements schema provider.",
+      "zh": "它會實作 SchemaProvider。"
+    },
+    {
+      "start": 96.68,
+      "end": 103.319,
+      "en": "Let's add the methods.",
+      "zh": "加入這些方法。"
+    },
+    {
+      "start": 103.319,
+      "end": 107.199,
+      "en": "This provider depends on the dynamic schema provider.",
+      "zh": "這個提供者會依賴 DynamicSchemaProvider。"
+    },
+    {
+      "start": 107.199,
+      "end": 118.87899999999999,
+      "en": "So let's inject it.",
+      "zh": "所以把它注入進來。"
+    },
+    {
+      "start": 118.87899999999999,
+      "end": 127.559,
+      "en": "Let's make sure we are injecting the right one.",
+      "zh": "確認注入的是正確的那一個。"
+    },
+    {
+      "start": 127.559,
+      "end": 136.279,
+      "en": "In the constructor, we will load the schema.",
+      "zh": "在建構子裡載入結構描述。"
+    },
+    {
+      "start": 136.279,
+      "end": 147.679,
+      "en": "We load the tables first, then relationships and the business rules.",
+      "zh": "先載入資料表，接著是關聯和商務規則。"
+    },
+    {
+      "start": 147.679,
+      "end": 152.32,
+      "en": "Notice that we are not modifying the dynamic provider.",
+      "zh": "注意，我們沒有修改 DynamicSchemaProvider。"
+    },
+    {
+      "start": 152.32,
+      "end": 156.8,
+      "en": "It still does one thing, load schema from the database.",
+      "zh": "它仍然只負責一件事：從資料庫載入結構描述。"
+    },
+    {
+      "start": 156.8,
+      "end": 162.279,
+      "en": "We are simply wrapping it in the CachedSchemaProvider.",
+      "zh": "我們只是用 CachedSchemaProvider 包裝它。"
+    },
+    {
+      "start": 162.279,
+      "end": 167.639,
+      "en": "The constructor loads tables, relationships and business rules once.",
+      "zh": "建構子只會載入一次資料表、關聯和商務規則。"
+    },
+    {
+      "start": 167.639,
+      "end": 174.399,
+      "en": "After that, every request just reads from the memory.",
+      "zh": "之後每個請求都只從記憶體讀取。"
+    },
+    {
+      "start": 174.399,
+      "end": 192.039,
+      "en": "In the get tables, we just return the tables.",
+      "zh": "在 getTables 裡，直接傳回資料表。"
+    },
+    {
+      "start": 192.039,
+      "end": 203.8,
+      "en": "Now in the prompt builder, instead of using dynamic schema provider, we will be using CachedSchemaProvider.",
+      "zh": "現在提示詞建構器不再使用 DynamicSchemaProvider，而是使用 CachedSchemaProvider。"
+    },
+    {
+      "start": 203.8,
+      "end": 208.399,
+      "en": "This is where the lifecycle matters.",
+      "zh": "這裡就能看出生命週期的重要性。"
+    },
+    {
+      "start": 208.399,
+      "end": 215.199,
+      "en": "Because this bean is created at startup, schema loading happens exactly once.",
+      "zh": "由於這個 Bean 會在啟動時建立，所以結構描述只會載入一次。"
+    },
+    {
+      "start": 215.199,
+      "end": 223.52,
+      "en": "If schema loading fails, the application fails fast, which is exactly what we want.",
+      "zh": "如果結構描述載入失敗，應用程式就會立即失敗，這正是我們要的效果。"
+    },
+    {
+      "start": 223.52,
+      "end": 233.119,
+      "en": "Let's run the application and verify.",
+      "zh": "啟動應用程式並驗證。"
+    },
+    {
+      "start": 233.119,
+      "end": 236.639,
+      "en": "We can now hit the text to sql endpoint repeatedly.",
+      "zh": "現在可以反覆呼叫 Text-to-SQL 端點。"
+    },
+    {
+      "start": 236.639,
+      "end": 244.039,
+      "en": "The behavior is identical to the previous lesson, but there are no repeated metadata queries.",
+      "zh": "行為和上一堂課相同，但不再重複查詢中繼資料。"
+    },
+    {
+      "start": 244.039,
+      "end": 248.639,
+      "en": "In real systems, schema refresh is explicit.",
+      "zh": "在實際系統中，結構描述的更新應該是明確觸發的。"
+    },
+    {
+      "start": 248.639,
+      "end": 257.2,
+      "en": "Automatically refreshing schema at runtime introduces unpredictability, especially when safety rules depend on it.",
+      "zh": "在執行時自動更新結構描述，會帶來不可預期性，尤其當安全規則依賴它時。"
+    },
+    {
+      "start": 257.2,
+      "end": 261.72,
+      "en": "This lesson is a hard requirement for what comes next.",
+      "zh": "這堂課的做法，是後續內容不可或缺的前提。"
+    },
+    {
+      "start": 261.72,
+      "end": 270.92,
+      "en": "SQL safety and validation only make sense when schema is stable, predictable and cheap to access.",
+      "zh": "只有當結構描述穩定、可預期，而且存取成本低時，SQL 安全性與驗證才有意義。"
+    },
+    {
+      "start": 270.92,
+      "end": 282.64,
+      "en": "With dynamic, meaningful and cached schema in place, we can now confidently validate it against the real world use cases, before moving into safety and enforcement.",
+      "zh": "現在已經有了動態、有意義且經過快取的結構描述，可以先用實際使用案例來驗證，再進入安全性和強制執行機制。"
+    }
+  ]
+}

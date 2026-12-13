@@ -1,0 +1,193 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441711",
+  "title": "Why Naive Prompts Fail in Text-to-SQL",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b18fbaf1ff83cd6d5a5f3e89818a445fdea42ceccffca8fd5f0e393489c1ce6e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.639,
+      "en": "So far, our text-to-SQL pipeline works.",
+      "zh": "目前為止，我們的 Text-to-SQL 管線已經可以運作。"
+    },
+    {
+      "start": 5.639,
+      "end": 12.279,
+      "en": "You give it a question, it generates SQL, executes it, and returns results.",
+      "zh": "你提出問題，它就會產生 SQL、執行查詢，並傳回結果。"
+    },
+    {
+      "start": 12.279,
+      "end": 18.84,
+      "en": "Now let's slow down and look at how reliable this actually is.",
+      "zh": "現在我們放慢腳步，看看它實際上有多可靠。"
+    },
+    {
+      "start": 18.84,
+      "end": 21.2,
+      "en": "This is the prompt we are using right now.",
+      "zh": "這就是我們目前使用的提示詞。"
+    },
+    {
+      "start": 21.799,
+      "end": 32.319,
+      "en": "We mention the tables, the relationships, and ask the model to generate SQL.",
+      "zh": "我們提到資料表、彼此的關聯，並要求模型產生 SQL。"
+    },
+    {
+      "start": 32.319,
+      "end": 41.84,
+      "en": "Let's see how this behaves with a few real questions.",
+      "zh": "接下來用幾個實際問題，看看它的表現。"
+    },
+    {
+      "start": 41.84,
+      "end": 45.52,
+      "en": "Take for example this employees table.",
+      "zh": "以這個 employees 資料表為例。"
+    },
+    {
+      "start": 45.52,
+      "end": 47.84,
+      "en": "There is a status column here.",
+      "zh": "這裡有一個 status 欄位。"
+    },
+    {
+      "start": 47.84,
+      "end": 56.68,
+      "en": "In our data, values are things like active or exited.",
+      "zh": "在我們的資料中，欄位值是 active 或 exited 之類的內容。"
+    },
+    {
+      "start": 56.68,
+      "end": 59.799,
+      "en": "That information lives in the database.",
+      "zh": "這些資訊存在資料庫裡。"
+    },
+    {
+      "start": 59.799,
+      "end": 66.12,
+      "en": "But the model doesn't know it.",
+      "zh": "但模型並不知道。"
+    },
+    {
+      "start": 66.12,
+      "end": 69.12,
+      "en": "Let's try out a few examples.",
+      "zh": "我們來試幾個例子。"
+    },
+    {
+      "start": 69.12,
+      "end": 72.559,
+      "en": "Show all employees who are on leave.",
+      "zh": "顯示所有正在休假的員工。"
+    },
+    {
+      "start": 72.559,
+      "end": 79.739,
+      "en": "This question sounds reasonable, but on leave isn't a value we actually store.",
+      "zh": "這個問題聽起來合理，但 on leave 並不是我們實際儲存的值。"
+    },
+    {
+      "start": 79.739,
+      "end": 87.4,
+      "en": "The SQL looks fine, correct table and the correct column, but it filters on a value",
+      "zh": "SQL 看起來沒問題，資料表和欄位都正確，但它篩選的值"
+    },
+    {
+      "start": 87.4,
+      "end": 91.959,
+      "en": "that will never match anything.",
+      "zh": "永遠不會符合任何資料。"
+    },
+    {
+      "start": 91.959,
+      "end": 93.63900000000001,
+      "en": "Let's try another.",
+      "zh": "再試另一個。"
+    },
+    {
+      "start": 93.63900000000001,
+      "end": 99.47999999999999,
+      "en": "List inactive departments.",
+      "zh": "列出非活躍的部門。"
+    },
+    {
+      "start": 99.47999999999999,
+      "end": 107.75999999999999,
+      "en": "There is no status column on departments, so the question itself is ambiguous.",
+      "zh": "departments 並沒有 status 欄位，所以這個問題本身就不明確。"
+    },
+    {
+      "start": 107.75999999999999,
+      "end": 117,
+      "en": "The model still generates SQL, it has to invent an interpretation.",
+      "zh": "模型仍然會產生 SQL，因此必須自行編造一種解釋。"
+    },
+    {
+      "start": 117,
+      "end": 123.599,
+      "en": "This sounds valid, but low isn't defined anywhere.",
+      "zh": "這聽起來合理，但 low 並沒有在任何地方定義。"
+    },
+    {
+      "start": 123.599,
+      "end": 131.24,
+      "en": "The SQL runs, but the logic is arbitrary.",
+      "zh": "SQL 能執行，邏輯卻是任意決定的。"
+    },
+    {
+      "start": 131.24,
+      "end": 136.24,
+      "en": "Across all these examples, the pattern is the same.",
+      "zh": "這些例子都有相同的模式。"
+    },
+    {
+      "start": 136.24,
+      "end": 143.96,
+      "en": "When context is missing, the model fills in the gaps, confidently.",
+      "zh": "當缺少上下文時，模型就會自信地把空白補上。"
+    },
+    {
+      "start": 143.96,
+      "end": 145.839,
+      "en": "This isn't a bug.",
+      "zh": "這並不是程式錯誤。"
+    },
+    {
+      "start": 145.839,
+      "end": 151.279,
+      "en": "This is exactly how language models work.",
+      "zh": "語言模型本來就是這樣運作的。"
+    },
+    {
+      "start": 151.279,
+      "end": 158.47899999999998,
+      "en": "If we want better SQL, we need to give the model better context.",
+      "zh": "如果希望 SQL 更好，就必須提供模型更好的上下文。"
+    },
+    {
+      "start": 158.47899999999998,
+      "end": 162.44,
+      "en": "The first step is making the database schema explicit.",
+      "zh": "第一步是明確呈現資料庫的結構描述。"
+    },
+    {
+      "start": 162.44,
+      "end": 167.039,
+      "en": "Not just mentioned, but structured.",
+      "zh": "不只是提到它，而是把它結構化。"
+    },
+    {
+      "start": 167.039,
+      "end": 168.72,
+      "en": "That's what we'll start doing next.",
+      "zh": "接下來我們就從這裡開始。"
+    }
+  ]
+}

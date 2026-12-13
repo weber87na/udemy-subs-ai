@@ -1,0 +1,67 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54473243",
+  "title": "What the Backend Now Guarantees",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5bf2af4d3b3699b5b50778cee02d31140a3ce3f7c44b89ecb7c176558f7294df",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.84,
+      "en": "At this point, this is the final flow of our Text to SQL system.",
+      "zh": "到了這個階段，這就是我們 Text-to-SQL 系統的最終流程。"
+    },
+    {
+      "start": 6.84,
+      "end": 17.92,
+      "en": "The LLM generates SQL, the backend validates that SQL, and only then it reaches the database.",
+      "zh": "LLM 產生 SQL，後端驗證 SQL，通過後才送進資料庫。"
+    },
+    {
+      "start": 17.92,
+      "end": 23.92,
+      "en": "Before any SQL is executed, the validator performs all of these checks.",
+      "zh": "任何 SQL 執行之前，驗證器都會進行這些檢查。"
+    },
+    {
+      "start": 23.92,
+      "end": 32.119,
+      "en": "If any of these rules fail, the query never reaches the database.",
+      "zh": "只要有任何一條規則未通過，查詢就不會送進資料庫。"
+    },
+    {
+      "start": 32.119,
+      "end": 41.84,
+      "en": "The LLM can generate any SQL it wants, but the backend is now in complete control of what is allowed to run.",
+      "zh": "LLM 可以產生任何 SQL，但現在由後端完全掌控哪些內容能夠執行。"
+    },
+    {
+      "start": 41.84,
+      "end": 52.119,
+      "en": "Unsafe SQL, hallucinated schema, and unbounded queries simply cannot execute.",
+      "zh": "不安全的 SQL、憑空捏造的結構描述，以及沒有範圍限制的查詢，都無法執行。"
+    },
+    {
+      "start": 52.119,
+      "end": 58.24,
+      "en": "This is the key idea behind making Text to SQL safe in a real backend system.",
+      "zh": "這就是讓 Text-to-SQL 在實際後端系統中安全運作的關鍵觀念。"
+    },
+    {
+      "start": 58.24,
+      "end": 61.599,
+      "en": "You never trust the LLM output directly.",
+      "zh": "絕對不要直接信任 LLM 的輸出。"
+    },
+    {
+      "start": 61.599,
+      "end": 66.4,
+      "en": "You validate it, enforce rules, and let the backend remain the authority.",
+      "zh": "必須先驗證、強制執行規則，並讓後端保有最終決定權。"
+    }
+  ]
+}

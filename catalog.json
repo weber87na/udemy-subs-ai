@@ -171,6 +171,23 @@
         "sha256": "7bb88c2bf3462c84f1db4e44143e08dd2e658411c62378c920c1cf04519c1e14",
         "bytes": 301948
       }
+    },
+    {
+      "courseId": "7021819",
+      "slug": "text-to-sql-spring-ai",
+      "title": "Spring AI Text-to-SQL: Turning Questions into SQL with LLMs",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 32,
+        "articles": 5,
+        "cues": 1110
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-7021819-v1.0.0/course-7021819-zh-Hant-v1.0.0.zip",
+        "sha256": "5f7fb636e3f3d10827fac3343a9a90a41566379ad02239a44ed6835d0b99e2f4",
+        "bytes": 94019
+      }
     }
   ]
 }

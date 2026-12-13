@@ -1,0 +1,157 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54473213",
+  "title": "Why SQL Validation Is Mandatory",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b253de146235ad0896dd9951af1e117e7e9f7396c833e08239750d5715298eed",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.899,
+      "en": "Up to this point in the course, we have built a very powerful Text-to-SQL system.",
+      "zh": "到目前為止，我們已在這門課中打造出相當強大的 Text-to-SQL 系統。"
+    },
+    {
+      "start": 8.899,
+      "end": 18.559,
+      "en": "The LLM understands our schema, it generates correct SQL, and we are executing those queries directly on the database.",
+      "zh": "LLM 能理解我們的結構描述、產生正確的 SQL，而我們會直接在資料庫上執行這些查詢。"
+    },
+    {
+      "start": 18.559,
+      "end": 25.639,
+      "en": "At this stage, the system feels complete and very solid.",
+      "zh": "這個階段的系統感覺已經很完整，也相當穩固。"
+    },
+    {
+      "start": 25.639,
+      "end": 32.439,
+      "en": "But if you look carefully at this flow, there is something very important missing.",
+      "zh": "但仔細看這個流程，會發現還少了一個非常重要的環節。"
+    },
+    {
+      "start": 32.439,
+      "end": 38.88,
+      "en": "There is no step where we check whether the SQL is safe before sending it to the database.",
+      "zh": "在把 SQL 送進資料庫之前，沒有任何步驟檢查它是否安全。"
+    },
+    {
+      "start": 38.88,
+      "end": 45.959,
+      "en": "Whatever SQL the LLM returns, we execute it directly.",
+      "zh": "不管 LLM 回傳什麼 SQL，我們都直接執行。"
+    },
+    {
+      "start": 45.959,
+      "end": 49.779,
+      "en": "So far, we focused heavily on accuracy.",
+      "zh": "到目前為止，我們把很多心力放在準確度上。"
+    },
+    {
+      "start": 49.779,
+      "end": 60.259,
+      "en": "We improved prompts, we made the system schema aware, we added table and column descriptions, we moved to dynamic schema discovery.",
+      "zh": "我們改善了提示詞、讓系統掌握結構描述、加入資料表與欄位說明，並改用動態結構描述探索。"
+    },
+    {
+      "start": 60.259,
+      "end": 64.099,
+      "en": "All of this improves how correct the SQL looks.",
+      "zh": "這些做法都能讓 SQL 看起來更正確。"
+    },
+    {
+      "start": 64.099,
+      "end": 71.9,
+      "en": "But none of this makes the SQL safe to execute.",
+      "zh": "但這些做法都無法確保 SQL 可以安全執行。"
+    },
+    {
+      "start": 71.9,
+      "end": 75.9,
+      "en": "Even now, the LLM can generate DELETE statements.",
+      "zh": "即使到了現在，LLM 還是可能產生 DELETE 陳述式。"
+    },
+    {
+      "start": 75.9,
+      "end": 78.58,
+      "en": "It can generate UPDATE statements.",
+      "zh": "它可能產生 UPDATE 陳述式。"
+    },
+    {
+      "start": 78.58,
+      "end": 81.94,
+      "en": "It can forget to add LIMIT clause.",
+      "zh": "它可能忘記加上 LIMIT 子句。"
+    },
+    {
+      "start": 81.94,
+      "end": 85.9,
+      "en": "It can reference the wrong tables or columns.",
+      "zh": "它可能參照錯誤的資料表或欄位。"
+    },
+    {
+      "start": 85.9,
+      "end": 93.5,
+      "en": "And our backend will happily execute all of it.",
+      "zh": "而我們的後端會照單全收，全部執行。"
+    },
+    {
+      "start": 93.5,
+      "end": 98.58,
+      "en": "If you look at our architecture, you will notice a clear gap.",
+      "zh": "看看我們的架構，就會發現一個明顯的缺口。"
+    },
+    {
+      "start": 98.58,
+      "end": 107.86,
+      "en": "There is no layer where the backend decides this SQL is safe or this SQL must be rejected.",
+      "zh": "目前沒有一層由後端來判斷，這段 SQL 是安全的，還是必須拒絕。"
+    },
+    {
+      "start": 107.86,
+      "end": 114.66,
+      "en": "That layer simply does not exist yet.",
+      "zh": "這一層目前根本還不存在。"
+    },
+    {
+      "start": 114.66,
+      "end": 118.47999999999999,
+      "en": "This module introduces this missing layer.",
+      "zh": "這個單元就要加入缺少的這一層。"
+    },
+    {
+      "start": 118.47999999999999,
+      "end": 124.76,
+      "en": "From this point forward, the LLM output will no longer be trusted blindly.",
+      "zh": "從現在開始，我們不會再盲目信任 LLM 的輸出。"
+    },
+    {
+      "start": 124.76,
+      "end": 133.619,
+      "en": "The backend will inspect the SQL and decide whether it is safe to run.",
+      "zh": "後端會檢查 SQL，決定能否安全執行。"
+    },
+    {
+      "start": 133.619,
+      "end": 139.139,
+      "en": "In the next lesson, we will build a real SQL validator in the backend.",
+      "zh": "下一堂課，我們會在後端建立真正的 SQL 驗證器。"
+    },
+    {
+      "start": 139.139,
+      "end": 150.619,
+      "en": "Not using regex, not relying on prompts, but using proper SQL parsing, the same approach used in real production systems.",
+      "zh": "不用正規表示式，也不依賴提示詞，而是使用正式的 SQL 剖析，採用實際正式環境系統所使用的做法。"
+    },
+    {
+      "start": 150.619,
+      "end": 153.779,
+      "en": "This is where our Test to SQL system becomes production credible.",
+      "zh": "從這裡開始，我們的 Text-to-SQL 系統才真正具備投入正式環境的可信度。"
+    }
+  ]
+}

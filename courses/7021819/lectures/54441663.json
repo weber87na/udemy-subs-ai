@@ -1,0 +1,91 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441663",
+  "title": "Setting Up PostgreSQL with Docker",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9ea9dd816beee25996c7ceb59853caff9f2d031e59f9c62333a462a14af5888f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.8,
+      "en": "In this lesson, we will set up PostgreSQL locally using Docker.",
+      "zh": "這堂課會使用 Docker，在本機建立 PostgreSQL。"
+    },
+    {
+      "start": 6.8,
+      "end": 19.36,
+      "en": "The goal is to have a real database running that our Spring Boot application can connect to.",
+      "zh": "目標是讓真正的資料庫執行起來，供 Spring Boot 應用程式連線。"
+    },
+    {
+      "start": 19.36,
+      "end": 24.079,
+      "en": "This docker command will start the PostgreSQL container.",
+      "zh": "這個 docker 命令會啟動 PostgreSQL 容器。"
+    },
+    {
+      "start": 24.079,
+      "end": 32.2,
+      "en": "We are giving a name to the container, using the port 5432 and setting user name and password for the database. Let's run this.",
+      "zh": "我們指定容器名稱、使用 5432 連接埠，並設定資料庫的使用者名稱與密碼。來執行看看。"
+    },
+    {
+      "start": 32.2,
+      "end": 48.24,
+      "en": "Let's verify if the PostgreSQL container is running, docker ps, PostgreSQL is up and running",
+      "zh": "用 docker ps 確認 PostgreSQL 容器是否正在執行。PostgreSQL 已順利啟動，"
+    },
+    {
+      "start": 48.24,
+      "end": 57.319,
+      "en": "and we can configure this in our Spring Boot application.",
+      "zh": "接著就能在 Spring Boot 應用程式中設定它。"
+    },
+    {
+      "start": 57.319,
+      "end": 64.839,
+      "en": "In our application properties, we will first set the database driver, then the data source",
+      "zh": "在 application properties 中，先設定資料庫驅動程式，再設定資料來源的"
+    },
+    {
+      "start": 64.839,
+      "end": 73.199,
+      "en": "URL and user name and password.",
+      "zh": "URL、使用者名稱與密碼。"
+    },
+    {
+      "start": 73.199,
+      "end": 85.239,
+      "en": "Let's now try to start the application.",
+      "zh": "現在嘗試啟動應用程式。"
+    },
+    {
+      "start": 85.239,
+      "end": 92.44,
+      "en": "The application starts successfully, which means the database connection is working.",
+      "zh": "應用程式啟動成功，代表資料庫連線正常。"
+    },
+    {
+      "start": 92.44,
+      "end": 98.559,
+      "en": "At this point, PostgreSQL is running and the backend can talk to it.",
+      "zh": "此時 PostgreSQL 已經啟動，後端也能與它通訊。"
+    },
+    {
+      "start": 98.559,
+      "end": 103.839,
+      "en": "Now the database is running, the next step is to understand the data we will be working with.",
+      "zh": "資料庫啟動後，下一步就是了解我們要使用的資料。"
+    },
+    {
+      "start": 103.839,
+      "end": 106.75999999999999,
+      "en": "That's what we will cover in the next lesson.",
+      "zh": "下一堂課會說明這部分。"
+    }
+  ]
+}

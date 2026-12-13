@@ -1,0 +1,325 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54452923",
+  "title": "Enriching Schema with Descriptions",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b92695624904f13fe4d72b5124200832e52f4884d78b7b45bfa14a69e24ef6e3",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.099,
+      "en": "In the previous lesson, we removed the biggest limitation in our system, static schema.",
+      "zh": "上一堂課，我們移除了系統最大的限制，也就是靜態結構描述。"
+    },
+    {
+      "start": 7.099,
+      "end": 14.319,
+      "en": "The backend now discovers tables and relationships dynamically from PostgreSQL.",
+      "zh": "後端現在可以從 PostgreSQL 動態探索資料表和關聯。"
+    },
+    {
+      "start": 14.319,
+      "end": 17,
+      "en": "But structure alone is not enough.",
+      "zh": "但只有結構還不夠。"
+    },
+    {
+      "start": 17,
+      "end": 26.239,
+      "en": "The system knows what exists, but it doesn't yet understand what it means.",
+      "zh": "系統知道有哪些東西，卻還不理解它們的意義。"
+    },
+    {
+      "start": 26.239,
+      "end": 31.84,
+      "en": "In real systems, meaning should not live inside Java code or prompts.",
+      "zh": "在實際系統中，意義不應該放在 Java 程式碼或提示詞裡。"
+    },
+    {
+      "start": 31.84,
+      "end": 34.799,
+      "en": "It should live with the database schema itself.",
+      "zh": "而應該和資料庫結構描述本身放在一起。"
+    },
+    {
+      "start": 34.799,
+      "end": 40.759,
+      "en": "PostgreSQL gives us a native way to do this, using comments.",
+      "zh": "PostgreSQL 提供了原生的做法，也就是使用註解。"
+    },
+    {
+      "start": 40.759,
+      "end": 49.319,
+      "en": "Here, we are adding descriptions to a few key tables and columns.",
+      "zh": "這裡替幾個重要的資料表和欄位加入說明。"
+    },
+    {
+      "start": 49.319,
+      "end": 57.599,
+      "en": "I will share this file as a resource that you can directly use.",
+      "zh": "我會把這個檔案放在課程資源，讓你可以直接使用。"
+    },
+    {
+      "start": 57.599,
+      "end": 62.72,
+      "en": "Let's run this to load the descriptions.",
+      "zh": "執行它，載入這些說明。"
+    },
+    {
+      "start": 62.72,
+      "end": 65.8,
+      "en": "Notice that we are not documenting everything.",
+      "zh": "注意，我們並沒有替所有東西撰寫說明。"
+    },
+    {
+      "start": 65.8,
+      "end": 71.36,
+      "en": "Just the parts that matter for understanding intent.",
+      "zh": "只記錄那些對理解意圖有幫助的部分。"
+    },
+    {
+      "start": 71.36,
+      "end": 73.319,
+      "en": "This is not AI specific.",
+      "zh": "這並不是 AI 專用的做法。"
+    },
+    {
+      "start": 73.319,
+      "end": 79.239,
+      "en": "This is good database design that AI can now benefit from.",
+      "zh": "這是良好的資料庫設計，現在 AI 也能從中受益。"
+    },
+    {
+      "start": 79.239,
+      "end": 84.199,
+      "en": "Once these comments are applied, they become part of the database metadata.",
+      "zh": "套用這些註解後，它們就會成為資料庫中繼資料的一部分。"
+    },
+    {
+      "start": 84.199,
+      "end": 91.599,
+      "en": "The backend can read them just like any other schema information.",
+      "zh": "後端可以像讀取其他結構描述資訊一樣讀取它們。"
+    },
+    {
+      "start": 91.599,
+      "end": 98.8,
+      "en": "In our Dynamics Schema Provider, we will load the column descriptions along with the columns.",
+      "zh": "在 DynamicSchemaProvider 裡，我們會載入欄位時一併載入欄位說明。"
+    },
+    {
+      "start": 98.8,
+      "end": 102.36,
+      "en": "Let's implement that.",
+      "zh": "來實作它。"
+    },
+    {
+      "start": 102.36,
+      "end": 105.12,
+      "en": "Let's get the descriptions for the columns.",
+      "zh": "取得欄位的說明。"
+    },
+    {
+      "start": 105.12,
+      "end": 111.08,
+      "en": "Let's write this method.",
+      "zh": "撰寫這個方法。"
+    },
+    {
+      "start": 111.08,
+      "end": 117.68,
+      "en": "This is the query to load the column descriptions.",
+      "zh": "這是載入欄位說明的查詢。"
+    },
+    {
+      "start": 117.68,
+      "end": 128.199,
+      "en": "This method will return the map, the key will be tableName underscore columnName followed by the comments.",
+      "zh": "這個方法會傳回 Map，鍵是 tableName 加上底線和 columnName，對應的值則是註解。"
+    },
+    {
+      "start": 128.199,
+      "end": 129.72,
+      "en": "Let's quickly implement this.",
+      "zh": "快速實作一下。"
+    },
+    {
+      "start": 130.72,
+      "end": 138.75900000000001,
+      "en": "We are fetching tableName and appending underscore columnName, then the description.",
+      "zh": "我們取得 tableName，接上底線和 columnName，再取得說明。"
+    },
+    {
+      "start": 138.75900000000001,
+      "end": 143.559,
+      "en": "Once you have descriptions, we can apply them to this field.",
+      "zh": "取得說明之後，就可以套用到這個欄位。"
+    },
+    {
+      "start": 143.559,
+      "end": 153.07999999999998,
+      "en": "We're getting from the map, the key would be tableName appended by columnName. Let's do that.",
+      "zh": "從 Map 取得資料，鍵是由 tableName 接上 columnName 組成的。我們來做。"
+    },
+    {
+      "start": 153.07999999999998,
+      "end": 158.75900000000001,
+      "en": "First, get the tableName and columnName.",
+      "zh": "先取得 tableName 和 columnName。"
+    },
+    {
+      "start": 158.8,
+      "end": 167.119,
+      "en": "prepare the key and fetch it from the map.",
+      "zh": "組出鍵，再從 Map 取得資料。"
+    },
+    {
+      "start": 167.119,
+      "end": 170.44,
+      "en": "We now have column descriptions.",
+      "zh": "現在已經有欄位說明了。"
+    },
+    {
+      "start": 170.44,
+      "end": 176.279,
+      "en": "Let's now load the table descriptions.",
+      "zh": "接著載入資料表的說明。"
+    },
+    {
+      "start": 176.279,
+      "end": 189.96,
+      "en": "We need to look at it as a map, the key value, key will be tableName and value will be description for the table.",
+      "zh": "同樣使用 Map，鍵是 tableName，值是該資料表的說明。"
+    },
+    {
+      "start": 189.96,
+      "end": 195.32,
+      "en": "This is the query to load a description for table. Same pattern.",
+      "zh": "這是載入資料表說明的查詢，採用相同模式。"
+    },
+    {
+      "start": 195.32,
+      "end": 208.24,
+      "en": "Let's define a map, then load the values to the map, return the result.",
+      "zh": "定義 Map，把值載入其中，再傳回結果。"
+    },
+    {
+      "start": 208.24,
+      "end": 216.279,
+      "en": "And we can use the table descriptions map to load these values when creating table schema. That's it.",
+      "zh": "接著在建立 TableSchema 時，透過資料表說明的 Map 載入這些值，這樣就完成了。"
+    },
+    {
+      "start": 216.279,
+      "end": 226.72,
+      "en": "Notice we are not changing any interfaces, we are not changing the prompt logic, we are simply enriching the schema we already discovered.",
+      "zh": "注意，我們沒有改動任何介面，也沒有改變提示詞邏輯，只是豐富了已經探索到的結構描述。"
+    },
+    {
+      "start": 226.72,
+      "end": 234.36,
+      "en": "Let's run the application and verify a few use cases.",
+      "zh": "啟動應用程式，驗證幾個使用案例。"
+    },
+    {
+      "start": 234.36,
+      "end": 239.279,
+      "en": "Let's start with a simple example.",
+      "zh": "先從簡單的例子開始。"
+    },
+    {
+      "start": 239.279,
+      "end": 242.419,
+      "en": "This is the same prompt we have used earlier.",
+      "zh": "這和之前使用的提示詞相同。"
+    },
+    {
+      "start": 242.419,
+      "end": 250.75900000000001,
+      "en": "Now because the employee status column has a meaning, the model naturally defaults to active employees.",
+      "zh": "現在員工的 status 欄位有了明確意義，模型就會自然地預設選取在職員工。"
+    },
+    {
+      "start": 250.75900000000001,
+      "end": 254.199,
+      "en": "Let's try another example.",
+      "zh": "再試另一個例子。"
+    },
+    {
+      "start": 254.199,
+      "end": 258.679,
+      "en": "Show high budget projects.",
+      "zh": "顯示高預算的專案。"
+    },
+    {
+      "start": 258.679,
+      "end": 262.839,
+      "en": "Without descriptions, high is ambiguous.",
+      "zh": "沒有說明時，「高」的意思並不明確。"
+    },
+    {
+      "start": 262.839,
+      "end": 267.959,
+      "en": "With the clear descriptions on projects.budget column, the model confidently selects the",
+      "zh": "有了 projects.budget 欄位的清楚說明，模型就能有把握地選擇"
+    },
+    {
+      "start": 267.959,
+      "end": 275.359,
+      "en": "right column and comparison.",
+      "zh": "正確的欄位和比較條件。"
+    },
+    {
+      "start": 275.359,
+      "end": 277.32,
+      "en": "Let's try another finance query.",
+      "zh": "再試一個財務查詢。"
+    },
+    {
+      "start": 277.32,
+      "end": 286.55899999999997,
+      "en": "Show paid invoices with payment details.",
+      "zh": "顯示已付款的發票及付款明細。"
+    },
+    {
+      "start": 286.55899999999997,
+      "end": 291.679,
+      "en": "This works cleanly because the meaning of invoice status is now explicit.",
+      "zh": "由於發票狀態的意義已經明確，因此能順利運作。"
+    },
+    {
+      "start": 291.679,
+      "end": 297.359,
+      "en": "The system doesn't guess, it reads intent from the schema.",
+      "zh": "系統不必猜測，而是從結構描述讀取意圖。"
+    },
+    {
+      "start": 297.359,
+      "end": 300.2,
+      "en": "This is the most important takeaway from this lesson.",
+      "zh": "這就是這堂課最重要的重點。"
+    },
+    {
+      "start": 300.2,
+      "end": 311.44,
+      "en": "AI accuracy improves not because we trust the model more, but because we describe our data better.",
+      "zh": "AI 準確度的提升，並不是因為我們更信任模型，而是因為我們把資料描述得更清楚。"
+    },
+    {
+      "start": 311.44,
+      "end": 315.6,
+      "en": "At this point, our schema is dynamic and meaningful.",
+      "zh": "到這裡，我們的結構描述已經是動態的，而且包含意義。"
+    },
+    {
+      "start": 315.6,
+      "end": 320.88,
+      "en": "In the next lesson, we will make it production ready by caching it safely and predictably.",
+      "zh": "下一堂課會以安全、可預期的方式快取它，讓它做好正式環境的準備。"
+    }
+  ]
+}

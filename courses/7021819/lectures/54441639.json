@@ -1,0 +1,175 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441639",
+  "title": "What Is Text-to-SQL (Backend Perspective)",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bdbdcfd84da99f62f4429d4e94c73f5085da0057932c0c02a56bf2882af8a95a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12.359,
+      "en": "Hi, welcome to this course, Spring AI Text to SQL, Build Safe AI Powered Database Queries.",
+      "zh": "大家好，歡迎來到本課程：Spring AI Text-to-SQL，打造安全的 AI 資料庫查詢。"
+    },
+    {
+      "start": 12.359,
+      "end": 18.459,
+      "en": "In this course, we are going to build a back-end system that converts natural language questions",
+      "zh": "這門課會建立一套後端系統，將自然語言問題"
+    },
+    {
+      "start": 18.459,
+      "end": 27.719,
+      "en": "into SQL, safely, predictably, and under full back-end control.",
+      "zh": "安全、可預期地轉成 SQL，而且全程由後端掌控。"
+    },
+    {
+      "start": 27.719,
+      "end": 33.08,
+      "en": "If you have worked on back-end systems, this probably looks familiar.",
+      "zh": "如果你做過後端系統，這種情況應該很熟悉。"
+    },
+    {
+      "start": 33.08,
+      "end": 36.68,
+      "en": "Business users want answers from data.",
+      "zh": "業務使用者想從資料中找到答案。"
+    },
+    {
+      "start": 36.68,
+      "end": 42.84,
+      "en": "Developers respond by adding more APIs, more filters, and more reports.",
+      "zh": "開發人員就不斷新增 API、篩選條件和報表。"
+    },
+    {
+      "start": 42.84,
+      "end": 51.34,
+      "en": "And over time, this doesn't scale.",
+      "zh": "但久而久之，這種做法難以持續擴充。"
+    },
+    {
+      "start": 51.34,
+      "end": 56.919,
+      "en": "Text to SQL is one way teams try to reduce this friction.",
+      "zh": "Text-to-SQL 是團隊嘗試減少這類阻力的方法之一。"
+    },
+    {
+      "start": 56.919,
+      "end": 63.959,
+      "en": "Instead of pre-building every possible query, users express intent in natural language.",
+      "zh": "使用者透過自然語言表達意圖，不必事先建立所有可能的查詢。"
+    },
+    {
+      "start": 63.959,
+      "end": 73.819,
+      "en": "And the back-end translates that intent into SQL.",
+      "zh": "後端再將這個意圖轉成 SQL。"
+    },
+    {
+      "start": 73.819,
+      "end": 79.4,
+      "en": "In this course, text to SQL means something very specific.",
+      "zh": "這門課對 Text-to-SQL 的定義非常明確。"
+    },
+    {
+      "start": 79.4,
+      "end": 93.019,
+      "en": "A user asks a question, an LLM suggests SQL, and the back-end decides what actually runs.",
+      "zh": "使用者提出問題，大型語言模型建議 SQL，再由後端決定實際執行什麼。"
+    },
+    {
+      "start": 93.019,
+      "end": 102.22,
+      "en": "When people hear about text to SQL, they often imagine chat GPT or AI directly querying a database.",
+      "zh": "提到 Text-to-SQL，大家常會想像 ChatGPT 或 AI 直接查詢資料庫。"
+    },
+    {
+      "start": 102.22,
+      "end": 105.3,
+      "en": "That's not what we are building.",
+      "zh": "但我們要建立的並不是這種系統。"
+    },
+    {
+      "start": 105.3,
+      "end": 108.199,
+      "en": "Everything goes through our back-end.",
+      "zh": "所有操作都要經過我們的後端。"
+    },
+    {
+      "start": 108.199,
+      "end": 117.8,
+      "en": "The database is never exposed directly to the LLM.",
+      "zh": "資料庫絕不直接暴露給大型語言模型。"
+    },
+    {
+      "start": 117.8,
+      "end": 121.879,
+      "en": "This is the entire system at the high level.",
+      "zh": "這就是整個系統的高層架構。"
+    },
+    {
+      "start": 121.879,
+      "end": 129.8,
+      "en": "The LLM suggests SQL, the back-end owns the execution, the database only sees what the",
+      "zh": "大型語言模型建議 SQL，後端掌管執行，資料庫只會收到"
+    },
+    {
+      "start": 129.8,
+      "end": 139.399,
+      "en": "back-end allows.",
+      "zh": "後端允許的內容。"
+    },
+    {
+      "start": 139.399,
+      "end": 141.96,
+      "en": "This table is important.",
+      "zh": "這張表格很重要。"
+    },
+    {
+      "start": 141.96,
+      "end": 148.44,
+      "en": "The LLM helps with translation, but control always stays with the back-end.",
+      "zh": "大型語言模型協助轉換，但控制權始終在後端。"
+    },
+    {
+      "start": 148.44,
+      "end": 158.52,
+      "en": "Once you understand this, the rest of the course will feel very logical.",
+      "zh": "理解這一點後，課程後續內容就會很有條理。"
+    },
+    {
+      "start": 158.52,
+      "end": 163.639,
+      "en": "By the end of this course, you will have a Spring Boot back-end that can safely convert",
+      "zh": "課程結束時，你會完成一個 Spring Boot 後端，能夠安全地將"
+    },
+    {
+      "start": 163.639,
+      "end": 177.199,
+      "en": "natural language questions into SQL, run them, and return results, using real data and real constraints.",
+      "zh": "自然語言問題轉成 SQL、執行查詢並傳回結果，使用真實資料與實際限制。"
+    },
+    {
+      "start": 177.199,
+      "end": 183.919,
+      "en": "Now that we are aligned on what text to SQL means, the next question is obvious.",
+      "zh": "現在我們對 Text-to-SQL 的定義已有共識，接下來的問題很明確。"
+    },
+    {
+      "start": 183.919,
+      "end": 187.919,
+      "en": "Where does this actually make sense in real back-end systems?",
+      "zh": "它在實際後端系統中，究竟適合用在哪裡？"
+    },
+    {
+      "start": 187.919,
+      "end": 189.039,
+      "en": "And where does it not?",
+      "zh": "又有哪些地方不適合？"
+    }
+  ]
+}

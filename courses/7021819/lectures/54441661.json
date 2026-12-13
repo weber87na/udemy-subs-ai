@@ -1,0 +1,109 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441661",
+  "title": "Setting Up Spring Boot with Spring AI",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "31cde6920dbf09ec2cc63a4da0c5390ca6e0b18c399c22a7d1bd6381e656aee9",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.359,
+      "en": "In this lesson, we will set up the Spring Boot project that we will build on for the rest of the course.",
+      "zh": "這堂課會建立 Spring Boot 專案，後續整門課都會以此為基礎。"
+    },
+    {
+      "start": 8.359,
+      "end": 19.76,
+      "en": "The goal here is simple, get a clean project running with Spring AI configured, so we can focus purely on implementation from the next module onwards.",
+      "zh": "目標很簡單：讓乾淨的專案順利執行，並設定好 Spring AI，從下個單元起就能專注於實作。"
+    },
+    {
+      "start": 19.76,
+      "end": 43.119,
+      "en": "Let's create a new project in IntelliJ, I will call it text-to-sql, this is the package",
+      "zh": "在 IntelliJ 建立新專案，我把它命名為 text-to-sql，這裡是套件名稱。"
+    },
+    {
+      "start": 43.119,
+      "end": 48.479,
+      "en": "and I prefer to use Gradle, you could use Maven also.",
+      "zh": "我偏好使用 Gradle，你也可以使用 Maven。"
+    },
+    {
+      "start": 48.479,
+      "end": 60.439,
+      "en": "Click on next, for now we will use 3.5 Spring Boot, let's add some of the basic dependencies",
+      "zh": "按 Next，目前先使用 Spring Boot 3.5，再加入需要的基本相依套件。"
+    },
+    {
+      "start": 60.439,
+      "end": 76.03999999999999,
+      "en": "that we need, we will use Lombok, Spring Boot DevTools, Spring Web, we need JDBC, we will",
+      "zh": "我們會使用 Lombok、Spring Boot DevTools、Spring Web，也需要 JDBC。"
+    },
+    {
+      "start": 76.03999999999999,
+      "end": 88.03999999999999,
+      "en": "use PostgreSQL, so let's select this, and we need Spring Data JDBC, and finally under",
+      "zh": "資料庫使用 PostgreSQL，所以選取這個，另外也需要 Spring Data JDBC。最後到"
+    },
+    {
+      "start": 88.03999999999999,
+      "end": 100.63900000000001,
+      "en": "AI, we can choose any of them, but for now we will use OpenAI, and click on create.",
+      "zh": "AI 類別，這些選項都可以，但目前先使用 OpenAI，接著按 Create。"
+    },
+    {
+      "start": 100.63900000000001,
+      "end": 108.199,
+      "en": "This project uses Gradle, so all our dependencies are in this Gradle file.",
+      "zh": "這個專案使用 Gradle，因此所有相依套件都列在這份 Gradle 檔案中。"
+    },
+    {
+      "start": 108.199,
+      "end": 121.12,
+      "en": "You can see OpenAI starter, JDBC starter, and database driver for PostgreSQL database.",
+      "zh": "可以看到 OpenAI starter、JDBC starter，以及 PostgreSQL 資料庫驅動程式。"
+    },
+    {
+      "start": 121.12,
+      "end": 127.12,
+      "en": "Next in our application properties, we need to configure the OpenAI API key.",
+      "zh": "接著在 application properties 中設定 OpenAI API 金鑰。"
+    },
+    {
+      "start": 127.12,
+      "end": 137.679,
+      "en": "We should never put our API key directly in the properties file, instead we should",
+      "zh": "絕對不要直接把 API 金鑰放進 properties 檔案，而應該"
+    },
+    {
+      "start": 137.679,
+      "end": 144.639,
+      "en": "save it in an environment variable and point to that in the properties file.",
+      "zh": "存到環境變數，再於 properties 檔案中參照它。"
+    },
+    {
+      "start": 144.639,
+      "end": 154,
+      "en": "Before going any further, let's try to run the application. So we get this issue with",
+      "zh": "繼續之前，先嘗試執行應用程式。這裡出現了"
+    },
+    {
+      "start": 154,
+      "end": 161.91899999999998,
+      "en": "the data source, since we have not yet configured the database, Spring is trying to create a data source, which is failing.",
+      "zh": "資料來源的問題，因為資料庫尚未設定，Spring 嘗試建立資料來源時就失敗了。"
+    },
+    {
+      "start": 161.91899999999998,
+      "end": 167.679,
+      "en": "In the next lesson, we will setup our database and configure the database details in this properties file.",
+      "zh": "下一堂課會建立資料庫，並在這份 properties 檔案中設定資料庫連線資訊。"
+    }
+  ]
+}

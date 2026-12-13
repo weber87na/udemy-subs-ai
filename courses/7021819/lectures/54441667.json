@@ -1,0 +1,157 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441667",
+  "title": "NexaCorp Use Case & Data Model Overview",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b9c217d6befab20fe4e4af773549e696735c81359dc751584026f904f69deb37",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.119,
+      "en": "At this point, we have a running backend project and a database ready.",
+      "zh": "目前後端專案已能執行，資料庫也準備好了。"
+    },
+    {
+      "start": 8.119,
+      "end": 17.639,
+      "en": "Before we write any SQL or bring AI into the picture, we need to understand the business context and the data we are working with.",
+      "zh": "在撰寫 SQL 或導入 AI 之前，我們需要先了解商務情境，以及將要處理的資料。"
+    },
+    {
+      "start": 17.639,
+      "end": 22.559,
+      "en": "That's what this lesson is about.",
+      "zh": "這就是這堂課的重點。"
+    },
+    {
+      "start": 22.559,
+      "end": 26.639,
+      "en": "Nexo Corp is a fictional mid-sized company.",
+      "zh": "NexaCorp 是一間虛構的中型公司。"
+    },
+    {
+      "start": 26.639,
+      "end": 33.959,
+      "en": "It's intentionally boring, the kind of company most backend systems are built for.",
+      "zh": "我們刻意讓它很平凡，就像多數後端系統所服務的公司。"
+    },
+    {
+      "start": 33.959,
+      "end": 43.159,
+      "en": "This consists of employees, projects, customers, orders, and payments.",
+      "zh": "其中包含員工、專案、客戶、訂單與付款。"
+    },
+    {
+      "start": 43.159,
+      "end": 47.24,
+      "en": "The system is divided into four clear business domains.",
+      "zh": "系統劃分為四個明確的商務領域。"
+    },
+    {
+      "start": 47.24,
+      "end": 57,
+      "en": "Each domain represents a different part of how the company operates.",
+      "zh": "每個領域代表公司營運的不同面向。"
+    },
+    {
+      "start": 57,
+      "end": 63.08,
+      "en": "This domain represents the internal structure of the company, departments, employees, and",
+      "zh": "這個領域描述公司的內部結構，包括部門、員工，以及"
+    },
+    {
+      "start": 63.08,
+      "end": 69.559,
+      "en": "basic organizational questions.",
+      "zh": "基本的組織相關問題。"
+    },
+    {
+      "start": 69.559,
+      "end": 73.62,
+      "en": "Projects and staffing introduce more interesting relationships.",
+      "zh": "專案與人力配置則帶來更有意思的關聯。"
+    },
+    {
+      "start": 73.62,
+      "end": 83.18,
+      "en": "Employees can work on multiple projects, and projects have multiple employees.",
+      "zh": "員工可以參與多個專案，每個專案也會有多位員工。"
+    },
+    {
+      "start": 83.18,
+      "end": 87.699,
+      "en": "This domain represents the company's external business.",
+      "zh": "這個領域代表公司的對外業務。"
+    },
+    {
+      "start": 87.699,
+      "end": 96.5,
+      "en": "Customers place orders, and those orders accumulate over time.",
+      "zh": "客戶下訂單，而訂單會隨著時間持續累積。"
+    },
+    {
+      "start": 96.5,
+      "end": 100.699,
+      "en": "The finance domain lets us ask real business questions.",
+      "zh": "財務領域讓我們能提出實際的商務問題。"
+    },
+    {
+      "start": 100.699,
+      "end": 108.09899999999999,
+      "en": "It's where aggregation and accuracy really matter.",
+      "zh": "在這裡，彙總與準確性格外重要。"
+    },
+    {
+      "start": 108.09899999999999,
+      "end": 110.66,
+      "en": "These domains are not isolated.",
+      "zh": "這些領域並不是彼此獨立的。"
+    },
+    {
+      "start": 110.66,
+      "end": 119.9,
+      "en": "They connect in ways that reflect how real systems work.",
+      "zh": "它們之間的關聯，反映了真實系統的運作方式。"
+    },
+    {
+      "start": 119.9,
+      "end": 124.419,
+      "en": "This dataset is intentionally designed for text-to-SQL.",
+      "zh": "這份資料集是專為 Text-to-SQL 設計的。"
+    },
+    {
+      "start": 124.419,
+      "end": 134.86,
+      "en": "It's rich enough to ask interesting questions, but simple enough to understand and reason about.",
+      "zh": "內容豐富到足以提出有意思的問題，同時又夠簡單，容易理解與推理。"
+    },
+    {
+      "start": 134.86,
+      "end": 139.059,
+      "en": "These are the kind of questions users will naturally ask.",
+      "zh": "這些就是使用者自然而然會提出的問題。"
+    },
+    {
+      "start": 139.059,
+      "end": 149.74,
+      "en": "They are exploratory, a bit messy, and hard to predict upfront.",
+      "zh": "它們帶有探索性、有點零散，也很難事先預測。"
+    },
+    {
+      "start": 149.74,
+      "end": 155.779,
+      "en": "Now that we understand the business context, the next step is to make this data real.",
+      "zh": "現在了解商務情境後，下一步就是讓這些資料實際存在。"
+    },
+    {
+      "start": 155.779,
+      "end": 162.41899999999998,
+      "en": "In the next lesson, we will load the schema and data into the database and start exploring it.",
+      "zh": "下一堂課會把結構描述與資料載入資料庫，並開始探索。"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441721",
+  "title": "Adding Table and Column Descriptions",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0689bae3c618a9aacae4353119fa810532d4ab920dfa59315790bd72afe8bfbe",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.059,
+      "en": "In the previous lesson, we moved schema information into code.",
+      "zh": "上一堂課，我們把結構描述資訊移進了程式碼。"
+    },
+    {
+      "start": 6.059,
+      "end": 10.479,
+      "en": "The model now knows what tables and columns exist.",
+      "zh": "模型現在知道有哪些資料表和欄位。"
+    },
+    {
+      "start": 10.479,
+      "end": 17.68,
+      "en": "But knowing names is not the same as understanding meaning.",
+      "zh": "但知道名稱，並不等於理解意義。"
+    },
+    {
+      "start": 17.68,
+      "end": 21.86,
+      "en": "Right now, the schema tells the model what exists.",
+      "zh": "目前結構描述會告訴模型有哪些東西。"
+    },
+    {
+      "start": 21.86,
+      "end": 25.94,
+      "en": "It doesn't tell the model what these things represent.",
+      "zh": "卻沒有告訴模型這些東西代表什麼。"
+    },
+    {
+      "start": 25.94,
+      "end": 29.94,
+      "en": "That's a big gap.",
+      "zh": "這是個很大的缺口。"
+    },
+    {
+      "start": 29.94,
+      "end": 36.779,
+      "en": "Databases are designed for storage, not for explaining business meaning.",
+      "zh": "資料庫的設計目的是儲存資料，不是解釋商務意義。"
+    },
+    {
+      "start": 36.779,
+      "end": 43.86,
+      "en": "To close that gap, we will add descriptions.",
+      "zh": "為了補上這個缺口，我們要加入說明。"
+    },
+    {
+      "start": 43.86,
+      "end": 50.02,
+      "en": "Descriptions give the model context that the name alone don't.",
+      "zh": "說明可以提供單靠名稱無法提供的上下文。"
+    },
+    {
+      "start": 50.02,
+      "end": 51.779,
+      "en": "This is not validation.",
+      "zh": "這不是驗證。"
+    },
+    {
+      "start": 51.779,
+      "end": 58.779,
+      "en": "This is just helping the model reason better.",
+      "zh": "只是協助模型做出更好的推理。"
+    },
+    {
+      "start": 58.779,
+      "end": 62.18,
+      "en": "Here we add a description for table schema.",
+      "zh": "這裡替 TableSchema 加入說明。"
+    },
+    {
+      "start": 62.18,
+      "end": 66.099,
+      "en": "Next, the column is not just name.",
+      "zh": "接下來，欄位不再只有名稱。"
+    },
+    {
+      "start": 66.099,
+      "end": 70.819,
+      "en": "A column should have a name and description.",
+      "zh": "欄位應該同時有名稱和說明。"
+    },
+    {
+      "start": 70.819,
+      "end": 75.5,
+      "en": "Let's create a new schema for columns.",
+      "zh": "我們來建立新的欄位結構描述。"
+    },
+    {
+      "start": 75.5,
+      "end": 81.98,
+      "en": "Instead of plain string, it will now be a column schema.",
+      "zh": "現在不再使用單純字串，而是 ColumnSchema。"
+    },
+    {
+      "start": 81.98,
+      "end": 85.94,
+      "en": "Let's create the class.",
+      "zh": "建立這個類別。"
+    },
+    {
+      "start": 85.94,
+      "end": 90.66,
+      "en": "Add the annotations.",
+      "zh": "加入註解。"
+    },
+    {
+      "start": 90.66,
+      "end": 96.97999999999999,
+      "en": "Each column will have a name and a description.",
+      "zh": "每個欄位都有名稱和說明。"
+    },
+    {
+      "start": 96.97999999999999,
+      "end": 102.3,
+      "en": "In table schema, we have a list of column schema.",
+      "zh": "TableSchema 裡則有一份 ColumnSchema 清單。"
+    },
+    {
+      "start": 102.3,
+      "end": 109.62,
+      "en": "We are not changing the behavior yet, just adding meaning.",
+      "zh": "我們還沒改變行為，只是加入意義。"
+    },
+    {
+      "start": 109.62,
+      "end": 117.059,
+      "en": "In the static schema provider, instead of just a column name, we now need to create the column schema.",
+      "zh": "在 StaticSchemaProvider 中，現在不能只用欄位名稱，而要建立 ColumnSchema。"
+    },
+    {
+      "start": 117.059,
+      "end": 122.58,
+      "en": "Let's start with departments.",
+      "zh": "先從 departments 開始。"
+    },
+    {
+      "start": 122.58,
+      "end": 126.66,
+      "en": "And for table, let's add a description.",
+      "zh": "接著替資料表加入說明。"
+    },
+    {
+      "start": 126.66,
+      "end": 129.58,
+      "en": "This describes what the table is.",
+      "zh": "用來描述這是什麼資料表。"
+    },
+    {
+      "start": 129.58,
+      "end": 135.86,
+      "en": "And for the column, this description describes what the column represents.",
+      "zh": "至於欄位，說明會描述該欄位代表什麼。"
+    },
+    {
+      "start": 135.86,
+      "end": 148.46,
+      "en": "Let's now add a description for employees table and replace the columns with the column schema objects.",
+      "zh": "現在替 employees 資料表加入說明，並把欄位替換成 ColumnSchema 物件。"
+    },
+    {
+      "start": 148.46,
+      "end": 152.86,
+      "en": "This is where business knowledge enters the system.",
+      "zh": "商務知識就是從這裡進入系統的。"
+    },
+    {
+      "start": 152.86,
+      "end": 159.779,
+      "en": "For example, the status column explicitly says what are the valid values.",
+      "zh": "例如，status 欄位明確說明了哪些值是有效的。"
+    },
+    {
+      "start": 159.779,
+      "end": 170.059,
+      "en": "That information was always true, we just never told the model.",
+      "zh": "這項資訊一直都是如此，只是我們從未告訴模型。"
+    },
+    {
+      "start": 170.059,
+      "end": 179.94,
+      "en": "So back in our prompt builder, we need to change the rendering logic to also use the description.",
+      "zh": "回到提示詞建構器，要修改呈現邏輯，讓它也使用說明。"
+    },
+    {
+      "start": 179.94,
+      "end": 183.46,
+      "en": "Columns are not just string anymore.",
+      "zh": "欄位已經不再是單純字串。"
+    },
+    {
+      "start": 183.46,
+      "end": 194.5,
+      "en": "So let's define a separate method to render the column details.",
+      "zh": "所以我們另外定義一個方法，用來呈現欄位的詳細資訊。"
+    },
+    {
+      "start": 194.5,
+      "end": 202.82,
+      "en": "It takes the column name and description and formats it like this.",
+      "zh": "它接收欄位名稱和說明，並排成這種格式。"
+    },
+    {
+      "start": 202.82,
+      "end": 207.82,
+      "en": "Let's change the way table is represented.",
+      "zh": "接著改變資料表的呈現方式。"
+    },
+    {
+      "start": 207.82,
+      "end": 219.179,
+      "en": "We have the table name, description and the list of columns represented here.",
+      "zh": "這裡呈現了資料表名稱、說明和欄位清單。"
+    },
+    {
+      "start": 219.179,
+      "end": 224.86,
+      "en": "The prompt becomes longer, but also clearer.",
+      "zh": "提示詞變長了，但也更清楚。"
+    },
+    {
+      "start": 224.86,
+      "end": 236.22,
+      "en": "Let's start the application and verify the prompt.",
+      "zh": "啟動應用程式，檢查提示詞。"
+    },
+    {
+      "start": 236.22,
+      "end": 242.139,
+      "en": "If you look at the prompt now, the difference is obvious.",
+      "zh": "現在看提示詞，差異非常明顯。"
+    },
+    {
+      "start": 242.139,
+      "end": 244.339,
+      "en": "The model can see what table represents.",
+      "zh": "模型可以看到資料表代表什麼。"
+    },
+    {
+      "start": 245.25900000000001,
+      "end": 251.539,
+      "en": "We have table name and a description for the table.",
+      "zh": "我們提供了資料表名稱，以及資料表的說明。"
+    },
+    {
+      "start": 251.539,
+      "end": 255.02,
+      "en": "It can also see what columns mean.",
+      "zh": "它也能看到各個欄位的意義。"
+    },
+    {
+      "start": 255.02,
+      "end": 259.1,
+      "en": "Every column has a specific description.",
+      "zh": "每個欄位都有具體的說明。"
+    },
+    {
+      "start": 259.1,
+      "end": 261.94,
+      "en": "And it can see which values make sense.",
+      "zh": "而且能知道哪些值才合理。"
+    },
+    {
+      "start": 261.94,
+      "end": 268.26,
+      "en": "Let's try another example.",
+      "zh": "再試另一個例子。"
+    },
+    {
+      "start": 268.26,
+      "end": 276.579,
+      "en": "Show inactive employees.",
+      "zh": "顯示非活躍的員工。"
+    },
+    {
+      "start": 276.579,
+      "end": 280.94,
+      "en": "This time, the model avoids inventing a new status.",
+      "zh": "這次模型不會憑空編出新的狀態。"
+    },
+    {
+      "start": 280.94,
+      "end": 289.619,
+      "en": "Instead of using inactive, it now uses exited.",
+      "zh": "它不再使用 inactive，而是使用 exited。"
+    },
+    {
+      "start": 289.619,
+      "end": 292.179,
+      "en": "Nothing here guarantees correctness.",
+      "zh": "這些做法並不保證結果正確。"
+    },
+    {
+      "start": 292.179,
+      "end": 295.1,
+      "en": "The model can still make mistakes.",
+      "zh": "模型仍然可能犯錯。"
+    },
+    {
+      "start": 295.1,
+      "end": 300.899,
+      "en": "But the quality of reasoning is noticeably better.",
+      "zh": "但推理的品質明顯改善了。"
+    },
+    {
+      "start": 300.899,
+      "end": 303.66,
+      "en": "This is what descriptions gives us.",
+      "zh": "這就是說明帶來的效果。"
+    },
+    {
+      "start": 303.66,
+      "end": 309.859,
+      "en": "Fever bad assumptions.",
+      "zh": "減少錯誤的假設。"
+    },
+    {
+      "start": 309.859,
+      "end": 312.94,
+      "en": "Descriptions help the model understand meaning.",
+      "zh": "說明能幫助模型理解意義。"
+    },
+    {
+      "start": 312.94,
+      "end": 317.1,
+      "en": "But they still don't define what is allowed.",
+      "zh": "但還沒有定義哪些行為是允許的。"
+    },
+    {
+      "start": 317.1,
+      "end": 321.299,
+      "en": "Next we will start encoding business rules directly into the prompt.",
+      "zh": "接下來，我們會開始把商務規則直接寫進提示詞。"
+    }
+  ]
+}

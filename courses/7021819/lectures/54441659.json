@@ -1,0 +1,175 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441659",
+  "title": "System Overview & Component Responsibilities",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "19925cdc21a4d1bf6c2c38b7688c91c38ad8860e27cb21e738cf7c770ec719cb",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.88,
+      "en": "So far, we have talked about what Text-to-SQL is and where it makes sense.",
+      "zh": "到目前為止，我們已經討論過什麼是 Text-to-SQL，以及它適合哪些情境。"
+    },
+    {
+      "start": 7.88,
+      "end": 19.04,
+      "en": "In this lesson, we will step back and look at the system itself, the components involved and what responsibility lives where.",
+      "zh": "這堂課會退一步看看系統本身，包括涉及哪些元件，以及各項責任由誰承擔。"
+    },
+    {
+      "start": 19.04,
+      "end": 22,
+      "en": "This box represents the system we are building.",
+      "zh": "這個方塊代表我們要建立的系統。"
+    },
+    {
+      "start": 22,
+      "end": 25.479,
+      "en": "A Spring Boot backend.",
+      "zh": "也就是一個 Spring Boot 後端。"
+    },
+    {
+      "start": 25.479,
+      "end": 30.159,
+      "en": "Everything interesting happens inside this boundary.",
+      "zh": "所有關鍵處理都發生在這個邊界內。"
+    },
+    {
+      "start": 30.159,
+      "end": 39.56,
+      "en": "The user never talks to the database directly and the LLM never talks to the database directly.",
+      "zh": "使用者不會直接連到資料庫，大型語言模型也不會直接連到資料庫。"
+    },
+    {
+      "start": 39.56,
+      "end": 41.779,
+      "en": "The user's role is simple.",
+      "zh": "使用者的角色很簡單。"
+    },
+    {
+      "start": 41.779,
+      "end": 45.72,
+      "en": "They ask questions in natural language.",
+      "zh": "就是用自然語言提出問題。"
+    },
+    {
+      "start": 45.72,
+      "end": 54.24,
+      "en": "They never talk to the database and they never talk to the LLM directly.",
+      "zh": "他們既不會直接與資料庫互動，也不會直接與大型語言模型互動。"
+    },
+    {
+      "start": 54.24,
+      "end": 58.84,
+      "en": "The LLM's job is to translate intent into SQL.",
+      "zh": "大型語言模型的工作，是將意圖轉成 SQL。"
+    },
+    {
+      "start": 58.84,
+      "end": 61.759,
+      "en": "It does not execute anything.",
+      "zh": "它不會執行任何內容。"
+    },
+    {
+      "start": 61.759,
+      "end": 66.4,
+      "en": "It does not know the database unless we explicitly tell it.",
+      "zh": "除非我們明確告訴它，否則它並不了解資料庫。"
+    },
+    {
+      "start": 66.4,
+      "end": 72.72,
+      "en": "It is a helper, not an authority.",
+      "zh": "它是輔助工具，不是決策者。"
+    },
+    {
+      "start": 72.72,
+      "end": 75.959,
+      "en": "This is the most important component in the system.",
+      "zh": "這是系統中最重要的元件。"
+    },
+    {
+      "start": 75.959,
+      "end": 81.239,
+      "en": "The backend owns orchestration, control and execution.",
+      "zh": "後端負責流程協調、控制與執行。"
+    },
+    {
+      "start": 81.239,
+      "end": 89,
+      "en": "Nothing runs unless the backend allows it.",
+      "zh": "沒有後端允許，就不會執行任何內容。"
+    },
+    {
+      "start": 89,
+      "end": 92.699,
+      "en": "PostgreSQL stores the actual business data.",
+      "zh": "PostgreSQL 儲存實際的商務資料。"
+    },
+    {
+      "start": 92.699,
+      "end": 96.75999999999999,
+      "en": "It executes SQL only after the backend approves it.",
+      "zh": "只有後端核准後，它才會執行 SQL。"
+    },
+    {
+      "start": 96.75999999999999,
+      "end": 105.63900000000001,
+      "en": "The database is never exposed to the LLM.",
+      "zh": "資料庫絕不直接暴露給大型語言模型。"
+    },
+    {
+      "start": 105.63900000000001,
+      "end": 108.36,
+      "en": "This diagram is intentional.",
+      "zh": "這張圖是刻意這樣畫的。"
+    },
+    {
+      "start": 108.36,
+      "end": 112.72,
+      "en": "Notice that the backend appears twice.",
+      "zh": "請注意，後端出現了兩次。"
+    },
+    {
+      "start": 112.72,
+      "end": 122.44,
+      "en": "The LLM suggests SQL, but the backend decides what happens next.",
+      "zh": "大型語言模型建議 SQL，但後端會決定接下來怎麼做。"
+    },
+    {
+      "start": 122.44,
+      "end": 131.36,
+      "en": "This design choice explains most of the decisions we will make in the course.",
+      "zh": "這個設計選擇，也說明了課程中大多數決策的原因。"
+    },
+    {
+      "start": 131.36,
+      "end": 136,
+      "en": "If you remember one slide from this lesson, make it this one.",
+      "zh": "這堂課若只記住一張投影片，就記住這一張。"
+    },
+    {
+      "start": 136,
+      "end": 142.839,
+      "en": "The backend is always in control.",
+      "zh": "後端始終掌握控制權。"
+    },
+    {
+      "start": 142.839,
+      "end": 148.8,
+      "en": "Now that we understand the system conceptually, the next step is to make it real.",
+      "zh": "現在已經從概念上了解系統，下一步就是把它實作出來。"
+    },
+    {
+      "start": 148.8,
+      "end": 154,
+      "en": "In the next lesson, we will set up the SpringBoot project that this entire course is built on.",
+      "zh": "下一堂課會建立整門課所使用的 Spring Boot 專案。"
+    }
+  ]
+}

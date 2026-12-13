@@ -1,0 +1,169 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441679",
+  "title": "End-to-End Text-to-SQL Flow",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0850adce4de27872dc0427ae704a5db4f7f42de4ac88438bf7afedf4a77ad537",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.38,
+      "en": "In this lesson, we are going to understand how a text-to-SQL system works from a backend perspective.",
+      "zh": "這一課，我們要從後端的角度，了解 Text-to-SQL 系統如何運作。"
+    },
+    {
+      "start": 8.38,
+      "end": 15.619,
+      "en": "The goal is to clearly understand the end-to-end flow, and more importantly, to understand",
+      "zh": "目標是清楚掌握端到端的流程，更重要的是，了解"
+    },
+    {
+      "start": 15.619,
+      "end": 23.18,
+      "en": "what the LLM does and what the backend controls.",
+      "zh": "LLM 負責什麼，以及後端掌控什麼。"
+    },
+    {
+      "start": 23.18,
+      "end": 31.12,
+      "en": "Users ask questions in natural language, but databases only understand SQL.",
+      "zh": "使用者用自然語言提問，但資料庫只看得懂 SQL。"
+    },
+    {
+      "start": 31.12,
+      "end": 36,
+      "en": "Text-to-SQL exists to bridge this gap.",
+      "zh": "Text-to-SQL 就是為了銜接兩者之間的差距而存在。"
+    },
+    {
+      "start": 36,
+      "end": 46.939,
+      "en": "It takes a user's question in English and converts it into a SQL query that a database can execute.",
+      "zh": "它接收使用者的英文問題，轉換成資料庫可以執行的 SQL 查詢。"
+    },
+    {
+      "start": 46.939,
+      "end": 52.58,
+      "en": "Before we go further, it's important to clarify what text-to-SQL is not.",
+      "zh": "在繼續之前，先釐清 Text-to-SQL 不是什麼。"
+    },
+    {
+      "start": 52.58,
+      "end": 55.139,
+      "en": "It is not a chat bot.",
+      "zh": "它不是聊天機器人。"
+    },
+    {
+      "start": 55.139,
+      "end": 59.74,
+      "en": "It is not ChatGPT directly talking to your database.",
+      "zh": "它不是讓 ChatGPT 直接和你的資料庫對話。"
+    },
+    {
+      "start": 59.74,
+      "end": 71.62,
+      "en": "And it is definitely not a system where AI-generated SQL is executed automatically without control.",
+      "zh": "更絕對不是讓 AI 產生的 SQL 在沒有任何控管的情況下自動執行的系統。"
+    },
+    {
+      "start": 71.62,
+      "end": 76.18,
+      "en": "At a high level, a text-to-SQL system is a pipeline.",
+      "zh": "從整體來看，Text-to-SQL 系統是一條處理管線。"
+    },
+    {
+      "start": 76.18,
+      "end": 79.099,
+      "en": "The user sends a question to the backend.",
+      "zh": "使用者把問題傳送到後端。"
+    },
+    {
+      "start": 79.099,
+      "end": 83.419,
+      "en": "The backend constructs a prompt and sends it to the LLM.",
+      "zh": "後端組合提示詞，再傳送給 LLM。"
+    },
+    {
+      "start": 83.419,
+      "end": 87.22,
+      "en": "The LLM generates SQL as plain text.",
+      "zh": "LLM 以純文字的形式產生 SQL。"
+    },
+    {
+      "start": 87.22,
+      "end": 96.339,
+      "en": "The backend then executes that SQL against the database and returns the result.",
+      "zh": "接著，後端在資料庫執行該 SQL，並傳回結果。"
+    },
+    {
+      "start": 96.339,
+      "end": 100.62,
+      "en": "Now let's clearly split the responsibilities.",
+      "zh": "現在，讓我們明確劃分各自的責任。"
+    },
+    {
+      "start": 100.62,
+      "end": 103.5,
+      "en": "The LLM's job is very simple.",
+      "zh": "LLM 的工作很單純。"
+    },
+    {
+      "start": 103.5,
+      "end": 111.279,
+      "en": "It converts natural language into a SQL string based on the context we give it.",
+      "zh": "它根據我們提供的上下文，將自然語言轉換成 SQL 字串。"
+    },
+    {
+      "start": 111.279,
+      "end": 115.37899999999999,
+      "en": "The backend owns everything else.",
+      "zh": "其餘的一切都由後端負責。"
+    },
+    {
+      "start": 115.37899999999999,
+      "end": 127.26,
+      "en": "The backend decides what schema the LLM sees, builds the prompt, executes the SQL, and returns structured results.",
+      "zh": "後端決定讓 LLM 看到哪些結構描述、建立提示詞、執行 SQL，並傳回結構化的結果。"
+    },
+    {
+      "start": 127.26,
+      "end": 130.779,
+      "en": "The database simply executes SQL.",
+      "zh": "資料庫只負責執行 SQL。"
+    },
+    {
+      "start": 130.779,
+      "end": 140.36,
+      "en": "It does not understand user intent and it does not enforce AI safety.",
+      "zh": "它不了解使用者的意圖，也不負責實施 AI 安全控管。"
+    },
+    {
+      "start": 140.36,
+      "end": 146.699,
+      "en": "In this module, we will build a very simple but fully working text-to-SQL backend.",
+      "zh": "在這個單元中，我們會建立一個非常簡單、但能完整運作的 Text-to-SQL 後端。"
+    },
+    {
+      "start": 146.699,
+      "end": 150.22,
+      "en": "There will be a single API endpoint.",
+      "zh": "系統只會有一個 API 端點。"
+    },
+    {
+      "start": 150.22,
+      "end": 160.41899999999998,
+      "en": "Every request will generate exactly one SQL query, execute it, and return the results.",
+      "zh": "每個請求都恰好產生一個 SQL 查詢，執行它，再傳回結果。"
+    },
+    {
+      "start": 160.41899999999998,
+      "end": 165.82,
+      "en": "Now that the end-to-end flow is clear, the next step is to design the API contract for this system.",
+      "zh": "既然端到端的流程已經清楚，下一步就是設計這個系統的 API 契約。"
+    }
+  ]
+}

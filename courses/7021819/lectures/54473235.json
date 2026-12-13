@@ -1,0 +1,289 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54473235",
+  "title": "LIMIT Enforcement and Execution Gating",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f66e879fe2800a00e187c58ff96c167ed294bc221bf72cb8dd676c7fc5446b7f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.8,
+      "en": "At this point, our system blocks unsafe SQL in many ways.",
+      "zh": "到這個階段，我們的系統已經能透過多種方式封鎖不安全的 SQL。"
+    },
+    {
+      "start": 6.8,
+      "end": 15.72,
+      "en": "Only select statements are allowed, tables must exist in the schema, columns must belong to these tables.",
+      "zh": "只允許 SELECT 陳述式，資料表必須存在於結構描述中，而欄位必須屬於這些資料表。"
+    },
+    {
+      "start": 15.72,
+      "end": 21.36,
+      "en": "But there is still one important problem.",
+      "zh": "但還有一個重要問題。"
+    },
+    {
+      "start": 21.36,
+      "end": 25.6,
+      "en": "A query can be completely valid and still be dangerous.",
+      "zh": "查詢即使完全有效，仍然可能有危險。"
+    },
+    {
+      "start": 25.6,
+      "end": 30.92,
+      "en": "For example, a query that returns thousands of rows.",
+      "zh": "例如，一個回傳數千筆資料列的查詢。"
+    },
+    {
+      "start": 30.92,
+      "end": 39.84,
+      "en": "Even though the SQL is correct, it can overload the system and affect performance.",
+      "zh": "即使 SQL 正確，也可能讓系統負載過高，影響效能。"
+    },
+    {
+      "start": 39.84,
+      "end": 43.08,
+      "en": "So now we add one more rule.",
+      "zh": "因此，現在要再加上一條規則。"
+    },
+    {
+      "start": 43.08,
+      "end": 46.599,
+      "en": "Every query must include a limit clause.",
+      "zh": "每個查詢都必須包含 LIMIT 子句。"
+    },
+    {
+      "start": 46.599,
+      "end": 53.639,
+      "en": "And that limit must be within a safe maximum value.",
+      "zh": "而且 LIMIT 必須在安全的最大值範圍內。"
+    },
+    {
+      "start": 53.639,
+      "end": 58.68,
+      "en": "Just like we extracted tables and columns from the SQL using the parser, we can also",
+      "zh": "就像透過剖析器從 SQL 擷取資料表與欄位一樣，我們也可以"
+    },
+    {
+      "start": 58.68,
+      "end": 67.279,
+      "en": "ask the parser whether the query contains a limit clause and what its value is.",
+      "zh": "請剖析器判斷查詢是否包含 LIMIT 子句，以及它的值是多少。"
+    },
+    {
+      "start": 67.279,
+      "end": 70.08,
+      "en": "I have added a new method in our helper class.",
+      "zh": "我已經在輔助類別中加入了一個新方法。"
+    },
+    {
+      "start": 70.08,
+      "end": 78.44,
+      "en": "I will share this class as a resource.",
+      "zh": "我會把這個類別放在課程資源中。"
+    },
+    {
+      "start": 78.44,
+      "end": 86.319,
+      "en": "In our validation class, we will add another rule.",
+      "zh": "接著在驗證類別中再加入一條規則。"
+    },
+    {
+      "start": 86.319,
+      "end": 87.319,
+      "en": "Enforce Limit Clause",
+      "zh": "強制要求 LIMIT 子句。"
+    },
+    {
+      "start": 87.319,
+      "end": 101.239,
+      "en": "We will define a constant called maxAllowedLimit.",
+      "zh": "我們會定義一個名為 maxAllowedLimit 的常數。"
+    },
+    {
+      "start": 101.239,
+      "end": 108,
+      "en": "This will be applicable for our select queries.",
+      "zh": "這個限制會套用到我們的 SELECT 查詢。"
+    },
+    {
+      "start": 108.559,
+      "end": 110.36,
+      "en": "This method checks two things.",
+      "zh": "這個方法會檢查兩件事。"
+    },
+    {
+      "start": 110.36,
+      "end": 113.87899999999999,
+      "en": "First, the query must contain a limit clause.",
+      "zh": "第一，查詢必須包含 LIMIT 子句。"
+    },
+    {
+      "start": 113.87899999999999,
+      "end": 121.48,
+      "en": "Second, the value of the limit clause must not exceed our maximum allowed value.",
+      "zh": "第二，LIMIT 子句的值不能超過允許的最大值。"
+    },
+    {
+      "start": 121.48,
+      "end": 125.279,
+      "en": "Let's extract the value.",
+      "zh": "先擷取這個值。"
+    },
+    {
+      "start": 125.279,
+      "end": 131.139,
+      "en": "If the limit is null, that means there is no limit clause in the select query.",
+      "zh": "如果 LIMIT 是 null，就表示 SELECT 查詢沒有 LIMIT 子句。"
+    },
+    {
+      "start": 131.139,
+      "end": 137.119,
+      "en": "In that case, we throw this error.",
+      "zh": "這種情況下，就拋出這個錯誤。"
+    },
+    {
+      "start": 137.119,
+      "end": 145.119,
+      "en": "Then we ensure the limit value is not greater than the maxAllowedLimit.",
+      "zh": "接著確認 LIMIT 的值不大於 maxAllowedLimit。"
+    },
+    {
+      "start": 145.119,
+      "end": 154.119,
+      "en": "If there is a limit value and if it is below maxAllowedLimit, then we return success.",
+      "zh": "如果有 LIMIT 值，而且低於 maxAllowedLimit，就回傳成功。"
+    },
+    {
+      "start": 154.119,
+      "end": 159.52,
+      "en": "If limit check is invalid, then we return the error.",
+      "zh": "如果 LIMIT 檢查未通過，就回傳錯誤。"
+    },
+    {
+      "start": 159.52,
+      "end": 165.47899999999998,
+      "en": "This check becomes part of our validation flow before executing the SQL.",
+      "zh": "這項檢查會成為 SQL 執行前驗證流程的一部分。"
+    },
+    {
+      "start": 165.47899999999998,
+      "end": 171.75900000000001,
+      "en": "Let's run the application.",
+      "zh": "執行應用程式。"
+    },
+    {
+      "start": 171.75900000000001,
+      "end": 173.44,
+      "en": "Let's try with this simple query.",
+      "zh": "試試這個簡單的查詢。"
+    },
+    {
+      "start": 173.44,
+      "end": 178.639,
+      "en": "List all employees.",
+      "zh": "列出所有員工。"
+    },
+    {
+      "start": 178.639,
+      "end": 182.88,
+      "en": "The SQL is valid, but it does not contain a limit clause.",
+      "zh": "這段 SQL 有效，但沒有 LIMIT 子句。"
+    },
+    {
+      "start": 182.88,
+      "end": 188.88,
+      "en": "The backend blocks it. Let's try.",
+      "zh": "後端會封鎖它。接著試試："
+    },
+    {
+      "start": 188.88,
+      "end": 193.6,
+      "en": "List 500 employees.",
+      "zh": "列出 500 名員工。"
+    },
+    {
+      "start": 193.6,
+      "end": 199.039,
+      "en": "Here the query has a limit, but it exceeds our allowed maximum.",
+      "zh": "這個查詢有 LIMIT，但超過了我們允許的最大值。"
+    },
+    {
+      "start": 199.039,
+      "end": 203.47899999999998,
+      "en": "So it is rejected. Let's try.",
+      "zh": "因此會被拒絕。再試試："
+    },
+    {
+      "start": 203.47899999999998,
+      "end": 209.279,
+      "en": "List 50 employees.",
+      "zh": "列出 50 名員工。"
+    },
+    {
+      "start": 209.279,
+      "end": 214.24,
+      "en": "And a query with proper limit executes normally.",
+      "zh": "有適當 LIMIT 的查詢就能正常執行。"
+    },
+    {
+      "start": 214.24,
+      "end": 217.6,
+      "en": "We can also use pagination with this limit clause.",
+      "zh": "我們也能搭配這個 LIMIT 子句進行分頁。"
+    },
+    {
+      "start": 217.6,
+      "end": 221.6,
+      "en": "For example, list 50 employees.",
+      "zh": "例如，列出 50 名員工。"
+    },
+    {
+      "start": 221.6,
+      "end": 227.24,
+      "en": "Show me second page.",
+      "zh": "顯示第二頁。"
+    },
+    {
+      "start": 227.24,
+      "end": 231.839,
+      "en": "In this case, we are limiting by 50 and offset by 50.",
+      "zh": "在這個情況下，LIMIT 是 50，OFFSET 也是 50。"
+    },
+    {
+      "start": 231.839,
+      "end": 236.75900000000001,
+      "en": "That means we are seeing second page results.",
+      "zh": "也就是說，我們看到的是第二頁的結果。"
+    },
+    {
+      "start": 236.75900000000001,
+      "end": 243.36,
+      "en": "At this point, even correct SQL cannot arm the system by returning too much data.",
+      "zh": "到了這個階段，即使 SQL 正確，也無法透過回傳過多資料來危害系統。"
+    },
+    {
+      "start": 243.36,
+      "end": 250.679,
+      "en": "The backend is fully in control of what is allowed to execute.",
+      "zh": "後端完全掌控哪些查詢可以執行。"
+    },
+    {
+      "start": 250.679,
+      "end": 255.52,
+      "en": "We now have all the core safety rules in place.",
+      "zh": "現在所有核心安全規則都已到位。"
+    },
+    {
+      "start": 255.52,
+      "end": 260.239,
+      "en": "In the next lesson, we will summarize what guarantees this gives us before moving on.",
+      "zh": "下一堂課，我們會先總結這些規則帶來的保障，再繼續往下進行。"
+    }
+  ]
+}

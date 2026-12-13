@@ -1,0 +1,163 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441653",
+  "title": "Where Text-to-SQL Fits in Real Systems",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3b8b47c6ed532efba9f1b623b9e635db4771ba44d92cd00289e28ee370d5167f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "In the previous lesson, we aligned on what text-to-SQL means in this course.",
+      "zh": "上一堂課，我們釐清了本課程中 Text-to-SQL 的定義。"
+    },
+    {
+      "start": 7,
+      "end": 11,
+      "en": "Now, let's answer a more practical question.",
+      "zh": "現在來回答一個更實際的問題。"
+    },
+    {
+      "start": 11,
+      "end": 15,
+      "en": "Where does this actually make sense in real back-end systems?",
+      "zh": "它在實際後端系統中，究竟適合用在哪裡？"
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "en": "And where does it clearly not?",
+      "zh": "又有哪些地方明顯不適合？"
+    },
+    {
+      "start": 21,
+      "end": 27,
+      "en": "The easiest way to think about text-to-SQL is along this dimension.",
+      "zh": "理解 Text-to-SQL 最簡單的方式，就是從這個面向來看。"
+    },
+    {
+      "start": 27,
+      "end": 32,
+      "en": "On one end, we have structured predictable queries.",
+      "zh": "一端是結構明確、可預期的查詢。"
+    },
+    {
+      "start": 32,
+      "end": 40,
+      "en": "On the other end, we have exploratory ad-hoc questions.",
+      "zh": "另一端則是探索性的臨時問題。"
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "en": "Text-to-SQL lives on the exploratory side.",
+      "zh": "Text-to-SQL 位於探索性的這一端。"
+    },
+    {
+      "start": 47,
+      "end": 51,
+      "en": "Internal admin tools are a great fit.",
+      "zh": "內部管理工具就很適合。"
+    },
+    {
+      "start": 51,
+      "end": 62,
+      "en": "Users are trusted, queries are read-heavy, and the goal is insight, not millisecond latency.",
+      "zh": "使用者可信任、查詢以讀取為主，而且目標在於取得洞見，而非毫秒級延遲。"
+    },
+    {
+      "start": 62,
+      "end": 67,
+      "en": "Analytics and reporting is where text-to-SQL really shines.",
+      "zh": "分析與報表更能發揮 Text-to-SQL 的優勢。"
+    },
+    {
+      "start": 67,
+      "end": 75,
+      "en": "Trying to build APIs for every possible question simply doesn't scale.",
+      "zh": "想為所有可能的問題建立 API，根本難以持續擴充。"
+    },
+    {
+      "start": 75,
+      "end": 81,
+      "en": "Support and operations teams often ask exploratory questions.",
+      "zh": "客服與營運團隊常常會提出探索性的問題。"
+    },
+    {
+      "start": 81,
+      "end": 89,
+      "en": "Text-to-SQL works well here because correctness matters more than speed.",
+      "zh": "這裡很適合使用 Text-to-SQL，因為正確性比速度更重要。"
+    },
+    {
+      "start": 89,
+      "end": 93,
+      "en": "Public-facing systems are a poor fit.",
+      "zh": "對外公開的系統則不太適合。"
+    },
+    {
+      "start": 93,
+      "end": 101,
+      "en": "You don't want unpredictable queries, unpredictable load, and unpredictable results.",
+      "zh": "你不會希望查詢、負載與結果都無法預期。"
+    },
+    {
+      "start": 101,
+      "end": 106,
+      "en": "Transactional APIs already have well-defined query shapes.",
+      "zh": "交易型 API 本來就有定義明確的查詢形式。"
+    },
+    {
+      "start": 106,
+      "end": 115,
+      "en": "Text-to-SQL adds complexity without real benefit here.",
+      "zh": "在這裡加入 Text-to-SQL，只會增加複雜度，卻沒有實質效益。"
+    },
+    {
+      "start": 115,
+      "end": 119,
+      "en": "Text-to-SQL does not replace APIs.",
+      "zh": "Text-to-SQL 並不會取代 API。"
+    },
+    {
+      "start": 119,
+      "end": 124,
+      "en": "It reduces the need to build APIs for long-tail exploratory queries.",
+      "zh": "它能減少為長尾的探索性查詢建立 API 的需求。"
+    },
+    {
+      "start": 124,
+      "end": 130,
+      "en": "Both can and should coexist.",
+      "zh": "兩者可以，而且應該並存。"
+    },
+    {
+      "start": 130,
+      "end": 134,
+      "en": "Text-to-SQL is not about perfection.",
+      "zh": "Text-to-SQL 並不是在追求完美。"
+    },
+    {
+      "start": 134,
+      "end": 143,
+      "en": "It's about being useful, controlled, and safe for right kinds of questions.",
+      "zh": "它的目標是針對適合的問題，提供實用、可控且安全的查詢方式。"
+    },
+    {
+      "start": 143,
+      "end": 151,
+      "en": "Now that we know when text-to-SQL makes sense, the next step is to understand the system we are going to build.",
+      "zh": "現在知道何時適合使用 Text-to-SQL，下一步就是了解我們即將建立的系統。"
+    },
+    {
+      "start": 151,
+      "end": 153,
+      "en": "That's what we will do in the next lesson.",
+      "zh": "下一堂課就來說明。"
+    }
+  ]
+}

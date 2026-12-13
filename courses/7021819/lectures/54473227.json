@@ -1,0 +1,391 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54473227",
+  "title": "Validating Tables and Columns with Dynamic Schema",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c11cba43a2cc17d873a2235b9d2fd51e482423ead04910f02c7ec740be5d68b7",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.679,
+      "en": "In the previous lesson, we made our first big safety improvement.",
+      "zh": "上一堂課，我們完成了第一項重大的安全改善。"
+    },
+    {
+      "start": 6.679,
+      "end": 10.159,
+      "en": "Only SELECT statements are allowed to execute.",
+      "zh": "只允許執行 SELECT 陳述式。"
+    },
+    {
+      "start": 10.159,
+      "end": 18.079,
+      "en": "That means DELETE, UPDATE, INSERT and other DDL statements are completely blocked.",
+      "zh": "這代表 DELETE、UPDATE、INSERT，以及其他 DDL 陳述式，全都會被封鎖。"
+    },
+    {
+      "start": 18.079,
+      "end": 21.36,
+      "en": "But we still have a gap.",
+      "zh": "但我們仍然有個缺口。"
+    },
+    {
+      "start": 21.36,
+      "end": 27.479,
+      "en": "A query can be a perfectly valid SELECT statement and still be completely wrong.",
+      "zh": "一個查詢即使是完全有效的 SELECT 陳述式，內容仍可能完全錯誤。"
+    },
+    {
+      "start": 27.479,
+      "end": 30.399,
+      "en": "It can reference tables that don't exist.",
+      "zh": "它可能參照不存在的資料表。"
+    },
+    {
+      "start": 30.399,
+      "end": 33.159,
+      "en": "It can reference columns that don't exist.",
+      "zh": "也可能參照不存在的欄位。"
+    },
+    {
+      "start": 33.159,
+      "end": 36.88,
+      "en": "The LLM can hallucinate schema.",
+      "zh": "LLM 可能憑空捏造結構描述。"
+    },
+    {
+      "start": 36.88,
+      "end": 44.439,
+      "en": "And right now, our backend is not checking any of this.",
+      "zh": "而目前我們的後端完全沒有檢查這些情況。"
+    },
+    {
+      "start": 44.439,
+      "end": 48.439,
+      "en": "In this lesson, we extend our validation service.",
+      "zh": "這堂課，我們會擴充驗證服務。"
+    },
+    {
+      "start": 48.439,
+      "end": 54.24,
+      "en": "The backend will now verify that the tables and columns used in SQL actually exist in the schema.",
+      "zh": "後端將確認 SQL 使用的資料表與欄位，確實存在於結構描述中。"
+    },
+    {
+      "start": 55.119,
+      "end": 61.759,
+      "en": "We will get the schema dynamically as we did in the previous module.",
+      "zh": "我們會和上一個單元一樣，動態取得結構描述。"
+    },
+    {
+      "start": 61.759,
+      "end": 68.44,
+      "en": "I have now added a new helper class called SQLASTUTILS.",
+      "zh": "我現在新增了一個叫作 SqlAstUtils 的輔助類別。"
+    },
+    {
+      "start": 68.44,
+      "end": 78.03999999999999,
+      "en": "This helper uses the SQL parser to read the query and extract which tables and columns are being used.",
+      "zh": "這個輔助類別會透過 SQL 剖析器讀取查詢，擷取其中使用的資料表與欄位。"
+    },
+    {
+      "start": 78.03999999999999,
+      "end": 81.48,
+      "en": "We don't need to go through the details of this helper class.",
+      "zh": "我們不需要逐一講解這個輔助類別的細節。"
+    },
+    {
+      "start": 81.48,
+      "end": 89.16,
+      "en": "I will share this helper class as resource and you can use it directly.",
+      "zh": "我會把這個類別放在課程資源中，你可以直接使用。"
+    },
+    {
+      "start": 89.16,
+      "end": 96.72,
+      "en": "In our validator, we currently have one rule to only allow SELECT statements.",
+      "zh": "目前驗證器有一條規則，就是只允許 SELECT 陳述式。"
+    },
+    {
+      "start": 96.72,
+      "end": 100.63900000000001,
+      "en": "Now we add another rule.",
+      "zh": "現在再加上一條規則。"
+    },
+    {
+      "start": 100.63900000000001,
+      "end": 109.63900000000001,
+      "en": "This ensures tables and columns are valid.",
+      "zh": "確保資料表與欄位有效。"
+    },
+    {
+      "start": 109.63900000000001,
+      "end": 111.559,
+      "en": "We have the SELECT statement.",
+      "zh": "這裡已經有 SELECT 陳述式。"
+    },
+    {
+      "start": 111.559,
+      "end": 121.04,
+      "en": "The first thing we want to know is, which tables does this query use?",
+      "zh": "首先要知道的是，這個查詢用了哪些資料表？"
+    },
+    {
+      "start": 121.04,
+      "end": 130.839,
+      "en": "We directly ask the parser and it gives us a list of tables involved in this query.",
+      "zh": "直接詢問剖析器，它就會提供這個查詢涉及的資料表清單。"
+    },
+    {
+      "start": 130.839,
+      "end": 139.8,
+      "en": "We will then use this list of tables and validate against our schema.",
+      "zh": "接著利用這份資料表清單，對照我們的結構描述進行驗證。"
+    },
+    {
+      "start": 139.8,
+      "end": 147.52,
+      "en": "This method takes in the list of tables and returns the validation result.",
+      "zh": "這個方法會接收資料表清單，並回傳驗證結果。"
+    },
+    {
+      "start": 147.52,
+      "end": 156.8,
+      "en": "To get the schema details, let's inject our schema provider.",
+      "zh": "為了取得結構描述的詳細資訊，先注入我們的結構描述提供者。"
+    },
+    {
+      "start": 156.8,
+      "end": 167.66,
+      "en": "Using schema provider, we can get the list of tables and extract the table names into our list.",
+      "zh": "透過結構描述提供者，我們能取得資料表清單，並擷取資料表名稱，放進自己的清單中。"
+    },
+    {
+      "start": 167.66,
+      "end": 176.699,
+      "en": "Then we iterate through the tables used in the query and verify if tables are all valid.",
+      "zh": "然後逐一檢查查詢使用的資料表，確認它們全部有效。"
+    },
+    {
+      "start": 176.699,
+      "end": 184.199,
+      "en": "If any table is invalid, we throw failure with this message.",
+      "zh": "只要有任何資料表無效，就以這段訊息回報失敗。"
+    },
+    {
+      "start": 184.199,
+      "end": 190.96,
+      "en": "If all tables are valid, we return success.",
+      "zh": "所有資料表都有效時，就回傳成功。"
+    },
+    {
+      "start": 190.96,
+      "end": 198.8,
+      "en": "If the table check is invalid, then we return the result.",
+      "zh": "如果資料表檢查未通過，就直接回傳該結果。"
+    },
+    {
+      "start": 198.8,
+      "end": 203.199,
+      "en": "Next we do the same with columns.",
+      "zh": "接下來對欄位做同樣的處理。"
+    },
+    {
+      "start": 203.199,
+      "end": 210.52,
+      "en": "We ask the parser to tell us all the columns used in the query.",
+      "zh": "請剖析器告訴我們查詢使用的所有欄位。"
+    },
+    {
+      "start": 210.52,
+      "end": 219.47899999999998,
+      "en": "This works even if the query has joins, aliases or complex expressions.",
+      "zh": "即使查詢包含聯結、別名或複雜的運算式，這個做法也適用。"
+    },
+    {
+      "start": 219.47899999999998,
+      "end": 223.32,
+      "en": "Once we get the list of columns, we will validate those columns.",
+      "zh": "取得欄位清單後，就來驗證這些欄位。"
+    },
+    {
+      "start": 223.32,
+      "end": 238.199,
+      "en": "We will pass both the list of tables and list of columns used in the query.",
+      "zh": "我們會把查詢使用的資料表清單和欄位清單都傳進去。"
+    },
+    {
+      "start": 238.199,
+      "end": 242.639,
+      "en": "We first fetch the details from our schema.",
+      "zh": "先從結構描述取得詳細資訊。"
+    },
+    {
+      "start": 242.639,
+      "end": 252.199,
+      "en": "Then we iterate through it and collect the table name and the list of columns as a map.",
+      "zh": "接著逐一處理，將資料表名稱與欄位清單收集成一個 map。"
+    },
+    {
+      "start": 252.199,
+      "end": 257.6,
+      "en": "Then we iterate through the columns used in the query and verify that those columns are present.",
+      "zh": "然後逐一檢查查詢使用的欄位，確認這些欄位存在。"
+    },
+    {
+      "start": 257.6,
+      "end": 269.119,
+      "en": "To do that, we need to go through each table and ensure the given column belongs to the particular table.",
+      "zh": "為此，我們需要逐一查看資料表，確保指定欄位屬於對應的資料表。"
+    },
+    {
+      "start": 269.119,
+      "end": 279.679,
+      "en": "From the map, we get the list of columns for a given table and check that the columns are",
+      "zh": "從 map 取出指定資料表的欄位清單，並檢查這些欄位"
+    },
+    {
+      "start": 279.679,
+      "end": 285.6,
+      "en": "all present in the list.",
+      "zh": "是否全都包含在清單中。"
+    },
+    {
+      "start": 285.6,
+      "end": 295.6,
+      "en": "If this column is not present, then we throw the error saying query reference is unknown column and this is the column name.",
+      "zh": "如果這個欄位不存在，就拋出錯誤，說明查詢參照了未知欄位，並附上欄位名稱。"
+    },
+    {
+      "start": 295.6,
+      "end": 303.76,
+      "en": "If all the columns are valid, then we return success.",
+      "zh": "如果所有欄位都有效，就回傳成功。"
+    },
+    {
+      "start": 303.76,
+      "end": 312.32,
+      "en": "And if the column check failed, then we return that validation result.",
+      "zh": "如果欄位檢查失敗，就回傳該驗證結果。"
+    },
+    {
+      "start": 312.32,
+      "end": 317.119,
+      "en": "So before we run the application, let's enhance our error message.",
+      "zh": "執行應用程式之前，先改善一下錯誤訊息。"
+    },
+    {
+      "start": 317.119,
+      "end": 324.16,
+      "en": "Along with the error message, let's also add the SQL query.",
+      "zh": "除了錯誤訊息，也把 SQL 查詢一起加進去。"
+    },
+    {
+      "start": 324.16,
+      "end": 330.72,
+      "en": "So in the error, we can clearly see what is the query that it tried.",
+      "zh": "這樣就能從錯誤中清楚看出剛才嘗試執行的查詢。"
+    },
+    {
+      "start": 330.72,
+      "end": 340.48,
+      "en": "Let's now run the application.",
+      "zh": "現在執行應用程式。"
+    },
+    {
+      "start": 340.48,
+      "end": 341.48,
+      "en": "Let's try with this question.",
+      "zh": "試試這個問題。"
+    },
+    {
+      "start": 341.48,
+      "end": 346.76,
+      "en": "Show me the historical stock prices.",
+      "zh": "顯示歷史股價。"
+    },
+    {
+      "start": 346.76,
+      "end": 351.92,
+      "en": "We definitely don't have this in our database.",
+      "zh": "我們的資料庫裡肯定沒有這個資料。"
+    },
+    {
+      "start": 351.92,
+      "end": 357.2,
+      "en": "The SQL is a SELECT statement, but it references a table that does not exist.",
+      "zh": "這段 SQL 雖然是 SELECT 陳述式，卻參照了不存在的資料表。"
+    },
+    {
+      "start": 357.2,
+      "end": 359.48,
+      "en": "The backend blocks it.",
+      "zh": "後端會封鎖它。"
+    },
+    {
+      "start": 359.48,
+      "end": 363.92,
+      "en": "Let's try one more.",
+      "zh": "再試一個。"
+    },
+    {
+      "start": 363.92,
+      "end": 369.399,
+      "en": "Show employees passport number.",
+      "zh": "顯示員工的護照號碼。"
+    },
+    {
+      "start": 369.399,
+      "end": 371.519,
+      "en": "Same thing for columns.",
+      "zh": "欄位也是同樣的道理。"
+    },
+    {
+      "start": 371.519,
+      "end": 381.32,
+      "en": "The SQL is syntactically correct, but it is rejected because the column is not part of our schema.",
+      "zh": "SQL 的語法正確，但因為該欄位不在我們的結構描述中，所以仍會被拒絕。"
+    },
+    {
+      "start": 381.32,
+      "end": 384.959,
+      "en": "Let's try a query which requires joins.",
+      "zh": "試試一個需要聯結的查詢。"
+    },
+    {
+      "start": 384.959,
+      "end": 391.32,
+      "en": "Show customer-wise total payments.",
+      "zh": "顯示每位客戶的付款總額。"
+    },
+    {
+      "start": 391.32,
+      "end": 393.279,
+      "en": "This is a valid query.",
+      "zh": "這是一個有效的查詢。"
+    },
+    {
+      "start": 393.279,
+      "end": 400.92,
+      "en": "Even with joins and aliases, this query continues to work without any issue.",
+      "zh": "即使包含聯結與別名，這個查詢仍然能正常運作。"
+    },
+    {
+      "start": 400.92,
+      "end": 409,
+      "en": "At this point, hallucinated tables and columns can never reach the database.",
+      "zh": "到了這個階段，憑空捏造的資料表和欄位就不會再送進資料庫。"
+    },
+    {
+      "start": 409,
+      "end": 414.519,
+      "en": "In the next lesson, we will enforce limits and prevent unbounded queries from executing.",
+      "zh": "下一堂課，我們將強制設定筆數限制，避免執行沒有範圍限制的查詢。"
+    }
+  ]
+}

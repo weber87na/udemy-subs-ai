@@ -96,10 +96,18 @@
       "translated": 109,
       "articles": 1,
       "cues": 3160
+    },
+    {
+      "courseId": "7021819",
+      "title": "Spring AI Text-to-SQL: Turning Questions into SQL with LLMs",
+      "videos": 32,
+      "translated": 32,
+      "articles": 5,
+      "cues": 1110
     }
   ],
-  "videos": 1076,
-  "cues": 123846,
+  "videos": 1108,
+  "cues": 124956,
   "translator": "Codex",
   "translationApiUsed": false
 }

@@ -1,0 +1,199 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441671",
+  "title": "Loading and Exploring the Dataset",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0b65636067875c84f6b9ccfdc98d46cb97195588bd97be3e4aba14662d324eb0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.239,
+      "en": "Up to this point, we have talked about the system and the business context.",
+      "zh": "到目前為止，我們已經談過系統與商務情境。"
+    },
+    {
+      "start": 7.239,
+      "end": 16.479,
+      "en": "In this lesson, we will load the actual database schema and sample data and explore it as developers.",
+      "zh": "這堂課會載入實際的資料庫結構描述與範例資料，並從開發人員的角度進行探索。"
+    },
+    {
+      "start": 16.479,
+      "end": 18.799,
+      "en": "There is no AI involved yet.",
+      "zh": "目前還不涉及 AI。"
+    },
+    {
+      "start": 18.799,
+      "end": 25.36,
+      "en": "This is about understanding the data before we automate anything.",
+      "zh": "重點是在自動化任何處理之前，先了解資料。"
+    },
+    {
+      "start": 25.36,
+      "end": 34.959,
+      "en": "I have placed the database schema and sample data SQL files in a dedicated SQL folder at the root of the project.",
+      "zh": "我把資料庫結構描述與範例資料的 SQL 檔案，放在專案根目錄下的專用 SQL 資料夾。"
+    },
+    {
+      "start": 34.959,
+      "end": 37.72,
+      "en": "I will share these files as resources.",
+      "zh": "我會把這些檔案放在課程資源中。"
+    },
+    {
+      "start": 37.72,
+      "end": 43.159,
+      "en": "You can download them and use them directly.",
+      "zh": "你可以下載後直接使用。"
+    },
+    {
+      "start": 43.159,
+      "end": 52.319,
+      "en": "These files are used to prepare the database, not by the application at runtime.",
+      "zh": "這些檔案用來準備資料庫，不是供應用程式在執行階段使用。"
+    },
+    {
+      "start": 52.319,
+      "end": 61.84,
+      "en": "I will connect IntelliJ to the local database instance, so we can run SQL and inspect the schema visually.",
+      "zh": "我會讓 IntelliJ 連線到本機資料庫執行個體，方便執行 SQL，並以視覺化方式檢視結構描述。"
+    },
+    {
+      "start": 61.84,
+      "end": 67.44,
+      "en": "Let's add the data source.",
+      "zh": "來新增資料來源。"
+    },
+    {
+      "start": 67.44,
+      "end": 69.879,
+      "en": "localhost , this is the port number.",
+      "zh": "這裡填 localhost，這是連接埠號碼。"
+    },
+    {
+      "start": 69.879,
+      "end": 75.48,
+      "en": "And let's provide the username and password.",
+      "zh": "再填入使用者名稱與密碼。"
+    },
+    {
+      "start": 75.48,
+      "end": 82.12,
+      "en": "And provide database name.",
+      "zh": "並填入資料庫名稱。"
+    },
+    {
+      "start": 82.12,
+      "end": 84.12,
+      "en": "Everything is good. Let's add it.",
+      "zh": "都沒問題，將它加入。"
+    },
+    {
+      "start": 84.12,
+      "end": 103.279,
+      "en": "First, we will run the schema SQL to create the tables and relationships.",
+      "zh": "首先執行結構描述 SQL，建立資料表與關聯。"
+    },
+    {
+      "start": 103.279,
+      "end": 109.4,
+      "en": "Once this is complete, we can check the tables list to verify.",
+      "zh": "完成後，可以查看資料表清單來確認。"
+    },
+    {
+      "start": 109.4,
+      "end": 121.519,
+      "en": "We have 8 tables, customers, departments, employees, projects and so on.",
+      "zh": "共有 8 張資料表，包括 customers、departments、employees、projects 等等。"
+    },
+    {
+      "start": 121.519,
+      "end": 127.919,
+      "en": "Next we will load the sample data for NexaCorp.",
+      "zh": "接著載入 NexaCorp 的範例資料。"
+    },
+    {
+      "start": 127.919,
+      "end": 132.52,
+      "en": "At this point, all tables are created and populated.",
+      "zh": "此時所有資料表都已建立，並填入資料。"
+    },
+    {
+      "start": 132.52,
+      "end": 138.559,
+      "en": "Let's quickly browse what's available.",
+      "zh": "快速瀏覽一下有哪些內容。"
+    },
+    {
+      "start": 138.559,
+      "end": 162.8,
+      "en": "We have some departments, some set of employees, orders, projects and payments.",
+      "zh": "這裡有一些部門、一批員工，以及訂單、專案和付款資料。"
+    },
+    {
+      "start": 162.8,
+      "end": 170.279,
+      "en": "You can see the relationships between tables using foreign keys.",
+      "zh": "可以透過外鍵看到資料表之間的關聯。"
+    },
+    {
+      "start": 170.279,
+      "end": 176.91899999999998,
+      "en": "This matches the business domains we discussed earlier.",
+      "zh": "這與先前討論的商務領域一致。"
+    },
+    {
+      "start": 176.91899999999998,
+      "end": 183.039,
+      "en": "Before doing anything automated, it's always good to run a few simple queries.",
+      "zh": "在進行任何自動化處理之前，最好先執行幾個簡單查詢。"
+    },
+    {
+      "start": 183.039,
+      "end": 189.119,
+      "en": "This confirms the data is loaded and the relationships behave as expected.",
+      "zh": "這能確認資料已載入，而且關聯的運作符合預期。"
+    },
+    {
+      "start": 189.119,
+      "end": 196.039,
+      "en": "Let's try out a few basic queries.",
+      "zh": "來試幾個基本查詢。"
+    },
+    {
+      "start": 196.039,
+      "end": 203,
+      "en": "Number of employees, there are 150.",
+      "zh": "員工人數，共有 150 人。"
+    },
+    {
+      "start": 203,
+      "end": 208,
+      "en": "Number of orders around 266.",
+      "zh": "訂單數量大約是 266 筆。"
+    },
+    {
+      "start": 208,
+      "end": 215.52,
+      "en": "Let's try a joint query between employee and departments.",
+      "zh": "來試試員工與部門之間的聯結查詢。"
+    },
+    {
+      "start": 215.52,
+      "end": 221.96,
+      "en": "At this point, we have a running project, a database and a solid understanding of the data.",
+      "zh": "此時專案已能執行，也有資料庫，而且我們對資料已有充分了解。"
+    },
+    {
+      "start": 221.96,
+      "end": 230.279,
+      "en": "In the next lesson, we will lock the course's scope and prepare to move into the core architecture of Text-to-SQL.",
+      "zh": "下一堂課會確定課程範圍，準備進入 Text-to-SQL 的核心架構。"
+    }
+  ]
+}

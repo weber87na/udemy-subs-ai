@@ -1,0 +1,163 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54452929",
+  "title": "Dynamic Schema End-to-End Verification",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "12db92401bc32aa9276a2e4d48e371dbbcd0752db1f095e4bae6da69410bbf12",
+  "cues": [
+    {
+      "start": 0,
+      "end": 4,
+      "en": "In this lesson, we are not adding anything new.",
+      "zh": "這堂課不會加入新功能。"
+    },
+    {
+      "start": 4,
+      "end": 12,
+      "en": "Instead, we are going to test what we've already built, the way you would in a real backend system.",
+      "zh": "而是要像實際後端系統一樣，測試已經建立的內容。"
+    },
+    {
+      "start": 12,
+      "end": 24,
+      "en": "At this point, our backend dynamically understands the database, it understands meaning through descriptions, and it does all of that efficiently and predictably.",
+      "zh": "到這裡，後端能動態理解資料庫，透過說明理解意義，而且整個過程有效率、可預期。"
+    },
+    {
+      "start": 24,
+      "end": 28,
+      "en": "Let's try out a few examples.",
+      "zh": "來試幾個例子。"
+    },
+    {
+      "start": 29,
+      "end": 34,
+      "en": "List all employees with their department name.",
+      "zh": "列出所有員工及其部門名稱。"
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "en": "This is a familiar query, but it's an important baseline.",
+      "zh": "這是熟悉的查詢，但也是重要的基準。"
+    },
+    {
+      "start": 40,
+      "end": 46,
+      "en": "We are validating that dynamic schema, descriptions, and caching all work together.",
+      "zh": "我們要驗證動態結構描述、說明和快取能否一起正常運作。"
+    },
+    {
+      "start": 46,
+      "end": 50,
+      "en": "By default, we are only getting active employees.",
+      "zh": "預設只會取得在職員工。"
+    },
+    {
+      "start": 50,
+      "end": 52,
+      "en": "Let's try the next one.",
+      "zh": "試下一個。"
+    },
+    {
+      "start": 52,
+      "end": 60,
+      "en": "Which employees are assigned to which projects?",
+      "zh": "哪些員工被指派到哪些專案？"
+    },
+    {
+      "start": 60,
+      "end": 64,
+      "en": "This query requires a junction table and multiple joins.",
+      "zh": "這個查詢需要中介資料表，以及多次聯結。"
+    },
+    {
+      "start": 64,
+      "end": 71,
+      "en": "This is exactly where static schema approaches start to break down.",
+      "zh": "這正是靜態結構描述做法開始難以應付的地方。"
+    },
+    {
+      "start": 71,
+      "end": 79,
+      "en": "Now we are crossing into sales data and aggregations.",
+      "zh": "現在跨到銷售資料和彙總運算。"
+    },
+    {
+      "start": 79,
+      "end": 86,
+      "en": "Notice how the system correctly chooses the monetary column and grouping logic.",
+      "zh": "注意，系統如何正確選擇金額欄位和分組邏輯。"
+    },
+    {
+      "start": 86,
+      "end": 88,
+      "en": "And one last example.",
+      "zh": "最後再試一個例子。"
+    },
+    {
+      "start": 88,
+      "end": 93,
+      "en": "Show invoices with customer name and amount.",
+      "zh": "顯示發票，以及客戶名稱和金額。"
+    },
+    {
+      "start": 93,
+      "end": 102,
+      "en": "This is a realistic analytics query. Multiple tables, joins across domains.",
+      "zh": "這是實際的分析查詢，涉及多個資料表，以及跨領域的聯結。"
+    },
+    {
+      "start": 102,
+      "end": 106,
+      "en": "That's the most important takeaway from this module.",
+      "zh": "這就是本單元最重要的重點。"
+    },
+    {
+      "start": 106,
+      "end": 108,
+      "en": "We didn't redesign anything.",
+      "zh": "我們沒有重新設計任何東西。"
+    },
+    {
+      "start": 108,
+      "end": 116,
+      "en": "The system scaled because the backend owns schema, not the prompt.",
+      "zh": "系統能擴展，是因為結構描述由後端管理，而不是由提示詞管理。"
+    },
+    {
+      "start": 116,
+      "end": 120,
+      "en": "There's one very important thing we haven't addressed yet.",
+      "zh": "還有一件非常重要的事尚未處理。"
+    },
+    {
+      "start": 120,
+      "end": 127,
+      "en": "Right now, the system can generate correct SQL, but it can also generate unsafe SQL.",
+      "zh": "目前系統能產生正確的 SQL，但也可能產生不安全的 SQL。"
+    },
+    {
+      "start": 127,
+      "end": 135,
+      "en": "That's not an AI problem. That's a backend responsibility.",
+      "zh": "這不是 AI 的問題，而是後端的責任。"
+    },
+    {
+      "start": 135,
+      "end": 141,
+      "en": "In the next module, we will take this exact step and make it safe.",
+      "zh": "下一個單元，我們就要接著這一步，讓它具備安全性。"
+    },
+    {
+      "start": 141,
+      "end": 147,
+      "en": "We will control what SQL is allowed, block what isn't, and enforce rules deterministically.",
+      "zh": "我們會控制允許哪些 SQL、阻擋不允許的內容，並以確定性的方式強制執行規則。"
+    }
+  ]
+}

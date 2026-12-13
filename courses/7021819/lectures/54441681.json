@@ -1,0 +1,211 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441681",
+  "title": "Designing the Text-to-SQL API Contract",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8b75ac7792c1dac867378df032a39bbec5f8f9cd2a16e9f66cc48cbe372a3248",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.079,
+      "en": "In this lesson, we will design and implement the API contract for our Text-to-SQL backend.",
+      "zh": "這一課，我們要設計並實作 Text-to-SQL 後端的 API 契約。"
+    },
+    {
+      "start": 11.079,
+      "end": 20.6,
+      "en": "We will define the request model, the response model, and expose a REST endpoint.",
+      "zh": "我們會定義請求模型、回應模型，並提供一個 REST 端點。"
+    },
+    {
+      "start": 20.6,
+      "end": 26.92,
+      "en": "Let's start by creating the packages we need.",
+      "zh": "先建立所需的套件。"
+    },
+    {
+      "start": 26.92,
+      "end": 39,
+      "en": "We need DTO package and controller.",
+      "zh": "我們需要 DTO 套件和 controller 套件。"
+    },
+    {
+      "start": 39,
+      "end": 44.319,
+      "en": "We will start with the request model.",
+      "zh": "先從請求模型開始。"
+    },
+    {
+      "start": 44.319,
+      "end": 49.959,
+      "en": "We will create a class called Text-to-SQL Request.",
+      "zh": "我們會建立一個名為 Text-to-SQL Request 的類別。"
+    },
+    {
+      "start": 49.959,
+      "end": 54.68,
+      "en": "Let's add the Lombok annotations.",
+      "zh": "加入 Lombok 註解。"
+    },
+    {
+      "start": 54.68,
+      "end": 61.959,
+      "en": "This class represents the input sent to the Text to SQL API.",
+      "zh": "這個類別代表傳送給 Text-to-SQL API 的輸入。"
+    },
+    {
+      "start": 61.959,
+      "end": 67.8,
+      "en": "It contains a single field called Question.",
+      "zh": "它只有一個名為 question 的欄位。"
+    },
+    {
+      "start": 67.8,
+      "end": 74.319,
+      "en": "Next we will create the response model.",
+      "zh": "接著，建立回應模型。"
+    },
+    {
+      "start": 74.319,
+      "end": 80.12,
+      "en": "We will call it Text to SQL Response.",
+      "zh": "我們將它命名為 Text-to-SQL Response。"
+    },
+    {
+      "start": 80.12,
+      "end": 84.279,
+      "en": "Add the annotations.",
+      "zh": "加入註解。"
+    },
+    {
+      "start": 84.279,
+      "end": 92.519,
+      "en": "This class represents what the backend returns after processing the Text to SQL request.",
+      "zh": "這個類別代表後端處理 Text-to-SQL 請求後傳回的內容。"
+    },
+    {
+      "start": 92.519,
+      "end": 97,
+      "en": "This response will contain two fields.",
+      "zh": "這個回應會包含兩個欄位。"
+    },
+    {
+      "start": 97,
+      "end": 103.68,
+      "en": "The first is the generated SQL.",
+      "zh": "第一個是產生的 SQL。"
+    },
+    {
+      "start": 103.68,
+      "end": 111.839,
+      "en": "The second is the query result represented as a list of rows.",
+      "zh": "第二個是查詢結果，以資料列清單表示。"
+    },
+    {
+      "start": 111.839,
+      "end": 119.959,
+      "en": "Exposing the SQL explicitly makes the system observable and auditable.",
+      "zh": "明確提供 SQL，能讓系統具備可觀測性，也方便稽核。"
+    },
+    {
+      "start": 119.959,
+      "end": 131.44,
+      "en": "Now we will create the controller that exposes the Text to SQL API.",
+      "zh": "現在，建立提供 Text-to-SQL API 的控制器。"
+    },
+    {
+      "start": 131.44,
+      "end": 137.88,
+      "en": "We will call it Text to SQL Controller.",
+      "zh": "我們將它命名為 Text-to-SQL Controller。"
+    },
+    {
+      "start": 137.88,
+      "end": 143.839,
+      "en": "This controller is responsible only for handling HTTP requests and responses.",
+      "zh": "這個控制器只負責處理 HTTP 請求與回應。"
+    },
+    {
+      "start": 143.839,
+      "end": 149.52,
+      "en": "Let's prefix the APIs as \"api\".",
+      "zh": "將 API 的前綴設為 api。"
+    },
+    {
+      "start": 149.52,
+      "end": 152.75900000000001,
+      "en": "Let's define the endpoint.",
+      "zh": "接著定義端點。"
+    },
+    {
+      "start": 152.75900000000001,
+      "end": 162.88,
+      "en": "This is a POST endpoint and the API will be slash API slash text-to-sql.",
+      "zh": "這是一個 POST 端點，API 路徑是 /api/text-to-sql。"
+    },
+    {
+      "start": 162.88,
+      "end": 170.8,
+      "en": "This takes in the request and returns the response DTO.",
+      "zh": "它接收請求，並傳回回應 DTO。"
+    },
+    {
+      "start": 170.8,
+      "end": 175.839,
+      "en": "For now, it returns a hardcoded response.",
+      "zh": "目前，它會傳回寫死的回應。"
+    },
+    {
+      "start": 175.839,
+      "end": 184.44,
+      "en": "This allows us to lock the API contract before adding any internal logic.",
+      "zh": "這樣就能在加入內部邏輯之前，先確定 API 契約。"
+    },
+    {
+      "start": 184.44,
+      "end": 193.47899999999998,
+      "en": "Let's run the application and verify the endpoint.",
+      "zh": "執行應用程式，驗證這個端點。"
+    },
+    {
+      "start": 193.47899999999998,
+      "end": 198.16,
+      "en": "We will now verify the API using Postman.",
+      "zh": "現在使用 Postman 驗證 API。"
+    },
+    {
+      "start": 198.16,
+      "end": 203.16,
+      "en": "This is the API endpoint and this is the request body.",
+      "zh": "這是 API 端點，這是請求主體。"
+    },
+    {
+      "start": 203.16,
+      "end": 211.119,
+      "en": "This will be our query.",
+      "zh": "這會是我們的查詢。"
+    },
+    {
+      "start": 211.119,
+      "end": 215.679,
+      "en": "The response structure matches the contract we designed.",
+      "zh": "回應的結構符合我們設計的契約。"
+    },
+    {
+      "start": 215.679,
+      "end": 222.6,
+      "en": "This confirms that the API is correctly wired.",
+      "zh": "這確認了 API 已正確串接。"
+    },
+    {
+      "start": 222.6,
+      "end": 227.88,
+      "en": "In the next lessons, we will focus on implementing the internal behavior behind this endpoint.",
+      "zh": "接下來幾課，我們會著重實作這個端點背後的內部行為。"
+    }
+  ]
+}

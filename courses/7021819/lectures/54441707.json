@@ -1,0 +1,169 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441707",
+  "title": "Module Summary & Architecture Freeze",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "51574a8bc549cae4e6606f7e577d32784ef4bec768036ccb7a774ed3b8e9e7dc",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.539,
+      "en": "In this lesson, we will clearly freeze the architecture we have built and understand",
+      "zh": "這一課，我們會明確確立目前建立的架構，並了解"
+    },
+    {
+      "start": 7.539,
+      "end": 15.279,
+      "en": "exactly what it does and what it does not do.",
+      "zh": "它究竟做了什麼，以及沒有做什麼。"
+    },
+    {
+      "start": 15.279,
+      "end": 19.36,
+      "en": "This is the complete text-to-SQL pipeline we built in this module.",
+      "zh": "這就是我們在這個單元建立的完整 Text-to-SQL 處理管線。"
+    },
+    {
+      "start": 19.36,
+      "end": 24.239,
+      "en": "The flow is simple, explicit and fully observable.",
+      "zh": "流程簡單、明確，而且完全可觀測。"
+    },
+    {
+      "start": 24.239,
+      "end": 28.52,
+      "en": "Nothing is hidden and nothing is implicit.",
+      "zh": "沒有隱藏的步驟，也沒有隱含的行為。"
+    },
+    {
+      "start": 28.52,
+      "end": 33.319,
+      "en": "Even though this architecture is naive, it is not incorrect.",
+      "zh": "雖然這個架構很簡陋，但它並沒有錯。"
+    },
+    {
+      "start": 33.319,
+      "end": 40.24,
+      "en": "Each component has a single responsibility and the flow is easy to reason about.",
+      "zh": "每個元件都有單一責任，整個流程也容易理解。"
+    },
+    {
+      "start": 40.24,
+      "end": 47.319,
+      "en": "This is the simplest correct text-to-SQL system we can build.",
+      "zh": "這是我們能建立的最簡單、正確的 Text-to-SQL 系統。"
+    },
+    {
+      "start": 47.319,
+      "end": 50.959,
+      "en": "Let's quickly review the responsibility boundaries.",
+      "zh": "快速回顧一下各部分的責任邊界。"
+    },
+    {
+      "start": 50.959,
+      "end": 54.84,
+      "en": "The controller handles HTTP only.",
+      "zh": "控制器只處理 HTTP。"
+    },
+    {
+      "start": 54.84,
+      "end": 58.479,
+      "en": "The text-to-SQL service orchestrates the flow.",
+      "zh": "Text-to-SQL 服務協調流程。"
+    },
+    {
+      "start": 58.479,
+      "end": 61.439,
+      "en": "The prompt builder builds instructions.",
+      "zh": "提示詞建構器建立指示。"
+    },
+    {
+      "start": 61.439,
+      "end": 64.239,
+      "en": "The LLM generates SQL.",
+      "zh": "LLM 產生 SQL。"
+    },
+    {
+      "start": 64.239,
+      "end": 72.4,
+      "en": "The SQL execution service executes whatever SQL it receives.",
+      "zh": "SQL 執行服務會執行它收到的任何 SQL。"
+    },
+    {
+      "start": 72.4,
+      "end": 76.959,
+      "en": "There are several things we intentionally did not add in this module.",
+      "zh": "在這個單元中，我們刻意沒有加入幾項功能。"
+    },
+    {
+      "start": 76.959,
+      "end": 80.8,
+      "en": "There is no schema awareness beyond the prompt text.",
+      "zh": "除了提示詞文字之外，系統沒有其他結構描述感知機制。"
+    },
+    {
+      "start": 80.8,
+      "end": 83.279,
+      "en": "There is no SQL validation.",
+      "zh": "沒有 SQL 驗證。"
+    },
+    {
+      "start": 83.279,
+      "end": 85.599,
+      "en": "There is no safety checks.",
+      "zh": "沒有安全檢查。"
+    },
+    {
+      "start": 85.72,
+      "end": 90.08,
+      "en": "There is no error handling or retry logic.",
+      "zh": "沒有錯誤處理或重試邏輯。"
+    },
+    {
+      "start": 90.08,
+      "end": 94.199,
+      "en": "At this point, we have a working text-to-SQL backend.",
+      "zh": "目前，我們有一個能運作的 Text-to-SQL 後端。"
+    },
+    {
+      "start": 94.199,
+      "end": 97.08,
+      "en": "We understand the full request pipeline.",
+      "zh": "我們了解完整的請求處理管線。"
+    },
+    {
+      "start": 97.08,
+      "end": 100.279,
+      "en": "We know exactly where problems come from.",
+      "zh": "也清楚知道問題從哪裡來。"
+    },
+    {
+      "start": 100.279,
+      "end": 108.319,
+      "en": "And we have a stable reference architecture that we will build on.",
+      "zh": "並且有一個穩定的參考架構，接下來會以此為基礎繼續開發。"
+    },
+    {
+      "start": 108.319,
+      "end": 112.519,
+      "en": "In the next modules, we won't replace this architecture.",
+      "zh": "在接下來幾個單元，我們不會替換這個架構。"
+    },
+    {
+      "start": 112.519,
+      "end": 115,
+      "en": "We will strengthen it.",
+      "zh": "而是會強化它。"
+    },
+    {
+      "start": 115,
+      "end": 120.879,
+      "en": "We will improve our prompt quality, add validations, and introduce safety controls.",
+      "zh": "我們會改善提示詞品質、加入驗證，並引進安全控管。"
+    }
+  ]
+}

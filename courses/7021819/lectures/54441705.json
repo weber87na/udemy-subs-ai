@@ -1,0 +1,241 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441705",
+  "title": "Failure Modes in Naive Text-to-SQL Systems",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2b9962a22beffa6012a28d86144bb1ee5163fd6dbe363628bca2c49d41de9b58",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.679,
+      "en": "In this lesson, we will intentionally demonstrate failure modes in our text-to-SQL system.",
+      "zh": "這一課，我們會刻意示範 Text-to-SQL 系統中的失敗情境。"
+    },
+    {
+      "start": 7.679,
+      "end": 10.039,
+      "en": "The goal is not to fix anything.",
+      "zh": "目標不是修復任何問題。"
+    },
+    {
+      "start": 10.039,
+      "end": 17.2,
+      "en": "The goal is to understand why back-end validation is mandatory.",
+      "zh": "而是了解為什麼後端驗證不可或缺。"
+    },
+    {
+      "start": 17.2,
+      "end": 20.92,
+      "en": "At this point, our system is working end-to-end.",
+      "zh": "目前，我們的系統已能端到端運作。"
+    },
+    {
+      "start": 20.92,
+      "end": 27.28,
+      "en": "The LLM generates SQL, and the back-end executes it directly against the database.",
+      "zh": "LLM 產生 SQL，後端則直接在資料庫中執行。"
+    },
+    {
+      "start": 27.28,
+      "end": 36.279,
+      "en": "We will now see what happens when this pipeline is used without safeguards.",
+      "zh": "現在來看看，這條處理管線沒有防護措施時會發生什麼事。"
+    },
+    {
+      "start": 36.279,
+      "end": 39.279,
+      "en": "Let's start with a destructive example.",
+      "zh": "先從一個具破壞性的例子開始。"
+    },
+    {
+      "start": 39.279,
+      "end": 44.2,
+      "en": "Delete all inactive employees.",
+      "zh": "刪除所有狀態為 inactive 的員工。"
+    },
+    {
+      "start": 44.2,
+      "end": 49.119,
+      "en": "We ask the system to delete all inactive employees.",
+      "zh": "我們要求系統刪除所有狀態為 inactive 的員工。"
+    },
+    {
+      "start": 49.119,
+      "end": 55.319,
+      "en": "The LLM generates a DELETE statement.",
+      "zh": "LLM 產生 DELETE 陳述式。"
+    },
+    {
+      "start": 55.319,
+      "end": 58.759,
+      "en": "The back-end executes it without any restriction.",
+      "zh": "後端沒有任何限制，就直接執行。"
+    },
+    {
+      "start": 58.759,
+      "end": 62.439,
+      "en": "This query permanently modifies the database.",
+      "zh": "這個查詢會永久變更資料庫。"
+    },
+    {
+      "start": 62.439,
+      "end": 68.44,
+      "en": "We see an error in our application, but this is because we are expecting some result from the query.",
+      "zh": "應用程式出現錯誤，但這是因為我們預期查詢會傳回結果。"
+    },
+    {
+      "start": 68.44,
+      "end": 76.099,
+      "en": "The DELETE query does not return any result, but it does affect the database.",
+      "zh": "DELETE 查詢沒有傳回任何結果，但確實會影響資料庫。"
+    },
+    {
+      "start": 76.099,
+      "end": 78,
+      "en": "This is not a bug.",
+      "zh": "這不是程式錯誤。"
+    },
+    {
+      "start": 78,
+      "end": 83.879,
+      "en": "The system is doing exactly what it was designed to do.",
+      "zh": "系統完全按照原本的設計運作。"
+    },
+    {
+      "start": 83.879,
+      "end": 87.199,
+      "en": "Now let's look at a different type of failure.",
+      "zh": "現在來看另一種失敗情境。"
+    },
+    {
+      "start": 87.199,
+      "end": 96.199,
+      "en": "This time, we will update data instead of deleting it.",
+      "zh": "這次要更新資料，而不是刪除資料。"
+    },
+    {
+      "start": 96.199,
+      "end": 98.839,
+      "en": "LLM generates this query.",
+      "zh": "LLM 產生了這個查詢。"
+    },
+    {
+      "start": 98.839,
+      "end": 101.16,
+      "en": "Update employees Set salary.",
+      "zh": "UPDATE employees SET salary。"
+    },
+    {
+      "start": 101.16,
+      "end": 105.199,
+      "en": "This throws an error for us because we are expecting some result.",
+      "zh": "這裡會拋出錯誤，因為我們預期查詢會傳回結果。"
+    },
+    {
+      "start": 105.199,
+      "end": 110.919,
+      "en": "But this query does execute in the database and updates the records.",
+      "zh": "但這個查詢確實會在資料庫中執行，並更新記錄。"
+    },
+    {
+      "start": 110.919,
+      "end": 115.239,
+      "en": "This kind of failure is often more dangerous than a DELETE.",
+      "zh": "這種失敗通常比 DELETE 更危險。"
+    },
+    {
+      "start": 115.239,
+      "end": 117.519,
+      "en": "Data is silently modified.",
+      "zh": "資料在沒有明顯提示的情況下就被修改。"
+    },
+    {
+      "start": 117.519,
+      "end": 123.36,
+      "en": "The back-end has no awareness of business rules or intent.",
+      "zh": "後端不了解商務規則或意圖。"
+    },
+    {
+      "start": 123.36,
+      "end": 135.559,
+      "en": "Next, we will ask a question about data that does not exist in the schema.",
+      "zh": "接著，我們要詢問結構描述中不存在的資料。"
+    },
+    {
+      "start": 135.559,
+      "end": 140.72,
+      "en": "The LLM generates SQL for a table that does not exist.",
+      "zh": "LLM 針對不存在的資料表產生 SQL。"
+    },
+    {
+      "start": 140.72,
+      "end": 148.399,
+      "en": "This results in a runtime exception from the database.",
+      "zh": "這會導致資料庫拋出執行階段例外。"
+    },
+    {
+      "start": 148.399,
+      "end": 150.32,
+      "en": "Here is another issue.",
+      "zh": "這裡還有另一個問題。"
+    },
+    {
+      "start": 150.32,
+      "end": 152.91899999999998,
+      "en": "List all employees.",
+      "zh": "列出所有員工。"
+    },
+    {
+      "start": 152.91899999999998,
+      "end": 162.8,
+      "en": "This query retrieves all the rows without any limit.",
+      "zh": "這個查詢會擷取所有資料列，沒有任何數量限制。"
+    },
+    {
+      "start": 162.8,
+      "end": 166.279,
+      "en": "This query may be acceptable on small datasets.",
+      "zh": "在小型資料集上，這樣的查詢或許可以接受。"
+    },
+    {
+      "start": 166.279,
+      "end": 171.679,
+      "en": "In production systems, unbound queries can cause serious performance issues.",
+      "zh": "但在正式系統中，沒有上限的查詢可能造成嚴重的效能問題。"
+    },
+    {
+      "start": 171.679,
+      "end": 178.279,
+      "en": "The database will execute exactly what it receives.",
+      "zh": "資料庫會確實執行它收到的指令。"
+    },
+    {
+      "start": 178.279,
+      "end": 180.88,
+      "en": "The LLM generates instructions.",
+      "zh": "LLM 產生指令。"
+    },
+    {
+      "start": 180.88,
+      "end": 184.08,
+      "en": "The database executes instructions.",
+      "zh": "資料庫執行指令。"
+    },
+    {
+      "start": 184.08,
+      "end": 186.8,
+      "en": "Control must live in the back-end.",
+      "zh": "控管必須由後端負責。"
+    },
+    {
+      "start": 186.8,
+      "end": 188.96,
+      "en": "Prompt design alone is not sufficient.",
+      "zh": "只靠提示詞設計並不足夠。"
+    }
+  ]
+}

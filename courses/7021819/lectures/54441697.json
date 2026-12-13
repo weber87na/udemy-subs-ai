@@ -1,0 +1,259 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441697",
+  "title": "Calling the LLM to Generate SQL",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7534cd77511d106274afd1142169a4f7d2e3c01ad2f49d4c2660b22595c630dc",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "In this lesson, we will generate SQL using a large-language model.",
+      "zh": "這一課，我們要使用大型語言模型產生 SQL。"
+    },
+    {
+      "start": 7,
+      "end": 15,
+      "en": "We will start by adding the ChatClientConfiguration class.",
+      "zh": "先加入 ChatClientConfiguration 類別。"
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "en": "Let's create a package called config.",
+      "zh": "建立一個名為 config 的套件。"
+    },
+    {
+      "start": 20,
+      "end": 35,
+      "en": "And let's create a class called ChatClientConfig.",
+      "zh": "再建立名為 ChatClientConfig 的類別。"
+    },
+    {
+      "start": 35,
+      "end": 44,
+      "en": "This class is responsible for creating the chat client that we can use to talk to the LLM.",
+      "zh": "這個類別負責建立聊天用戶端，讓我們能與 LLM 溝通。"
+    },
+    {
+      "start": 44,
+      "end": 50,
+      "en": "Spring AI auto-injects the chat model based on our configuration.",
+      "zh": "Spring AI 會根據我們的設定，自動注入聊天模型。"
+    },
+    {
+      "start": 50,
+      "end": 56,
+      "en": "Using the model, we can create the chat client.",
+      "zh": "有了這個模型，就能建立聊天用戶端。"
+    },
+    {
+      "start": 56,
+      "end": 64,
+      "en": "Next, we will update the prompt builder.",
+      "zh": "接著，更新提示詞建構器。"
+    },
+    {
+      "start": 64,
+      "end": 67,
+      "en": "This is our initial prompt.",
+      "zh": "這是我們最初的提示詞。"
+    },
+    {
+      "start": 67,
+      "end": 78,
+      "en": "The prompt includes a small hard-coded schema and a set of instructions to return only SQL.",
+      "zh": "提示詞包含一小段寫死的結構描述，以及要求只傳回 SQL 的指示。"
+    },
+    {
+      "start": 78,
+      "end": 83,
+      "en": "We are intentionally limiting the schema to just departments and employees.",
+      "zh": "我們刻意將結構描述限制在 departments 和 employees 這兩個資料表。"
+    },
+    {
+      "start": 83,
+      "end": 93,
+      "en": "This keeps the example focused and makes it clear that schema handling can evolve later.",
+      "zh": "這能讓範例保持聚焦，也清楚呈現結構描述的處理方式之後可以再演進。"
+    },
+    {
+      "start": 93,
+      "end": 100,
+      "en": "Now we will update the test to sql service to invoke the LLM.",
+      "zh": "現在，更新 Text-to-SQL 服務，讓它呼叫 LLM。"
+    },
+    {
+      "start": 100,
+      "end": 108,
+      "en": "Let's first inject the chat client.",
+      "zh": "先注入 ChatClient。"
+    },
+    {
+      "start": 108,
+      "end": 114,
+      "en": "Then we can use chat client to invoke LLM. Chat client.",
+      "zh": "接著就能使用 ChatClient 呼叫 LLM。這裡使用 ChatClient。"
+    },
+    {
+      "start": 114,
+      "end": 123,
+      "en": "Prepare the prompt. Call the LLM.",
+      "zh": "準備提示詞，呼叫 LLM。"
+    },
+    {
+      "start": 123,
+      "end": 126,
+      "en": "And get the response.",
+      "zh": "再取得回應。"
+    },
+    {
+      "start": 126,
+      "end": 131,
+      "en": "The response should be the SQL.",
+      "zh": "回應應該就是 SQL。"
+    },
+    {
+      "start": 131,
+      "end": 141,
+      "en": "Let's log the SQL to our logs to inspect it.",
+      "zh": "將 SQL 寫入日誌，方便檢查。"
+    },
+    {
+      "start": 141,
+      "end": 143,
+      "en": "We first build the prompt.",
+      "zh": "我們先建立提示詞。"
+    },
+    {
+      "start": 143,
+      "end": 147,
+      "en": "Then send it to chat client.",
+      "zh": "再將它傳送給 ChatClient。"
+    },
+    {
+      "start": 147,
+      "end": 153,
+      "en": "And we are logging the generated SQL.",
+      "zh": "並記錄產生的 SQL。"
+    },
+    {
+      "start": 153,
+      "end": 161,
+      "en": "The model may sometimes return multi-line SQL, which might include characters like slash n, slash r.",
+      "zh": "模型有時會傳回多行 SQL，其中可能含有 \\n、\\r 這類字元。"
+    },
+    {
+      "start": 161,
+      "end": 172,
+      "en": "So before we can execute that SQL, we need to normalize it to be consistent and easy to work with.",
+      "zh": "因此，在執行 SQL 之前，需要先將它正規化，讓格式一致，也方便處理。"
+    },
+    {
+      "start": 172,
+      "end": 178,
+      "en": "Let's create a utility method called normalize.",
+      "zh": "建立一個名為 normalize 的工具方法。"
+    },
+    {
+      "start": 178,
+      "end": 187,
+      "en": "This method normalizes the SQL by removing any slash n or slash r and extra spaces.",
+      "zh": "這個方法會移除 \\n、\\r 和多餘的空白，將 SQL 正規化。"
+    },
+    {
+      "start": 187,
+      "end": 198,
+      "en": "Let's run the application.",
+      "zh": "執行應用程式。"
+    },
+    {
+      "start": 198,
+      "end": 202,
+      "en": "We will now test the endpoint using postman.",
+      "zh": "現在使用 Postman 測試端點。"
+    },
+    {
+      "start": 202,
+      "end": 205,
+      "en": "Let's start with the simplest query.",
+      "zh": "先從最簡單的查詢開始。"
+    },
+    {
+      "start": 205,
+      "end": 210,
+      "en": "List all employees.",
+      "zh": "列出所有員工。"
+    },
+    {
+      "start": 210,
+      "end": 212,
+      "en": "And this is the SQL query.",
+      "zh": "這就是 SQL 查詢。"
+    },
+    {
+      "start": 212,
+      "end": 215,
+      "en": "Select star from employees.",
+      "zh": "SELECT * FROM employees。"
+    },
+    {
+      "start": 215,
+      "end": 218,
+      "en": "Let's expand this.",
+      "zh": "再擴充一下。"
+    },
+    {
+      "start": 218,
+      "end": 227,
+      "en": "This time we are asking list all employees in a engineering department.",
+      "zh": "這次我們要求列出工程部門的所有員工。"
+    },
+    {
+      "start": 227,
+      "end": 230,
+      "en": "This question requires a join.",
+      "zh": "這個問題需要進行聯結。"
+    },
+    {
+      "start": 230,
+      "end": 234,
+      "en": "And this is the query.",
+      "zh": "這就是查詢。"
+    },
+    {
+      "start": 234,
+      "end": 240,
+      "en": "This SQL can be easily copied and executed directly against the database.",
+      "zh": "可以直接複製這段 SQL，在資料庫中執行。"
+    },
+    {
+      "start": 240,
+      "end": 245,
+      "en": "Let's try another example.",
+      "zh": "再試另一個例子。"
+    },
+    {
+      "start": 245,
+      "end": 249,
+      "en": "Show department-wise employee count.",
+      "zh": "顯示各部門的員工人數。"
+    },
+    {
+      "start": 249,
+      "end": 255,
+      "en": "This is an aggregation query.",
+      "zh": "這是一個彙總查詢。"
+    },
+    {
+      "start": 255,
+      "end": 261,
+      "en": "The SQL shape changes based on the request, but the API remains the same.",
+      "zh": "SQL 的形式會隨請求改變，但 API 維持相同。"
+    }
+  ]
+}

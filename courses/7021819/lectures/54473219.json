@@ -1,0 +1,433 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54473219",
+  "title": "Building the SQL Validator Using AST Parsing",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4c9f39cdc6abc018925ae742ac1caad59365011928de876f8c7a8e994d9ab3cd",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "In the previous lesson, we identified a serious gap in our system.",
+      "zh": "上一堂課，我們找出了系統中一個嚴重的缺口。"
+    },
+    {
+      "start": 7,
+      "end": 11.52,
+      "en": "Whatever SQL the LLM returns, we are executing it directly.",
+      "zh": "不管 LLM 回傳什麼 SQL，我們都直接執行。"
+    },
+    {
+      "start": 11.52,
+      "end": 20.12,
+      "en": "There is no step where the backend checks if this SQL is actually safe to run.",
+      "zh": "後端完全沒有步驟檢查這段 SQL 是否真的能安全執行。"
+    },
+    {
+      "start": 20.12,
+      "end": 27.04,
+      "en": "In this lesson, we will build this missing layer, the SQL validator.",
+      "zh": "這堂課，我們要建立缺少的這一層，也就是 SQL 驗證器。"
+    },
+    {
+      "start": 27.04,
+      "end": 36.439,
+      "en": "From this point forward, the backend will inspect the SQL and decide whether it is safe before executing it.",
+      "zh": "從現在開始，後端會在執行 SQL 之前先檢查它，判斷是否安全。"
+    },
+    {
+      "start": 36.439,
+      "end": 39.159,
+      "en": "A very important point here.",
+      "zh": "這裡有一點非常重要。"
+    },
+    {
+      "start": 39.159,
+      "end": 43.36,
+      "en": "We are not going to use regular expression to check SQL.",
+      "zh": "我們不會用正規表示式來檢查 SQL。"
+    },
+    {
+      "start": 43.36,
+      "end": 46.56,
+      "en": "SQL is a full language with grammar.",
+      "zh": "SQL 是一門有完整語法的語言。"
+    },
+    {
+      "start": 46.56,
+      "end": 50.479,
+      "en": "Regular expression is not reliable for this.",
+      "zh": "正規表示式無法可靠地處理這件事。"
+    },
+    {
+      "start": 50.479,
+      "end": 60.04,
+      "en": "Instead, we will use a real SQL parser that converts SQL into an AST, an Abstract Syntax Tree.",
+      "zh": "我們會改用真正的 SQL 剖析器，把 SQL 轉換成 AST，也就是抽象語法樹。"
+    },
+    {
+      "start": 60.04,
+      "end": 68.44,
+      "en": "This is the same approach used in real production systems.",
+      "zh": "實際的正式環境系統也採用這種做法。"
+    },
+    {
+      "start": 68.44,
+      "end": 74.8,
+      "en": "To parse SQL properly, we will use a library called jsqlparser.",
+      "zh": "為了正確剖析 SQL，我們會使用名為 JSqlParser 的函式庫。"
+    },
+    {
+      "start": 74.8,
+      "end": 83.3,
+      "en": "Let's add the dependency, sync the project.",
+      "zh": "加入這個相依套件，然後同步專案。"
+    },
+    {
+      "start": 83.3,
+      "end": 92.59899999999999,
+      "en": "This library allows us to convert a SQL string into a structured representation that we can inspect safely.",
+      "zh": "這個函式庫能把 SQL 字串轉成結構化的表示方式，讓我們安全地檢查。"
+    },
+    {
+      "start": 92.59899999999999,
+      "end": 98.8,
+      "en": "We are introducing a new component into our architecture, the validation layer.",
+      "zh": "我們要在架構中加入新的元件，也就是驗證層。"
+    },
+    {
+      "start": 98.8,
+      "end": 108.08,
+      "en": "Let's create a package named validation.",
+      "zh": "建立一個名為 validation 的套件。"
+    },
+    {
+      "start": 108.08,
+      "end": 110.25999999999999,
+      "en": "This is not just utility.",
+      "zh": "這不只是輔助工具。"
+    },
+    {
+      "start": 110.25999999999999,
+      "end": 114.319,
+      "en": "This is a proper backend responsibility.",
+      "zh": "這是後端應正式承擔的職責。"
+    },
+    {
+      "start": 114.319,
+      "end": 119.199,
+      "en": "Instead of returning true or false, we want meaningful validation results.",
+      "zh": "我們希望取得有意義的驗證結果，而不只是回傳 true 或 false。"
+    },
+    {
+      "start": 119.199,
+      "end": 129.639,
+      "en": "So we will create a model class that represents whether SQL is valid and if not, why?",
+      "zh": "因此，我們要建立一個模型類別，表示 SQL 是否有效；若無效，也要說明原因。"
+    },
+    {
+      "start": 129.639,
+      "end": 136.07999999999998,
+      "en": "Let's create a model class called validation result.",
+      "zh": "建立一個表示驗證結果的模型類別。"
+    },
+    {
+      "start": 136.07999999999998,
+      "end": 143.52,
+      "en": "Add the basic annotations.",
+      "zh": "加入基本的註解。"
+    },
+    {
+      "start": 143.52,
+      "end": 150.32,
+      "en": "We will have a boolean flag called valid and a message.",
+      "zh": "其中會有一個名為 valid 的布林旗標，以及一個 message。"
+    },
+    {
+      "start": 150.32,
+      "end": 157.6,
+      "en": "This represents why this is not valid.",
+      "zh": "這個訊息用來說明無效的原因。"
+    },
+    {
+      "start": 157.6,
+      "end": 162.75900000000001,
+      "en": "Let's add a couple of utility methods to quickly create this object.",
+      "zh": "接著加入幾個輔助方法，方便快速建立這個物件。"
+    },
+    {
+      "start": 162.75900000000001,
+      "end": 165.44,
+      "en": "We have one thing called success.",
+      "zh": "其中一個叫作 success。"
+    },
+    {
+      "start": 165.44,
+      "end": 171.399,
+      "en": "You can call this static method to create a valid result.",
+      "zh": "呼叫這個靜態方法，就能建立有效的結果。"
+    },
+    {
+      "start": 171.399,
+      "end": 181.399,
+      "en": "And another static method says failure and we take in a message and create the object.",
+      "zh": "另一個靜態方法是 failure，會接收訊息並建立物件。"
+    },
+    {
+      "start": 181.399,
+      "end": 184.8,
+      "en": "Let's also add a simple isValid method.",
+      "zh": "再加入一個簡單的 isValid 方法。"
+    },
+    {
+      "start": 184.8,
+      "end": 190.24,
+      "en": "This will help us validate the result quickly.",
+      "zh": "這能幫助我們快速檢查結果是否有效。"
+    },
+    {
+      "start": 190.24,
+      "end": 195,
+      "en": "When validation fails, we want to fail fast and clearly.",
+      "zh": "驗證失敗時，我們希望立刻中止，並清楚說明原因。"
+    },
+    {
+      "start": 195,
+      "end": 200,
+      "en": "Let's define a custom exception.",
+      "zh": "定義一個自訂例外。"
+    },
+    {
+      "start": 200,
+      "end": 207.039,
+      "en": "We will call it SQLValidationException.",
+      "zh": "我們把它叫作 SQLValidationException。"
+    },
+    {
+      "start": 207.039,
+      "end": 216.52,
+      "en": "This custom exception will be thrown whenever unsafe SQL is detected.",
+      "zh": "每當偵測到不安全的 SQL，就會拋出這個自訂例外。"
+    },
+    {
+      "start": 216.52,
+      "end": 224.779,
+      "en": "Let's now create a service called SQLValidator.",
+      "zh": "現在建立一個名為 SQLValidator 的服務。"
+    },
+    {
+      "start": 224.779,
+      "end": 228.91899999999998,
+      "en": "This class is the core of this lesson.",
+      "zh": "這個類別就是本堂課的核心。"
+    },
+    {
+      "start": 228.91899999999998,
+      "end": 231.5,
+      "en": "We will implement a method called validate.",
+      "zh": "我們會實作一個名為 validate 的方法。"
+    },
+    {
+      "start": 231.5,
+      "end": 238.36,
+      "en": "This takes in a SQL string and returns a validation result.",
+      "zh": "它接收 SQL 字串，並回傳驗證結果。"
+    },
+    {
+      "start": 238.36,
+      "end": 246.119,
+      "en": "In this method, we parse the SQL using jsql parser.",
+      "zh": "在這個方法中，我們使用 JSqlParser 剖析 SQL。"
+    },
+    {
+      "start": 246.119,
+      "end": 252.47899999999998,
+      "en": "This throws exception, let's catch it.",
+      "zh": "這裡可能拋出例外，我們把它捕捉起來。"
+    },
+    {
+      "start": 252.47899999999998,
+      "end": 259.94,
+      "en": "If the SQL is invalid, we will throw this failure with this message.",
+      "zh": "如果 SQL 無效，就以這段訊息回報驗證失敗。"
+    },
+    {
+      "start": 259.94,
+      "end": 266.619,
+      "en": "When we parse the SQL, the parser gives us a statement object.",
+      "zh": "剖析 SQL 後，剖析器會給我們一個陳述式物件。"
+    },
+    {
+      "start": 266.619,
+      "end": 273,
+      "en": "Using this statement object, we can check whether this is a select or other operations.",
+      "zh": "利用這個陳述式物件，就能判斷它是 SELECT，還是其他操作。"
+    },
+    {
+      "start": 273,
+      "end": 283.739,
+      "en": "Our first rule is only select statements allowed.",
+      "zh": "第一條規則是，只允許 SELECT 陳述式。"
+    },
+    {
+      "start": 283.739,
+      "end": 290.679,
+      "en": "If the statement is not an instance of select, then we will return failure.",
+      "zh": "如果陳述式不是 Select 的執行個體，就回傳失敗。"
+    },
+    {
+      "start": 290.679,
+      "end": 296.679,
+      "en": "We return failure with this message.",
+      "zh": "我們會附上這段訊息，回傳失敗結果。"
+    },
+    {
+      "start": 296.679,
+      "end": 303.38,
+      "en": "And if it is select, then we return success.",
+      "zh": "如果是 SELECT，就回傳成功。"
+    },
+    {
+      "start": 303.38,
+      "end": 314.04,
+      "en": "Let's also add a utility method that will throw the exception whenever the validation result is a failure.",
+      "zh": "再加入一個輔助方法，在驗證結果為失敗時拋出例外。"
+    },
+    {
+      "start": 314.04,
+      "end": 319.519,
+      "en": "Now we will connect the validator in our text-to-SQL service.",
+      "zh": "現在把驗證器接到我們的 Text-to-SQL 服務中。"
+    },
+    {
+      "start": 319.519,
+      "end": 325.04,
+      "en": "Let's first inject this.",
+      "zh": "先把它注入進來。"
+    },
+    {
+      "start": 325.04,
+      "end": 331.239,
+      "en": "Right after SQL is generated and before execution, we will invoke the validator.",
+      "zh": "在 SQL 產生之後、執行之前，立刻呼叫驗證器。"
+    },
+    {
+      "start": 331.239,
+      "end": 337.239,
+      "en": "We are parsing the SQL and calling this method.",
+      "zh": "我們把 SQL 傳進去，呼叫這個方法。"
+    },
+    {
+      "start": 337.239,
+      "end": 343.839,
+      "en": "This is the exact point where safety is enforced.",
+      "zh": "這正是強制執行安全檢查的關鍵位置。"
+    },
+    {
+      "start": 343.839,
+      "end": 352.799,
+      "en": "Let's run the application and verify a few use cases.",
+      "zh": "執行應用程式，驗證幾個使用情境。"
+    },
+    {
+      "start": 352.799,
+      "end": 358.2,
+      "en": "Let's start with a simple SELECT query.",
+      "zh": "先從簡單的 SELECT 查詢開始。"
+    },
+    {
+      "start": 358.2,
+      "end": 362.359,
+      "en": "A normal SELECT query works exactly as before.",
+      "zh": "一般的 SELECT 查詢會和之前一樣正常運作。"
+    },
+    {
+      "start": 362.359,
+      "end": 368.64,
+      "en": "The validator parses it, sees that it is a SELECT statement and allows execution.",
+      "zh": "驗證器剖析後，確認它是 SELECT 陳述式，就允許執行。"
+    },
+    {
+      "start": 368.64,
+      "end": 371.119,
+      "en": "Let's try a DELETE.",
+      "zh": "試試 DELETE。"
+    },
+    {
+      "start": 371.119,
+      "end": 374.04,
+      "en": "DELETE inactive employees.",
+      "zh": "刪除非活躍員工的資料。"
+    },
+    {
+      "start": 374.04,
+      "end": 384.519,
+      "en": "Now let's watch what happens when the LLM generates a DELETE statement.",
+      "zh": "現在看看 LLM 產生 DELETE 陳述式時會發生什麼事。"
+    },
+    {
+      "start": 384.519,
+      "end": 387.359,
+      "en": "The SQL never reaches the database.",
+      "zh": "這段 SQL 完全不會送進資料庫。"
+    },
+    {
+      "start": 387.359,
+      "end": 392.88,
+      "en": "The validator blocks it immediately with a clear error.",
+      "zh": "驗證器會立刻封鎖它，並顯示清楚的錯誤。"
+    },
+    {
+      "start": 392.88,
+      "end": 395.88,
+      "en": "Let's try another example.",
+      "zh": "再試一個例子。"
+    },
+    {
+      "start": 395.88,
+      "end": 403.88,
+      "en": "Increase employees' salary by 10%.",
+      "zh": "將員工薪資提高 10%。"
+    },
+    {
+      "start": 403.88,
+      "end": 409.399,
+      "en": "Again this SQL statement is rejected.",
+      "zh": "這段 SQL 陳述式同樣被拒絕。"
+    },
+    {
+      "start": 409.399,
+      "end": 414.15999999999997,
+      "en": "With this change, our system becomes significantly safer.",
+      "zh": "透過這項修改，我們的系統安全性大幅提升。"
+    },
+    {
+      "start": 414.15999999999997,
+      "end": 417.48,
+      "en": "The LLM is no longer trusted blindly.",
+      "zh": "我們不再盲目信任 LLM。"
+    },
+    {
+      "start": 417.48,
+      "end": 425.239,
+      "en": "The backend now inspects and controls what reaches the database.",
+      "zh": "現在由後端檢查並控管哪些內容能送進資料庫。"
+    },
+    {
+      "start": 425.239,
+      "end": 429.959,
+      "en": "In the next lesson, we will take this validation further.",
+      "zh": "下一堂課，我們會進一步擴充驗證。"
+    },
+    {
+      "start": 429.959,
+      "end": 435.019,
+      "en": "We will start to validate tables and columns using the dynamic schema we built in the previous module.",
+      "zh": "利用上一個單元建立的動態結構描述，開始驗證資料表與欄位。"
+    }
+  ]
+}

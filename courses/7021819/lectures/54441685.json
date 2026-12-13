@@ -1,0 +1,211 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441685",
+  "title": "Core Service Responsibilities",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "20b7238db5f2a23741e65022a93676ce7601736659ce2e84edb7f279fe021d5e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.359,
+      "en": "In this lesson, we will introduce the core services used by our Text to SQL backend.",
+      "zh": "這一課，我們要介紹 Text-to-SQL 後端使用的核心服務。"
+    },
+    {
+      "start": 8.359,
+      "end": 17.399,
+      "en": "The goal is to clearly separate responsibilities before adding any real logic.",
+      "zh": "目標是在加入實際邏輯之前，先清楚劃分責任。"
+    },
+    {
+      "start": 17.399,
+      "end": 21,
+      "en": "Let's create a service package.",
+      "zh": "建立一個 service 套件。"
+    },
+    {
+      "start": 22,
+      "end": 30,
+      "en": "We will start by creating the PromptBuilder service.",
+      "zh": "先建立 PromptBuilder 服務。"
+    },
+    {
+      "start": 30,
+      "end": 37,
+      "en": "Let's make it a public class.",
+      "zh": "把它設為 public 類別。"
+    },
+    {
+      "start": 37,
+      "end": 46,
+      "en": "This service is responsible only for building the prompt that will later be sent to the LLM.",
+      "zh": "這個服務只負責建立提示詞，之後再將提示詞傳送給 LLM。"
+    },
+    {
+      "start": 47,
+      "end": 51,
+      "en": "This will have a single method called buildPrompt.",
+      "zh": "它會有一個名為 buildPrompt 的方法。"
+    },
+    {
+      "start": 51,
+      "end": 56,
+      "en": "For now, this method returns a placeholder string.",
+      "zh": "目前，這個方法會傳回一個佔位字串。"
+    },
+    {
+      "start": 56,
+      "end": 63,
+      "en": "We are defining the responsibility first and will fill in the implementation later.",
+      "zh": "我們先定義責任，稍後再補上實作。"
+    },
+    {
+      "start": 63,
+      "end": 68,
+      "en": "Next, we will create the SQL execution service.",
+      "zh": "接著，建立 SQL 執行服務。"
+    },
+    {
+      "start": 76,
+      "end": 85,
+      "en": "This service represents the boundary where generated SQL will eventually be executed.",
+      "zh": "這個服務代表日後執行所產生 SQL 的邊界。"
+    },
+    {
+      "start": 85,
+      "end": 92,
+      "en": "This has an execute method that takes in the SQL and returns the list of rows.",
+      "zh": "它有一個 execute 方法，接收 SQL，並傳回資料列清單。"
+    },
+    {
+      "start": 92,
+      "end": 96,
+      "en": "For now, this returns an empty result.",
+      "zh": "目前，它會傳回空的結果。"
+    },
+    {
+      "start": 96,
+      "end": 105,
+      "en": "Now we will create the Text to SQL service.",
+      "zh": "現在，建立 Text-to-SQL 服務。"
+    },
+    {
+      "start": 105,
+      "end": 111,
+      "en": "This service acts as the orchestrator for the Text to SQL flow.",
+      "zh": "這個服務負責協調 Text-to-SQL 的處理流程。"
+    },
+    {
+      "start": 111,
+      "end": 116,
+      "en": "This service coordinates the flow.",
+      "zh": "它會協調整個流程。"
+    },
+    {
+      "start": 116,
+      "end": 123,
+      "en": "Let's inject the PromptBuilder and SQL execution service.",
+      "zh": "注入 PromptBuilder 和 SQL 執行服務。"
+    },
+    {
+      "start": 123,
+      "end": 128,
+      "en": "And define the constructor.",
+      "zh": "並定義建構子。"
+    },
+    {
+      "start": 128,
+      "end": 140,
+      "en": "This service builds the prompt using the PromptBuilder and invokes the SQL execution service.",
+      "zh": "這個服務使用 PromptBuilder 建立提示詞，並呼叫 SQL 執行服務。"
+    },
+    {
+      "start": 140,
+      "end": 148,
+      "en": "First, we build the prompt by passing the user question.",
+      "zh": "首先，傳入使用者的問題，建立提示詞。"
+    },
+    {
+      "start": 148,
+      "end": 154,
+      "en": "Next, we need to invoke the AI to generate the SQL.",
+      "zh": "接著，需要呼叫 AI 來產生 SQL。"
+    },
+    {
+      "start": 154,
+      "end": 158,
+      "en": "Then we execute the SQL.",
+      "zh": "然後執行 SQL。"
+    },
+    {
+      "start": 158,
+      "end": 162,
+      "en": "And finally return the response object.",
+      "zh": "最後傳回回應物件。"
+    },
+    {
+      "start": 162,
+      "end": 174,
+      "en": "The service itself does not know how prompts are built or how SQL is executed.",
+      "zh": "這個服務本身不需要知道提示詞如何建立，也不需要知道 SQL 如何執行。"
+    },
+    {
+      "start": 175,
+      "end": 181,
+      "en": "We will now update the controller to delegate all work to the Text to SQL service.",
+      "zh": "現在更新控制器，將所有工作委派給 Text-to-SQL 服務。"
+    },
+    {
+      "start": 181,
+      "end": 185,
+      "en": "Let's inject it.",
+      "zh": "將它注入。"
+    },
+    {
+      "start": 185,
+      "end": 188,
+      "en": "Add the constructor.",
+      "zh": "加入建構子。"
+    },
+    {
+      "start": 188,
+      "end": 195,
+      "en": "And this endpoint method calls the service.",
+      "zh": "這個端點方法會呼叫該服務。"
+    },
+    {
+      "start": 195,
+      "end": 201,
+      "en": "This controller remains thin and contains no business logic.",
+      "zh": "控制器維持精簡，不包含任何商務邏輯。"
+    },
+    {
+      "start": 201,
+      "end": 209,
+      "en": "Let's run the application and verify that everything still works.",
+      "zh": "執行應用程式，確認一切仍能正常運作。"
+    },
+    {
+      "start": 209,
+      "end": 215,
+      "en": "Let's try it out.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 215,
+      "end": 218,
+      "en": "The response remains the same.",
+      "zh": "回應仍然相同。"
+    },
+    {
+      "start": 218,
+      "end": 223,
+      "en": "This confirms that we have refactored the internal structure without changing the external behavior.",
+      "zh": "這確認我們重構了內部結構，同時維持外部行為不變。"
+    }
+  ]
+}

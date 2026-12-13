@@ -1,0 +1,523 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54452921",
+  "title": "Dynamic Schema Discovery from PostgreSQL",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e82ca641ce8a7fb24b623a373c25931e4f07319f4fc1418aaace4a9dfdd2ae69",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.88,
+      "en": "Up to now, our system worked because we manually described a small schema.",
+      "zh": "到目前為止，系統能運作，是因為我們手動描述了一個小型的結構描述。"
+    },
+    {
+      "start": 8.88,
+      "end": 10.76,
+      "en": "That was intentional.",
+      "zh": "這是刻意安排的。"
+    },
+    {
+      "start": 10.76,
+      "end": 14.88,
+      "en": "It helped us learn how prompts behave.",
+      "zh": "它讓我們能學習提示詞的運作方式。"
+    },
+    {
+      "start": 14.88,
+      "end": 19.459,
+      "en": "In this lesson, we are going to remove that limitation entirely.",
+      "zh": "這堂課要徹底移除這個限制。"
+    },
+    {
+      "start": 19.459,
+      "end": 29.52,
+      "en": "The backend will now discover the database schema directly from PostgreSQL and everything else will just work.",
+      "zh": "後端將直接從 PostgreSQL 探索資料庫結構描述，其餘部分則照常運作。"
+    },
+    {
+      "start": 29.52,
+      "end": 35.319,
+      "en": "This is the database we are working with, multiple domains, multiple relationships and",
+      "zh": "這是我們正在使用的資料庫，涵蓋多個領域、多種關聯，"
+    },
+    {
+      "start": 35.319,
+      "end": 42.159,
+      "en": "definitely not something you want to hardcode into Java classes.",
+      "zh": "絕對不會是你想手動寫死在 Java 類別裡的東西。"
+    },
+    {
+      "start": 42.159,
+      "end": 47.08,
+      "en": "Let's see how we make the backend understand this automatically.",
+      "zh": "來看看如何讓後端自動理解這些資訊。"
+    },
+    {
+      "start": 47.08,
+      "end": 54.639,
+      "en": "We already have a clean abstraction in place, the schema provider interface.",
+      "zh": "我們已經有一層清楚的抽象，也就是 SchemaProvider 介面。"
+    },
+    {
+      "start": 54.639,
+      "end": 63.52,
+      "en": "All we are doing here is changing where schema comes from, not how it's used.",
+      "zh": "這裡只是改變結構描述的來源，不會改變使用方式。"
+    },
+    {
+      "start": 63.52,
+      "end": 69.599,
+      "en": "We need to create a new class that implements the schema provider interface.",
+      "zh": "需要建立一個新類別，實作 SchemaProvider 介面。"
+    },
+    {
+      "start": 69.599,
+      "end": 80.12,
+      "en": "Let's create a class called DynamicSchemaProvider.",
+      "zh": "建立一個叫做 DynamicSchemaProvider 的類別。"
+    },
+    {
+      "start": 80.12,
+      "end": 87.959,
+      "en": "This implements schema provider.",
+      "zh": "它會實作 SchemaProvider。"
+    },
+    {
+      "start": 87.959,
+      "end": 93.559,
+      "en": "Let's add the methods.",
+      "zh": "加入這些方法。"
+    },
+    {
+      "start": 93.559,
+      "end": 98.519,
+      "en": "We will start with getTables implementation.",
+      "zh": "我們先實作 getTables。"
+    },
+    {
+      "start": 98.519,
+      "end": 104.72,
+      "en": "The way to get the table details and column details is by running a query against information schema.",
+      "zh": "要取得資料表和欄位的詳細資訊，可以對 information_schema 執行查詢。"
+    },
+    {
+      "start": 104.72,
+      "end": 111.59899999999999,
+      "en": "We will first load all the columns.",
+      "zh": "先載入所有欄位。"
+    },
+    {
+      "start": 111.59899999999999,
+      "end": 116.959,
+      "en": "We will implement a separate method called loadColumns which will give us the map,",
+      "zh": "另外實作一個叫做 loadColumns 的方法，傳回一個 Map，"
+    },
+    {
+      "start": 116.959,
+      "end": 125.36,
+      "en": "table name as a key and the list of column schema as the value.",
+      "zh": "以資料表名稱為鍵，ColumnSchema 清單為值。"
+    },
+    {
+      "start": 125.36,
+      "end": 131.72,
+      "en": "To load the columns from database, this is the query we will use.",
+      "zh": "要從資料庫載入欄位，我們會使用這段查詢。"
+    },
+    {
+      "start": 131.72,
+      "end": 138.88,
+      "en": "This is getting from informationSchema.Columns.",
+      "zh": "它會從 information_schema.columns 取得資料。"
+    },
+    {
+      "start": 138.88,
+      "end": 145.96,
+      "en": "Let's inject JDBC template.",
+      "zh": "注入 JdbcTemplate。"
+    },
+    {
+      "start": 145.96,
+      "end": 155,
+      "en": "Let's define a map to hold these columns.",
+      "zh": "定義一個 Map 來存放這些欄位。"
+    },
+    {
+      "start": 155,
+      "end": 160.24,
+      "en": "Then we execute the query.",
+      "zh": "接著執行查詢。"
+    },
+    {
+      "start": 160.24,
+      "end": 167.52,
+      "en": "Then from the result set, we will load all the details to this map.",
+      "zh": "再從結果集中，把所有詳細資訊載入這個 Map。"
+    },
+    {
+      "start": 167.52,
+      "end": 173.24,
+      "en": "The key will be table name and initially we have an empty list.",
+      "zh": "鍵會是資料表名稱，一開始先放一個空清單。"
+    },
+    {
+      "start": 173.24,
+      "end": 178.639,
+      "en": "Then we add the column schema to that list.",
+      "zh": "然後把 ColumnSchema 加入清單。"
+    },
+    {
+      "start": 178.639,
+      "end": 185.399,
+      "en": "Notice we are keeping description null for now, we will tackle that later.",
+      "zh": "注意，說明目前先設為 null，稍後再處理。"
+    },
+    {
+      "start": 185.399,
+      "end": 188.96,
+      "en": "Then we return the result map.",
+      "zh": "接著傳回結果 Map。"
+    },
+    {
+      "start": 188.96,
+      "end": 197.24,
+      "en": "This will be our column list for each table.",
+      "zh": "這樣就有了每個資料表的欄位清單。"
+    },
+    {
+      "start": 197.24,
+      "end": 203.139,
+      "en": "Once we have the columns, we can now load the tables.",
+      "zh": "取得欄位之後，就可以載入資料表。"
+    },
+    {
+      "start": 203.139,
+      "end": 211.399,
+      "en": "This is the query to fetch the tables.",
+      "zh": "這是取得資料表的查詢。"
+    },
+    {
+      "start": 211.399,
+      "end": 217.75900000000001,
+      "en": "Then we make the JDBC call and we will prepare the list of table schema.",
+      "zh": "接著透過 JDBC 呼叫，準備 TableSchema 清單。"
+    },
+    {
+      "start": 217.75900000000001,
+      "end": 223.199,
+      "en": "We first get the table name.",
+      "zh": "先取得資料表名稱。"
+    },
+    {
+      "start": 223.199,
+      "end": 227.139,
+      "en": "Then we create a table schema by using table name.",
+      "zh": "再使用資料表名稱建立 TableSchema。"
+    },
+    {
+      "start": 227.139,
+      "end": 229.6,
+      "en": "Description will be null for now.",
+      "zh": "說明目前先設為 null。"
+    },
+    {
+      "start": 229.6,
+      "end": 234.86,
+      "en": "Then load the list of columns from this map.",
+      "zh": "接著從這個 Map 載入欄位清單。"
+    },
+    {
+      "start": 234.86,
+      "end": 240.36,
+      "en": "This will give us a list of table schema entries.",
+      "zh": "這樣就能取得一份 TableSchema 項目清單。"
+    },
+    {
+      "start": 240.36,
+      "end": 246.279,
+      "en": "Now we are done with loading columns and loading the tables.",
+      "zh": "到這裡，欄位和資料表都載入完成了。"
+    },
+    {
+      "start": 246.279,
+      "end": 253.72,
+      "en": "Next let's implement relationships.",
+      "zh": "接著實作關聯。"
+    },
+    {
+      "start": 253.72,
+      "end": 267.799,
+      "en": "This is a long query to fetch the relationships from the schema.",
+      "zh": "這段較長的查詢會從結構描述中取得關聯。"
+    },
+    {
+      "start": 267.799,
+      "end": 276.2,
+      "en": "Then from this we will extract the source table and source column along with target table and target column.",
+      "zh": "再從中擷取來源資料表和欄位，以及目標資料表和欄位。"
+    },
+    {
+      "start": 276.2,
+      "end": 283.299,
+      "en": "And create a relationship object.",
+      "zh": "並建立 Relationship 物件。"
+    },
+    {
+      "start": 283.299,
+      "end": 289.119,
+      "en": "And this gives us a list of relationships.",
+      "zh": "這樣就能得到關聯清單。"
+    },
+    {
+      "start": 289.119,
+      "end": 295.519,
+      "en": "And finally for business roles, these do not come from the database schema, instead they are part of the system.",
+      "zh": "最後是商務規則，這些規則並非來自資料庫結構描述，而是系統本身的一部分。"
+    },
+    {
+      "start": 295.519,
+      "end": 300.559,
+      "en": "For now, we will use the same as the static schema provider.",
+      "zh": "目前先沿用 StaticSchemaProvider 裡的規則。"
+    },
+    {
+      "start": 300.559,
+      "end": 308.279,
+      "en": "Let's copy this and add the same.",
+      "zh": "複製過來，加入相同的內容。"
+    },
+    {
+      "start": 308.279,
+      "end": 314.72,
+      "en": "Okay to summarize this, first we load the columns and group them by table name.",
+      "zh": "整理一下，首先載入欄位，並依資料表名稱分組。"
+    },
+    {
+      "start": 314.72,
+      "end": 320.04,
+      "en": "Then we load the tables and attach those columns.",
+      "zh": "接著載入資料表，並附上那些欄位。"
+    },
+    {
+      "start": 320.04,
+      "end": 327.519,
+      "en": "The relationships come directly from the foreign key metadata in the schema.",
+      "zh": "關聯則直接來自結構描述中的外鍵中繼資料。"
+    },
+    {
+      "start": 327.519,
+      "end": 329.399,
+      "en": "This is now complete.",
+      "zh": "現在就完成了。"
+    },
+    {
+      "start": 329.399,
+      "end": 334.399,
+      "en": "Let's go to prompt builder.",
+      "zh": "回到提示詞建構器。"
+    },
+    {
+      "start": 334.399,
+      "end": 337.5,
+      "en": "Now we have multiple schema provider implementation.",
+      "zh": "現在有多個 SchemaProvider 實作。"
+    },
+    {
+      "start": 337.5,
+      "end": 343.88,
+      "en": "So we need to specify which implementation we would like to use.",
+      "zh": "因此必須指定要使用哪個實作。"
+    },
+    {
+      "start": 343.88,
+      "end": 350.279,
+      "en": "We can do that by using qualifier annotation.",
+      "zh": "可以用 @Qualifier 註解來指定。"
+    },
+    {
+      "start": 350.279,
+      "end": 357.119,
+      "en": "And we will use dynamic schema provider.",
+      "zh": "我們要使用 DynamicSchemaProvider。"
+    },
+    {
+      "start": 357.119,
+      "end": 360.6,
+      "en": "This is where good architecture pays off.",
+      "zh": "這就是良好架構開始發揮效益的地方。"
+    },
+    {
+      "start": 360.6,
+      "end": 366.399,
+      "en": "We are not touching prompt logic or the rendering of the tables and columns.",
+      "zh": "我們沒有改動提示詞邏輯，也沒有改動資料表與欄位的呈現方式。"
+    },
+    {
+      "start": 366.399,
+      "end": 371.519,
+      "en": "We just swap the schema provider.",
+      "zh": "只是替換 SchemaProvider。"
+    },
+    {
+      "start": 371.519,
+      "end": 377.76,
+      "en": "Everything else stays exactly the same.",
+      "zh": "其他部分都完全相同。"
+    },
+    {
+      "start": 377.76,
+      "end": 384.799,
+      "en": "Let's run the application.",
+      "zh": "啟動應用程式。"
+    },
+    {
+      "start": 384.799,
+      "end": 390.399,
+      "en": "Let's try with this example.",
+      "zh": "用這個例子試試看。"
+    },
+    {
+      "start": 390.399,
+      "end": 393.399,
+      "en": "This query already worked before.",
+      "zh": "這個查詢之前就能運作。"
+    },
+    {
+      "start": 393.399,
+      "end": 396.48,
+      "en": "What matters now is why it works.",
+      "zh": "現在重要的是它為什麼能運作。"
+    },
+    {
+      "start": 396.48,
+      "end": 401.799,
+      "en": "The schema is no longer hardcoded.",
+      "zh": "因為結構描述已經不再寫死。"
+    },
+    {
+      "start": 401.799,
+      "end": 404.119,
+      "en": "Let's try another.",
+      "zh": "再試另一個。"
+    },
+    {
+      "start": 404.119,
+      "end": 410.04,
+      "en": "Show all projects with department name and budget.",
+      "zh": "顯示所有專案，以及部門名稱和預算。"
+    },
+    {
+      "start": 410.04,
+      "end": 412.799,
+      "en": "We never added projects to any static schema.",
+      "zh": "我們從來沒有把 projects 加進任何靜態結構描述。"
+    },
+    {
+      "start": 412.799,
+      "end": 421.119,
+      "en": "Yet the system understands the table, the relationships, and generates a correct join.",
+      "zh": "但系統仍能理解資料表和關聯，並產生正確的聯結。"
+    },
+    {
+      "start": 421.119,
+      "end": 427.32,
+      "en": "This is the project ID, department, and the budget for the projects.",
+      "zh": "這裡是專案 ID、部門，以及各專案的預算。"
+    },
+    {
+      "start": 427.32,
+      "end": 430.44,
+      "en": "Let's try one more.",
+      "zh": "再試一個。"
+    },
+    {
+      "start": 430.44,
+      "end": 437.279,
+      "en": "Which employees are assigned to which projects?",
+      "zh": "哪些員工被指派到哪些專案？"
+    },
+    {
+      "start": 437.279,
+      "end": 444.839,
+      "en": "This requires multiple joins and a junction table.",
+      "zh": "這需要多次聯結，以及一個中介資料表。"
+    },
+    {
+      "start": 444.839,
+      "end": 448.079,
+      "en": "The backend didn't know about this at compile time.",
+      "zh": "後端在編譯時並不知道這些資訊。"
+    },
+    {
+      "start": 448.079,
+      "end": 452.32,
+      "en": "It discovered it at run time.",
+      "zh": "而是在執行時探索出來的。"
+    },
+    {
+      "start": 452.32,
+      "end": 454.88,
+      "en": "Let's try a finance query.",
+      "zh": "來試一個財務查詢。"
+    },
+    {
+      "start": 454.88,
+      "end": 462.399,
+      "en": "Show invoices with payment amounts and payment method.",
+      "zh": "顯示發票，以及付款金額和付款方式。"
+    },
+    {
+      "start": 462.399,
+      "end": 465.2,
+      "en": "At this point, it should be very clear.",
+      "zh": "到這裡應該已經非常清楚。"
+    },
+    {
+      "start": 465.2,
+      "end": 471.72,
+      "en": "The system scales with the database, not with our Java code.",
+      "zh": "系統的規模會隨資料庫擴展，而不是取決於我們寫了多少 Java 程式碼。"
+    },
+    {
+      "start": 471.72,
+      "end": 476.2,
+      "en": "The important takeaway is not the SQL itself.",
+      "zh": "重點不在 SQL 本身。"
+    },
+    {
+      "start": 476.2,
+      "end": 479.04,
+      "en": "It's the fact that we didn't redesign anything.",
+      "zh": "而在於我們完全不需要重新設計。"
+    },
+    {
+      "start": 479.04,
+      "end": 488.119,
+      "en": "We replaced the schema source and the system grew.",
+      "zh": "替換結構描述來源之後，系統就能擴大規模。"
+    },
+    {
+      "start": 488.119,
+      "end": 491.92,
+      "en": "Right now, the system understands structure.",
+      "zh": "目前系統已經理解了結構。"
+    },
+    {
+      "start": 491.92,
+      "end": 498.88,
+      "en": "In the next lesson, we will add meaning using descriptions stored directly in the database.",
+      "zh": "下一堂課，我們會透過直接儲存在資料庫裡的說明，加入意義。"
+    },
+    {
+      "start": 498.88,
+      "end": 500.959,
+      "en": "That's where accuracy starts to improve.",
+      "zh": "準確度就是從這裡開始提升的。"
+    }
+  ]
+}

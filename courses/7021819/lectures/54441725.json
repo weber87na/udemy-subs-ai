@@ -1,0 +1,265 @@
+{
+  "courseId": "7021819",
+  "lectureId": "54441725",
+  "title": "Encoding Business Rules in Prompts",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e357d94397320ef3af5fe4e667d1b1cd509fab233aa47dc86fbdb813649133b8",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.119,
+      "en": "So far, we have added structure and meaning to our schema.",
+      "zh": "到目前為止，我們已經替結構描述加入了結構和意義。"
+    },
+    {
+      "start": 7.119,
+      "end": 12.56,
+      "en": "The model knows what table exists and what columns represent.",
+      "zh": "模型知道有哪些資料表，以及各欄位代表什麼。"
+    },
+    {
+      "start": 12.56,
+      "end": 14.76,
+      "en": "Now we will take one more step.",
+      "zh": "現在再往前走一步。"
+    },
+    {
+      "start": 14.76,
+      "end": 22.399,
+      "en": "We will start expressing business intent.",
+      "zh": "開始表達商務上的意圖。"
+    },
+    {
+      "start": 22.399,
+      "end": 26.559,
+      "en": "Even with descriptions, there are still some open questions.",
+      "zh": "即使有說明，還是有些問題尚未釐清。"
+    },
+    {
+      "start": 26.559,
+      "end": 31.959,
+      "en": "For example, should we include exited employees by default?",
+      "zh": "例如，預設應該包含已離職的員工嗎？"
+    },
+    {
+      "start": 31.959,
+      "end": 36.599,
+      "en": "The schema alone doesn't answer that.",
+      "zh": "光靠結構描述，無法回答這個問題。"
+    },
+    {
+      "start": 36.599,
+      "end": 42.08,
+      "en": "This is where business rules come in.",
+      "zh": "這就需要商務規則。"
+    },
+    {
+      "start": 42.08,
+      "end": 49.08,
+      "en": "Let's create a new class called BusinessRule.",
+      "zh": "建立一個叫做 BusinessRule 的新類別。"
+    },
+    {
+      "start": 49.08,
+      "end": 52.319,
+      "en": "Add annotations.",
+      "zh": "加入註解。"
+    },
+    {
+      "start": 52.319,
+      "end": 58.08,
+      "en": "This class will contain a single field called Rule.",
+      "zh": "這個類別只會包含一個叫做 rule 的欄位。"
+    },
+    {
+      "start": 58.08,
+      "end": 63.619,
+      "en": "BusinessRules captures expectations that are obvious to humans.",
+      "zh": "商務規則會記錄那些人類認為理所當然的預期。"
+    },
+    {
+      "start": 63.619,
+      "end": 70.86,
+      "en": "They don't enforce behavior, they guide it.",
+      "zh": "它們不會強制行為，而是引導行為。"
+    },
+    {
+      "start": 70.86,
+      "end": 78.019,
+      "en": "In the schema provider, let's add a new method that represents BusinessRules.",
+      "zh": "在 SchemaProvider 裡加入一個新方法，用來提供商務規則。"
+    },
+    {
+      "start": 78.019,
+      "end": 88.339,
+      "en": "Let's implement this.",
+      "zh": "來實作它。"
+    },
+    {
+      "start": 88.339,
+      "end": 95.779,
+      "en": "Let's define few business rules.",
+      "zh": "定義幾條商務規則。"
+    },
+    {
+      "start": 95.779,
+      "end": 97.66,
+      "en": "Here are the few simple rules.",
+      "zh": "這裡有幾條簡單的規則。"
+    },
+    {
+      "start": 97.66,
+      "end": 103.699,
+      "en": "By default, we consider only active employees.",
+      "zh": "預設只考慮在職的員工。"
+    },
+    {
+      "start": 103.699,
+      "end": 109.419,
+      "en": "We define what an inactive department means.",
+      "zh": "定義什麼叫做非活躍的部門。"
+    },
+    {
+      "start": 109.419,
+      "end": 118.13900000000001,
+      "en": "And we explicitly tell the model not to invent data.",
+      "zh": "並明確告訴模型，不要憑空編造資料。"
+    },
+    {
+      "start": 118.13900000000001,
+      "end": 125.26,
+      "en": "Let's now inject business rules into our prompt.",
+      "zh": "現在把商務規則注入提示詞。"
+    },
+    {
+      "start": 125.26,
+      "end": 131.179,
+      "en": "We will get the business rules from the schema provider again.",
+      "zh": "同樣從 SchemaProvider 取得商務規則。"
+    },
+    {
+      "start": 131.179,
+      "end": 139.94,
+      "en": "We take all the rules and construct a simple string with all the rules in it.",
+      "zh": "取得所有規則，再組成一個包含全部規則的簡單字串。"
+    },
+    {
+      "start": 139.94,
+      "end": 145.46,
+      "en": "Then we add it to the prompt.",
+      "zh": "然後加入提示詞。"
+    },
+    {
+      "start": 145.46,
+      "end": 148.97899999999998,
+      "en": "These rules are injected directly into the prompt.",
+      "zh": "這些規則會直接注入提示詞。"
+    },
+    {
+      "start": 148.97899999999998,
+      "end": 151.97899999999998,
+      "en": "They are plain text, nothing fancy.",
+      "zh": "它們只是純文字，沒有什麼複雜的技巧。"
+    },
+    {
+      "start": 151.97899999999998,
+      "end": 158.1,
+      "en": "But they add intent the schema alone can't express.",
+      "zh": "但可以補上結構描述本身無法表達的意圖。"
+    },
+    {
+      "start": 158.1,
+      "end": 166.3,
+      "en": "Let's run the application and verify the prompt.",
+      "zh": "啟動應用程式，檢查提示詞。"
+    },
+    {
+      "start": 166.3,
+      "end": 173.46,
+      "en": "Let's run some example.",
+      "zh": "執行幾個範例。"
+    },
+    {
+      "start": 173.46,
+      "end": 177.66,
+      "en": "If you look at the full prompt now, it's much richer.",
+      "zh": "現在看看完整提示詞，內容豐富多了。"
+    },
+    {
+      "start": 177.66,
+      "end": 187.86,
+      "en": "The model can see structure, meaning and expectations.",
+      "zh": "模型能看到結構、意義和預期。"
+    },
+    {
+      "start": 187.86,
+      "end": 190.46,
+      "en": "Let's try another example.",
+      "zh": "再試一個例子。"
+    },
+    {
+      "start": 190.46,
+      "end": 196.46,
+      "en": "List all employees.",
+      "zh": "列出所有員工。"
+    },
+    {
+      "start": 196.46,
+      "end": 203.059,
+      "en": "By default, the model filters to active employees only.",
+      "zh": "預設情況下，模型只會篩選在職員工。"
+    },
+    {
+      "start": 203.059,
+      "end": 207.57999999999998,
+      "en": "That's the rule influencing behavior.",
+      "zh": "這就是規則對行為產生的影響。"
+    },
+    {
+      "start": 207.57999999999998,
+      "end": 212.74,
+      "en": "Let's tweak the question to include exited ones too.",
+      "zh": "修改一下問題，把已離職的員工也納入。"
+    },
+    {
+      "start": 212.74,
+      "end": 219.25900000000001,
+      "en": "Including exited ones.",
+      "zh": "也包含已離職的人員。"
+    },
+    {
+      "start": 219.25900000000001,
+      "end": 223.3,
+      "en": "And now the model adapts.",
+      "zh": "模型現在就會隨之調整。"
+    },
+    {
+      "start": 223.3,
+      "end": 232.899,
+      "en": "Rules guide behavior, they don't block it.",
+      "zh": "規則會引導行為，但不會阻擋它。"
+    },
+    {
+      "start": 232.899,
+      "end": 237.82,
+      "en": "In the next lesson, we will step back and look at some prompt design patterns.",
+      "zh": "下一堂課，我們會退一步看看幾種提示詞設計模式。"
+    },
+    {
+      "start": 237.82,
+      "end": 241.38,
+      "en": "And after that, we will move into validation.",
+      "zh": "之後就會進入驗證。"
+    },
+    {
+      "start": 241.38,
+      "end": 243.619,
+      "en": "That's where the backend finally takes control.",
+      "zh": "到了那裡，後端才真正取得控制權。"
+    }
+  ]
+}
