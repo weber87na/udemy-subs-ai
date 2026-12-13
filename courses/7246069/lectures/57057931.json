@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057931",
+  "title": "Querying Support Tickets and Product Reviews",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fc3589179ef5c278c5f30ab902f97e8265de39eef35d73e59a81dfd49ec57e6a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6,
+      "en": "Now let us run real business query against the MongoDB collection.",
+      "zh": "現在對 MongoDB 集合執行真正的商務查詢。"
+    },
+    {
+      "start": 6,
+      "end": 11,
+      "en": "These are the same query to the AI Assistant generated automatically.",
+      "zh": "這些也是 AI 助理會自動產生的查詢。"
+    },
+    {
+      "start": 11,
+      "end": 14,
+      "en": "We have a test demo.",
+      "zh": "這裡有示範測試，"
+    },
+    {
+      "start": 14,
+      "end": 19,
+      "en": "We have a test MongoDB queries.",
+      "zh": "也就是 MongoDB queries 測試。"
+    },
+    {
+      "start": 19,
+      "end": 22,
+      "en": "Here we have a test query.",
+      "zh": "這裡列出測試查詢，"
+    },
+    {
+      "start": 22,
+      "end": 25,
+      "en": "You know this already run.",
+      "zh": "這些其實已經執行過，"
+    },
+    {
+      "start": 26,
+      "end": 31,
+      "en": "We already run on the previous lectures.",
+      "zh": "在前幾堂課示範過了。"
+    },
+    {
+      "start": 31,
+      "end": 33,
+      "en": "Then we can test this.",
+      "zh": "現在也能再次測試。"
+    },
+    {
+      "start": 33,
+      "end": 38,
+      "en": "We have run this on the query 1, 2, and 3.",
+      "zh": "我們執行第一、第二和第三個查詢，"
+    },
+    {
+      "start": 40,
+      "end": 50,
+      "en": "We run some query like open refund, ticket count by category, and low rate product review.",
+      "zh": "例如尚未結案的退款工單、依類別統計工單，以及低評分商品評論。"
+    },
+    {
+      "start": 51,
+      "end": 55,
+      "en": "From this you can see here we have a query.",
+      "zh": "這裡可看到查詢內容，"
+    },
+    {
+      "start": 55,
+      "end": 61,
+      "en": "Then we have a filter and aggregate too.",
+      "zh": "包含 filter 和 aggregate。"
+    },
+    {
+      "start": 61,
+      "end": 63,
+      "en": "It's like a category, category ID.",
+      "zh": "例如指定 category 或類別 ID，"
+    },
+    {
+      "start": 63,
+      "end": 68,
+      "en": "Then we have an $in, this is an open pending filter.",
+      "zh": "再用 $in 篩選 open、pending 狀態。"
+    },
+    {
+      "start": 68,
+      "end": 72,
+      "en": "Then we have this group and sort.",
+      "zh": "接著有 group 與 sort，"
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "en": "Then we also have this rating lower than here, equal to.",
+      "zh": "也有評分小於等於指定值的條件。"
+    },
+    {
+      "start": 81,
+      "end": 83,
+      "en": "Then this is our filter.",
+      "zh": "這就是篩選條件。"
+    },
+    {
+      "start": 83,
+      "end": 90,
+      "en": "You can see how this query support ticket product review on MongoDB.",
+      "zh": "以上示範如何在 MongoDB 查詢客服工單與商品評論。"
+    }
+  ]
+}

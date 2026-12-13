@@ -1,0 +1,145 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153959",
+  "title": "Loading PDF Documents",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5e862329d3eff37bb3e3089435ae3367d05bd9bad2f2c755512658d05f481beb",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.479,
+      "en": "we set the loaded support pdf, let me demonstrate it, we can convert the markdown policy file",
+      "zh": "載入器已支援 PDF，接下來示範。先把 Markdown 政策檔"
+    },
+    {
+      "start": 9.479,
+      "end": 18.899,
+      "en": "to pdf using fpdf2, then load the same like load document call, now code changes",
+      "zh": "用 fpdf2 轉成 PDF，再沿用相同的 load_document 呼叫；此處原字幕對改碼的說法不清。"
+    },
+    {
+      "start": 18.899,
+      "end": 29.04,
+      "en": "and then you can see here our demo for the section 8, we have a pdf document, test pdf",
+      "zh": "第八章示範中，有 PDF 文件載入測試。"
+    },
+    {
+      "start": 29.04,
+      "end": 39.2,
+      "en": "loading, actually from the scenario we have step 1 is convert markdown to pdf and we can",
+      "zh": "情境的第一步是把 Markdown 轉成 PDF，先檢查"
+    },
+    {
+      "start": 39.2,
+      "end": 47.319,
+      "en": "check this source file if not found here, then we can convert to pdf, now we can load",
+      "zh": "來源檔是否存在，再轉成 PDF。接著用 load_document"
+    },
+    {
+      "start": 47.319,
+      "end": 56.04,
+      "en": "the pdf using load document and this is the path, then this will be check the pdf tool,",
+      "zh": "載入 PDF，傳入這個路徑，檢查 PDF 工具，"
+    },
+    {
+      "start": 56.04,
+      "end": 62.439,
+      "en": "and this is compare for markdown and pdf extraction, and the last we can verify the",
+      "zh": "再比較 Markdown 與 PDF 的文字擷取結果，最後驗證"
+    },
+    {
+      "start": 62.439,
+      "end": 74.319,
+      "en": "extraction quality, this is for testing, then this is the document, we can remove this because",
+      "zh": "擷取品質。這是測試用文件；這一段可以移除，"
+    },
+    {
+      "start": 74.319,
+      "end": 87.879,
+      "en": "it's more wrong tool, now we can test this document, for the load document you can see",
+      "zh": "因為目前工具選擇不對。現在測試載入文件，可以看到"
+    },
+    {
+      "start": 87.879,
+      "end": 96.959,
+      "en": "here we have a file for document, this is a load document actually from our program",
+      "zh": "load_document 其實來自程式中的"
+    },
+    {
+      "start": 96.959,
+      "end": 108,
+      "en": "document loader, so when the document is pdf, this will be call on document pdf here,",
+      "zh": "document loader。文件是 PDF 時，就會呼叫這裡的"
+    },
+    {
+      "start": 108,
+      "end": 119.839,
+      "en": "this is load pdf, ok now we can run the program for loading the pdf, so we have a test test",
+      "zh": "load_pdf。現在執行 PDF 載入程式，使用"
+    },
+    {
+      "start": 119.839,
+      "end": 127.199,
+      "en": "pdf loading, and then we convert the markdown to pdf is created, and then we can load the",
+      "zh": "test_pdf_loading。先把 Markdown 轉成 PDF，再載入"
+    },
+    {
+      "start": 127.199,
+      "end": 133.039,
+      "en": "document, pdf document using document loader and this is a file, and then we can see this",
+      "zh": "PDF 文件，這裡可以看到檔案，"
+    },
+    {
+      "start": 133.039,
+      "end": 142.16,
+      "en": "is our old document folder in zik, and then we can compare the markdown versus pdf text extraction,",
+      "zh": "以及文件資料夾中的內容，再比較 Markdown 與 PDF 擷取的文字。"
+    },
+    {
+      "start": 142.16,
+      "end": 149.47899999999998,
+      "en": "we have a check here, then we can see here the demo is already complete,",
+      "zh": "這裡有檢查結果，示範已完成。"
+    },
+    {
+      "start": 154.91899999999998,
+      "end": 161.91899999999998,
+      "en": "and yeah we can see here we have a document, I think it's forget to delete,",
+      "zh": "另外，這裡還留著一份文件，我想是忘了刪除，"
+    },
+    {
+      "start": 161.91899999999998,
+      "end": 171.72,
+      "en": "so make sure this already delete, here I modify the test pdf loading, then it should be remove",
+      "zh": "所以要確定清理掉。我修改 test_pdf_loading，讓它移除"
+    },
+    {
+      "start": 171.88,
+      "end": 181.839,
+      "en": "this, because this will be duplicate when we run on our old system, so yeah you can,",
+      "zh": "這份檔案，否則整套系統執行時會出現重複資料。"
+    },
+    {
+      "start": 181.839,
+      "end": 193.8,
+      "en": "I think you can delete first, then we can run again, yeah you can see here this already run,",
+      "zh": "可以先刪除，再重新執行。這裡已經成功，"
+    },
+    {
+      "start": 193.919,
+      "end": 203.52,
+      "en": "then you can see here our pdf already gone, because when the last program is check the pdf",
+      "zh": "現在 PDF 已經不在了，因為程式最後會檢查 PDF，"
+    },
+    {
+      "start": 203.52,
+      "end": 212.399,
+      "en": "and remove the pdf file from our demo,",
+      "zh": "並將示範產生的 PDF 檔案移除。"
+    }
+  ]
+}

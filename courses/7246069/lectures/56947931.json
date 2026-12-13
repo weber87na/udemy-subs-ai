@@ -1,0 +1,157 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947931",
+  "title": "Generating Embeddings",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "aeb9572ac037741562af2a30f471cba037a4403661ac2b74d6c8cc65f0e65ed8",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12.239,
+      "en": "Embedding converts text to the 768-dimensional vector of numbers semantically similar text",
+      "zh": "嵌入會將文字轉成 768 維數值向量，語意相似的文字"
+    },
+    {
+      "start": 12.239,
+      "end": 16.559,
+      "en": "to produce similar vectors close together in vector space.",
+      "zh": "在向量空間中，也會有彼此接近的向量。"
+    },
+    {
+      "start": 16.559,
+      "end": 25.159,
+      "en": "This is what allows similarity search to find relevant policy chunks, even when the exact word differ.",
+      "zh": "所以即使實際用字不同，相似度搜尋仍能找到相關政策區塊。"
+    },
+    {
+      "start": 25.479,
+      "end": 31.719,
+      "en": "And we implement on this our program, you can see here this is RAG and then we have",
+      "zh": "程式中已經實作，在 rag 模組下可以看到"
+    },
+    {
+      "start": 31.719,
+      "end": 42.52,
+      "en": "embedders, this is RAG our embed document, then this is based on the embedded gateway from the LLM.",
+      "zh": "embedders，也就是文件嵌入元件，底層使用 LLM embedding gateway。"
+    },
+    {
+      "start": 43.159,
+      "end": 53.479,
+      "en": "The embedded is a thin wrapper for the embedded gateway, the gateway handle the actual API call to Ollama and the embed page.",
+      "zh": "嵌入元件只是閘道的輕量包裝，實際呼叫 Ollama API 的工作由閘道處理。"
+    },
+    {
+      "start": 54.119,
+      "end": 63.159,
+      "en": "You can see here embed batch, this method is what we use during the ingestion and is",
+      "zh": "這裡的 embed_batch，是匯入時使用的方法，"
+    },
+    {
+      "start": 63.159,
+      "end": 68.279,
+      "en": "sent to all chunks from document to the one HTTP request.",
+      "zh": "將文件所有區塊透過一個 HTTP 請求送出。"
+    },
+    {
+      "start": 70.36,
+      "end": 76.839,
+      "en": "Okay, we can test embedding on this here, we see",
+      "zh": "接著在這裡測試嵌入，"
+    },
+    {
+      "start": 77.239,
+      "end": 87.08,
+      "en": "a test embedding like this, we get information for embedding gateway from the backend and",
+      "zh": "這個測試先從 backend 取得 Embedding Gateway 設定，"
+    },
+    {
+      "start": 87.08,
+      "end": 95,
+      "en": "then we can test a single embed and then we want to embed this again, customer request",
+      "zh": "再測試單筆嵌入。輸入例如「客戶要求"
+    },
+    {
+      "start": 95,
+      "end": 103.08,
+      "en": "refund this for the input and then we can check the metric like a single embed latency,",
+      "zh": "退款」，並檢查單筆嵌入延遲、"
+    },
+    {
+      "start": 103.16,
+      "end": 107.319,
+      "en": "vector dimension and faster value from this.",
+      "zh": "向量維度與前幾個數值。"
+    },
+    {
+      "start": 108.44,
+      "end": 119.239,
+      "en": "And the test tool is the test similarity for this and we using the cosine similarity.",
+      "zh": "第二個測試是相似度，使用餘弦相似度。"
+    },
+    {
+      "start": 119.239,
+      "end": 128.119,
+      "en": "So we have a cosine similarity this formula to check the similarity from the input and",
+      "zh": "透過這個公式，計算輸入文字的相似度，"
+    },
+    {
+      "start": 128.119,
+      "end": 135.96,
+      "en": "we check the text refund policy and then we have with the embedded text from this.",
+      "zh": "例如比較退款政策相關文字的嵌入。"
+    },
+    {
+      "start": 137.88,
+      "end": 148.119,
+      "en": "Okay, now we can run this on our programs, then we can clear this and then we can run python test section 8 test embedding,",
+      "zh": "現在清除畫面，用 Python 執行第八章的 test_embedding。"
+    },
+    {
+      "start": 148.679,
+      "end": 156.679,
+      "en": "then we can run this, we load the Ollama and we have this single",
+      "zh": "程式載入 Ollama，這裡顯示單筆"
+    },
+    {
+      "start": 158.039,
+      "end": 165.07999999999998,
+      "en": "embed latency like this, it is based on your NLMs and then we test a similarity test,",
+      "zh": "嵌入延遲，時間取決於使用的模型。接著是相似度測試，"
+    },
+    {
+      "start": 165.07999999999998,
+      "end": 175.24,
+      "en": "similarity like here, x similarity like this question, then here check the similarity from",
+      "zh": "顯示不同問題的相似度，並檢查"
+    },
+    {
+      "start": 175.24,
+      "end": 184.75900000000001,
+      "en": "two stances and then we also have this similarity is high, like what is my warranty claim propose",
+      "zh": "兩個句子。例如「保固申請流程是什麼？」與"
+    },
+    {
+      "start": 185.399,
+      "end": 189.96,
+      "en": "and how do I file the warranty request, this similarity the same topics.",
+      "zh": "「我要如何提出保固申請？」因為主題相同，相似度很高。"
+    },
+    {
+      "start": 190.75900000000001,
+      "end": 199,
+      "en": "So we can see here how we work on the similarity test using embedded",
+      "zh": "以上示範如何使用嵌入測試相似度，"
+    },
+    {
+      "start": 199.88,
+      "end": 206.279,
+      "en": "and you can see here how the program is work. Thank you.",
+      "zh": "也能看到程式如何運作。謝謝。"
+    }
+  ]
+}

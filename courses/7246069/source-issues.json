@@ -1,0 +1,15 @@
+{
+  "courseId": "7246069",
+  "translationOfAvailableCaptionsComplete": true,
+  "issues": [
+    {
+      "kind": "duplicate-caption-with-title-mismatch",
+      "lectureIds": ["56945459", "57064757"],
+      "titles": ["Understanding vLLM for Production-Style Model Serving", "Building the LLM and Embedding Gateway"],
+      "identicalCueCount": 54,
+      "originalVttSha256": "dd91f36f164fcfb97ec7345c5dda030214f0d5a43c28d6e92f77ff0897e1a29b",
+      "description": "Both official caption tracks contain the same gateway lesson. Existing source translated faithfully for both IDs; a missing vLLM explanation was not invented.",
+      "resolution": "Disclosed in review.md and publication description; correction requires checking or replacing the original course captions."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56948001",
+  "title": "Routing to Each Data Source (SQL Server, PostgreSQL, MongoDB, RAG, File, API)",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "92bf85f64cb6a0df13f5563c98e86acf8d8f685abfac5e6cbfc6ca5cc5b23213",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.68,
+      "en": "We have already built our six tools in this section, in the previous section.",
+      "zh": "前面的章節已經建立六種工具。"
+    },
+    {
+      "start": 9.68,
+      "end": 20.76,
+      "en": "In this HOL, we connect the router to each tool and verify the routing and execution works end-to-end for every data source.",
+      "zh": "這次實作把路由元件接到各個工具，確認每種資料來源的路由與執行都能端到端運作。"
+    },
+    {
+      "start": 20.76,
+      "end": 26.7,
+      "en": "From our platform already provide this.",
+      "zh": "應用程式中已經提供這些功能。"
+    },
+    {
+      "start": 26.7,
+      "end": 35.18,
+      "en": "You can see we have on service and we have assistant orchestrator.",
+      "zh": "可以看到 service 裡有 assistant orchestrator。"
+    },
+    {
+      "start": 35.18,
+      "end": 45.74,
+      "en": "So from this, we have some tool and this is our execute to runs and not to runs.",
+      "zh": "這裡有各種工具，以及是否執行的控制。"
+    },
+    {
+      "start": 45.74,
+      "end": 48.659,
+      "en": "Then we have a task here.",
+      "zh": "接著會建立工作。"
+    },
+    {
+      "start": 48.659,
+      "end": 57.5,
+      "en": "We also have this run tool based on our have the tool here.",
+      "zh": "也會根據目前選到的工具呼叫執行邏輯。"
+    },
+    {
+      "start": 57.5,
+      "end": 68.339,
+      "en": "So yeah, for instance, we have a CRM tool and then we can run based on the tool.",
+      "zh": "例如選到 CRM 工具，就執行對應的工具。"
+    },
+    {
+      "start": 68.339,
+      "end": 74.319,
+      "en": "Later we can run for the test.",
+      "zh": "稍後可以跑測試。"
+    },
+    {
+      "start": 74.319,
+      "end": 78.9,
+      "en": "So you can see here, I got test all here.",
+      "zh": "這裡有測試全部工具的程式。"
+    },
+    {
+      "start": 78.9,
+      "end": 86.26,
+      "en": "So I have this question and then I check the expected.",
+      "zh": "我準備問題，再檢查預期結果。"
+    },
+    {
+      "start": 86.26,
+      "end": 96.37899999999999,
+      "en": "So we have this tool, we load all our tools, CRM, Commerce, MongoDB, RAG, business file",
+      "zh": "先載入所有工具：CRM、commerce、MongoDB、RAG、商務檔案"
+    },
+    {
+      "start": 96.37899999999999,
+      "end": 103.37899999999999,
+      "en": "and external API, and then we get set based on the configuration.",
+      "zh": "與外部 API，並依設定完成初始化。"
+    },
+    {
+      "start": 103.37899999999999,
+      "end": 111.13900000000001,
+      "en": "Then we can run our route here and then we can check the question.",
+      "zh": "接著執行路由，檢查問題"
+    },
+    {
+      "start": 111.13900000000001,
+      "end": 114.44,
+      "en": "This will be user which tool.",
+      "zh": "會使用哪個工具。"
+    },
+    {
+      "start": 114.44,
+      "end": 124.22,
+      "en": "So we can check this tool and then we can showing the names here and then yes, that is okay.",
+      "zh": "確認工具名稱是否符合預期，符合就通過。"
+    },
+    {
+      "start": 124.22,
+      "end": 127.379,
+      "en": "And if not, it fails. That's it.",
+      "zh": "否則就失敗，就是這樣。"
+    },
+    {
+      "start": 127.379,
+      "end": 138.82,
+      "en": "So we can see this our tool and then better we can run so you can ideas how this tool work. Okay.",
+      "zh": "執行一次，比較容易理解工具如何運作。"
+    },
+    {
+      "start": 138.82,
+      "end": 151.22,
+      "en": "So yeah, we run the LLMs and first we check this and then we have this CRM tool and that's",
+      "zh": "這裡執行 LLM，先檢查第一題，得到 CRM 工具，"
+    },
+    {
+      "start": 151.22,
+      "end": 157.46,
+      "en": "actually this expected and we have CRMs.",
+      "zh": "符合原先預期。"
+    },
+    {
+      "start": 157.46,
+      "end": 159.339,
+      "en": "This is a second question.",
+      "zh": "接著是第二題，"
+    },
+    {
+      "start": 159.339,
+      "end": 167.22,
+      "en": "So total revenue by months, we have a postgrade that is correct.",
+      "zh": "每月總營收，得到 PostgreSQL，正確。"
+    },
+    {
+      "start": 167.22,
+      "end": 174.46,
+      "en": "But when we have question to summarize refund complaints, so we have a tool for the MongoDB",
+      "zh": "詢問彙整退款申訴時，則使用 MongoDB 工具。"
+    },
+    {
+      "start": 174.46,
+      "end": 183.38,
+      "en": "and this account customer gets refund and then we got the RAG and so branch KPI score,",
+      "zh": "詢問客戶能否退款，得到 RAG；分店 KPI 分數，"
+    },
+    {
+      "start": 183.38,
+      "end": 188.94,
+      "en": "this business file tool and then the shipment is the external API.",
+      "zh": "使用商務檔案工具；出貨資訊則使用外部 API。"
+    },
+    {
+      "start": 188.94,
+      "end": 197.38,
+      "en": "So from this we can see our route is work correctly based on the question.",
+      "zh": "所以可以看到，路由元件能依據問題正確選擇工具。"
+    }
+  ]
+}

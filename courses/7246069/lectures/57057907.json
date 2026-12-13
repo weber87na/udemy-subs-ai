@@ -1,0 +1,127 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057907",
+  "title": "Connecting Python to MongoDB",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "da8e47bd10a619bc1a5bfbcbad6555d03061fe1b8e18b7a4717a0b99894917c7",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.84,
+      "en": "MongoDB is a document database instead of SQL, it's a JSON-like document.",
+      "zh": "MongoDB 是文件資料庫，不使用 SQL，而是類似 JSON 的文件。"
+    },
+    {
+      "start": 8.84,
+      "end": 14.76,
+      "en": "We connect using motor, an asynchronous MongoDB driver for Python.",
+      "zh": "我們使用 Python 的非同步 MongoDB 驅動程式 motor 連線。"
+    },
+    {
+      "start": 14.76,
+      "end": 23.44,
+      "en": "Motor is the async counterpart to pymongo and it's integrated naturally with the fastAPI.",
+      "zh": "Motor 是 pymongo 的非同步對應版本，能自然地整合 FastAPI。"
+    },
+    {
+      "start": 23.44,
+      "end": 34.639,
+      "en": "So we want to connect this and then we already have a module on db and we have a MongoDB connection here.",
+      "zh": "db 裡已經有 MongoDB 連線模組，現在要使用它。"
+    },
+    {
+      "start": 34.639,
+      "end": 48.599,
+      "en": "We have this connect and we set the MongoDB URI, then with db information like this, then",
+      "zh": "這裡的 connect 會設定 MongoDB URI 及資料庫資訊，"
+    },
+    {
+      "start": 48.599,
+      "end": 57.159,
+      "en": "when we set like a find here, it's a find function, check collection, and then it's",
+      "zh": "接著 find 函式會檢查集合，再進行查詢，"
+    },
+    {
+      "start": 57.159,
+      "end": 62.599000000000004,
+      "en": "aggregate for the aggregate collection.",
+      "zh": "aggregate 則負責集合的彙總操作。"
+    },
+    {
+      "start": 62.599000000000004,
+      "end": 71.839,
+      "en": "Okay for test, we provide the demo like the MongoDB collection, so we have this, we have",
+      "zh": "測試方面提供 MongoDB 連線示範，這裡"
+    },
+    {
+      "start": 71.839,
+      "end": 82.239,
+      "en": "a collection on this MongoDB, and we get the setting, open the collection, and check",
+      "zh": "取得設定、建立 MongoDB 連線，"
+    },
+    {
+      "start": 82.239,
+      "end": 94.239,
+      "en": "ping, and then we can count the number of collection, and we check the collection on",
+      "zh": "檢查 ping，接著列出集合數量，並對"
+    },
+    {
+      "start": 94.239,
+      "end": 99.08,
+      "en": "support tickets, and find one, and display on terminal.",
+      "zh": "support_tickets 執行 find_one，顯示在終端機。"
+    },
+    {
+      "start": 100.08,
+      "end": 112.279,
+      "en": "Okay, before this, make sure we activate on the Python environment, but make sure we run this.",
+      "zh": "執行之前，確定已啟用 Python 環境。"
+    },
+    {
+      "start": 112.279,
+      "end": 121.68,
+      "en": "Okay, Python is a Python environment, virtual environment already created, and we activate",
+      "zh": "我們先前已建立 Python 虛擬環境，將它啟用，"
+    },
+    {
+      "start": 121.68,
+      "end": 127.879,
+      "en": "this, so we have this environment.",
+      "zh": "這裡就能看到環境標示。"
+    },
+    {
+      "start": 127.879,
+      "end": 138.679,
+      "en": "Now we can test run using the Python test run this, we run the Python test section 7,",
+      "zh": "接著透過 Python 執行第七章的"
+    },
+    {
+      "start": 138.679,
+      "end": 147.279,
+      "en": "test MongoDB connection, then we have a see here, this connect to the local docker, and",
+      "zh": "MongoDB connection 測試。這裡連上本機 Docker，"
+    },
+    {
+      "start": 147.279,
+      "end": 154.07999999999998,
+      "en": "this is a bizdata_support using bizdata_root, and then we have a collection with the numbers",
+      "zh": "使用 bizdata_root 存取 bizdata_support，並列出各集合"
+    },
+    {
+      "start": 154.07999999999998,
+      "end": 161.07999999999998,
+      "en": "of the documents, and this sample from the support ticket document, and you can see MongoDB",
+      "zh": "的文件數量，還有 support_tickets 的範例文件。"
+    },
+    {
+      "start": 161.07999999999998,
+      "end": 166.679,
+      "en": "connection is working correctly, this is just a demo to connect to our MongoDB.",
+      "zh": "連線運作正常。以上就是連接 MongoDB 的示範。"
+    }
+  ]
+}

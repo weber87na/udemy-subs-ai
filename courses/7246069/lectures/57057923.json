@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057923",
+  "title": "Validating MongoDB Queries Before Execution",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "09d11f42ef86cbb6e8f79f9041f1b007661eaf505c760b67a96314297f196deb",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.68,
+      "en": "Before we run the LLM generated MongoDB query, we validate it, the NoSQL guard has three checks,",
+      "zh": "執行模型產生的 MongoDB 查詢之前，先進行驗證。NoSQL Guard 有三項檢查，"
+    },
+    {
+      "start": 11.68,
+      "end": 18.239,
+      "en": "allowed collection, allowed operation, and then no write operation.",
+      "zh": "允許的集合、允許的操作，以及沒有寫入操作。"
+    },
+    {
+      "start": 18.239,
+      "end": 26.04,
+      "en": "Let me walk through the code and we already provide on the guard folder.",
+      "zh": "我說明一下 guard 資料夾中已提供的程式碼。"
+    },
+    {
+      "start": 26.04,
+      "end": 37.919,
+      "en": "So we have this NoSQL guard, this is for SQL, but for MongoDB we have this NoSQL guard.",
+      "zh": "這裡有 NoSQL guard；旁邊是 SQL 的防護，而 MongoDB 使用這個模組。"
+    },
+    {
+      "start": 37.919,
+      "end": 46.479,
+      "en": "So we have allow collection, we have four collections, and then this write operation",
+      "zh": "先定義允許的四個集合，再列出寫入運算子，"
+    },
+    {
+      "start": 46.479,
+      "end": 53.84,
+      "en": "we see here, and then maybe we should block the query.",
+      "zh": "遇到不允許的內容就阻擋查詢。"
+    },
+    {
+      "start": 53.84,
+      "end": 65.04,
+      "en": "Then we have this function like validate MongoDB query, and then it is the rules, collection",
+      "zh": "接著有 validate MongoDB query 函式，規則包括：集合"
+    },
+    {
+      "start": 65.04,
+      "end": 73,
+      "en": "must be in allowlist, operation must be find or aggregate, no write operator anywhere in",
+      "zh": "必須在允許清單中；operation 必須是 find 或 aggregate；查詢文件任何位置都不能出現寫入運算子。"
+    },
+    {
+      "start": 73,
+      "end": 83.03999999999999,
+      "en": "the query document, and $set is allowed as an aggregation pipeline stage, but blocked in the find filter.",
+      "zh": "但 $set 作為彙總管線階段時允許，放在 find 篩選條件中則會阻擋。"
+    },
+    {
+      "start": 83.03999999999999,
+      "end": 89.36,
+      "en": "So this is our rule and implement in Python.",
+      "zh": "這就是規則，並以 Python 實作。"
+    },
+    {
+      "start": 89.36,
+      "end": 98.319,
+      "en": "So for demo, we have the test NoSQL guard.",
+      "zh": "示範使用 NoSQL guard 測試，"
+    },
+    {
+      "start": 98.319,
+      "end": 109.36,
+      "en": "So we have this case, support ticket, this operation, then it is a query, then expected",
+      "zh": "每個案例包含集合、操作、查詢、預期"
+    },
+    {
+      "start": 109.36,
+      "end": 111.279,
+      "en": "value and then the label.",
+      "zh": "結果及標籤。"
+    },
+    {
+      "start": 111.279,
+      "end": 121.16,
+      "en": "So we loop this case and check the testing, and then we also PII masking test, next section",
+      "zh": "程式會逐一驗證案例，也有 PII 遮罩測試，"
+    },
+    {
+      "start": 121.16,
+      "end": 123.48,
+      "en": "we explain this.",
+      "zh": "下一節會說明。"
+    },
+    {
+      "start": 123.8,
+      "end": 132.839,
+      "en": "Okay, we can run this on the demo with Python test section 7, test NoSQL guard, and we",
+      "zh": "現在用 Python 執行第七章的 NoSQL guard 測試，"
+    },
+    {
+      "start": 132.839,
+      "end": 141.16,
+      "en": "can see here the NoSQL guard validation test is passed, find, valid for find, allow collection,",
+      "zh": "可看到驗證通過，包括有效 find、允許的集合、"
+    },
+    {
+      "start": 141.16,
+      "end": 148.52,
+      "en": "valid aggregate, and find all, find by ticket, and then for collection not list, which is",
+      "zh": "有效 aggregate，以及依工單條件查詢等等。若集合不在清單中，"
+    },
+    {
+      "start": 148.52,
+      "end": 156.679,
+      "en": "block, it is correct, it is block for SQL table, write operation, delete set write operator,",
+      "zh": "就會正確阻擋；寫入操作和 find 中的 $set 也會阻擋。"
+    },
+    {
+      "start": 156.679,
+      "end": 164.47899999999998,
+      "en": "and set as aggregate pipeline, this allow, but this is block it, because this rule already",
+      "zh": "$set 作為彙總管線階段則允許，其他違規情況被拒絕，因為這些規則已經"
+    },
+    {
+      "start": 164.47899999999998,
+      "end": 169.16,
+      "en": "apply on NoSQL guard.",
+      "zh": "套用在 NoSQL Guard 中。"
+    }
+  ]
+}

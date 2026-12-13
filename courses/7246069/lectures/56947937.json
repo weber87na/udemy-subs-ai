@@ -1,0 +1,157 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947937",
+  "title": "Running Similarity Search",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "54a23f652a3615a25941c75583508418cb4027fe785582867b1eb6fd580e0e44",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.559,
+      "en": "Similarity search finds the chunk most relevant to the user question, we embed the question,",
+      "zh": "相似度搜尋會找出最符合使用者問題的區塊。先將問題轉成嵌入，"
+    },
+    {
+      "start": 7.559,
+      "end": 17.319,
+      "en": "then we use the cosine distance operator to rank all chunks by how close they are to the question vector.",
+      "zh": "再用餘弦距離運算子，按各區塊與問題向量的接近程度排名。"
+    },
+    {
+      "start": 17.319,
+      "end": 27.399,
+      "en": "And we implement this on our program is a rag retriever.",
+      "zh": "程式中的 RAG retriever 負責這個步驟。"
+    },
+    {
+      "start": 27.399,
+      "end": 34.56,
+      "en": "We have a pgvector retrieval, this is a pgvector retrieval, this is implemented for",
+      "zh": "這裡的 pgvector retrieval 實作"
+    },
+    {
+      "start": 34.56,
+      "end": 43.759,
+      "en": "similarity search, then we can see this is our search based on query on the database",
+      "zh": "相似度搜尋，可以看到它對 PostgreSQL"
+    },
+    {
+      "start": 43.759,
+      "end": 58.319,
+      "en": "on PostgreSQL, and we convert the similarity here, and we have a similarity search for our demo.",
+      "zh": "執行查詢，再將距離轉成相似度。接著進行示範。"
+    },
+    {
+      "start": 58.319,
+      "end": 64.16,
+      "en": "Then we test the program using test similarity.",
+      "zh": "使用 similarity 測試程式，"
+    },
+    {
+      "start": 64.16,
+      "end": 71.279,
+      "en": "We have this question, can customer here, what is the warranty claim, what should be",
+      "zh": "問題包括客戶退款、保固申請流程、"
+    },
+    {
+      "start": 71.279,
+      "end": 77.76,
+      "en": "support agent to forward image and then how long, and then this is our question.",
+      "zh": "客服處理商品損壞的方法，以及需要多久等問題。"
+    },
+    {
+      "start": 77.76,
+      "end": 85.959,
+      "en": "Then this we connect to the PostgreSQL and then embedded gateway, and we here to get",
+      "zh": "先連接 PostgreSQL 與 Embedding Gateway，"
+    },
+    {
+      "start": 85.959,
+      "end": 91.519,
+      "en": "the number of document on chunks, and we can see the total chunk on the database.",
+      "zh": "取得區塊數量，確認資料庫目前有多少區塊。"
+    },
+    {
+      "start": 91.519,
+      "end": 98.75999999999999,
+      "en": "And then we go through the all question and get embedded and check the similarity search",
+      "zh": "再逐一將問題轉成嵌入，執行相似度搜尋，"
+    },
+    {
+      "start": 98.75999999999999,
+      "end": 104.63900000000001,
+      "en": "based on this question, then we can see the result on terminal.",
+      "zh": "把結果顯示在終端機。"
+    },
+    {
+      "start": 105.12,
+      "end": 114.75999999999999,
+      "en": "Okay, we can run this demo and we can clear the first, then you can call this test similarity",
+      "zh": "現在示範，先清除畫面，執行 similarity"
+    },
+    {
+      "start": 114.75999999999999,
+      "end": 123.72,
+      "en": "search, then you can run this, and we have a pgvector instance, and then which question",
+      "zh": "search 測試。這裡連上 pgvector，第一個問題"
+    },
+    {
+      "start": 123.72,
+      "end": 133.639,
+      "en": "is can customer on, after for this, we can see here this similarity, and then we get the customer.",
+      "zh": "是客戶能否退款，這裡顯示相似度與相關內容。"
+    },
+    {
+      "start": 133.639,
+      "end": 142.88,
+      "en": "Okay, we have a tree, or we can check our markdown, this refund policy, refund policy,",
+      "zh": "可以查看幾個結果，並對照 Markdown，這裡有 refund_policy，"
+    },
+    {
+      "start": 142.88,
+      "end": 149.919,
+      "en": "but the customer service also pay is a, the value similarity here, but the best is we",
+      "zh": "客服政策也有相似度分數，但最相關的"
+    },
+    {
+      "start": 149.919,
+      "end": 159.96,
+      "en": "have the rank number ones, and what is the warranty claim, and this is the best ranking we have on this document.",
+      "zh": "是排名第一的文件。再問保固申請流程，也會顯示最相關的文件。"
+    },
+    {
+      "start": 159.96,
+      "end": 166.96,
+      "en": "And then what should be support agent on damaged product, and we can see this our, the best",
+      "zh": "接著詢問客服如何處理商品損壞，可以看到"
+    },
+    {
+      "start": 166.96,
+      "end": 173.88,
+      "en": "rank with the similarity is 0.6677.",
+      "zh": "最佳結果的相似度是 0.6677。"
+    },
+    {
+      "start": 173.88,
+      "end": 179.96,
+      "en": "And the question is how long does a standard shipping take, and then we can see we have",
+      "zh": "再問標準配送需要多久，"
+    },
+    {
+      "start": 180,
+      "end": 188,
+      "en": "a document, this has the best similarity is 0.6330.",
+      "zh": "最相關文件的相似度是 0.6330。"
+    },
+    {
+      "start": 188,
+      "end": 193.399,
+      "en": "And yeah, you can see here this our similarity is work well on this demo.",
+      "zh": "以上示範相似度搜尋正常運作的結果。"
+    }
+  ]
+}

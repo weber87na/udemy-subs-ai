@@ -1,0 +1,247 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945607",
+  "title": "What pgvector Solves in AI Data Apps",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "acab1e97e6eeea94d55090c1ea56236dd982bf1e5f31c1dbc6925afede0155d1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "In this lecture, I explain what the problem pgvector solves and why we need it.",
+      "zh": "這堂課說明 pgvector 解決什麼問題，以及為何需要它。"
+    },
+    {
+      "start": 8,
+      "end": 13,
+      "en": "Language models are trained on the data up to the cutoff date.",
+      "zh": "語言模型的訓練資料有截止日期，"
+    },
+    {
+      "start": 13,
+      "end": 22,
+      "en": "After that, they know nothing about your company's new refund policy, updated shipping terms,",
+      "zh": "因此不知道公司之後新增的退款政策、更新的出貨條款，"
+    },
+    {
+      "start": 22,
+      "end": 26,
+      "en": "or revised customer service procedures.",
+      "zh": "或修改後的客服流程。"
+    },
+    {
+      "start": 26,
+      "end": 37,
+      "en": "Even if you ask the state-of-the-art model what is our return policy, it will either hallucinate an answer or say it does not know.",
+      "zh": "即使問最先進的模型「我們的退貨政策是什麼？」，它也可能產生幻覺，或說自己不知道。"
+    },
+    {
+      "start": 37,
+      "end": 45,
+      "en": "pgvector solves this by letting us store document contents as vectors inside a PostgreSQL",
+      "zh": "pgvector 讓我們把文件內容以向量存進 PostgreSQL，"
+    },
+    {
+      "start": 45,
+      "end": 51,
+      "en": "and then retrieve the most relevant section when users ask the question.",
+      "zh": "使用者提問時，再取出最相關的段落，解決這個問題。"
+    },
+    {
+      "start": 51,
+      "end": 58,
+      "en": "LLM does not answer from memory, it answers from the specific document text we are retrieving,",
+      "zh": "模型不再靠記憶，而是依據檢索到的具體文件文字回答，"
+    },
+    {
+      "start": 58,
+      "end": 64,
+      "en": "and this makes the answer accurate, up-to-date, and verifiable with a citation.",
+      "zh": "讓答案正確、即時，也能透過引用查證。"
+    },
+    {
+      "start": 64,
+      "end": 71,
+      "en": "In our system, we have five policy documents stored in this way,",
+      "zh": "系統中以這種方式存放了五份政策文件，"
+    },
+    {
+      "start": 71,
+      "end": 77,
+      "en": "refund policy, shipping policy, warranty policy, customer service SOP, and privacy policy.",
+      "zh": "包括退款政策、出貨政策、保固政策、客服 SOP 與隱私權政策。"
+    },
+    {
+      "start": 77,
+      "end": 86,
+      "en": "These five documents are split into 127 searchable chunks,",
+      "zh": "這五份文件切成 127 個可搜尋區塊，"
+    },
+    {
+      "start": 86,
+      "end": 92,
+      "en": "and AI assistants can find exactly the right chunk for any question.",
+      "zh": "AI 助理就能為問題找到適當區塊。"
+    },
+    {
+      "start": 92,
+      "end": 98,
+      "en": "Let me walk through each problem and how pgvector solves it.",
+      "zh": "我逐項說明各個問題，以及 pgvector 如何解決。"
+    },
+    {
+      "start": 98,
+      "end": 108,
+      "en": "Problem 1. LLM Hallucination When you ask the language model about the company's return policy without providing context,",
+      "zh": "第一個問題是模型幻覺。未提供上下文就詢問公司的退貨政策時，"
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "en": "it will guess and may say 14 days when your policy says 30 days.",
+      "zh": "模型只能猜，政策明明規定 30 天，它卻可能回答 14 天。"
+    },
+    {
+      "start": 117,
+      "end": 121,
+      "en": "This is dangerous in customer service context.",
+      "zh": "這在客服情境非常危險。"
+    },
+    {
+      "start": 121,
+      "end": 131,
+      "en": "pgvector retrieves the actual text from your refund_policy.md file and includes it in the prompt.",
+      "zh": "pgvector 會從 refund_policy.md 取出實際文字，放進提示詞，"
+    },
+    {
+      "start": 131,
+      "end": 134,
+      "en": "The LLM can only answer from the text.",
+      "zh": "讓模型只能依文字回答。"
+    },
+    {
+      "start": 134,
+      "end": 145,
+      "en": "Problem 2. Stale Knowledge If you updated your shipping policy last week, the LLM doesn't know.",
+      "zh": "第二個問題是知識過時。若上週更新出貨政策，模型不會知道。"
+    },
+    {
+      "start": 145,
+      "end": 152,
+      "en": "With pgvector, rerun the ingest script after any policy update,",
+      "zh": "使用 pgvector 時，政策更新後重新執行匯入指令碼，"
+    },
+    {
+      "start": 152,
+      "end": 160,
+      "en": "and the new content replaces the old chunk, and the AI assistant immediately reflects the change.",
+      "zh": "新內容取代舊區塊，AI 助理就能立即反映變更。"
+    },
+    {
+      "start": 160,
+      "end": 172,
+      "en": "Problem 3. No Citation When the model answers from the memory, you cannot trace where the answer came from.",
+      "zh": "第三個問題是沒有引用來源。模型依記憶回答時，無法追溯答案從哪裡來。"
+    },
+    {
+      "start": 172,
+      "end": 182,
+      "en": "Every response includes a source document, chunk index, and similarity score, and the user can verify the answer.",
+      "zh": "我們每個回應都包含來源文件、區塊索引與相似度分數，讓使用者驗證答案。"
+    },
+    {
+      "start": 182,
+      "end": 188,
+      "en": "Problem 4. Keyword Search Missed Semantic Matches",
+      "zh": "第四個問題是關鍵字搜尋會漏掉語意相符的內容。"
+    },
+    {
+      "start": 188,
+      "end": 198,
+      "en": "If your document says return window, but the user asks about refund period, the keyword search would find nothing.",
+      "zh": "文件寫「退貨期限」，使用者卻問「退款期間」，關鍵字搜尋可能找不到。"
+    },
+    {
+      "start": 198,
+      "end": 202,
+      "en": "pgvector works in the semantic space.",
+      "zh": "pgvector 在語意空間中運作，"
+    },
+    {
+      "start": 202,
+      "end": 212,
+      "en": "Both phrases produce similar vectors, and the similarity search correctly identifies the relevant chunk.",
+      "zh": "兩個詞組會產生相似向量，相似度搜尋就能正確找到相關區塊。"
+    },
+    {
+      "start": 212,
+      "end": 224,
+      "en": "Problem 5. Sending Full Document is Inefficient A policy document can be 2,000 to 5,000 words.",
+      "zh": "第五個問題是傳送全文沒效率。政策文件可能長達 2,000 到 5,000 個單字。"
+    },
+    {
+      "start": 224,
+      "end": 230,
+      "en": "Sending the full document in every prompt using a lot of context tokens is slow.",
+      "zh": "每次提示詞都傳全文，會使用許多上下文詞元，也很慢。"
+    },
+    {
+      "start": 230,
+      "end": 246,
+      "en": "RAG sends only the 5 most relevant 500-word chunks, typically under 2,500 words in total.",
+      "zh": "RAG 只傳五個最相關、每塊 500 個單字的區塊，通常總共不超過 2,500 個單字。"
+    },
+    {
+      "start": 246,
+      "end": 255,
+      "en": "Let me compare pgvector with the most common alternative vector database.",
+      "zh": "接著比較 pgvector 與其他常見向量資料庫，"
+    },
+    {
+      "start": 255,
+      "end": 263,
+      "en": "You can see here the same product, like the Pinecone, Chroma, and Weaviate.",
+      "zh": "例如 Pinecone、Chroma 和 Weaviate。"
+    },
+    {
+      "start": 263,
+      "end": 273,
+      "en": "For our course, pgvector is the right choice because 1. We already have PostgreSQL running",
+      "zh": "本課選擇 pgvector，第一，因為 PostgreSQL 已經在執行；"
+    },
+    {
+      "start": 273,
+      "end": 284,
+      "en": "2. We need the SQL for commerce data and vector for document 3. Everything stays local with full control",
+      "zh": "第二，商務資料需要 SQL，文件需要向量；第三，全部在本機，能完整掌控；"
+    },
+    {
+      "start": 284,
+      "end": 288,
+      "en": "4. The index type matters for performance",
+      "zh": "第四，索引類型會影響效能；"
+    },
+    {
+      "start": 288,
+      "end": 297,
+      "en": "5. pgvector supports IVFFlat which we use and now also HNSW",
+      "zh": "第五，pgvector 支援本課使用的 IVFFlat，現在也支援 HNSW；"
+    },
+    {
+      "start": 297,
+      "end": 306,
+      "en": "6. IVFFlat is sufficient for our dataset with 127 chunks",
+      "zh": "第六，對 127 個區塊的資料集而言，IVFFlat 已經足夠；"
+    },
+    {
+      "start": 306,
+      "end": 318,
+      "en": "7. For million vectors, HNSW is more efficient Thank you for watching!",
+      "zh": "第七，數百萬向量的情境下，HNSW 會更有效率。謝謝收看。"
+    }
+  ]
+}

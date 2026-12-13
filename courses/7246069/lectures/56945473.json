@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945473",
+  "title": "Installing Python and Required Tools",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b896f0be136b63d82c05ae1d1120b0c8790298c5635d3744c43e39de2980b148",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.319,
+      "en": "Before we write any code, we need to verify that all required tools are installed on your machine.",
+      "zh": "開始寫程式之前，先確認電腦上已安裝所有必要工具。"
+    },
+    {
+      "start": 10.319,
+      "end": 12.199,
+      "en": "Let me walk through each one.",
+      "zh": "我會逐一介紹。"
+    },
+    {
+      "start": 12.199,
+      "end": 19.28,
+      "en": "First, we need the Python, this is required in our bootcamp.",
+      "zh": "首先需要 Python，這是本次實作必備的。"
+    },
+    {
+      "start": 19.28,
+      "end": 25.92,
+      "en": "Make sure you install this either using download and install, or if you use the Mac, you can",
+      "zh": "你可以直接下載安裝；若使用 Mac，"
+    },
+    {
+      "start": 25.92,
+      "end": 35.119,
+      "en": "use brew install, and then if you use Linux, you can use apt based on Python here.",
+      "zh": "可以用 brew install，Linux 則可依環境透過 apt 安裝 Python。"
+    },
+    {
+      "start": 35.119,
+      "end": 40.919,
+      "en": "So for demo, I use this Windows, and we also need the terminal.",
+      "zh": "示範使用 Windows，也需要終端機。"
+    },
+    {
+      "start": 40.919,
+      "end": 50.759,
+      "en": "Make sure if you use only the classic CMD command prompt, maybe you can upgrade using terminal.",
+      "zh": "如果目前只使用傳統 CMD 命令提示字元，也許可以改用較新的終端機。"
+    },
+    {
+      "start": 50.759,
+      "end": 60.04,
+      "en": "For example, Windows Terminal, the new terminal is built-in from the Windows 11.",
+      "zh": "例如 Windows Terminal，Windows 11 已經內建。"
+    },
+    {
+      "start": 60.04,
+      "end": 68.44,
+      "en": "You can install, if you use Windows 10, you can install it from Microsoft Store.",
+      "zh": "若使用 Windows 10，也能從 Microsoft Store 安裝。"
+    },
+    {
+      "start": 68.44,
+      "end": 75.919,
+      "en": "So from this, I have this Python, and you can check here.",
+      "zh": "這裡已經有 Python，可以檢查版本。"
+    },
+    {
+      "start": 75.919,
+      "end": 84.76,
+      "en": "Another option we are required is using the Docker desktop.",
+      "zh": "另一個需要的工具是 Docker Desktop。"
+    },
+    {
+      "start": 84.76,
+      "end": 87.48,
+      "en": "This is part of our bootcamp.",
+      "zh": "它也是本次實作的一部分。"
+    },
+    {
+      "start": 87.48,
+      "end": 92.199,
+      "en": "To install this, you can follow this installation based on here.",
+      "zh": "安裝時，可以依這裡的說明操作，"
+    },
+    {
+      "start": 92.199,
+      "end": 102.8,
+      "en": "You can select using the platform, Windows, Mac, or Linux, or you can use any tool, but",
+      "zh": "選擇 Windows、Mac 或 Linux 平台，也可以用其他工具，"
+    },
+    {
+      "start": 102.8,
+      "end": 107.4,
+      "en": "ensure you have a container on your local.",
+      "zh": "但要確保本機能執行容器。"
+    },
+    {
+      "start": 107.4,
+      "end": 117.44,
+      "en": "So we can verify using the Docker info, ensure this is running well, because we have a Docker",
+      "zh": "可以用 docker info 驗證是否正常，因為這裡同時有 Docker"
+    },
+    {
+      "start": 117.44,
+      "end": 121.559,
+      "en": "CLI, then a Docker engine.",
+      "zh": "CLI 與 Docker Engine。"
+    },
+    {
+      "start": 121.559,
+      "end": 132.47899999999998,
+      "en": "We need some image also to run on our bootcamp, and then I think it's enough, because the",
+      "zh": "實作也會用到一些映像檔。我想這樣就足夠了，因為"
+    },
+    {
+      "start": 132.47899999999998,
+      "end": 139,
+      "en": "important thing is Python and Docker container.",
+      "zh": "最重要的是 Python 與 Docker 容器。"
+    },
+    {
+      "start": 139,
+      "end": 147.199,
+      "en": "You can use Docker desktop from Docker, or maybe Docker from Rancher, or any container",
+      "zh": "你可以使用 Docker 官方的 Docker Desktop，或 Rancher 等其他"
+    },
+    {
+      "start": 147.199,
+      "end": 153.679,
+      "en": "base, but we need the Python and Docker CLI.",
+      "zh": "容器工具，但需要具備 Python 與 Docker CLI。"
+    }
+  ]
+}

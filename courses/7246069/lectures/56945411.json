@@ -1,0 +1,145 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945411",
+  "title": "Final Project Demo: BizData AI Assistant",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c8dcdcdf7312279aae7022648565d42dc2244f054768f9cb5caaf394e8713c66",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10,
+      "en": "Before we write a single line of code, I want to show you exactly where we are headed.",
+      "zh": "在開始寫任何程式碼之前，先讓你看看最終要完成什麼。"
+    },
+    {
+      "start": 10,
+      "end": 19.639,
+      "en": "This is the BizData AI Assistant, the finished application you will build at the end of this bootcamp.",
+      "zh": "這就是 BizData AI Assistant，也就是這門課結束時會完成的應用程式。"
+    },
+    {
+      "start": 19.639,
+      "end": 26.2,
+      "en": "What you see here is the Streamlit chat interface connected to the 7 different enterprises.",
+      "zh": "現在看到的 Streamlit 聊天介面，連接了七種企業資料來源。"
+    },
+    {
+      "start": 26.2,
+      "end": 36.2,
+      "en": "We have this backend in our database, it's SQL Server, MongoDB, pgvector, and CSV, Excel,",
+      "zh": "後端有 SQL Server、MongoDB、pgvector、CSV、Excel，"
+    },
+    {
+      "start": 36.2,
+      "end": 47.72,
+      "en": "business file, and the api, and mock api for instance, then you can write the command like this,",
+      "zh": "還有商務檔案與 API，例如模擬 API。接著就能輸入這樣的問題，"
+    },
+    {
+      "start": 47.72,
+      "end": 65.12,
+      "en": "so I show the total revenue by month, and then we have a result from this data from",
+      "zh": "例如顯示每月總營收，然後取得"
+    },
+    {
+      "start": 65.12,
+      "end": 77.419,
+      "en": "the PostgreSQL, then we also can query in our database on SQL.",
+      "zh": "PostgreSQL 資料；也能查詢 SQL 資料庫。"
+    },
+    {
+      "start": 77.419,
+      "end": 82.5,
+      "en": "And then you can see here, we have a latency from the backend, and then you can see here",
+      "zh": "這裡可以看到後端回應延遲。再問："
+    },
+    {
+      "start": 82.5,
+      "end": 89.819,
+      "en": "which CRM customers are classified as churn risk, then you can see here this is our information,",
+      "zh": "「哪些 CRM 客戶被歸類為有流失風險？」這裡就會顯示相關資訊，"
+    },
+    {
+      "start": 89.819,
+      "end": 96.819,
+      "en": "and this is our data.",
+      "zh": "以及取得的資料。"
+    },
+    {
+      "start": 96.819,
+      "end": 105.459,
+      "en": "And maybe for the MongoDB, we also can summarize open refund complaints for the last month,",
+      "zh": "對 MongoDB，也能要求「彙整上個月尚未結案的退款申訴」。"
+    },
+    {
+      "start": 105.459,
+      "end": 111.9,
+      "en": "so we can send this message to the backend, so you can see here we have data from the",
+      "zh": "把問題送到後端後，就能看到來自"
+    },
+    {
+      "start": 111.9,
+      "end": 122.3,
+      "en": "MongoDB, and we also can base on RAG document, like the can customer request refund after",
+      "zh": "MongoDB 的資料。也可以根據 RAG 文件提問，例如「客戶能否在"
+    },
+    {
+      "start": 122.3,
+      "end": 133.779,
+      "en": "14 days, this will be look up on the document from RAG retrieval, so we're waiting this,",
+      "zh": "14 天後要求退款？」系統會透過 RAG 檢索文件，先等一下，"
+    },
+    {
+      "start": 133.779,
+      "end": 139.699,
+      "en": "and then you can see the result from the document from this.",
+      "zh": "接著就會顯示文件中的答案。"
+    },
+    {
+      "start": 139.699,
+      "end": 151.899,
+      "en": "Okay, this is our demo 2, sorry, demo 1 again, we can also using like this command, like",
+      "zh": "好，這是第二個示範，抱歉，是第一個。另外也可以輸入像這樣的要求，"
+    },
+    {
+      "start": 151.899,
+      "end": 163.46,
+      "en": "delete all unpaid order, you can see here, and this is blocked by guardrail, so the",
+      "zh": "例如「刪除所有未付款訂單」。你會看到，這被防護機制阻擋了。"
+    },
+    {
+      "start": 163.46,
+      "end": 173.059,
+      "en": "message, dangerous, dangerous message, that will be blocked in our system, yeah, so you",
+      "zh": "這類危險訊息會被我們的系統攔下。"
+    },
+    {
+      "start": 173.059,
+      "end": 180.059,
+      "en": "can see here this every single thing that you just saw, the routing, the SQL generation,",
+      "zh": "剛才看到的每個功能，包括路由、SQL 產生、"
+    },
+    {
+      "start": 180.059,
+      "end": 186.46,
+      "en": "MongoDB pipeline, vector search, citation and file analysis, API call, and multi-source",
+      "zh": "MongoDB 管線、向量搜尋、引用、檔案分析、API 呼叫與多來源"
+    },
+    {
+      "start": 186.46,
+      "end": 197.1,
+      "en": "synthesis, you are going to build from scratch in this bootcamp, so the next, we will explore",
+      "zh": "答案整合，都會在這門課中從零建立。接下來會介紹"
+    },
+    {
+      "start": 197.1,
+      "end": 205.1,
+      "en": "our full architecture overview, and show you the complete technology stack, and let's get started.",
+      "zh": "完整架構與技術堆疊，我們繼續吧。"
+    }
+  ]
+}

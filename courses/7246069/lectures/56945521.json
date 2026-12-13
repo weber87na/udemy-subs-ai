@@ -1,0 +1,229 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945521",
+  "title": "MongoDB Support Database Walkthrough",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a582b55012ec2263be38c2204da0f8c7cbd48d782dfb7a614bd93c21dfbf163a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.96,
+      "en": "Now, let us look at MongoDB, the customer support database.",
+      "zh": "接著看 MongoDB，也就是客服資料庫。"
+    },
+    {
+      "start": 6.96,
+      "end": 14.56,
+      "en": "MongoDB is a document database, which means the data is stored as JSON documents.",
+      "zh": "MongoDB 是文件資料庫，資料以 JSON 文件保存。"
+    },
+    {
+      "start": 14.56,
+      "end": 16.639,
+      "en": "There is no fixed column.",
+      "zh": "沒有固定的欄位，"
+    },
+    {
+      "start": 16.639,
+      "end": 22.36,
+      "en": "Each document can have its own structure.",
+      "zh": "每份文件都可以有自己的結構。"
+    },
+    {
+      "start": 22.36,
+      "end": 30.719,
+      "en": "This makes it perfect for support tickets which have nested messages, tags, and flexible metadata.",
+      "zh": "因此很適合包含巢狀訊息、標籤與彈性中繼資料的客服工單。"
+    },
+    {
+      "start": 30.719,
+      "end": 35.959,
+      "en": "So, you can see here, this is our database MongoDB.",
+      "zh": "這裡就是我們的 MongoDB 資料庫。"
+    },
+    {
+      "start": 35.959,
+      "end": 43.72,
+      "en": "We have a database based bizdata_support, and we have four collections.",
+      "zh": "資料庫名稱是 bizdata_support，裡面有四個集合，"
+    },
+    {
+      "start": 43.72,
+      "end": 54.319,
+      "en": "You can see here, this is our collection like support ticket, product review, customer chats, and agent notes.",
+      "zh": "分別是 support tickets、product reviews、customer chats 和 agent notes。"
+    },
+    {
+      "start": 54.319,
+      "end": 63.2,
+      "en": "So, you can see here, these are four collections, then we can explore here, you can see here,",
+      "zh": "可以看到這四個集合，接著來探索。"
+    },
+    {
+      "start": 63.2,
+      "end": 73.199,
+      "en": "we can choose based data, sorry, you can see here, we have a data group, it is a support",
+      "zh": "這裡選擇資料庫。抱歉，你看，我用的是 DataGrip，"
+    },
+    {
+      "start": 73.199,
+      "end": 81.839,
+      "en": "for the NoSQL database, actually, you can use MongoDB Compass, but I use this tool.",
+      "zh": "它也支援 NoSQL；其實可以使用 MongoDB Compass，不過我選這個工具。"
+    },
+    {
+      "start": 81.839,
+      "end": 88.12,
+      "en": "Okay, you can select the list of the collection.",
+      "zh": "好，可以列出集合。"
+    },
+    {
+      "start": 88.12,
+      "end": 95.59899999999999,
+      "en": "We can start to use the set database bizdata_support, and we have a list of the collection.",
+      "zh": "先切換到 bizdata_support 資料庫，再列出所有集合。"
+    },
+    {
+      "start": 95.59899999999999,
+      "end": 107.47999999999999,
+      "en": "Now, we can see the numbers of documents from collection like a support ticket, product review, customer chats, and here.",
+      "zh": "接著看 support tickets、product reviews、customer chats 等集合的文件數。"
+    },
+    {
+      "start": 107.72,
+      "end": 119.36,
+      "en": "So, we can see here, we have this all here, and then the second, third, and fourth, these are output from this total of documents.",
+      "zh": "這裡依序顯示各個集合的文件總數。"
+    },
+    {
+      "start": 119.36,
+      "end": 125.12,
+      "en": "Now, we can see here, find, check one of support ticket.",
+      "zh": "接著用 find 檢查其中一張客服工單。"
+    },
+    {
+      "start": 125.12,
+      "end": 135.039,
+      "en": "You can select this function like find one from the collection support tickets, and you can see here, this is a sample.",
+      "zh": "例如對 support tickets 呼叫 findOne，這裡就會顯示範例。"
+    },
+    {
+      "start": 135.039,
+      "end": 147.399,
+      "en": "And then, you can just view as JSON here, a view based on text.",
+      "zh": "可以用 JSON 文字方式檢視。"
+    },
+    {
+      "start": 147.399,
+      "end": 157.72,
+      "en": "You can see here, this is a JSON format, but you can see this JSON like a table of form",
+      "zh": "這裡是 JSON 格式，也可以切換成資料表形式，"
+    },
+    {
+      "start": 157.72,
+      "end": 161.91899999999998,
+      "en": "that select the tables, so you can see here as a table.",
+      "zh": "所以能像表格一樣查看。"
+    },
+    {
+      "start": 162.24,
+      "end": 166.119,
+      "en": "Now, you can see the refund complaint.",
+      "zh": "現在來查看退款客訴。"
+    },
+    {
+      "start": 166.119,
+      "end": 175.559,
+      "en": "You can find the support ticket, and you can find a category refund created from greater",
+      "zh": "查詢 support tickets，category 設為 refund，再指定建立時間的"
+    },
+    {
+      "start": 175.559,
+      "end": 178.88,
+      "en": "than and lesser than here.",
+      "zh": "大於與小於條件。"
+    },
+    {
+      "start": 178.88,
+      "end": 186.199,
+      "en": "Then, you can filter by customer ID here, and then you can set the limit five.",
+      "zh": "也可以按 customer ID 篩選，並限制為五筆。"
+    },
+    {
+      "start": 186.52,
+      "end": 192.72,
+      "en": "Okay, you can see here, we have this information data from the MongoDB.",
+      "zh": "好，這裡可以看到從 MongoDB 取得的資料，"
+    },
+    {
+      "start": 192.72,
+      "end": 200.72,
+      "en": "So this actually, we find the refund complaints on support ticket.",
+      "zh": "也就是找到客服工單裡的退款客訴。"
+    },
+    {
+      "start": 200.72,
+      "end": 205.07999999999998,
+      "en": "We also can perform aggregation.",
+      "zh": "此外還能進行彙總。"
+    },
+    {
+      "start": 205.07999999999998,
+      "end": 211.07999999999998,
+      "en": "We query a ticket count by category.",
+      "zh": "我們查詢按分類統計的工單數量。"
+    },
+    {
+      "start": 211.07999999999998,
+      "end": 221.07999999999998,
+      "en": "We can see here, we have a support ticket, call the function, aggregate, and then aggregate the function.",
+      "zh": "對 support tickets 呼叫 aggregate，執行彙總。"
+    },
+    {
+      "start": 221.07999999999998,
+      "end": 231.91899999999998,
+      "en": "So we set these categories, count some numbers one, and high priority like a total aggregate from this.",
+      "zh": "設定分類、以累加 1 計數，並統計高優先級工單。"
+    },
+    {
+      "start": 232.639,
+      "end": 243.32,
+      "en": "So we can run this, and we have a total refunds here, and high priority is five, and then",
+      "zh": "執行後，這裡有退款總數，其中高優先級是五筆，"
+    },
+    {
+      "start": 243.32,
+      "end": 248.919,
+      "en": "shipment, account, general, product quality, and payment. So it's here.",
+      "zh": "接著還有 shipment、account、general、product quality 和 payment。"
+    },
+    {
+      "start": 248.919,
+      "end": 250.839,
+      "en": "You can check here.",
+      "zh": "都可以在這裡查看。"
+    },
+    {
+      "start": 250.839,
+      "end": 253.679,
+      "en": "And we also see the product review.",
+      "zh": "另外也能看產品評論。"
+    },
+    {
+      "start": 253.679,
+      "end": 265.359,
+      "en": "We can select one of the data using the function, find one, and then we can see the data from the MongoDB on this collection.",
+      "zh": "透過 findOne 選取一筆，就能看到 MongoDB 這個集合裡的資料。"
+    },
+    {
+      "start": 265.359,
+      "end": 269.359,
+      "en": "Okay, this is our exploring for the MongoDB.",
+      "zh": "好，這就是 MongoDB 的探索方式。"
+    }
+  ]
+}

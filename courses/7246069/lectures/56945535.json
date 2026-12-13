@@ -1,0 +1,199 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945535",
+  "title": "Designing the CRM Text-to-SQL Prompt",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a722302bb16808773549f3fc96cf614ce0162df9aaf69173e62262b3cf1fb3d0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "This lecture, we design the prompt template that drives the SQL generation.",
+      "zh": "這堂課要設計驅動 SQL 產生流程的提示詞範本。"
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "en": "The prompt is a bridge between the user question and the SQL query.",
+      "zh": "提示詞是使用者問題與 SQL 查詢之間的橋梁。"
+    },
+    {
+      "start": 14,
+      "end": 26,
+      "en": "A well-designed prompt tells the LLM its role, the schema it can query, the safety rules it",
+      "zh": "設計良好的提示詞會告訴模型：它的角色、能查詢的結構描述、必須遵循的"
+    },
+    {
+      "start": 26,
+      "end": 30,
+      "en": "must follow, and specific questions need to be answered.",
+      "zh": "安全規則，以及要回答的具體問題。"
+    },
+    {
+      "start": 30,
+      "end": 40,
+      "en": "A poorly designed prompt leads to wrong SQL, and SQL that uses wrong column names or SQL is unsafe.",
+      "zh": "設計不良則可能產生錯誤 SQL、使用錯誤欄位名稱，或產生不安全的 SQL。"
+    },
+    {
+      "start": 40,
+      "end": 47,
+      "en": "Getting the prompt right is one of the most impactful things you can do in a text-to-SQL application.",
+      "zh": "在 Text-to-SQL 應用程式中，把提示詞設計好，是最能影響成效的工作之一。"
+    },
+    {
+      "start": 47,
+      "end": 55,
+      "en": "Let me show you the actual prompt we use for the CRM SQL Server tool.",
+      "zh": "我示範 CRM SQL Server 工具實際使用的提示詞。"
+    },
+    {
+      "start": 55,
+      "end": 63,
+      "en": "This is actually a prompt template we use for the SQL Server CRM tool.",
+      "zh": "這就是 SQL Server CRM 工具使用的提示詞範本。"
+    },
+    {
+      "start": 63,
+      "end": 66,
+      "en": "Let me walk through the section.",
+      "zh": "我逐段說明。"
+    },
+    {
+      "start": 66,
+      "end": 70,
+      "en": "The first line is the role statement.",
+      "zh": "第一行是角色宣告。"
+    },
+    {
+      "start": 70,
+      "end": 77,
+      "en": "You are a SQL expert for the SQL Server CRM database.",
+      "zh": "「你是 SQL Server CRM 資料庫的 SQL 專家。」"
+    },
+    {
+      "start": 77,
+      "end": 79,
+      "en": "You can see here there is a step.",
+      "zh": "這裡可以看到各個部分。"
+    },
+    {
+      "start": 79,
+      "end": 88,
+      "en": "We have a role statement, output instruction, safety rule, and schema context.",
+      "zh": "包含角色宣告、輸出指示、安全規則與結構描述上下文。"
+    },
+    {
+      "start": 88,
+      "end": 92,
+      "en": "And then you can see here this CRM template.",
+      "zh": "這裡就是 CRM 範本。"
+    },
+    {
+      "start": 92,
+      "end": 101,
+      "en": "And here we have a design code text-to-SQL prompt.",
+      "zh": "這裡也有 Text-to-SQL 提示詞設計的說明。"
+    },
+    {
+      "start": 101,
+      "end": 104,
+      "en": "On the left is the CRM schema.",
+      "zh": "左邊是 CRM 結構描述。"
+    },
+    {
+      "start": 104,
+      "end": 113,
+      "en": "There are seven tables, and the most important ones are CRM customer and CRM customer segments.",
+      "zh": "共有七張資料表，最重要的是 CRM 客戶與客群資料表。"
+    },
+    {
+      "start": 113,
+      "end": 125,
+      "en": "Because most business questions about CRM involve customer segmentation, notice the risk_level has specific values, low, medium, and high.",
+      "zh": "因為多數 CRM 商務問題涉及客群分類。注意 risk_level 有明確值：low、medium、high。"
+    },
+    {
+      "start": 125,
+      "end": 136,
+      "en": "When you include the schema in the prompt, the LLM learns this and generates where the risk_level is high correctly.",
+      "zh": "將結構描述放進提示詞後，模型就能知道這些值，正確產生 risk_level 為 high 的 WHERE 條件。"
+    },
+    {
+      "start": 136,
+      "end": 140,
+      "en": "On the right is the SQL prompt design tip.",
+      "zh": "右側是 SQL 提示詞設計技巧。"
+    },
+    {
+      "start": 140,
+      "end": 146,
+      "en": "You can see here some design tips for CRM.",
+      "zh": "這裡有幾個 CRM 的設計建議。"
+    },
+    {
+      "start": 146,
+      "end": 154,
+      "en": "And you can see here tips 1, 2, and 3, etc.",
+      "zh": "包括第一、第二、第三點等等。"
+    },
+    {
+      "start": 154,
+      "end": 159,
+      "en": "For instance, we set the temperature to zero.",
+      "zh": "例如將 temperature 設為 0。"
+    },
+    {
+      "start": 159,
+      "end": 162,
+      "en": "This SQL is deterministic.",
+      "zh": "這裡需要的是確定性的 SQL。"
+    },
+    {
+      "start": 162,
+      "end": 166,
+      "en": "The same question should always produce the same query.",
+      "zh": "相同問題應該永遠產生相同查詢。"
+    },
+    {
+      "start": 166,
+      "end": 170,
+      "en": "Creativity is not helpful here.",
+      "zh": "在這種情境中，創意沒有幫助。"
+    },
+    {
+      "start": 170,
+      "end": 177,
+      "en": "And another tip, like state output explicitly.",
+      "zh": "另一個技巧是明確指定輸出形式。"
+    },
+    {
+      "start": 177,
+      "end": 181,
+      "en": "You can see here without this instruction.",
+      "zh": "如果沒有這項指示，"
+    },
+    {
+      "start": 181,
+      "end": 189,
+      "en": "LLM often returns markdown, code block, or add an explanation.",
+      "zh": "模型往往會回傳 Markdown、程式碼區塊，或附加說明。"
+    },
+    {
+      "start": 189,
+      "end": 192,
+      "en": "It returns only the raw SQL query.",
+      "zh": "我們要求它只回傳原始 SQL 查詢。"
+    },
+    {
+      "start": 192,
+      "end": 201,
+      "en": "This is our design entity and prompt design tip for our design topic here.",
+      "zh": "以上就是這個主題的設計內容與提示詞設計技巧。"
+    }
+  ]
+}

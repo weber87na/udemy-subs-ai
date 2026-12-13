@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945495",
+  "title": "Restoring MongoDB Data",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "653bcdf5c711cf21a7a63a5c70e50eab5e8fa2abd504ffa831cbc1cf9dccf634",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12.239,
+      "en": "The last task for restoring a database, we want to restore our database on MongoDB.",
+      "zh": "最後一項資料庫還原工作是 MongoDB。"
+    },
+    {
+      "start": 12.239,
+      "end": 19.159,
+      "en": "So MongoDB only one here, only one collection here.",
+      "zh": "目前這裡只有一個項目、一個集合。"
+    },
+    {
+      "start": 19.159,
+      "end": 23.159,
+      "en": "Then we want to restore for demo.",
+      "zh": "接著要還原示範資料。"
+    },
+    {
+      "start": 23.159,
+      "end": 26.639,
+      "en": "We have this MongoDB.",
+      "zh": "我們有這個 MongoDB 備份，"
+    },
+    {
+      "start": 26.639,
+      "end": 32.88,
+      "en": "We have a gzip file, the compression file for our collection.",
+      "zh": "它是 gzip 壓縮檔，保存集合資料。"
+    },
+    {
+      "start": 32.88,
+      "end": 40.759,
+      "en": "And this will be used for the ticket, support ticket for application.",
+      "zh": "內容會用於應用程式的客服工單。"
+    },
+    {
+      "start": 40.759,
+      "end": 51.279,
+      "en": "And to restore, we're using this command, this for Linux and macOS, because using this.",
+      "zh": "還原時使用這個指令，這組適用 Linux 與 macOS，"
+    },
+    {
+      "start": 51.279,
+      "end": 58,
+      "en": "And this command for our Windows.",
+      "zh": "而這一組適用 Windows。"
+    },
+    {
+      "start": 58,
+      "end": 66.04,
+      "en": "So we can copy this command.",
+      "zh": "可以複製這個指令，"
+    },
+    {
+      "start": 66.04,
+      "end": 71.66,
+      "en": "Then you can run this on here.",
+      "zh": "再到這裡執行。"
+    },
+    {
+      "start": 71.66,
+      "end": 82.22,
+      "en": "We have using the mongorestore CLI, username and password, and then restore here.",
+      "zh": "使用 mongorestore CLI，設定使用者名稱與密碼，再進行還原。"
+    },
+    {
+      "start": 82.22,
+      "end": 94.059,
+      "en": "Okay, you can run this, it should be restored here, then you can verify on here, and you can refresh.",
+      "zh": "好，執行後應該就會還原完成，可以在這裡驗證並重新整理。"
+    },
+    {
+      "start": 94.059,
+      "end": 98.699,
+      "en": "We have this bizdata_support collection.",
+      "zh": "這裡出現 bizdata_support，講師稱為集合。"
+    },
+    {
+      "start": 99.019,
+      "end": 108.13900000000001,
+      "en": "You can see here, this I will have some table, database, this is a collection for the tables.",
+      "zh": "可以看到裡面的資料；在 MongoDB 中，這些是集合。"
+    },
+    {
+      "start": 108.13900000000001,
+      "end": 109.9,
+      "en": "This is a NoSQL.",
+      "zh": "這是 NoSQL。"
+    },
+    {
+      "start": 109.9,
+      "end": 118.779,
+      "en": "Okay, this is how we restore MongoDB on our bootcamp.",
+      "zh": "這就是本次實作還原 MongoDB 的方式。"
+    },
+    {
+      "start": 118.779,
+      "end": 123.459,
+      "en": "Make sure we already restore three databases.",
+      "zh": "請確認三個資料庫都已完成還原。"
+    },
+    {
+      "start": 123.459,
+      "end": 132.25900000000001,
+      "en": "And for MongoDB, this will be simulation for the support ticket application.",
+      "zh": "MongoDB 這部分會模擬客服工單應用程式。"
+    }
+  ]
+}

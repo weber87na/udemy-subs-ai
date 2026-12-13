@@ -1,0 +1,349 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945487",
+  "title": "Starting and Configuring Student Infrastructure",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5c9895dbb762991c471c1cd6b8317a290176575a3c5ab676f56eedbb24ca173b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.96,
+      "en": "welcome back in this section we want to run our infrastructure to make sure our",
+      "zh": "歡迎回來，這一節會啟動基礎設施，確認"
+    },
+    {
+      "start": 7.96,
+      "end": 15.96,
+      "en": "lab is running well so we have this docker-compose make sure we have",
+      "zh": "實作環境能正常運作。這裡有 Docker Compose，請先確認"
+    },
+    {
+      "start": 15.96,
+      "end": 24.319,
+      "en": "container inside your programs okay this is our environment and then you can run",
+      "zh": "電腦上已準備好容器環境。可以透過"
+    },
+    {
+      "start": 24.319,
+      "end": 36.24,
+      "en": "using here using terminal or using from inside from visual studio code",
+      "zh": "終端機，或 Visual Studio Code 內建終端機執行。"
+    },
+    {
+      "start": 36.24,
+      "end": 45.799,
+      "en": "before we run this environment make sure we use run the network",
+      "zh": "啟動前，先確認網路已建立。"
+    },
+    {
+      "start": 45.799,
+      "end": 53.24,
+      "en": "you can see here our docker-compose need a network environment if not we can use",
+      "zh": "你看，Docker Compose 需要一個網路環境，這裡是"
+    },
+    {
+      "start": 53.24,
+      "end": 61.799,
+      "en": "the bizdata-net this external is mean you you should create the network first",
+      "zh": "bizdata-net。external 表示必須先自行建立這個網路，"
+    },
+    {
+      "start": 61.799,
+      "end": 70.44,
+      "en": "before running this and I already prepared this using this and also you",
+      "zh": "才能啟動。我已經準備好相關指令，也可以"
+    },
+    {
+      "start": 70.44,
+      "end": 81,
+      "en": "can use the PowerShell and it doesn't network here okay you can use it the",
+      "zh": "透過 PowerShell 建立這個網路。"
+    },
+    {
+      "start": 81,
+      "end": 90.839,
+      "en": "command for the Windows for instance I have this here then you can test running",
+      "zh": "例如在 Windows 上使用這個指令，再測試執行。"
+    },
+    {
+      "start": 90.839,
+      "end": 100.319,
+      "en": "using cmd here because I use a running here okay this already run and actually",
+      "zh": "我在這裡使用 CMD，網路已經建立。實際上"
+    },
+    {
+      "start": 100.319,
+      "end": 112.12,
+      "en": "you can using this docker network this so we have here the bizdata-net network",
+      "zh": "可透過 docker network 查看，這裡有 bizdata-net。"
+    },
+    {
+      "start": 112.12,
+      "end": 120.599,
+      "en": "we have this this already running it's already created so we using this for our",
+      "zh": "這個網路已經準備好，會供"
+    },
+    {
+      "start": 120.599,
+      "end": 128.679,
+      "en": "network in our infrastructure now how to run this you can check this",
+      "zh": "基礎設施使用。接著要如何啟動？查看"
+    },
+    {
+      "start": 128.8,
+      "end": 138.119,
+      "en": "docker-compose we have this and then you can run using docker compose up, if you",
+      "zh": "Docker Compose 設定，再執行 docker compose up。如果"
+    },
+    {
+      "start": 138.119,
+      "end": 147.96,
+      "en": "want to run on a background environment you can set",
+      "zh": "想在背景執行，則加上"
+    },
+    {
+      "start": 147.96,
+      "end": 154.72,
+      "en": "this minus D this mean run on background foreground or you can remove this",
+      "zh": "-d；不加的話就是前景執行。"
+    },
+    {
+      "start": 154.72,
+      "end": 162.559,
+      "en": "using without minus D I want to set without minus D so we can see the",
+      "zh": "我這裡先不加 -d，這樣可以在"
+    },
+    {
+      "start": 162.559,
+      "end": 171.36,
+      "en": "variables on this terminal okay we can run this and then this will be actually",
+      "zh": "終端機看到執行資訊。來執行看看。"
+    },
+    {
+      "start": 171.36,
+      "end": 180.279,
+      "en": "I already download the image so this will be automatically run but if you run",
+      "zh": "我已經下載映像檔，所以會直接啟動；如果是"
+    },
+    {
+      "start": 180.279,
+      "end": 187.6,
+      "en": "on the first time this will be download for SQL Server, PostgreSQL and more",
+      "zh": "第一次執行，就會下載 SQL Server、PostgreSQL 和 MongoDB"
+    },
+    {
+      "start": 187.6,
+      "end": 195.399,
+      "en": "DB so this will be take time to download this and then this already running on",
+      "zh": "映像檔，因此需要一些時間。現在這裡已經開始執行。"
+    },
+    {
+      "start": 195.399,
+      "end": 203.559,
+      "en": "here okay you can see this will be run and then you can open and in another",
+      "zh": "你看，服務啟動了。可以再開另一個"
+    },
+    {
+      "start": 203.559,
+      "end": 216.88,
+      "en": "tabs and navigate in our docker-compose so we can check file like docker",
+      "zh": "分頁，切到 Docker Compose 所在目錄，使用 docker"
+    },
+    {
+      "start": 216.88,
+      "end": 228.8,
+      "en": "compose PS so you can see here we see our MongoDB possibly with the",
+      "zh": "compose ps 檢查。這裡能看到 MongoDB、帶有 pgvector 的 PostgreSQL，"
+    },
+    {
+      "start": 228.8,
+      "end": 238.91899999999998,
+      "en": "vector and then this a SQL server is running well here so for the client you",
+      "zh": "以及 SQL Server 都正常執行。用戶端可以"
+    },
+    {
+      "start": 238.91899999999998,
+      "end": 247.24,
+      "en": "can use your favorite IDE like using",
+      "zh": "選擇自己喜歡的 IDE 或工具，例如"
+    },
+    {
+      "start": 248.08,
+      "end": 257,
+      "en": "SQL Server Management Studio or you can using a DBeaver or using from",
+      "zh": "SQL Server Management Studio、DBeaver，或者"
+    },
+    {
+      "start": 257.04,
+      "end": 261.16,
+      "en": "JetBrains for your IDEs",
+      "zh": "JetBrains 的資料庫 IDE。"
+    },
+    {
+      "start": 262.16,
+      "end": 274.519,
+      "en": "or for demo I'm using DataGrip from the JetBrains we can connect using provider",
+      "zh": "示範使用 JetBrains DataGrip。先選擇連線提供者，"
+    },
+    {
+      "start": 274.519,
+      "end": 283.48,
+      "en": "here for instance I running on SQL server can set this then I navigate to",
+      "zh": "例如 SQL Server，再設定"
+    },
+    {
+      "start": 283.48,
+      "end": 294.6,
+      "en": "local and localhost then the port here so this is I think SQL server so I",
+      "zh": "本機 localhost 與連接埠。這裡是 SQL Server，"
+    },
+    {
+      "start": 294.6,
+      "end": 302.32,
+      "en": "understand this is SQL server and port you can see based on our",
+      "zh": "所以選擇 SQL Server，埠號則依"
+    },
+    {
+      "start": 302.32,
+      "end": 311.88,
+      "en": "configuration like a docker-compose here okay for the SQL server you can see",
+      "zh": "Docker Compose 設定查看。SQL Server 在這裡"
+    },
+    {
+      "start": 311.88,
+      "end": 317.72,
+      "en": "here we have a run on this a port and you also we can verify using here we",
+      "zh": "使用這個埠號，也可以從這裡確認，"
+    },
+    {
+      "start": 317.72,
+      "end": 324.799,
+      "en": "have a SQL server running on this port so from this here you can set this",
+      "zh": "SQL Server 正在該埠執行，所以將它填入。"
+    },
+    {
+      "start": 324.799,
+      "end": 334.48,
+      "en": "and for the username password you can check the environment like the SA and",
+      "zh": "使用者名稱與密碼可以從環境檔查看，SQL Server 使用 sa。"
+    },
+    {
+      "start": 334.48,
+      "end": 346.15999999999997,
+      "en": "this is the blob edition so we already set for the password for SA here is we",
+      "zh": "這裡是 Developer 版本，先前已設定 sa 的密碼。"
+    },
+    {
+      "start": 346.15999999999997,
+      "end": 357.519,
+      "en": "can copy the URL here you can set this SA and then this password then you can check the testing",
+      "zh": "可以複製連線資訊，填入 sa 和密碼，再測試。"
+    },
+    {
+      "start": 357.6,
+      "end": 363.959,
+      "en": "this will be success then you can click OK here",
+      "zh": "測試成功後，按 OK。"
+    },
+    {
+      "start": 366.92,
+      "end": 373.44,
+      "en": "so we have running this well and then for the postgre we can set postgre",
+      "zh": "SQL Server 已經可以連線，接著設定 PostgreSQL。"
+    },
+    {
+      "start": 373.44,
+      "end": 380.739,
+      "en": "postgres here then it's postgres you",
+      "zh": "在這裡選 PostgreSQL，"
+    },
+    {
+      "start": 383.279,
+      "end": 391.64,
+      "en": "you can set the another names based on your preference and for postgre make",
+      "zh": "名稱可以依喜好修改。PostgreSQL 要注意，"
+    },
+    {
+      "start": 391.64,
+      "end": 398.92,
+      "en": "sure based on this our postgre is running on this port not original port",
+      "zh": "這裡使用的不是原本的預設埠號，"
+    },
+    {
+      "start": 398.92,
+      "end": 405.839,
+      "en": "because maybe we can conflict on your local then for username password we",
+      "zh": "因為可能與本機既有服務衝突。使用者名稱與密碼"
+    },
+    {
+      "start": 405.839,
+      "end": 422.119,
+      "en": "already set here, the user is bizdata_user and the password is bizdata_pass123 then the password here",
+      "zh": "已經設定好，使用者是 bizdata_user，示範密碼是 bizdata_pass123。"
+    },
+    {
+      "start": 422.239,
+      "end": 430.519,
+      "en": "okay you can test the connection this our tested okay you can click OK then we",
+      "zh": "填入後測試連線，這裡顯示成功，再按 OK。"
+    },
+    {
+      "start": 430.519,
+      "end": 444.799,
+      "en": "have this postgre the next we can connect to the MongoDB and then this",
+      "zh": "PostgreSQL 也設定好了，接下來連接 MongoDB。"
+    },
+    {
+      "start": 444.799,
+      "end": 458.98,
+      "en": "MongoDB students and the MongoDB we run on this port you",
+      "zh": "這裡是學員用的 MongoDB，使用這個連接埠，"
+    },
+    {
+      "start": 458.98,
+      "end": 470.92,
+      "en": "can set this then for username and password we already set here the user",
+      "zh": "先填入，再從設定查看使用者名稱"
+    },
+    {
+      "start": 470.92,
+      "end": 476.279,
+      "en": "and then the password",
+      "zh": "與密碼。"
+    },
+    {
+      "start": 476.839,
+      "end": 483.899,
+      "en": "okay you can test the connection you",
+      "zh": "接著測試連線。"
+    },
+    {
+      "start": 485.239,
+      "end": 496.88,
+      "en": "okay success then I click OK to save our database okay you can see here this our",
+      "zh": "好，成功。按 OK，保存資料庫連線。你看，現在有"
+    },
+    {
+      "start": 496.88,
+      "end": 503,
+      "en": "infrastructure database, SQL Server, Postgre and MongoDB actually you can use",
+      "zh": "SQL Server、PostgreSQL 與 MongoDB 三個基礎設施資料庫。其實也可以使用"
+    },
+    {
+      "start": 503,
+      "end": 511.359,
+      "en": "any database tool to connect your database here okay it's enough for our",
+      "zh": "任何資料庫工具連線。學員環境的"
+    },
+    {
+      "start": 511.359,
+      "end": 515.44,
+      "en": "infrastructure for student",
+      "zh": "基礎設施準備就到這裡。"
+    }
+  ]
+}

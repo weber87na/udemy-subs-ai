@@ -1,0 +1,307 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057911",
+  "title": "Designing the MongoDB Query Prompt",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "362669eb09e527fbfabcc97401d1fc50058c8afad22a416935fdefab0b05f235",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "We understood why MongoDB needs different strategy in this lecture.",
+      "zh": "前面已了解 MongoDB 為何需要不同策略，這堂課"
+    },
+    {
+      "start": 7,
+      "end": 10,
+      "en": "We designed the prompt that makes it work.",
+      "zh": "來設計讓這套流程運作的提示詞。"
+    },
+    {
+      "start": 10,
+      "end": 19,
+      "en": "The most important design is the LLM must return JSON, not SQL, not free text.",
+      "zh": "最重要的設計是：模型必須回傳 JSON，而不是 SQL，也不是自由文字。"
+    },
+    {
+      "start": 19,
+      "end": 24,
+      "en": "Structured JSON output makes every downstream step easier.",
+      "zh": "結構化 JSON 輸出能簡化所有後續步驟。"
+    },
+    {
+      "start": 24,
+      "end": 34,
+      "en": "Validation is simple dictionary checks, execution calls a motor method directly.",
+      "zh": "驗證只需要檢查字典，執行則直接呼叫 motor 的方法。"
+    },
+    {
+      "start": 34,
+      "end": 45,
+      "en": "We will look at the full prompt template and two output formats, find and aggregate, a critical Python gotcha with curly braces,",
+      "zh": "我們會看完整提示詞、find 與 aggregate 兩種輸出格式、Python 大括號的一個重要陷阱，"
+    },
+    {
+      "start": 45,
+      "end": 48,
+      "en": "and how to parse the LLM response.",
+      "zh": "以及如何解析模型回應。"
+    },
+    {
+      "start": 49,
+      "end": 56,
+      "en": "Here is the full prompt template stored in the apps MongoDB query template.",
+      "zh": "這是儲存在 apps 中的 MongoDB 查詢提示詞完整範本。"
+    },
+    {
+      "start": 56,
+      "end": 63,
+      "en": "First section tells the LLM to use only the four allowed collections,",
+      "zh": "第一段要求模型只能使用四個允許的集合，"
+    },
+    {
+      "start": 63,
+      "end": 70,
+      "en": "and this is the first line of defense even before the guard code runs.",
+      "zh": "即使防護程式碼尚未執行，這也是第一道防線。"
+    },
+    {
+      "start": 70,
+      "end": 75,
+      "en": "The LLM is instructed not to query other collections.",
+      "zh": "明確要求模型不要查詢其他集合。"
+    },
+    {
+      "start": 75,
+      "end": 87,
+      "en": "The second section says no write operations, this prompts the LLM not to use like $set, $push, $pull, or any update operator.",
+      "zh": "第二段規定不能寫入，要求模型不要使用 $set、$push、$pull，或任何更新運算子。"
+    },
+    {
+      "start": 87,
+      "end": 90,
+      "en": "The third section defines the output format.",
+      "zh": "第三段定義輸出格式。"
+    },
+    {
+      "start": 90,
+      "end": 93,
+      "en": "The LLM must return only valid JSON.",
+      "zh": "模型只能回傳有效 JSON，"
+    },
+    {
+      "start": 93,
+      "end": 97,
+      "en": "Validation is exactly in this shape.",
+      "zh": "而且必須符合這裡指定的結構。"
+    },
+    {
+      "start": 97,
+      "end": 102,
+      "en": "No explanation, no markdown, just the JSON object.",
+      "zh": "不要說明，不要 Markdown，只要 JSON 物件。"
+    },
+    {
+      "start": 105,
+      "end": 113,
+      "en": "This is the most important instruction because it determines whether our parsing code works.",
+      "zh": "這是最重要的指示，因為它決定解析程式碼能否運作。"
+    },
+    {
+      "start": 113,
+      "end": 117,
+      "en": "The fourth section provides the collection schema.",
+      "zh": "第四段提供集合結構描述。"
+    },
+    {
+      "start": 117,
+      "end": 123,
+      "en": "These are injected at the runtime from the schema introspection step.",
+      "zh": "這些資訊是在執行時，透過結構描述檢查步驟填入。"
+    },
+    {
+      "start": 123,
+      "end": 130,
+      "en": "The schema tells the LLM which fields exist and what values they can hold.",
+      "zh": "讓模型知道有哪些欄位，以及欄位可包含哪些值。"
+    },
+    {
+      "start": 130,
+      "end": 139,
+      "en": "The three placeholders, schema, question, and max_docs are substituted at runtime.",
+      "zh": "schema、question、max_docs 三個預留位置會在執行時替換。"
+    },
+    {
+      "start": 142,
+      "end": 145,
+      "en": "The prompt has two outputs.",
+      "zh": "提示詞有兩種輸出。"
+    },
+    {
+      "start": 145,
+      "end": 155,
+      "en": "The first is find, use this when the question asks to fetch documents matching the condition,",
+      "zh": "第一種是 find，適合取得符合條件的文件，"
+    },
+    {
+      "start": 155,
+      "end": 158,
+      "en": "like show open refund ticket.",
+      "zh": "例如列出尚未結案的退款工單。"
+    },
+    {
+      "start": 158,
+      "end": 166,
+      "en": "The second aggregate, use this when the question asks for count, grouping, or trends,",
+      "zh": "第二種是 aggregate，適合計數、分組或趨勢問題，"
+    },
+    {
+      "start": 166,
+      "end": 172,
+      "en": "like how many tickets are there per category.",
+      "zh": "例如各類別有多少張工單。"
+    },
+    {
+      "start": 172,
+      "end": 178,
+      "en": "The LLM chooses which format to use based on the question.",
+      "zh": "模型會依問題選擇格式。"
+    },
+    {
+      "start": 178,
+      "end": 181,
+      "en": "Simple fetch questions using find.",
+      "zh": "單純擷取文件使用 find，"
+    },
+    {
+      "start": 181,
+      "end": 187,
+      "en": "Analytic questions like count, sum, top, and trend is using the aggregate.",
+      "zh": "計數、加總、排名與趨勢等分析則使用 aggregate。"
+    },
+    {
+      "start": 188,
+      "end": 199,
+      "en": "Here is a practical gotcha that you will hit if you use Python's built in string format method",
+      "zh": "這裡有個實作陷阱：如果提示詞內含 JSON 範例，卻用 Python 內建的字串 format 方法，"
+    },
+    {
+      "start": 199,
+      "end": 207,
+      "en": "with any prompt that contains JSON examples.",
+      "zh": "就可能遇到問題。"
+    },
+    {
+      "start": 208,
+      "end": 214,
+      "en": "You can see this wrong, crashes with KeyError.",
+      "zh": "這個錯誤寫法會因 KeyError 中斷。"
+    },
+    {
+      "start": 214,
+      "end": 219,
+      "en": "Here is the correct fix using .replace().",
+      "zh": "正確做法是改用 .replace()。"
+    },
+    {
+      "start": 222,
+      "end": 227,
+      "en": "The LLM doesn't always return clean JSON.",
+      "zh": "模型不一定總是回傳乾淨的 JSON。"
+    },
+    {
+      "start": 227,
+      "end": 231,
+      "en": "There are three cases to handle.",
+      "zh": "有三種情況要處理。"
+    },
+    {
+      "start": 231,
+      "end": 236,
+      "en": "The first and most common case, the LLM returns pure JSON.",
+      "zh": "第一種，也是最常見的，是回傳純 JSON。"
+    },
+    {
+      "start": 236,
+      "end": 242,
+      "en": "This happens most often when we set the temperature to zero.",
+      "zh": "temperature 設為 0 時，最常出現這種情況。"
+    },
+    {
+      "start": 242,
+      "end": 246,
+      "en": "The instruction says return only valid JSON.",
+      "zh": "提示詞要求只回傳有效 JSON，"
+    },
+    {
+      "start": 246,
+      "end": 249,
+      "en": "json.loads handles this directly.",
+      "zh": "直接由 json.loads 處理。"
+    },
+    {
+      "start": 249,
+      "end": 254,
+      "en": "The second case, the LLM wraps the JSON in a markdown code fence.",
+      "zh": "第二種是把 JSON 包在 Markdown 程式碼圍欄中。"
+    },
+    {
+      "start": 254,
+      "end": 260,
+      "en": "Smaller models especially tend to do this.",
+      "zh": "尤其小模型常會這樣。"
+    },
+    {
+      "start": 260,
+      "end": 267,
+      "en": "We strip this line that starts with a triple backtick, then parse the remaining text.",
+      "zh": "先移除以三個反引號開頭的行，再解析剩下的文字。"
+    },
+    {
+      "start": 267,
+      "end": 274,
+      "en": "The third case, the LLM adds the explanation before or after JSON.",
+      "zh": "第三種是在 JSON 前後加上說明，"
+    },
+    {
+      "start": 274,
+      "end": 279,
+      "en": "For example, this query, and then follow the JSON object.",
+      "zh": "例如先寫「這個查詢」，再附上 JSON 物件。"
+    },
+    {
+      "start": 279,
+      "end": 286,
+      "en": "So we use the regular expression to extract the first JSON object from the response.",
+      "zh": "這時用正規表示式，從回應中擷取第一個 JSON 物件。"
+    },
+    {
+      "start": 286,
+      "end": 293,
+      "en": "The parse JSON function handles all three cases in order.",
+      "zh": "parse JSON 函式會依序處理這三種情況。"
+    },
+    {
+      "start": 293,
+      "end": 302,
+      "en": "If all else fails and we cannot extract the valid JSON, it returns none.",
+      "zh": "如果都失敗，無法取出有效 JSON，就回傳 None。"
+    },
+    {
+      "start": 302,
+      "end": 313,
+      "en": "The calling code that returns structure error result, no exception just to the tool result with the status equal error.",
+      "zh": "呼叫端會回傳結構化錯誤結果，不拋例外，只回傳 status 為 error 的工具結果。"
+    },
+    {
+      "start": 313,
+      "end": 320,
+      "en": "This makes the system robust and the bad LLM response doesn't crash the application.",
+      "zh": "這能讓系統更穩健，不會因模型回應格式不良而使整個應用程式中斷。"
+    }
+  ]
+}

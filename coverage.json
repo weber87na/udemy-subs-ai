@@ -88,10 +88,18 @@
       "translated": 60,
       "articles": 0,
       "cues": 8001
+    },
+    {
+      "courseId": "7246069",
+      "title": "Chat with Your Business Data: LLM, RAG, SQL and NoSQL",
+      "videos": 109,
+      "translated": 109,
+      "articles": 1,
+      "cues": 3160
     }
   ],
-  "videos": 967,
-  "cues": 120686,
+  "videos": 1076,
+  "cues": 123846,
   "translator": "Codex",
   "translationApiUsed": false
 }

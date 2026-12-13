@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57144331",
+  "title": "Designing a Central Safety Policy",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "990bb5c9c13b63d47799dd84fba49fdd138aa906f17fd02801f3941b4a0be806",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.64,
+      "en": "Every guardrail in our system, SQL Guard, NoSQL Guard, prompt injection, PII masking,",
+      "zh": "系統中的 SQL 防護、NoSQL 防護、提示詞注入檢查、PII 遮罩，"
+    },
+    {
+      "start": 10.64,
+      "end": 20.479,
+      "en": "has its own rule, but if those rules are scattered across multiple files, updating them is error-prone.",
+      "zh": "各自有規則。但規則散落多個檔案時，更新就容易出錯。"
+    },
+    {
+      "start": 20.479,
+      "end": 29.36,
+      "en": "This central safety policy solves this, one place that defines what is blocked and what",
+      "zh": "中央安全政策用單一位置解決這個問題，定義哪些內容要阻擋、"
+    },
+    {
+      "start": 29.36,
+      "end": 34.599,
+      "en": "is allowed, and what must be masked, and what the limits are.",
+      "zh": "哪些允許、哪些必須遮罩，以及各種限制。"
+    },
+    {
+      "start": 34.599,
+      "end": 38.36,
+      "en": "All other guardrails import from this.",
+      "zh": "其他防護機制一律匯入這份政策。"
+    },
+    {
+      "start": 38.36,
+      "end": 52.4,
+      "en": "So from our program, we provide a guardrail, and we also have this safety policy, and this",
+      "zh": "程式的 guardrail 模組裡，提供了 safety policy，"
+    },
+    {
+      "start": 52.4,
+      "end": 61.159,
+      "en": "is central to our policy, this is blocked intent keywords, sensitive column patterns, dangerous",
+      "zh": "這就是中央政策，包含禁止意圖關鍵字、敏感欄位模式、危險"
+    },
+    {
+      "start": 61.159,
+      "end": 70,
+      "en": "intent patterns, and this is the query limits, and this is a refusal",
+      "zh": "意圖模式、查詢限制，還有拒絕"
+    },
+    {
+      "start": 70,
+      "end": 79,
+      "en": "message, and then this is a frozen dataclass, and this is the default policy using this class.",
+      "zh": "訊息。它使用 frozen dataclass，並用這個類別建立預設政策。"
+    },
+    {
+      "start": 79,
+      "end": 84.12,
+      "en": "So you can see here is our safety policy.",
+      "zh": "所以這裡就是安全政策。"
+    },
+    {
+      "start": 84.12,
+      "end": 94.12,
+      "en": "Then we can test this policy using test safety policy.",
+      "zh": "接著可用安全政策測試來驗證。"
+    },
+    {
+      "start": 94.12,
+      "end": 102.36,
+      "en": "Here we have programs, and then we check default policy keyword, and then we can print, and",
+      "zh": "測試程式會檢查預設政策關鍵字，再印出"
+    },
+    {
+      "start": 102.36,
+      "end": 109.03999999999999,
+      "en": "then we are showing some information on current policy.",
+      "zh": "目前政策的相關資訊。"
+    },
+    {
+      "start": 109.03999999999999,
+      "end": 122.279,
+      "en": "We can run this program, but make sure we activate our Python virtual environment, and",
+      "zh": "可以執行這個程式，但要先啟用 Python 虛擬環境。"
+    },
+    {
+      "start": 122.279,
+      "end": 131.8,
+      "en": "we can test now on test safety policy, then we can run this, then this is our current",
+      "zh": "現在執行安全政策測試，就能看到目前的"
+    },
+    {
+      "start": 131.8,
+      "end": 141.47899999999998,
+      "en": "policy, we have blocked intent keywords, sensitive column patterns, dangerous intent patterns,",
+      "zh": "政策，包括禁止意圖關鍵字、敏感欄位模式、危險意圖模式，"
+    },
+    {
+      "start": 141.47899999999998,
+      "end": 145.75900000000001,
+      "en": "and then this query limit, and then this is a refusal message.",
+      "zh": "以及查詢限制與拒絕訊息。"
+    },
+    {
+      "start": 145.75900000000001,
+      "end": 151.24,
+      "en": "This is our information for safety policy in our programs.",
+      "zh": "這就是程式中安全政策的資訊。"
+    }
+  ]
+}

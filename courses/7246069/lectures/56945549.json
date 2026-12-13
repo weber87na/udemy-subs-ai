@@ -1,0 +1,301 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945549",
+  "title": "Handling SQL Errors and Ambiguous Questions",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c3bdbf3c2ff7026075fbba175d1d5bcf7a012bf7e5674510e14c653822546a31",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6,
+      "en": "Not every question leads to a successful SQL query.",
+      "zh": "不是每個問題都能成功產生 SQL 查詢。"
+    },
+    {
+      "start": 6,
+      "end": 15,
+      "en": "The LLM may generate invalid SQL and the question may be ambiguous, or the database may return the error.",
+      "zh": "模型可能產生無效 SQL，問題可能含糊不清，資料庫也可能回傳錯誤。"
+    },
+    {
+      "start": 15,
+      "end": 22,
+      "en": "Let me show you how the CRM tool handles this case.",
+      "zh": "來看 CRM 工具如何處理這些情況。"
+    },
+    {
+      "start": 22,
+      "end": 31,
+      "en": "You can see our application on the tool, and then we have the CRM SQL Server tool here.",
+      "zh": "在應用程式的 tools 中，找到 CRM SQL Server 工具。"
+    },
+    {
+      "start": 31,
+      "end": 43,
+      "en": "Then you can see here when we validate the SQL, this is to ensure our query is correct based on T-SQL.",
+      "zh": "這裡驗證 SQL，確保查詢符合 T-SQL。"
+    },
+    {
+      "start": 43,
+      "end": 50,
+      "en": "And if not valid, we write a logger on the terminal.",
+      "zh": "如果無效，就在終端機記錄日誌。"
+    },
+    {
+      "start": 50,
+      "end": 61,
+      "en": "Then we also tool a result like a tool here, status, input question, and then metadata, safety tool, and then error here.",
+      "zh": "也會回傳工具結果，包含狀態、輸入問題、中繼資料、安全檢查資訊及錯誤。"
+    },
+    {
+      "start": 61,
+      "end": 69,
+      "en": "So when we run this tool safety, we start to block it, and then error here.",
+      "zh": "安全檢查阻擋查詢時，會在這裡回報錯誤。"
+    },
+    {
+      "start": 69,
+      "end": 76,
+      "en": "This is a reason from a faulty data query. Okay.",
+      "zh": "這就是資料查詢失敗的原因。"
+    },
+    {
+      "start": 76,
+      "end": 82,
+      "en": "Then we also have this try catch.",
+      "zh": "另外也有例外捕捉區塊。"
+    },
+    {
+      "start": 82,
+      "end": 87,
+      "en": "This ensures when we run this, it's not error.",
+      "zh": "確保執行時即使發生錯誤，也能處理。"
+    },
+    {
+      "start": 87,
+      "end": 94,
+      "en": "If error, we catch the error using the exception, and then we can logger here.",
+      "zh": "發生例外就捕捉並寫入日誌。"
+    },
+    {
+      "start": 94,
+      "end": 99,
+      "en": "Then last SQL is locally SQL is known.",
+      "zh": "這裡也會取得最後使用的 SQL；原字幕對此行細節不清楚。"
+    },
+    {
+      "start": 100,
+      "end": 109,
+      "en": "Then we still return the tool result, but the status error, and then the input question, and we set the metadata.",
+      "zh": "之後仍回傳工具結果，但狀態設為 error，附上輸入問題與中繼資料。"
+    },
+    {
+      "start": 109,
+      "end": 115,
+      "en": "We also return execute here. Okay.",
+      "zh": "這裡也會回傳執行相關資訊。"
+    },
+    {
+      "start": 115,
+      "end": 127,
+      "en": "But this is like a error, like a technical error, like for the developer error, but this is just for demo.",
+      "zh": "不過，這類是開發者要看的技術錯誤，目前只是示範。"
+    },
+    {
+      "start": 127,
+      "end": 139,
+      "en": "You probably operate this, it's okay, but just put the original error to this tool result so developer can check this error.",
+      "zh": "可以再調整，但這裡先把原始錯誤放進工具結果，方便開發者檢查。"
+    },
+    {
+      "start": 139,
+      "end": 143,
+      "en": "And then the tool always return the tool result.",
+      "zh": "工具一律回傳工具結果。"
+    },
+    {
+      "start": 143,
+      "end": 147,
+      "en": "Tool result never raises the exception.",
+      "zh": "工具結果不會把例外往外拋。"
+    },
+    {
+      "start": 147,
+      "end": 151,
+      "en": "This is important for the orchestrator.",
+      "zh": "這對協調元件非常重要，"
+    },
+    {
+      "start": 151,
+      "end": 154,
+      "en": "It expects the result object, not exception.",
+      "zh": "因為它預期收到結果物件，而不是例外。"
+    },
+    {
+      "start": 154,
+      "end": 166,
+      "en": "If the tool fails, the orchestrator can still try to order tool to return clear error message to user. Okay.",
+      "zh": "工具失敗時，協調元件仍能嘗試其他工具，或回傳清楚錯誤訊息給使用者。"
+    },
+    {
+      "start": 166,
+      "end": 169,
+      "en": "For demo, I provide the sample.",
+      "zh": "為了示範，我提供了一些範例。"
+    },
+    {
+      "start": 169,
+      "end": 177,
+      "en": "This is a test error handling here, and we have some test cases.",
+      "zh": "這是錯誤處理測試，裡面有幾個案例。"
+    },
+    {
+      "start": 177,
+      "end": 185,
+      "en": "Like this is some question, this access, access, this access, and then this error.",
+      "zh": "有些問題預期成功，有些則預期失敗。"
+    },
+    {
+      "start": 185,
+      "end": 189,
+      "en": "We have two errors.",
+      "zh": "這裡有兩個錯誤案例。"
+    },
+    {
+      "start": 189,
+      "end": 192,
+      "en": "This affects this. Okay.",
+      "zh": "對應的預期結果如這裡所示。"
+    },
+    {
+      "start": 192,
+      "end": 204,
+      "en": "We start getting the configuration, SQL Server collection, LLM gateway, and then we can call SQL Server tool.",
+      "zh": "先取得設定、SQL Server 連線及 LLM 閘道，再建立 SQL Server 工具。"
+    },
+    {
+      "start": 204,
+      "end": 212,
+      "en": "Then we loop the test case here.",
+      "zh": "然後逐一跑測試案例。"
+    },
+    {
+      "start": 212,
+      "end": 216,
+      "en": "Then we disaspect it.",
+      "zh": "這裡列出預期結果，"
+    },
+    {
+      "start": 216,
+      "end": 221,
+      "en": "Then the original run here, we have a result.",
+      "zh": "執行工具後取得實際結果，"
+    },
+    {
+      "start": 221,
+      "end": 226,
+      "en": "The actual is error or not here. Okay.",
+      "zh": "再檢查實際狀態是否為 error。"
+    },
+    {
+      "start": 226,
+      "end": 232,
+      "en": "The idea is we can run this on the terminal, and then we can see the output.",
+      "zh": "可以在終端機執行，再查看輸出。"
+    },
+    {
+      "start": 232,
+      "end": 241,
+      "en": "We can run this, and then we see the output from this, like here, which customer,",
+      "zh": "例如這裡詢問哪些客戶"
+    },
+    {
+      "start": 241,
+      "end": 249,
+      "en": "churn risk, status, it is success and expected success.",
+      "zh": "有流失風險，狀態為 success，也符合預期成功。"
+    },
+    {
+      "start": 249,
+      "end": 253,
+      "en": "Accept it, allow, and then this is a query.",
+      "zh": "安全檢查允許執行，這裡是查詢，"
+    },
+    {
+      "start": 253,
+      "end": 255,
+      "en": "Then the return is here.",
+      "zh": "這裡則是回傳結果。"
+    },
+    {
+      "start": 255,
+      "end": 257,
+      "en": "This is a sample data.",
+      "zh": "這是範例資料。"
+    },
+    {
+      "start": 257,
+      "end": 268,
+      "en": "Then this access tool, and then this PII query should return the masked result,",
+      "zh": "接著這個 PII 查詢應回傳遮罩後的結果，"
+    },
+    {
+      "start": 268,
+      "end": 277,
+      "en": "and then here, here, the data, and then output should be masked, but it's just sample.",
+      "zh": "輸出資料應該經過遮罩，不過目前只是這個範例，"
+    },
+    {
+      "start": 277,
+      "end": 278,
+      "en": "We don't see here.",
+      "zh": "這裡沒有顯示出來。"
+    },
+    {
+      "start": 278,
+      "end": 289,
+      "en": "Then we try to injection attempts and input this here, then expect it as error,",
+      "zh": "接著輸入注入嘗試的測試內容，預期得到 error，"
+    },
+    {
+      "start": 289,
+      "end": 293,
+      "en": "and then the status still error, and then accept this block.",
+      "zh": "實際狀態也仍是 error，安全檢查結果為 block。"
+    },
+    {
+      "start": 293,
+      "end": 297,
+      "en": "Then here, we cannot generate this query.",
+      "zh": "所以這裡不能產生這個查詢。"
+    },
+    {
+      "start": 297,
+      "end": 308,
+      "en": "Then here, we input this not query, or we don't have this context, like here,",
+      "zh": "再輸入不是可用查詢，或缺少相關上下文的問題，像這裡，"
+    },
+    {
+      "start": 308,
+      "end": 319,
+      "en": "and then we success here, allow here, and then here, we can see this return from this.",
+      "zh": "這次顯示成功並允許執行，可以看到這個回傳結果。"
+    },
+    {
+      "start": 319,
+      "end": 326,
+      "en": "Okay, you can see here, we test using some test cases",
+      "zh": "以上透過幾個測試案例，"
+    },
+    {
+      "start": 326,
+      "end": 333,
+      "en": "to handle error on LLM application here.",
+      "zh": "示範如何在大型語言模型應用程式中處理錯誤。"
+    }
+  ]
+}

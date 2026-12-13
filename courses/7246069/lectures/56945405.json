@@ -1,0 +1,385 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945405",
+  "title": "Text-to-SQL vs RAG vs Tool-Calling Agents",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c7ead48e886ec095a63deafc3d2db9cade91aafc7f736dc83545b407f1a45a45",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.8,
+      "en": "In this lecture, we compare the three core retrieval techniques that power the BizData",
+      "zh": "這堂課會比較驅動 BizData"
+    },
+    {
+      "start": 7.8,
+      "end": 19.28,
+      "en": "AI Assistant, understanding these techniques and when to use each use each one is essential",
+      "zh": "AI Assistant 的三種核心檢索技術。在開始寫程式之前，必須先理解這些技術，"
+    },
+    {
+      "start": 19.28,
+      "end": 21.84,
+      "en": "before you start writing the code.",
+      "zh": "以及各自適合的使用時機。"
+    },
+    {
+      "start": 21.84,
+      "end": 29.68,
+      "en": "The first technique is Text-to-SQL, this is the process of taking natural language questions",
+      "zh": "第一種是 Text-to-SQL，也就是接收自然語言問題，"
+    },
+    {
+      "start": 29.68,
+      "end": 38.52,
+      "en": "and then converting it into a valid SQL query that runs against the relational database.",
+      "zh": "將它轉成有效的 SQL 查詢，再對關聯式資料庫執行。"
+    },
+    {
+      "start": 38.52,
+      "end": 48.159,
+      "en": "The language model generates the SQL based on the database scheme and we validate it before execution.",
+      "zh": "語言模型根據資料庫結構描述產生 SQL，我們則在執行前進行驗證。"
+    },
+    {
+      "start": 48.159,
+      "end": 56.599,
+      "en": "This is how we query the SQL Server and PostgreSQL in this course.",
+      "zh": "本課就是用這個方式查詢 SQL Server 和 PostgreSQL。"
+    },
+    {
+      "start": 56.599,
+      "end": 66.319,
+      "en": "The second technique is RAG, Retrieval Augmented Generation, this is the process of embedding a query",
+      "zh": "第二種是 RAG，Retrieval-Augmented Generation，也就是將查詢轉成"
+    },
+    {
+      "start": 66.319,
+      "end": 73.68,
+      "en": "as a vector, searching a vector database for the most similar document chunks and using",
+      "zh": "向量，在向量資料庫搜尋最相似的文件區塊，再將"
+    },
+    {
+      "start": 73.68,
+      "end": 80.919,
+      "en": "those chunks as context for the language model to generate grounded answers.",
+      "zh": "這些區塊當作語言模型的上下文，產生有來源依據的答案。"
+    },
+    {
+      "start": 80.919,
+      "end": 90.68,
+      "en": "This is how we answer a policy and procedure question using the pgvector knowledge base.",
+      "zh": "我們就是透過 pgvector 知識庫，以這種方式回答政策與程序問題。"
+    },
+    {
+      "start": 90.68,
+      "end": 102.519,
+      "en": "The third technique is tool calling, or sometimes it's called function calling or API calling.",
+      "zh": "第三種是工具呼叫，有時也稱為函式呼叫或 API 呼叫。"
+    },
+    {
+      "start": 102.519,
+      "end": 112.72,
+      "en": "This is the process of making a structured HTTP request to the external service and incorporating the response into the answer.",
+      "zh": "也就是對外部服務發出結構化 HTTP 請求，並將回應整合到答案中。"
+    },
+    {
+      "start": 112.72,
+      "end": 123.559,
+      "en": "This is how we get real-time shipment status, payment confirmation, customer risk score, and inventory level.",
+      "zh": "我們藉此取得即時出貨狀態、付款確認、客戶風險分數及庫存量。"
+    },
+    {
+      "start": 123.559,
+      "end": 134.6,
+      "en": "Our system uses all these techniques, the question router decides which technique or which combination of the techniques.",
+      "zh": "系統會同時使用這些技術，由問題路由元件決定某個問題需要哪種技術，或哪些技術的組合。"
+    },
+    {
+      "start": 134.6,
+      "end": 144,
+      "en": "It is needed for any given question and this is the intelligence that makes the whole system work.",
+      "zh": "這就是讓整個系統運作的智慧所在。"
+    },
+    {
+      "start": 144,
+      "end": 149.919,
+      "en": "Let's compare them side by side.",
+      "zh": "來並排比較它們。"
+    },
+    {
+      "start": 149.919,
+      "end": 154.399,
+      "en": "Let me walk through the comparison table column by column.",
+      "zh": "我逐項說明這張比較表。"
+    },
+    {
+      "start": 154.399,
+      "end": 159.6,
+      "en": "The first row shows what each technique is the best for.",
+      "zh": "第一列說明各技術最適合的情境。"
+    },
+    {
+      "start": 159.6,
+      "end": 168.16,
+      "en": "Text-to-SQL is the best for the relational database where you need a precise, structural answer.",
+      "zh": "Text-to-SQL 適合需要精確、結構化答案的關聯式資料庫。"
+    },
+    {
+      "start": 168.16,
+      "end": 175.36,
+      "en": "RAG is the best for unstructured documents where you need a semantic understanding.",
+      "zh": "RAG 適合需要理解語意的非結構化文件。"
+    },
+    {
+      "start": 175.36,
+      "end": 181,
+      "en": "Tool calling is the best for the external service that provides live data.",
+      "zh": "工具呼叫則適合提供即時資料的外部服務。"
+    },
+    {
+      "start": 181,
+      "end": 185.08,
+      "en": "The second row shows the data format.",
+      "zh": "第二列是資料格式。"
+    },
+    {
+      "start": 185.08,
+      "end": 188.47899999999998,
+      "en": "SQL works on the table with rows and columns.",
+      "zh": "SQL 處理由資料列與欄位組成的資料表。"
+    },
+    {
+      "start": 188.47899999999998,
+      "end": 195.44,
+      "en": "RAG works on the pdf file, markdown document, and plain text.",
+      "zh": "RAG 處理 PDF、Markdown 文件與純文字。"
+    },
+    {
+      "start": 195.44,
+      "end": 199.75900000000001,
+      "en": "Tool calling works with the REST API that returns JSON.",
+      "zh": "工具呼叫則處理回傳 JSON 的 REST API。"
+    },
+    {
+      "start": 199.75900000000001,
+      "end": 208.88,
+      "en": "The third row is the output and the text-to-SQL gives you exact query result, number, row, and aggregation.",
+      "zh": "第三列是輸出。Text-to-SQL 提供精確查詢結果，例如數字、資料列與彙總。"
+    },
+    {
+      "start": 208.88,
+      "end": 216.75900000000001,
+      "en": "RAG gives you a document chunk as context and the language model generates answer for this chunk.",
+      "zh": "RAG 提供文件區塊作為上下文，再由語言模型根據區塊產生答案。"
+    },
+    {
+      "start": 216.75900000000001,
+      "end": 224.24,
+      "en": "Tool calling gives you a structured JSON response directly from external service.",
+      "zh": "工具呼叫則直接取得外部服務回傳的結構化 JSON。"
+    },
+    {
+      "start": 224.24,
+      "end": 230.119,
+      "en": "The fourth row is the most important one for our understanding.",
+      "zh": "第四列對理解最重要，"
+    },
+    {
+      "start": 230.119,
+      "end": 242.16,
+      "en": "When to use each technique, precision, text-to-SQL gives you very high precision because SQL is deterministic.",
+      "zh": "也就是何時使用各技術。就精確度而言，Text-to-SQL 很高，因為 SQL 的結果具有確定性。"
+    },
+    {
+      "start": 242.16,
+      "end": 246.16,
+      "en": "The same query on the same data always gives the same result.",
+      "zh": "對相同資料執行相同查詢，總會得到相同結果。"
+    },
+    {
+      "start": 246.16,
+      "end": 257.839,
+      "en": "RAG gives approximate precision because the vector similarity search finds semantically similar content, not the exact match.",
+      "zh": "RAG 的精確度較近似，因為向量相似度搜尋找到的是語意相似內容，而不是精確符合的內容。"
+    },
+    {
+      "start": 257.839,
+      "end": 267.48,
+      "en": "Tool calling gives you high precision for the real-time data because it directly queries the source of truth.",
+      "zh": "工具呼叫對即時資料的精確度高，因為它直接查詢權威資料來源。"
+    },
+    {
+      "start": 267.48,
+      "end": 275.679,
+      "en": "The fifth row shows how the technique is used in the course especially.",
+      "zh": "第五列顯示各技術在本課中的具體用法。"
+    },
+    {
+      "start": 275.679,
+      "end": 280.959,
+      "en": "We use text-to-SQL for the SQL Server and PostgreSQL.",
+      "zh": "我們以 Text-to-SQL 處理 SQL Server 與 PostgreSQL。"
+    },
+    {
+      "start": 280.959,
+      "end": 293.359,
+      "en": "We use RAG for the pgvector knowledge base with policy documents, and tool calling for the Mock Business API.",
+      "zh": "RAG 則用於含政策文件的 pgvector 知識庫，工具呼叫用於模擬商務 API。"
+    },
+    {
+      "start": 293.359,
+      "end": 302.839,
+      "en": "Now, let me give you the practical decision framework for when and to use each one.",
+      "zh": "接著提供一套實際判斷框架，說明何時使用哪種方法。"
+    },
+    {
+      "start": 302.839,
+      "end": 310.359,
+      "en": "This list gives you practical decision framework that you can apply immediately, but it is",
+      "zh": "這份清單可以立即套用，"
+    },
+    {
+      "start": 310.359,
+      "end": 316.519,
+      "en": "in course on any AI data project you work on in the future.",
+      "zh": "不只適用於本課，也適用於未來的 AI 資料專案。"
+    },
+    {
+      "start": 316.519,
+      "end": 325.079,
+      "en": "Use text-to-SQL when the question asks about something that requires a database query.",
+      "zh": "當問題需要查詢資料庫時，使用 Text-to-SQL。"
+    },
+    {
+      "start": 325.079,
+      "end": 335.799,
+      "en": "The key signals are count, total, average, ranking, filter, by date, category, or questions",
+      "zh": "關鍵訊號包括計數、總和、平均、排名、篩選、日期、類別，或需要"
+    },
+    {
+      "start": 335.799,
+      "end": 338.92,
+      "en": "that involve joining multiple tables.",
+      "zh": "聯結多張資料表的問題。"
+    },
+    {
+      "start": 338.92,
+      "end": 350.359,
+      "en": "An example from our course, which CRM customers have not made a purchase in 90 days, or show",
+      "zh": "例如本課中的「哪些 CRM 客戶已經 90 天沒購買？」，或「顯示"
+    },
+    {
+      "start": 350.519,
+      "end": 366.04,
+      "en": "the total revenue by branch for Q2 2026, both of these require a GROUP BY or WHERE clause in the SQL.",
+      "zh": "2026 年第二季各分店的總營收」。這些都需要 SQL 的 GROUP BY 或 WHERE 子句。"
+    },
+    {
+      "start": 366.04,
+      "end": 372.279,
+      "en": "There is no way to answer them accurately with a vector search.",
+      "zh": "無法僅靠向量搜尋精確回答。"
+    },
+    {
+      "start": 372.279,
+      "end": 380.04,
+      "en": "Use RAG, when the question is asking what the document says, the key signal the answer",
+      "zh": "如果問題在問文件內容，就使用 RAG。關鍵是答案"
+    },
+    {
+      "start": 380.04,
+      "end": 388.44,
+      "en": "exists something is written text, policy, manual, procedure, example, can a customer",
+      "zh": "存在於書面文字、政策、手冊或程序中。例如：「客戶在"
+    },
+    {
+      "start": 388.44,
+      "end": 395.239,
+      "en": "get a refund after 14 days, or what does warranty cover?",
+      "zh": "14 天後還能退款嗎？」，或「保固涵蓋哪些範圍？」"
+    },
+    {
+      "start": 395.239,
+      "end": 399.799,
+      "en": "The answer to this question is inside our policy document.",
+      "zh": "答案就在政策文件裡。"
+    },
+    {
+      "start": 399.799,
+      "end": 407.799,
+      "en": "We embed the question, find the most relevant chunks, and let the language model answer",
+      "zh": "我們將問題轉成嵌入，找出最相關的區塊，再讓語言模型"
+    },
+    {
+      "start": 407.799,
+      "end": 414.92,
+      "en": "from those chunks with a citation to the source document.",
+      "zh": "根據區塊回答，並引用來源文件。"
+    },
+    {
+      "start": 414.92,
+      "end": 424.72,
+      "en": "Use tool calling when the question requires data that only external services can provide in real time.",
+      "zh": "當問題需要外部服務才能即時提供的資料時，就使用工具呼叫。"
+    },
+    {
+      "start": 424.72,
+      "end": 432.399,
+      "en": "Key signal a specific identifier, like a tracking number, payment ID, or product code.",
+      "zh": "關鍵訊號是特定識別碼，例如追蹤號碼、付款 ID 或產品代碼。"
+    },
+    {
+      "start": 432.399,
+      "end": 443.359,
+      "en": "Example, what is the current status of my shipment, TRK blah blah blah, and what is",
+      "zh": "例如：「我的貨件目前狀態如何？追蹤號碼是 TRK……」，或"
+    },
+    {
+      "start": 443.359,
+      "end": 448.799,
+      "en": "the payment PAY 0042 confirmed?",
+      "zh": "「付款 PAY 0042 是否已確認？」"
+    },
+    {
+      "start": 448.799,
+      "end": 456.72,
+      "en": "This question can only be answered by calling the external API and getting a live response.",
+      "zh": "這類問題只能呼叫外部 API，取得即時回應後才能回答。"
+    },
+    {
+      "start": 456.72,
+      "end": 464.519,
+      "en": "The question router we built in this course applies this exact rule automatically.",
+      "zh": "本課建立的問題路由元件，會自動套用同一套判斷原則。"
+    },
+    {
+      "start": 464.519,
+      "end": 474.279,
+      "en": "It uses the language model to classify every incoming question into the right categories",
+      "zh": "它利用語言模型將每個收到的問題分類，"
+    },
+    {
+      "start": 474.279,
+      "end": 477.72,
+      "en": "and routes it to the correct tool.",
+      "zh": "再送到正確工具。"
+    },
+    {
+      "start": 477.72,
+      "end": 488.839,
+      "en": "You do not have to hard-code the rule, the LLM understands the intent of the question and makes the routing decision.",
+      "zh": "你不必把規則全部硬寫在程式裡，LLM 會理解問題意圖並做出路由決策。"
+    },
+    {
+      "start": 488.839,
+      "end": 496.679,
+      "en": "In the next lecture, we will see the finished application running and you have a clear target to work towards.",
+      "zh": "下一堂會展示完成的應用程式，讓你清楚知道最終目標。"
+    }
+  ]
+}

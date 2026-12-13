@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947971",
+  "title": "Asking Questions over DataFrames",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6e84c3d4e0b51aa634befbb9fcaffb94c1ff912ddae1b38d83da70e12d50a9b8",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.119,
+      "en": "Now we pull it all together and then llm generates the pandas query expression.",
+      "zh": "現在把所有部分串起來，讓 LLM 產生 pandas 查詢運算式。"
+    },
+    {
+      "start": 8.119,
+      "end": 13.6,
+      "en": "From the natural language question, we apply it to the data frames.",
+      "zh": "根據自然語言問題，將運算式套用到 DataFrame，"
+    },
+    {
+      "start": 13.6,
+      "end": 19.36,
+      "en": "And return the filter rows, let me run an end-to-end test.",
+      "zh": "再回傳篩選後的資料列。我來執行端到端測試。"
+    },
+    {
+      "start": 19.36,
+      "end": 28.52,
+      "en": "So start from the business file tool, we have a business file tool, and we can check",
+      "zh": "先從商務檔案工具開始，這裡有該工具，可以查看"
+    },
+    {
+      "start": 28.52,
+      "end": 35.34,
+      "en": "the function, the resolve, the resolve file.",
+      "zh": "解析檔案的函式。"
+    },
+    {
+      "start": 35.34,
+      "end": 44.08,
+      "en": "So we have this resolve file, and you can see here this tool resolve which file to be",
+      "zh": "這個檔案解析功能會根據問題中的"
+    },
+    {
+      "start": 44.08,
+      "end": 48.36,
+      "en": "used based on the keyword in the question.",
+      "zh": "關鍵字，決定使用哪個檔案。"
+    },
+    {
+      "start": 48.36,
+      "end": 62.36,
+      "en": "If the caller passes the file hint, it overwrites the keyword detection, and this is simple",
+      "zh": "如果呼叫端提供 file hint，就會優先使用它，取代關鍵字判斷。做法簡單，"
+    },
+    {
+      "start": 62.36,
+      "end": 65.4,
+      "en": "but effective for our four files.",
+      "zh": "但對這四個檔案很有效。"
+    },
+    {
+      "start": 65.4,
+      "end": 74.16,
+      "en": "If the question does not match any keyword, the tool returns the error and asks the user to be more specified.",
+      "zh": "若問題不符合任何關鍵字，工具就回傳錯誤，請使用者說得更明確。"
+    },
+    {
+      "start": 74.16,
+      "end": 84.239,
+      "en": "In our demo, we have a test file, end-to-end, and we start to get the information, the llm,",
+      "zh": "示範中有端到端測試，先取得 LLM 資訊、"
+    },
+    {
+      "start": 84.239,
+      "end": 95.839,
+      "en": "business file tool, then we have a platforms query, and this question, and then this hint based",
+      "zh": "商務檔案工具，再準備查詢問題和檔案提示，"
+    },
+    {
+      "start": 95.839,
+      "end": 101.72,
+      "en": "on this, like a branch_kpi, marketing budget, monthly sales target.",
+      "zh": "例如 branch_kpi、marketing budget、monthly sales target。"
+    },
+    {
+      "start": 101.72,
+      "end": 107.75999999999999,
+      "en": "And then we run the tool, and print on the terminal.",
+      "zh": "接著執行工具，將結果印在終端機。"
+    },
+    {
+      "start": 107.75999999999999,
+      "end": 122.36,
+      "en": "So we can test this, our programs, and we run this, and we can use the llm provider,",
+      "zh": "可以測試這個程式，並選擇 LLM 提供者，"
+    },
+    {
+      "start": 122.36,
+      "end": 125.72,
+      "en": "like which branch has the lowest KPI.",
+      "zh": "例如問「哪個分店的 KPI 最低？」"
+    },
+    {
+      "start": 125.72,
+      "end": 132.32,
+      "en": "So this is a success, and this is a source from this, and then this is a sample, and",
+      "zh": "這裡顯示成功，也列出來源及資料範例。"
+    },
+    {
+      "start": 132.32,
+      "end": 139.07999999999998,
+      "en": "then what was the marketing budget for the last quarter, and then we get the information",
+      "zh": "再問「上季的行銷預算是多少？」就會從"
+    },
+    {
+      "start": 139.07999999999998,
+      "end": 149.96,
+      "en": "from the marketing budget CSV, and this is also the highest monthly sales target by branches, and then this information from the Excel file.",
+      "zh": "行銷預算 CSV 取得資訊；還能查各分店最高的月業績目標，這次資訊來自 Excel。"
+    },
+    {
+      "start": 149.96,
+      "end": 159.91899999999998,
+      "en": "So you can see here, this our program can specify, ask a question based on llm for the",
+      "zh": "所以這個程式可以根據問題，透過 LLM 查詢"
+    },
+    {
+      "start": 159.91899999999998,
+      "end": 163.279,
+      "en": "data frame from our file module.",
+      "zh": "檔案模組中的 DataFrame。"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947995",
+  "title": "Designing Tool Descriptions",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "117c3e1152df50ed40e4db6308cee40ff0356b67de2b1b10be8eeca14e599b0d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.639,
+      "en": "In this lecture, I explain how to design effective tool description for the router.",
+      "zh": "這堂課說明如何為路由元件設計有效的工具描述。"
+    },
+    {
+      "start": 7.639,
+      "end": 12.039,
+      "en": "The router uses the language model to classify questions.",
+      "zh": "路由元件會用語言模型分類問題。"
+    },
+    {
+      "start": 12.039,
+      "end": 18.92,
+      "en": "The LLM reads the tool description in the router prompt and decides which tool to select.",
+      "zh": "LLM 讀取路由提示詞裡的工具描述，再決定選哪個工具。"
+    },
+    {
+      "start": 18.92,
+      "end": 26.68,
+      "en": "If the description is vague or overlapping, the LLM makes the wrong choice.",
+      "zh": "若描述模糊或互相重疊，LLM 就容易選錯。"
+    },
+    {
+      "start": 26.68,
+      "end": 28.92,
+      "en": "The good tool description has three parts.",
+      "zh": "好的工具描述包含三部分。"
+    },
+    {
+      "start": 28.92,
+      "end": 33.88,
+      "en": "First, the name should identify it like the CRM SQL Server tool.",
+      "zh": "第一，名稱要能辨識工具，例如 CRM SQL Server Tool。"
+    },
+    {
+      "start": 33.88,
+      "end": 40.919,
+      "en": "Second, there should be a precise description for exactly what data each tool contains.",
+      "zh": "第二，精確說明各工具包含哪些資料。"
+    },
+    {
+      "start": 40.919,
+      "end": 47.56,
+      "en": "CRM data only, customer contact opportunity is priced.",
+      "zh": "限定 CRM 資料，例如客戶、聯絡人與商機，這樣才夠明確。"
+    },
+    {
+      "start": 47.56,
+      "end": 56.599,
+      "en": "And if customer data is vague, the LLM may route the commerce question to the CRM tool.",
+      "zh": "如果只寫客戶資料，描述太模糊，LLM 可能把商務交易問題送到 CRM。"
+    },
+    {
+      "start": 56.759,
+      "end": 64.76,
+      "en": "The third trigger keyword is specify parts that should activate this tool.",
+      "zh": "第三，指定應觸發工具的關鍵字。"
+    },
+    {
+      "start": 64.76,
+      "end": 70.03999999999999,
+      "en": "Let me show actually the tool description we use in the router prompt.",
+      "zh": "我展示實際使用的路由提示詞工具描述。"
+    },
+    {
+      "start": 70.03999999999999,
+      "end": 74.48,
+      "en": "Here the six tool descriptions, we are using the router prompt.",
+      "zh": "這裡有六種工具描述。"
+    },
+    {
+      "start": 74.48,
+      "end": 81.279,
+      "en": "You can see here, this is for the CRM, this is the Commerce Postgres and MongoDB, RAG tool, business",
+      "zh": "這是 CRM、Commerce PostgreSQL、MongoDB、RAG、商務"
+    },
+    {
+      "start": 81.279,
+      "end": 90.76,
+      "en": "file tool and external API, but maybe you can change based on your business requirements.",
+      "zh": "檔案工具，以及外部 API；你也能依照商務需求修改。"
+    },
+    {
+      "start": 90.76,
+      "end": 94.72,
+      "en": "And let me contrast bad and good tool description.",
+      "zh": "來對比不好的描述與好的描述。"
+    },
+    {
+      "start": 94.72,
+      "end": 101.47999999999999,
+      "en": "And the bad description on the left are vague, like customer data could mean anything, business",
+      "zh": "左側是不好的例子，像「客戶資料」可能指任何內容；「商務"
+    },
+    {
+      "start": 101.47999999999999,
+      "end": 111.72,
+      "en": "data give you the LLM no useful signal, answer question from document does not say which document, what topic.",
+      "zh": "資料」沒有提供有效線索；「回答文件問題」也沒說是哪種文件、哪個主題。"
+    },
+    {
+      "start": 111.72,
+      "end": 116.03999999999999,
+      "en": "This description leads to random routing and LLM guesses.",
+      "zh": "這些描述會讓路由近乎隨機，LLM 只能猜測。"
+    },
+    {
+      "start": 116.03999999999999,
+      "end": 121.68,
+      "en": "The good principle on the right fix each of these problems.",
+      "zh": "右側的好原則可以修正這些問題。"
+    },
+    {
+      "start": 121.68,
+      "end": 128.96,
+      "en": "Principle one is name the exact data, list the actual table or collection.",
+      "zh": "原則一，列出確切資料，明列實際資料表或集合。"
+    },
+    {
+      "start": 128.96,
+      "end": 136.16,
+      "en": "The LLM can match CRM customer to the question about which customers are churn-risk.",
+      "zh": "LLM 才能把 CRM 客戶與「哪些客戶有流失風險？」的問題對應起來。"
+    },
+    {
+      "start": 136.32,
+      "end": 145.07999999999998,
+      "en": "Principle two, use the ONLY and DEFAULT strategically, saying Commerce Postgres tool is default",
+      "zh": "原則二，有策略地使用 ONLY 與 DEFAULT。例如說 Commerce PostgreSQL 工具是營收"
+    },
+    {
+      "start": 145.07999999999998,
+      "end": 152.559,
+      "en": "for the revenue and orders, prevent the LLM from defaulting to file tool for revenue question.",
+      "zh": "與訂單的預設工具，就能避免 LLM 遇到營收問題時，預設選擇檔案工具。"
+    },
+    {
+      "start": 152.559,
+      "end": 159.36,
+      "en": "Saying Business file tool ONLY the static uploaded file, prevent the overuse.",
+      "zh": "說明商務檔案工具只處理靜態上傳檔案，也能避免過度使用。"
+    },
+    {
+      "start": 159.36,
+      "end": 167.32,
+      "en": "The principle three is include the trigger keyword churn-risk VIP customer, refund request",
+      "zh": "原則三，加入觸發關鍵字，例如流失風險、VIP 客戶、退款要求"
+    },
+    {
+      "start": 167.32,
+      "end": 177.679,
+      "en": "or complaint that almost exclusively appears in the CRM and support question, the LLM use this as a strong routing signal.",
+      "zh": "或申訴。這些詞幾乎只出現在 CRM、客服問題中，可作為強烈的路由線索。"
+    },
+    {
+      "start": 177.679,
+      "end": 185.08,
+      "en": "Principle four, distinguish overlapping tool explicitly, we have a sales target in the",
+      "zh": "原則四，明確區分重疊的工具。例如業績目標同時存在於"
+    },
+    {
+      "start": 185.08,
+      "end": 190.08,
+      "en": "both commerce database and sales CSV file.",
+      "zh": "commerce 資料庫與業績 CSV 檔。"
+    },
+    {
+      "start": 190.08,
+      "end": 197.399,
+      "en": "The description must be tell the LLM which to use when and when not to use each one.",
+      "zh": "描述必須告訴 LLM，何時使用、何時不要使用各工具。"
+    },
+    {
+      "start": 197.399,
+      "end": 207.199,
+      "en": "The principle five, use an ID pattern for the API tool, like TRK, CUST, PRD is a unique API identifier.",
+      "zh": "原則五，利用 API 工具的 ID 模式，例如 TRK、CUST、PRD 這類特有識別碼。"
+    },
+    {
+      "start": 207.199,
+      "end": 214.839,
+      "en": "Any question contain one of this pattern should always go to the API tool.",
+      "zh": "問題只要包含這些模式，就應送到 API 工具。"
+    },
+    {
+      "start": 214.839,
+      "end": 222.559,
+      "en": "Principle six, test the ambiguous question and fix any misrouting.",
+      "zh": "原則六，測試模糊問題，修正路由錯誤。"
+    },
+    {
+      "start": 222.559,
+      "end": 230.75900000000001,
+      "en": "The router prompt is not write once and forget, it evolves as you discover edge cases.",
+      "zh": "路由提示詞不是寫完就不管，而是隨著發現邊界情況持續演進。"
+    }
+  ]
+}

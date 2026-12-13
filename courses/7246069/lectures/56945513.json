@@ -1,0 +1,343 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945513",
+  "title": "Understanding the BizData Enterprise Scenario",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ad1d5693f258563376059d99417446abc1996752d76d35cef740063a5da00b62",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.92,
+      "en": "Welcome back, before we start building any code, we need to understand the business scenario our AI system is built around.",
+      "zh": "歡迎回來。在開始寫程式之前，需要先了解 AI 系統所對應的商務情境。"
+    },
+    {
+      "start": 11.92,
+      "end": 16.719,
+      "en": "BizData is a fictional enterprise retail company.",
+      "zh": "BizData 是一家虛構的企業零售公司。"
+    },
+    {
+      "start": 16.719,
+      "end": 23.719,
+      "en": "It is fictional, but its data architecture is completely realistic.",
+      "zh": "雖然公司虛構，但資料架構完全貼近現實。"
+    },
+    {
+      "start": 23.719,
+      "end": 31.52,
+      "en": "Modelled on the kind of multi-system setup you find in a real mid-sized company.",
+      "zh": "它模擬真實中型企業常見的多系統配置。"
+    },
+    {
+      "start": 31.52,
+      "end": 35.04,
+      "en": "The company runs five separate data systems.",
+      "zh": "公司有五個獨立的資料系統。"
+    },
+    {
+      "start": 35.04,
+      "end": 38.439,
+      "en": "Each system uses different database technology.",
+      "zh": "每個系統使用不同資料庫技術。"
+    },
+    {
+      "start": 38.439,
+      "end": 49.639,
+      "en": "Each system has different roles in the business, and our AI assistants need to query all five of them correctly.",
+      "zh": "各系統在業務中扮演不同角色，AI 助理必須能正確查詢這五個系統。"
+    },
+    {
+      "start": 49.639,
+      "end": 59.639,
+      "en": "In this lecture, we will walk through each system, explain why data is important, and how you use the key tables and collections.",
+      "zh": "這堂課會逐一介紹，解釋資料的重要性，以及如何使用主要資料表與集合。"
+    },
+    {
+      "start": 59.639,
+      "end": 67.519,
+      "en": "This is your map of the entire data set before we touch any code.",
+      "zh": "這是在碰程式碼之前，先建立整份資料集的地圖。"
+    },
+    {
+      "start": 67.519,
+      "end": 72.16,
+      "en": "Let me walk through each of the five systems.",
+      "zh": "接著介紹這五個系統。"
+    },
+    {
+      "start": 72.16,
+      "end": 74.03999999999999,
+      "en": "The first is SQL Server.",
+      "zh": "第一個是 SQL Server。"
+    },
+    {
+      "start": 74.03999999999999,
+      "end": 77.36,
+      "en": "This runs the internal CRM system.",
+      "zh": "它負責內部 CRM 系統。"
+    },
+    {
+      "start": 77.36,
+      "end": 85.68,
+      "en": "It has seven tables, customers, accounts, contacts, opportunities, activities, and",
+      "zh": "裡面有七個資料表：customers、accounts、contacts、opportunities、activities，"
+    },
+    {
+      "start": 85.68,
+      "end": 90.12,
+      "en": "customer segments, and loyalty profiles.",
+      "zh": "以及 customer segments、loyalty profiles。"
+    },
+    {
+      "start": 90.12,
+      "end": 98.559,
+      "en": "The data set has 60 customers linked to accounts, contacts, and loyalty tiers.",
+      "zh": "資料集中有 60 位顧客，與帳戶、聯絡人和忠誠等級資料連結。"
+    },
+    {
+      "start": 98.559,
+      "end": 108,
+      "en": "We query this database using Text-to-SQL with a T-SQL dialect for SQL Server.",
+      "zh": "我們會透過 Text-to-SQL，使用 SQL Server 的 T-SQL 方言查詢。"
+    },
+    {
+      "start": 108,
+      "end": 110.839,
+      "en": "The second is PostgreSQL.",
+      "zh": "第二個是 PostgreSQL。"
+    },
+    {
+      "start": 110.839,
+      "end": 114.919,
+      "en": "This runs on the public commerce platform.",
+      "zh": "它負責對外的商務平台。"
+    },
+    {
+      "start": 114.919,
+      "end": 128.639,
+      "en": "It has more tables, user, products, categories, inventories, order item, shipments, and sales targets.",
+      "zh": "資料表更多，包含 user、products、categories、inventories、order item、shipments 和 sales targets。"
+    },
+    {
+      "start": 128.639,
+      "end": 142.32,
+      "en": "The database has 300 orders, 845 order line items, 41 products across 10 branches.",
+      "zh": "資料庫有 300 筆訂單、845 筆訂單明細、41 項產品，分布在 10 家分店。"
+    },
+    {
+      "start": 142.32,
+      "end": 153.559,
+      "en": "We also use the same PostgreSQL instance for pgvector, Knowledge Base, and the audit logging schema.",
+      "zh": "同一個 PostgreSQL 執行個體也用於 pgvector 知識庫與稽核紀錄結構描述。"
+    },
+    {
+      "start": 153.559,
+      "end": 156.199,
+      "en": "The third is MongoDB.",
+      "zh": "第三個是 MongoDB。"
+    },
+    {
+      "start": 156.199,
+      "end": 158.679,
+      "en": "This runs a customer support system.",
+      "zh": "它負責客服系統。"
+    },
+    {
+      "start": 158.679,
+      "end": 168.07999999999998,
+      "en": "It has four collections, like support tickets, product reviews, customer chats, and agent notes.",
+      "zh": "有四個集合：客服工單、產品評論、顧客對話和客服人員筆記。"
+    },
+    {
+      "start": 168.07999999999998,
+      "end": 170.88,
+      "en": "MongoDB is a document database.",
+      "zh": "MongoDB 是文件資料庫。"
+    },
+    {
+      "start": 170.88,
+      "end": 173.07999999999998,
+      "en": "The schema is flexible.",
+      "zh": "它的結構描述很有彈性。"
+    },
+    {
+      "start": 173.07999999999998,
+      "end": 183.279,
+      "en": "Each support ticket contains a nested messages array with a full conversation between the customer and support agent.",
+      "zh": "每張客服工單包含巢狀 messages 陣列，保存顧客與客服人員完整對話。"
+    },
+    {
+      "start": 183.279,
+      "end": 189.639,
+      "en": "We query this using a natural language to MongoDB Query Translator.",
+      "zh": "我們會使用自然語言轉 MongoDB 查詢的轉譯器來查詢。"
+    },
+    {
+      "start": 189.639,
+      "end": 196,
+      "en": "The fourth is pgvector Knowledge Base inside PostgreSQL.",
+      "zh": "第四個是 PostgreSQL 裡的 pgvector 知識庫。"
+    },
+    {
+      "start": 196,
+      "end": 202.679,
+      "en": "This stores policy and SOP documents that have been chunked and embedded.",
+      "zh": "它保存已切塊並產生嵌入向量的政策與 SOP 文件。"
+    },
+    {
+      "start": 202.679,
+      "end": 212.75900000000001,
+      "en": "Five documents total, like refund policy, shipping policy, warranty policy, and customer service SOP, and privacy policy.",
+      "zh": "總共有五份：退款政策、出貨政策、保固政策、客服 SOP 和隱私權政策。"
+    },
+    {
+      "start": 212.75900000000001,
+      "end": 219.91899999999998,
+      "en": "We query this using RAG, embedding the questions, and finding similar chunks.",
+      "zh": "透過 RAG 查詢，也就是將問題轉成嵌入，再尋找相似區塊。"
+    },
+    {
+      "start": 219.91899999999998,
+      "end": 223.96,
+      "en": "The fifth is the Mock REST API.",
+      "zh": "第五個是模擬 REST API。"
+    },
+    {
+      "start": 223.96,
+      "end": 231.679,
+      "en": "It provides real-time operational data via four JSON backend endpoints, shipment tracking,",
+      "zh": "透過四個 JSON 後端端點，提供即時營運資料，包括貨件追蹤、"
+    },
+    {
+      "start": 231.679,
+      "end": 238.279,
+      "en": "payment gateway status, customer risk scores, and inventory level.",
+      "zh": "付款閘道狀態、顧客風險分數與庫存量。"
+    },
+    {
+      "start": 238.279,
+      "end": 250.52,
+      "en": "The database has 180 shipments, 300 payments, and 60 customer risk scores.",
+      "zh": "資料中有 180 筆貨件、300 筆付款及 60 筆顧客風險分數。"
+    },
+    {
+      "start": 250.52,
+      "end": 257.32,
+      "en": "We call these endpoints using HTTP tool calling.",
+      "zh": "我們透過 HTTP 工具呼叫存取這些端點。"
+    },
+    {
+      "start": 257.32,
+      "end": 261.04,
+      "en": "The five systems are separate databases.",
+      "zh": "講師這裡將這五個系統稱為彼此分離的資料庫，"
+    },
+    {
+      "start": 261.04,
+      "end": 267.32,
+      "en": "They have no physical foreign keys connecting them to each other.",
+      "zh": "彼此之間沒有實體外鍵連結。"
+    },
+    {
+      "start": 267.359,
+      "end": 270.2,
+      "en": "Each database is completely independent.",
+      "zh": "每個資料庫都獨立運作。"
+    },
+    {
+      "start": 270.2,
+      "end": 278.279,
+      "en": "What connects them are shared business identifiers, and the most important one is the customer ID.",
+      "zh": "連結它們的是共用商務識別碼，其中最重要的是 customer ID。"
+    },
+    {
+      "start": 278.279,
+      "end": 284.72,
+      "en": "The customer may have a CRM record in the SQL server, a commerce account",
+      "zh": "同一位顧客可能在 SQL Server 裡有 CRM 紀錄，在 PostgreSQL"
+    },
+    {
+      "start": 284.72,
+      "end": 293.32,
+      "en": "in PostgreSQL, and a support ticket in MongoDB, and a risk score in the Mock API, all",
+      "zh": "有商務帳戶，在 MongoDB 有客服工單，另外模擬 API 裡還有風險分數，全部"
+    },
+    {
+      "start": 293.32,
+      "end": 297.44,
+      "en": "linked by the same customer ID.",
+      "zh": "由相同的 customer ID 連結。"
+    },
+    {
+      "start": 297.44,
+      "end": 306.519,
+      "en": "When users ask multi-source questions like, which delayed shipments affected VIP customers,",
+      "zh": "當使用者提出跨來源問題，例如「哪些延遲貨件影響了 VIP 顧客？」，"
+    },
+    {
+      "start": 306.519,
+      "end": 315.44,
+      "en": "our orchestrator runs two queries concurrently, one to the PostgreSQL to find delayed shipments,",
+      "zh": "協調元件會同時執行兩個查詢：向 PostgreSQL 查延遲貨件，"
+    },
+    {
+      "start": 315.44,
+      "end": 321.32,
+      "en": "and one SQL server to find VIP customer segments.",
+      "zh": "向 SQL Server 查 VIP 顧客分群。"
+    },
+    {
+      "start": 321.32,
+      "end": 329.799,
+      "en": "It then joins the results in the application layer using the customer ID.",
+      "zh": "再於應用程式層，透過 customer ID 合併結果。"
+    },
+    {
+      "start": 329.799,
+      "end": 335.76,
+      "en": "This cross-database join is done by our code, not by the database.",
+      "zh": "這種跨資料庫 JOIN 是由程式碼完成，而不是資料庫本身。"
+    },
+    {
+      "start": 335.76,
+      "end": 343.48,
+      "en": "This is a common pattern in microservices architecture, where each service is on its own database.",
+      "zh": "在每個服務各有獨立資料庫的微服務架構中，這是常見模式。"
+    },
+    {
+      "start": 344.32,
+      "end": 354.92,
+      "en": "The right side of the slide shows seven example business questions, and which data source each one uses.",
+      "zh": "投影片右側有七個商務問題範例，以及各自使用的資料來源。"
+    },
+    {
+      "start": 354.92,
+      "end": 361.559,
+      "en": "Notice the last question, which delayed shipments affected VIP customers.",
+      "zh": "注意最後一題：「哪些延遲貨件影響了 VIP 顧客？」"
+    },
+    {
+      "start": 361.559,
+      "end": 366.239,
+      "en": "That one needs both PostgreSQL and SQL server.",
+      "zh": "這題同時需要 PostgreSQL 和 SQL Server。"
+    },
+    {
+      "start": 366.239,
+      "end": 374.92,
+      "en": "The question router recognizes this and invokes two tools.",
+      "zh": "問題路由元件會辨認出來，並呼叫兩個工具。"
+    },
+    {
+      "start": 374.92,
+      "end": 380.92,
+      "en": "In this next lecture, we will open each database and show you actually the data inside each one.",
+      "zh": "下一堂課會打開各資料庫，實際展示裡面的資料。"
+    }
+  ]
+}

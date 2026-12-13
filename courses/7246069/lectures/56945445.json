@@ -1,0 +1,235 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945445",
+  "title": "Using OpenAI-Compatible Cloud APIs",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "00757edeacf1b0db0c5079529774e2f73daa5a3654f12fdde1b6aa56493d6e83",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.64,
+      "en": "Ollama is the default runtime for this course, and you can complete the main lab locally.",
+      "zh": "Ollama 是本課程的預設執行環境，你可以在本機完成主要實作。"
+    },
+    {
+      "start": 8.64,
+      "end": 18,
+      "en": "However, many production systems use Cloud LLM API for better latency, higher model quality,",
+      "zh": "不過，許多正式環境系統會使用雲端 LLM API，以取得更低延遲、更高模型品質，"
+    },
+    {
+      "start": 18,
+      "end": 20.28,
+      "en": "or managed infrastructure.",
+      "zh": "或代管的基礎設施。"
+    },
+    {
+      "start": 20.28,
+      "end": 25.92,
+      "en": "In this lecture, we configure OpenAI compatible API endpoint.",
+      "zh": "這堂課會設定 OpenAI 相容的 API 端點。"
+    },
+    {
+      "start": 25.92,
+      "end": 33.24,
+      "en": "This important idea is not the vendor, this important idea is the interface.",
+      "zh": "重點不是供應商，而是介面。"
+    },
+    {
+      "start": 33.24,
+      "end": 44.52,
+      "en": "If the provider supports OpenAI chat completion format, our LLM gateway can call it with the same client abstraction.",
+      "zh": "只要提供者支援 OpenAI 聊天完成格式，LLM 閘道就能透過相同的用戶端抽象來呼叫。"
+    },
+    {
+      "start": 44.52,
+      "end": 51.68,
+      "en": "You know it is OpenAI compatible means the provider exposes the endpoint that behaves",
+      "zh": "OpenAI 相容，表示提供者開放的端點行為"
+    },
+    {
+      "start": 51.68,
+      "end": 63.84,
+      "en": "like OpenAI API, especially for slash version 1 chat completion or chat model.",
+      "zh": "類似 OpenAI API，尤其是 /v1/chat/completions 這類聊天模型端點。"
+    },
+    {
+      "start": 63.84,
+      "end": 75.16,
+      "en": "You can see here we have OpenAI platform, so you should register and open account and",
+      "zh": "這裡是 OpenAI 平台，需要先註冊、開立帳號，"
+    },
+    {
+      "start": 75.16,
+      "end": 80.959,
+      "en": "top up for your OpenAI platform.",
+      "zh": "並為平台帳戶儲值。"
+    },
+    {
+      "start": 80.959,
+      "end": 87.959,
+      "en": "So from this, maybe you can create a new project, for instance, we can create a project",
+      "zh": "接著可以建立新專案，例如"
+    },
+    {
+      "start": 87.959,
+      "end": 107.75999999999999,
+      "en": "like Udemy demo, so we have this project, then we can navigate to the Udemy demo.",
+      "zh": "Udemy Demo。建立後，進入這個專案。"
+    },
+    {
+      "start": 107.75999999999999,
+      "end": 122.44,
+      "en": "So this is a project, then you can create the API key for this, and then you can create the user API.",
+      "zh": "這就是專案，接著可以建立它的 API 金鑰，選擇使用者 API 金鑰。"
+    },
+    {
+      "start": 122.44,
+      "end": 129.8,
+      "en": "So from this, you can create the secret key for this project.",
+      "zh": "在這裡為專案建立祕密金鑰。"
+    },
+    {
+      "start": 129.8,
+      "end": 142.8,
+      "en": "You can create this, then this test, then this project, then you can create the key.",
+      "zh": "設定名稱為測試用途，選擇專案，再建立金鑰。"
+    },
+    {
+      "start": 142.8,
+      "end": 153.6,
+      "en": "So you copy this for your code, so you can copy this.",
+      "zh": "然後將它複製到程式碼中。"
+    },
+    {
+      "start": 153.6,
+      "end": 167.8,
+      "en": "After you copy, you can test, for instance, we use Postman for testing, so I have this,",
+      "zh": "複製後就能測試，例如使用 Postman，我已經準備好了。"
+    },
+    {
+      "start": 167.8,
+      "end": 178.639,
+      "en": "and then you declare for the API server, OpenAI, so we have declared for this variable OpenAI",
+      "zh": "先宣告 OpenAI API 伺服器的環境變數，"
+    },
+    {
+      "start": 179.639,
+      "end": 189.8,
+      "en": "and then you can put this API, OpenAI.com slash v1, then for testing, we can request",
+      "zh": "填入 api.openai.com/v1。測試時，設定"
+    },
+    {
+      "start": 189.8,
+      "end": 197.919,
+      "en": "like this content type, application is JSON, then this authorization, this is your token.",
+      "zh": "Content-Type 為 application/json，並在 Authorization 中放入 token。"
+    },
+    {
+      "start": 197.919,
+      "end": 208.47899999999998,
+      "en": "You can put this token key on this here, then you can make a request, for instance, I use",
+      "zh": "把金鑰填在這裡，再建立請求。例如我使用"
+    },
+    {
+      "start": 208.47899999999998,
+      "end": 217.6,
+      "en": "this model, and then the role user, and then content is, name three SQL aggregate functions.",
+      "zh": "這個模型，role 是 user，content 是「列出三種 SQL 彙總函式」。"
+    },
+    {
+      "start": 217.6,
+      "end": 230.88,
+      "en": "So you can send to the API, yeah, you can see here the OpenAI get the response from",
+      "zh": "送出 API 請求後，就能看到 OpenAI 的"
+    },
+    {
+      "start": 230.88,
+      "end": 238,
+      "en": "the server, and we have this response from the OpenAI.",
+      "zh": "伺服器回應。"
+    },
+    {
+      "start": 238.52,
+      "end": 249,
+      "en": "For this, we use the Postman, another option, we can create a Python for this demo.",
+      "zh": "這是 Postman 的做法，另一種選擇是用 Python 示範。"
+    },
+    {
+      "start": 249,
+      "end": 260.72,
+      "en": "Okay, this is my Python program, so you can see here, we set the OpenAI base URL, then",
+      "zh": "這份 Python 程式設定 OpenAI base URL，"
+    },
+    {
+      "start": 260.72,
+      "end": 271.32,
+      "en": "this OpenAI API key, and then this model, then you can perform a request to the OpenAI server,",
+      "zh": "以及 API key 和 model，接著就能向 OpenAI 伺服器發出請求。"
+    },
+    {
+      "start": 271.32,
+      "end": 278.799,
+      "en": "then this API key, then we have a prompt like this, read-only SQL query to count order",
+      "zh": "這裡放入 API key，提示詞是產生唯讀 SQL 查詢，依訂單"
+    },
+    {
+      "start": 278.799,
+      "end": 289.279,
+      "en": "by status, then make sure we change this, or you can put on .env or environment file.",
+      "zh": "狀態計算數量。記得修改設定，也可以放入 .env 環境檔。"
+    },
+    {
+      "start": 289.279,
+      "end": 303.279,
+      "en": "So I just put this for demo, yeah, then you can save this, and then run this demo, test",
+      "zh": "我這裡直接填寫只是示範。保存後執行這個"
+    },
+    {
+      "start": 303.279,
+      "end": 317.559,
+      "en": "Python as OpenAI compatible, then you can run this, yeah, so we have a response from",
+      "zh": "OpenAI 相容 API 的 Python 測試，就會收到"
+    },
+    {
+      "start": 317.559,
+      "end": 325.679,
+      "en": "the server, then this count order by status, then this query, and then this expression,",
+      "zh": "伺服器回應，顯示依狀態計算訂單數量的查詢，以及相關說明。"
+    },
+    {
+      "start": 325.679,
+      "end": 333.72,
+      "en": "and we have a response using in Markdown format, you can see here, we have a Markdown format.",
+      "zh": "回應使用 Markdown 格式，這裡可以看到。"
+    },
+    {
+      "start": 333.72,
+      "end": 345.2,
+      "en": "So from this, we can run a request using Python program, or any program, any programming language,",
+      "zh": "所以能用 Python 或任何其他程式語言，"
+    },
+    {
+      "start": 345.55899999999997,
+      "end": 355.279,
+      "en": "we just request using the HTTP protocol, or you can using the Postman for testing, but",
+      "zh": "透過 HTTP 發出請求，也可以用 Postman 測試；"
+    },
+    {
+      "start": 355.279,
+      "end": 364.04,
+      "en": "make sure we have this API key, but actually on this course, on this bootcamp, we don't",
+      "zh": "不過需要 API 金鑰。實際上本課程主要不會"
+    },
+    {
+      "start": 364.04,
+      "end": 374.2,
+      "en": "use this, but this for demo, and then mostly we use the Ollama, local Ollama for our demo.",
+      "zh": "使用這個服務，這裡只是示範，多數實作都採用本機 Ollama。"
+    }
+  ]
+}

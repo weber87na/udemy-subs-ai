@@ -1,0 +1,79 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153381",
+  "title": "Showing Tool Execution Steps",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "29117843e1a19f4ff4a973b270499b6e856d7c70503e5b403599fd5a1dcc5c29",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.6,
+      "en": "The tool trace shows exactly what happened behind the scenes, which tool ran, did it",
+      "zh": "工具追蹤會清楚呈現幕後發生的事：執行了哪個工具、是否"
+    },
+    {
+      "start": 11.6,
+      "end": 17,
+      "en": "succeed, and how many rows did it return, and how long did it take.",
+      "zh": "成功、回傳多少筆資料，以及花費多久。"
+    },
+    {
+      "start": 17,
+      "end": 24.12,
+      "en": "So we have provided this component, and this is a component like the tool trace here.",
+      "zh": "我們已經提供這個元件，也就是這裡的 tool trace。"
+    },
+    {
+      "start": 24.12,
+      "end": 37.84,
+      "en": "So this information, we provide an UI, so we can use this for debugging too, and you can test here.",
+      "zh": "資訊會顯示在 UI，也能用來除錯，這裡可以測試。"
+    },
+    {
+      "start": 37.84,
+      "end": 50,
+      "en": "So for instance, we test run again, we activate this showToolTrace, and I want to ask again",
+      "zh": "例如，再執行一次，啟用 Show Tool Trace，重新提出"
+    },
+    {
+      "start": 50,
+      "end": 71.779,
+      "en": "for this, and we see here, we have a response from server, and this is our trace here.",
+      "zh": "這個問題，就能看到伺服器回應，以及這裡的追蹤資訊。"
+    },
+    {
+      "start": 71.779,
+      "end": 78.319,
+      "en": "So we can see here, the tool is success, and get the rows and this latency information.",
+      "zh": "可以看到工具執行成功、回傳資料列數與延遲時間。"
+    },
+    {
+      "start": 78.319,
+      "end": 87.08,
+      "en": "This is our tool, this is useful for debugging.",
+      "zh": "這個工具對除錯很實用。"
+    },
+    {
+      "start": 87.08,
+      "end": 103.4,
+      "en": "And here, we can also check this for RAG.",
+      "zh": "這裡也能用 RAG 檢查。"
+    },
+    {
+      "start": 103.4,
+      "end": 114.319,
+      "en": "You can see here, we have a source, and also tool trace, so we can see here, our route using",
+      "zh": "可以看到引用來源和工具追蹤，這次路由使用"
+    },
+    {
+      "start": 114.319,
+      "end": 120.4,
+      "en": "the single tool, and this is pgvector, so you can see here, this information from this.",
+      "zh": "單一工具，也就是 pgvector，相關資訊都顯示在這裡。"
+    }
+  ]
+}

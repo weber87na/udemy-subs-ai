@@ -1,0 +1,229 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153373",
+  "title": "Creating the Chat API Endpoint",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "161460a091cfd45ac8edbb8ebdc0b3c1776cbcea5e82c92f6d321d53c9b29680",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "Every section so far built backend component in isolation,",
+      "zh": "到目前為止，各章都在分別建立後端元件，"
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "en": "Text-to-SQL, MongoDB queries, RAG retrieval, routing, guardrails.",
+      "zh": "包括 Text-to-SQL、MongoDB 查詢、RAG 檢索、路由與防護。"
+    },
+    {
+      "start": 14,
+      "end": 20,
+      "en": "In this section, we wired them all together behind single HTTP endpoint,",
+      "zh": "這一章把它們整合到同一個 HTTP 端點後面。"
+    },
+    {
+      "start": 20,
+      "end": 29,
+      "en": "and we already have a schema in our program, like a chat schema.",
+      "zh": "程式中已經有聊天用的結構描述，"
+    },
+    {
+      "start": 29,
+      "end": 34,
+      "en": "This is our request, and this is our response.",
+      "zh": "這裡是請求，這裡是回應。"
+    },
+    {
+      "start": 34,
+      "end": 38,
+      "en": "The response schema is rich by design.",
+      "zh": "回應結構是刻意設計得比較豐富。"
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "en": "The answer is what the user sees in the chat.",
+      "zh": "answer 是使用者在聊天中看到的內容。"
+    },
+    {
+      "start": 45,
+      "end": 52,
+      "en": "You can see here, this is our router for chat.",
+      "zh": "這裡是聊天路由。"
+    },
+    {
+      "start": 52,
+      "end": 59,
+      "en": "This is a chat router, so we have this information for our chat routing,",
+      "zh": "這個聊天路由包含處理流程，"
+    },
+    {
+      "start": 59,
+      "end": 71,
+      "en": "like a route, execute tool, synthesis, build response, and then conversation history, audit log.",
+      "zh": "例如 route、執行工具、整合答案、建立回應，以及對話歷程與稽核紀錄。"
+    },
+    {
+      "start": 71,
+      "end": 81,
+      "en": "You can see here, this is our request endpoint, like a chat, and this evaluates.",
+      "zh": "這裡就是 chat 請求端點，還有對應的處理。"
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "en": "Then, you can test the programs on our endpoints.",
+      "zh": "接著可以測試端點程式。"
+    },
+    {
+      "start": 90,
+      "end": 102,
+      "en": "Here, we have a backend, and this is our environment.",
+      "zh": "這裡是後端，以及環境設定。"
+    },
+    {
+      "start": 103,
+      "end": 106,
+      "en": "We can run this.",
+      "zh": "可以執行它。"
+    },
+    {
+      "start": 106,
+      "end": 115,
+      "en": "These are our programs on backend.",
+      "zh": "這些是後端程式。"
+    },
+    {
+      "start": 115,
+      "end": 118,
+      "en": "We can run the backend.",
+      "zh": "先執行後端。"
+    },
+    {
+      "start": 118,
+      "end": 120,
+      "en": "I already provide the readme.md.",
+      "zh": "我已提供 README.md，"
+    },
+    {
+      "start": 120,
+      "end": 130,
+      "en": "These are our runs, and we already activate, and then we can run the backend on this port.",
+      "zh": "這裡有執行方式；先啟用環境，再於這個連接埠啟動後端。"
+    },
+    {
+      "start": 130,
+      "end": 140,
+      "en": "This is already running Python virtual environment, and we can run this as our backend.",
+      "zh": "目前已使用 Python 虛擬環境，可以執行後端。"
+    },
+    {
+      "start": 140,
+      "end": 154,
+      "en": "Then, we can check in localhost,",
+      "zh": "接著開啟 localhost，"
+    },
+    {
+      "start": 154,
+      "end": 159,
+      "en": "and we have this swagger.",
+      "zh": "就能看到 Swagger。"
+    },
+    {
+      "start": 159,
+      "end": 167,
+      "en": "Then, we already provide the sample test on backend.",
+      "zh": "後端中也提供了測試範例，"
+    },
+    {
+      "start": 167,
+      "end": 172,
+      "en": "It's a test chat endpoint.",
+      "zh": "就是聊天端點測試。"
+    },
+    {
+      "start": 172,
+      "end": 182,
+      "en": "Here, we have a test endpoint, and actually, it's running on mock test,",
+      "zh": "這裡的端點測試實際使用模擬測試，"
+    },
+    {
+      "start": 182,
+      "end": 186,
+      "en": "not running in our program.",
+      "zh": "不是執行真實應用程式的流程。"
+    },
+    {
+      "start": 186,
+      "end": 187,
+      "en": "We can stop this.",
+      "zh": "所以可以先停止這個服務。"
+    },
+    {
+      "start": 187,
+      "end": 192,
+      "en": "This is no problem without here, but it activates our programs.",
+      "zh": "這裡不需要它也能測試，因為測試會建立應用程式。"
+    },
+    {
+      "start": 192,
+      "end": 203,
+      "en": "Okay, now we can check this test endpoint, and we have a program like check health,",
+      "zh": "好，來看端點測試，先有健康檢查，"
+    },
+    {
+      "start": 203,
+      "end": 207,
+      "en": "and we test a check request like this.",
+      "zh": "再測試這樣的聊天請求。"
+    },
+    {
+      "start": 207,
+      "end": 219,
+      "en": "This is payload, and then show total revenue by month, and then we are using this, and then call API chat, and then the second test is using a missing question,",
+      "zh": "這裡是 payload，問題是「顯示每月總營收」，接著呼叫聊天 API。第二個測試則缺少 question，"
+    },
+    {
+      "start": 219,
+      "end": 224,
+      "en": "and then this test for each response field by name.",
+      "zh": "另一個測試按名稱檢查每個回應欄位。"
+    },
+    {
+      "start": 224,
+      "end": 229,
+      "en": "Okay, we can test this.",
+      "zh": "好，執行看看。"
+    },
+    {
+      "start": 229,
+      "end": 235,
+      "en": "Okay, you can see here test API endpoint for health.",
+      "zh": "這裡顯示健康檢查端點的測試。"
+    },
+    {
+      "start": 235,
+      "end": 242,
+      "en": "We have this response, and then second test, we API chat, and schema validates,",
+      "zh": "取得回應；第二個測試是聊天 API，結構描述驗證通過。"
+    },
+    {
+      "start": 242,
+      "end": 253,
+      "en": "and API chat with a missing question returns 422 here, and then the fourth response like this.",
+      "zh": "聊天 API 缺少問題時回傳 422，第四個則檢查這些回應欄位。"
+    },
+    {
+      "start": 253,
+      "end": 256,
+      "en": "This is just mock test in our backend.",
+      "zh": "這只是後端中的模擬測試。"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57048867",
+  "title": "Enforcing Read-Only Queries",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ca9c39c49d5c7fa54a181f6b639fb5ae2a9cab2e4776d2ce3e064874faf83dc1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.199,
+      "en": "for production actually we need read-only user to perform query in",
+      "zh": "正式環境中，應使用唯讀使用者對"
+    },
+    {
+      "start": 10.199,
+      "end": 19.479,
+      "en": "database so it is recommended and then for postgres we can generate the new",
+      "zh": "資料庫進行查詢，因此建議這樣設定。PostgreSQL 可以建立新的"
+    },
+    {
+      "start": 19.479,
+      "end": 32.84,
+      "en": "user I prepare this here and then you can run on postgres so from this open",
+      "zh": "使用者，我在這裡準備了指令，可以直接對 PostgreSQL 執行。先開啟"
+    },
+    {
+      "start": 32.84,
+      "end": 41.88,
+      "en": "the query console then I just copy this comment on this query on this",
+      "zh": "查詢主控台，把這些指令複製到查詢中，"
+    },
+    {
+      "start": 41.88,
+      "end": 47.88,
+      "en": "then we can set on this schemes",
+      "zh": "然後設定相關結構描述的權限。"
+    },
+    {
+      "start": 50.479,
+      "end": 60.159,
+      "en": "okay then this firstly we create the user read-only user using this CREATE",
+      "zh": "首先透過 CREATE"
+    },
+    {
+      "start": 60.159,
+      "end": 71.839,
+      "en": "ROLE and then set password and run this then we grant this",
+      "zh": "ROLE 建立唯讀角色、設定密碼，再執行。接著授與"
+    },
+    {
+      "start": 71.839,
+      "end": 77.68,
+      "en": "bizdata_commerce on this bizdata_readonly",
+      "zh": "bizdata_readonly 對 bizdata_commerce 的存取權限。"
+    },
+    {
+      "start": 78.599,
+      "end": 90.239,
+      "en": "the next step we grant this user on schema commerce and staging",
+      "zh": "下一步，授與這個使用者對 commerce 和 staging 結構描述的存取權限。"
+    },
+    {
+      "start": 91.239,
+      "end": 103.279,
+      "en": "okay then we grant select on all current table on schema commerce and staging for",
+      "zh": "接著授與唯讀使用者，對 commerce 與 staging 中現有所有資料表的 SELECT"
+    },
+    {
+      "start": 103.279,
+      "end": 112.279,
+      "en": "user for read-only user then you also can set the change default",
+      "zh": "權限。也可以修改預設"
+    },
+    {
+      "start": 112.279,
+      "end": 119.8,
+      "en": "preference schema to commerce and grant this and also staging on grant for this",
+      "zh": "權限，分別替 commerce 和 staging 設定，"
+    },
+    {
+      "start": 119.8,
+      "end": 130.08,
+      "en": "here so for the next for the next future tables okay this already and then you",
+      "zh": "讓未來建立的資料表也適用。完成後，"
+    },
+    {
+      "start": 130.08,
+      "end": 137.919,
+      "en": "can check here for the role this bizdata_readonly you can run this and then",
+      "zh": "可以在這裡檢查 bizdata_readonly 角色，執行查詢後，"
+    },
+    {
+      "start": 137.919,
+      "end": 145.32,
+      "en": "you can see it is a role can login true then role super false and then role",
+      "zh": "可看到角色允許登入為 True、superuser 為 False，"
+    },
+    {
+      "start": 145.32,
+      "end": 155.07999999999998,
+      "en": "create DB is false this is a bizdata_readonly and and we can check schema",
+      "zh": "create DB 也為 False。這就是 bizdata_readonly。接著檢查結構描述"
+    },
+    {
+      "start": 155.07999999999998,
+      "end": 163.8,
+      "en": "this has a schema privilege for bizdata_readonly then we can check the",
+      "zh": "權限，確認這個角色有哪些權限。"
+    },
+    {
+      "start": 163.8,
+      "end": 172.32,
+      "en": "constraint schema privilege and we have this so you can can use here it is",
+      "zh": "這裡顯示各個結構描述的存取結果，"
+    },
+    {
+      "start": 172.32,
+      "end": 181.919,
+      "en": "audit false LG false but this user can access this schema commerce and staging",
+      "zh": "audit 和 rag 都是 False，但可存取 commerce 與 staging。"
+    },
+    {
+      "start": 181.919,
+      "end": 193.44,
+      "en": "then we can check for the table select for this so we check only on commerce",
+      "zh": "接著檢查資料表的 SELECT 權限，例如只檢查 commerce"
+    },
+    {
+      "start": 193.44,
+      "end": 199.24,
+      "en": "orders for instance we can see here can select true and can insert false and",
+      "zh": "的 orders，可以看到 can_select 是 True、can_insert 是 False，"
+    },
+    {
+      "start": 199.24,
+      "end": 208.839,
+      "en": "update the false and then delete this false this checking for our application",
+      "zh": "UPDATE 和 DELETE 也都是 False，這是應用程式的權限檢查。"
+    },
+    {
+      "start": 208.839,
+      "end": 215.44,
+      "en": "so make sure this read-only user can apply this",
+      "zh": "確定唯讀使用者的限制已套用。"
+    },
+    {
+      "start": 215.75900000000001,
+      "end": 224.039,
+      "en": "then for application we also set on the application we set a post create and",
+      "zh": "應用程式也需要調整 PostgreSQL 設定，"
+    },
+    {
+      "start": 224.039,
+      "end": 232.44,
+      "en": "then we can shoot set an environment then we can test using collection",
+      "zh": "修改環境變數，再用連線測試檢查。"
+    },
+    {
+      "start": 232.44,
+      "end": 241,
+      "en": "actually a copy from the post calculation but we get the read-only user",
+      "zh": "這份測試複製自原本的 PostgreSQL 連線測試，但改用唯讀使用者。"
+    },
+    {
+      "start": 241,
+      "end": 248.039,
+      "en": "here we have a DB user read-only and set the user and password and we perform",
+      "zh": "這裡設定唯讀的 DB_USER、帳號與密碼，再執行，"
+    },
+    {
+      "start": 248.039,
+      "end": 258,
+      "en": "on like a preview so good so you can test here for the test for this",
+      "zh": "做法和先前一樣，可以在這裡測試。"
+    },
+    {
+      "start": 258,
+      "end": 268.48,
+      "en": "sorry and copy then we run collision test actually but we using the read-only",
+      "zh": "複製指令後，執行連線測試，但這次使用的是唯讀"
+    },
+    {
+      "start": 268.519,
+      "end": 280.519,
+      "en": "user so you can see here we have running well you saying a little user that we already created",
+      "zh": "使用者。可以看到，它透過剛建立的唯讀帳號正常運作。"
+    }
+  ]
+}

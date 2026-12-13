@@ -1,0 +1,163 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945523",
+  "title": "pgvector Knowledge Base Walkthrough",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0c547037346c16ecaa2fddda8ff71ac1203220a6d588103c712cfaa167b25645",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.6,
+      "en": "The pgvector knowledge base will be stored inside the same PostgreSQL database as the",
+      "zh": "pgvector 知識庫放在與商務資料相同的"
+    },
+    {
+      "start": 9.6,
+      "end": 15.84,
+      "en": "commerce data, but it's a separate schema called rag.",
+      "zh": "PostgreSQL 資料庫中，但使用獨立的 rag 結構描述。"
+    },
+    {
+      "start": 15.84,
+      "end": 20.76,
+      "en": "In this section, we are not building the RAG pipeline yet.",
+      "zh": "這一節還不會建立 RAG 管線，"
+    },
+    {
+      "start": 20.76,
+      "end": 29.04,
+      "en": "We are only checking the database is ready, the pgvector extension exists and the rag",
+      "zh": "只是確認資料庫已就緒、pgvector 擴充功能存在，"
+    },
+    {
+      "start": 29.04,
+      "end": 36.319,
+      "en": "schema exists, and then the document tables are available, and the actual document ingestion,",
+      "zh": "rag 結構描述與文件資料表也都已建立。至於實際的文件匯入、"
+    },
+    {
+      "start": 36.319,
+      "end": 45.959,
+      "en": "chunking, embedding generation, similarity search, and RAG answer generation will be built in the next section.",
+      "zh": "分塊、嵌入產生、相似度搜尋及 RAG 回答產生，會在後面的章節實作。"
+    },
+    {
+      "start": 45.959,
+      "end": 52.599,
+      "en": "So we can see here we have the schema rag and we have three tables.",
+      "zh": "這裡可以看到 rag 結構描述，包含三個資料表。"
+    },
+    {
+      "start": 52.599,
+      "end": 63.68,
+      "en": "You can see we already activated the pgvector on our infrastructure container.",
+      "zh": "基礎設施容器已啟用 pgvector。"
+    },
+    {
+      "start": 63.68,
+      "end": 70.519,
+      "en": "Then we can check the vector extension from our PostgreSQL here.",
+      "zh": "接著可以在 PostgreSQL 檢查 vector 擴充功能。"
+    },
+    {
+      "start": 70.519,
+      "end": 79.4,
+      "en": "So we can see here we have a vector extension on this PostgreSQL and you can see here this is our version.",
+      "zh": "可以看到擴充功能已安裝，這裡是版本資訊。"
+    },
+    {
+      "start": 79.4,
+      "end": 86.599,
+      "en": "And then for here, maybe you can see the ERD diagram.",
+      "zh": "再來看看 ERD。"
+    },
+    {
+      "start": 86.599,
+      "end": 97.919,
+      "en": "So we have here we have three tables, we can have document chunks, then we have a document",
+      "zh": "有三個資料表：文件區塊、文件，"
+    },
+    {
+      "start": 97.919,
+      "end": 102.8,
+      "en": "and then this ingestion_jobs table.",
+      "zh": "以及 ingestion_jobs。"
+    },
+    {
+      "start": 102.8,
+      "end": 109.16,
+      "en": "Then we can explore this, we can check the ERD schema on this.",
+      "zh": "接著可以檢查這個結構描述的 ERD，"
+    },
+    {
+      "start": 109.16,
+      "end": 115.63900000000001,
+      "en": "So we have this schema, then check the table on this schema.",
+      "zh": "並查看其資料表。"
+    },
+    {
+      "start": 115.63900000000001,
+      "end": 127.8,
+      "en": "So we have three tables, then we can check a review column or here we can check the document",
+      "zh": "這裡有三個資料表，也能檢視欄位，也就是文件"
+    },
+    {
+      "start": 127.8,
+      "end": 132.199,
+      "en": "chunks, document ingestion job.",
+      "zh": "區塊、文件與匯入工作等資料。"
+    },
+    {
+      "start": 132.199,
+      "end": 135.839,
+      "en": "So you can see here we have some columns.",
+      "zh": "可以看到這些欄位。"
+    },
+    {
+      "start": 135.839,
+      "end": 141.6,
+      "en": "Then you can check the vector column here.",
+      "zh": "再看 vector 欄位，"
+    },
+    {
+      "start": 141.6,
+      "end": 151.399,
+      "en": "You can see it is still empty because we don't perform ingestion job yet.",
+      "zh": "目前仍是空的，因為還沒有執行匯入工作。"
+    },
+    {
+      "start": 151.399,
+      "end": 157,
+      "en": "So we will discuss in another section.",
+      "zh": "之後的章節會討論。"
+    },
+    {
+      "start": 157,
+      "end": 166.5,
+      "en": "And then we can also check the ERD ingestion jobs and then union to document.",
+      "zh": "也可以查看 ingestion_jobs 的 ERD，再與 document 連接，"
+    },
+    {
+      "start": 166.5,
+      "end": 175.75900000000001,
+      "en": "So you can see it is still empty because we don't perform ingestion job on this section.",
+      "zh": "目前同樣沒有資料，因為這一節尚未執行文件匯入。"
+    },
+    {
+      "start": 175.75900000000001,
+      "end": 183.32,
+      "en": "We just explore the schema and ERD for the ERD schema database.",
+      "zh": "我們只是探索資料庫的結構描述與 ERD。"
+    },
+    {
+      "start": 183.32,
+      "end": 190.639,
+      "en": "Okay, this is our pgvector knowledge base from our bootcamp here.",
+      "zh": "好，這就是本次實作中的 pgvector 知識庫。"
+    }
+  ]
+}

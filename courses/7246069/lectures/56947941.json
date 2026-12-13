@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947941",
+  "title": "Generating Answers with Retrieved Context",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5853ff36a390ab3d03cfa64d1dd34cc6f26c0d6616e4cd0d2b602e722cb4dfdb",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10,
+      "en": "When we have the top 5 chunks, we build context string and send it to the LLM with the RAG answer prompt.",
+      "zh": "取得前五個區塊後，組成上下文字串，搭配 RAG 回答提示詞交給模型。"
+    },
+    {
+      "start": 10,
+      "end": 14.399,
+      "en": "The LLM read the retrieval text and generate the grounded answer.",
+      "zh": "模型讀取檢索文字，產生有來源依據的答案。"
+    },
+    {
+      "start": 14.399,
+      "end": 18.479,
+      "en": "So from this, we are already prepared for the prompt.",
+      "zh": "這裡已經準備好提示詞，"
+    },
+    {
+      "start": 18.479,
+      "end": 23.639,
+      "en": "On RAG, we have the prompt and then this RAG answer.",
+      "zh": "在 RAG 的 prompts 中找到 RAG answer。"
+    },
+    {
+      "start": 23.639,
+      "end": 27.079,
+      "en": "So these are our prompts and then these are our rules.",
+      "zh": "這裡是提示詞與規則，"
+    },
+    {
+      "start": 27.079,
+      "end": 30.719,
+      "en": "And then this is context, and then this is question, and then this is answer.",
+      "zh": "還有 context、question 和 answer。"
+    },
+    {
+      "start": 30.719,
+      "end": 39.799,
+      "en": "So from this, you can see here, the critical rule is answer only from one context, this here.",
+      "zh": "最重要的規則是：只根據提供的上下文回答。"
+    },
+    {
+      "start": 39.799,
+      "end": 50.52,
+      "en": "Without this, the LLM may supplement the retrieval text with its own training data, which could be wrong and outdated.",
+      "zh": "少了這項規則，模型可能拿自己的訓練資料補充，而那些資訊可能錯誤或過時。"
+    },
+    {
+      "start": 50.52,
+      "end": 58.4,
+      "en": "So the citation instruction, and so the answer is traceable and the fallback instruction",
+      "zh": "引用指示則讓答案可追溯，另外還有找不到答案時的處理指示，"
+    },
+    {
+      "start": 58.4,
+      "end": 66.16,
+      "en": "handle the queries about the topic, not cover of any of our five documents.",
+      "zh": "用來處理五份文件都沒有涵蓋的主題。"
+    },
+    {
+      "start": 66.16,
+      "end": 71.879,
+      "en": "So from this, we build the RAG citation builder.",
+      "zh": "我們也建立 RAG citation builder。"
+    },
+    {
+      "start": 71.879,
+      "end": 76.76,
+      "en": "This is our demo to check the context.",
+      "zh": "這是檢查上下文的示範。"
+    },
+    {
+      "start": 76.76,
+      "end": 85.08,
+      "en": "So this is a build citation and then build the context text based on the LLM prompt.",
+      "zh": "它會依模型提示詞建立引用與上下文文字。"
+    },
+    {
+      "start": 85.08,
+      "end": 94.8,
+      "en": "And yeah, you can build our knowledge using the tool, tool is a RAG knowledge tool.",
+      "zh": "接著透過 RAG Knowledge Tool 使用知識庫。"
+    },
+    {
+      "start": 94.8,
+      "end": 103.59899999999999,
+      "en": "So we have this RAG based on prompts and this RAG class, and we run this and we can start",
+      "zh": "這個工具使用 RAG 提示詞與相關類別，執行時先"
+    },
+    {
+      "start": 103.59899999999999,
+      "end": 115.59899999999999,
+      "en": "by embedding from the question and then we can check the similarity search based on this question so we can put on our LLM.",
+      "zh": "將問題轉成嵌入，再根據問題搜尋相似內容，準備交給模型。"
+    },
+    {
+      "start": 115.59899999999999,
+      "end": 120.72,
+      "en": "So this is the first chunk, we detect the prompt injection.",
+      "zh": "首先檢查區塊中是否有提示詞注入。"
+    },
+    {
+      "start": 120.72,
+      "end": 125.44,
+      "en": "And then so from this, we have a context and citation.",
+      "zh": "接著建立上下文與引用來源，"
+    },
+    {
+      "start": 125.44,
+      "end": 132.279,
+      "en": "From this, we build the prompt using the context and citation on this our single prompt.",
+      "zh": "將它們組成單一提示詞。"
+    },
+    {
+      "start": 132.88,
+      "end": 141.639,
+      "en": "We generate the prompt and then we can generate the LLM generate from this and then it will be returned to the tool result.",
+      "zh": "產生提示詞後，呼叫 LLM generate，最後回傳為工具結果。"
+    },
+    {
+      "start": 141.639,
+      "end": 144.6,
+      "en": "This is our system that works.",
+      "zh": "這就是系統的運作方式。"
+    }
+  ]
+}

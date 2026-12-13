@@ -1,0 +1,115 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057917",
+  "title": "Generating MongoDB Aggregation Pipelines",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cebc9e4cd80b05f41db9e01104c402bfbfe731cef0fdd5596ec8cfc367830ce0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "Aggregation pipelines are MongoDB's way of transforming and summarizing data.",
+      "zh": "彙總管線是 MongoDB 轉換與摘要資料的方式。"
+    },
+    {
+      "start": 7,
+      "end": 12,
+      "en": "They are more powerful than simple find queries.",
+      "zh": "它比單純的 find 查詢更強大。"
+    },
+    {
+      "start": 12,
+      "end": 15,
+      "en": "You can group, count, sum, and sort.",
+      "zh": "可以分組、計數、加總與排序。"
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "en": "The LLM generates this as a JSON array of stage objects.",
+      "zh": "模型會將管線產生為階段物件組成的 JSON 陣列。"
+    },
+    {
+      "start": 20,
+      "end": 23,
+      "en": "Stages run in sequence.",
+      "zh": "各階段依序執行，"
+    },
+    {
+      "start": 23,
+      "end": 27,
+      "en": "The output of each stage is input to the next.",
+      "zh": "前一階段的輸出，就是下一階段的輸入。"
+    },
+    {
+      "start": 27,
+      "end": 38,
+      "en": "The most common pattern in analysis questions is we use the match filter, group aggregate, sort to rank, and then limit to cap result.",
+      "zh": "分析問題最常見的模式，是用 $match 篩選、$group 彙總、$sort 排名，再以 $limit 限制結果。"
+    },
+    {
+      "start": 38,
+      "end": 43,
+      "en": "So for demo, we have a test MongoDB query.",
+      "zh": "示範使用 MongoDB query 測試。"
+    },
+    {
+      "start": 43,
+      "end": 46,
+      "en": "This is a test MongoDB query.",
+      "zh": "這裡是測試程式，"
+    },
+    {
+      "start": 46,
+      "end": 54,
+      "en": "We have this find support ticket, and then this is our aggregation.",
+      "zh": "先有查詢客服工單，再來是彙總查詢。"
+    },
+    {
+      "start": 54,
+      "end": 66,
+      "en": "Then the second query is ticket by category, and then this pipeline, and then we see the MongoDB aggregate,",
+      "zh": "第二個查詢按類別統計工單，這裡是管線，接著呼叫 MongoDB aggregate。"
+    },
+    {
+      "start": 66,
+      "end": 76,
+      "en": "and the query three is a low-rated product review.",
+      "zh": "第三個查詢是低評分的商品評論。"
+    },
+    {
+      "start": 77,
+      "end": 88,
+      "en": "Then the query four is high-priority urgent ticket, and then this pipeline, and then this MongoDB aggregate.",
+      "zh": "第四個查詢是高優先度的緊急工單，這裡有管線，再透過 MongoDB aggregate 執行。"
+    },
+    {
+      "start": 88,
+      "end": 95,
+      "en": "So actually, we just test the demo how MongoDB runs for the aggregation.",
+      "zh": "這個示範用來測試 MongoDB 如何執行彙總。"
+    },
+    {
+      "start": 95,
+      "end": 101,
+      "en": "So we have this demo test question, test MongoDB queries.",
+      "zh": "這裡有示範問題與 MongoDB queries 測試。"
+    },
+    {
+      "start": 102,
+      "end": 110,
+      "en": "So we have this, the query one, and then this query two, three, and then this four.",
+      "zh": "執行後可看到第一、第二、第三和第四個查詢。"
+    },
+    {
+      "start": 110,
+      "end": 114,
+      "en": "This using the aggregation on the MongoDB.",
+      "zh": "以上使用的就是 MongoDB 彙總操作。"
+    }
+  ]
+}

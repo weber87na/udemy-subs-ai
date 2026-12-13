@@ -1,0 +1,253 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945519",
+  "title": "PostgreSQL Commerce Database Walkthrough",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "24130ea7148e04b55c0ea02436a6e2de6ea528f356dd1c874e34629d58e34fb1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.119,
+      "en": "Now, let us look at PostgreSQL, the commerce database.",
+      "zh": "接著看 PostgreSQL，也就是商務資料庫。"
+    },
+    {
+      "start": 8.119,
+      "end": 11.8,
+      "en": "This is the public facing e-commerce platform.",
+      "zh": "這是面向公眾的電子商務平台。"
+    },
+    {
+      "start": 11.8,
+      "end": 21.159,
+      "en": "It has more tables than the CRM and rich data like the orders, products, payments, and shipments",
+      "zh": "比 CRM 有更多資料表，資料也更豐富，包含訂單、產品、付款、貨件，"
+    },
+    {
+      "start": 21.159,
+      "end": 23.44,
+      "en": "and branch programs.",
+      "zh": "以及分店相關資料。"
+    },
+    {
+      "start": 23.44,
+      "end": 36.319,
+      "en": "So we have this schema for this database, bizdata_commerce, and we have some schemas.",
+      "zh": "資料庫是 bizdata_commerce，裡面有幾個結構描述。"
+    },
+    {
+      "start": 36.319,
+      "end": 38.919,
+      "en": "We have a focus on this here.",
+      "zh": "這裡會聚焦在這一部分。"
+    },
+    {
+      "start": 38.919,
+      "end": 47.279,
+      "en": "So we have a table and some tables here on schema commerce.",
+      "zh": "commerce 結構描述包含這些資料表。"
+    },
+    {
+      "start": 47.279,
+      "end": 59.56,
+      "en": "So from this, we can show the diagrams and you can see here, start from the app user.",
+      "zh": "可以顯示關聯圖，從 app user 開始看。"
+    },
+    {
+      "start": 59.56,
+      "end": 69.239,
+      "en": "We have categories on products and we have inventory, then we have order items.",
+      "zh": "有產品分類、產品、庫存，以及訂單明細。"
+    },
+    {
+      "start": 69.239,
+      "end": 79.279,
+      "en": "So from this here, we have orders, and then we have shipments and payments.",
+      "zh": "接著有訂單、貨件與付款，"
+    },
+    {
+      "start": 79.279,
+      "end": 82.72,
+      "en": "Then we have sales targets.",
+      "zh": "還有銷售目標。"
+    },
+    {
+      "start": 82.72,
+      "end": 91.76,
+      "en": "This is our ERD diagram for the PostgreSQL commerce schema.",
+      "zh": "這就是 PostgreSQL commerce 結構描述的 ERD。"
+    },
+    {
+      "start": 91.76,
+      "end": 94.12,
+      "en": "Then we can explore this.",
+      "zh": "接著實際探索。"
+    },
+    {
+      "start": 94.12,
+      "end": 103.559,
+      "en": "So we can set on PostgreSQL, then we have the PostgreSQL student, then we can set this",
+      "zh": "在 PostgreSQL 連線中選擇學員用的資料庫，再設定"
+    },
+    {
+      "start": 103.559,
+      "end": 108.59899999999999,
+      "en": "schema for commerce. Okay. Okay.",
+      "zh": "要顯示 commerce 結構描述。好。"
+    },
+    {
+      "start": 108.59899999999999,
+      "end": 122.199,
+      "en": "Now we have this here and then check information based on this schema. We have this.",
+      "zh": "現在可以查詢結構描述資訊。"
+    },
+    {
+      "start": 122.199,
+      "end": 127.44,
+      "en": "This is just an explorer list on the schema and table.",
+      "zh": "這裡只是列出結構描述與資料表。"
+    },
+    {
+      "start": 127.44,
+      "end": 132.72,
+      "en": "We have audits, commerce, and staging.",
+      "zh": "包含 audit、commerce、staging。"
+    },
+    {
+      "start": 132.72,
+      "end": 140.96,
+      "en": "So we have this schema and table.",
+      "zh": "這些就是結構描述及資料表。"
+    },
+    {
+      "start": 140.96,
+      "end": 149.16,
+      "en": "Next we can see the app user, and then we can select app user from this, and we can",
+      "zh": "接著看 app user，從這個資料表查詢，"
+    },
+    {
+      "start": 149.16,
+      "end": 158.119,
+      "en": "join union with the table products, order item, and payment.",
+      "zh": "再透過 UNION 組合 products、order item 與 payment 的統計。"
+    },
+    {
+      "start": 158.119,
+      "end": 162.41899999999998,
+      "en": "So we can see the total data on each table here.",
+      "zh": "就能看到每個資料表的資料總數。"
+    },
+    {
+      "start": 162.41899999999998,
+      "end": 164.8,
+      "en": "So we have this information.",
+      "zh": "這裡會顯示相關資訊。"
+    },
+    {
+      "start": 164.8,
+      "end": 175.88,
+      "en": "Then you can check the revenue from the orders, and then we group by the order by year and month.",
+      "zh": "接著從 orders 查看營收，依訂單的年份和月份分組。"
+    },
+    {
+      "start": 175.88,
+      "end": 182.44,
+      "en": "So we have this month, year and month, and then we can total orders and total revenue,",
+      "zh": "這裡有年月、訂單總數與總營收，"
+    },
+    {
+      "start": 182.44,
+      "end": 189.399,
+      "en": "and this average revenue from our e-commerce platform.",
+      "zh": "以及電子商務平台的平均營收。"
+    },
+    {
+      "start": 189.399,
+      "end": 194.52,
+      "en": "Then we can see the payment status from our table.",
+      "zh": "接著看資料表裡的付款狀態。"
+    },
+    {
+      "start": 194.52,
+      "end": 199.47899999999998,
+      "en": "You can select from the orders table.",
+      "zh": "從 orders 資料表查詢，"
+    },
+    {
+      "start": 199.47899999999998,
+      "end": 203.96,
+      "en": "You can see left join to payment and shipment.",
+      "zh": "使用 LEFT JOIN 連接 payment 和 shipment。"
+    },
+    {
+      "start": 203.96,
+      "end": 210.199,
+      "en": "Then we can select the order status, shipment, and then confirm.",
+      "zh": "再選出訂單、出貨與確認狀態。"
+    },
+    {
+      "start": 210.199,
+      "end": 216.679,
+      "en": "And we can select top limit, so we can select limit five.",
+      "zh": "也能設定 LIMIT，例如限制為五筆。"
+    },
+    {
+      "start": 216.679,
+      "end": 223.119,
+      "en": "So we have this information for the payment status.",
+      "zh": "這裡就會得到付款狀態資訊。"
+    },
+    {
+      "start": 223.119,
+      "end": 231.44,
+      "en": "Then we also can check the branches performed versus targets.",
+      "zh": "還能查看各分店實績與目標的比較。"
+    },
+    {
+      "start": 231.44,
+      "end": 238.639,
+      "en": "So we can select the sales target and join to the branches.",
+      "zh": "從 sales target 查詢，並與 branches 連接。"
+    },
+    {
+      "start": 238.639,
+      "end": 251.75900000000001,
+      "en": "So we can see here, and then you can filter using target year 2026, then we check the top five.",
+      "zh": "這裡可以按 target year 2026 篩選，再查看前五筆。"
+    },
+    {
+      "start": 251.75900000000001,
+      "end": 262.279,
+      "en": "So we have the information, the branches, and region, and target year, and we have target month, and this target month, and actual month.",
+      "zh": "輸出包含分店、區域、目標年份、月份，以及目標和實際的月份數值。"
+    },
+    {
+      "start": 262.279,
+      "end": 271.16,
+      "en": "So you can see here this output from e-commerce.",
+      "zh": "這就是商務平台的輸出。"
+    },
+    {
+      "start": 271.16,
+      "end": 279.92,
+      "en": "You can see here this is our ERD, so we can see we have categories, product, and we have",
+      "zh": "再看 ERD，可以看到分類、產品，"
+    },
+    {
+      "start": 279.92,
+      "end": 290,
+      "en": "orders, app user, orders, and then orders item, payment, and shipment.",
+      "zh": "以及訂單、app user、訂單明細、付款與貨件。"
+    },
+    {
+      "start": 290,
+      "end": 296.64,
+      "en": "That's our commerce tables on this Postgre database.",
+      "zh": "這些就是 PostgreSQL 商務資料庫的資料表。"
+    }
+  ]
+}

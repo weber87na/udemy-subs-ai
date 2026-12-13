@@ -1,0 +1,229 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947969",
+  "title": "Profiling Columns and Data Types",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "af8be47322fca7af4f0fee4bca4c529183f66d236440efcbf7b623938dfa691c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.88,
+      "en": "Before the LLM can generate the query for a file, it needs to know what the columns exist and what type they are.",
+      "zh": "LLM 替檔案產生查詢之前，必須先知道有哪些欄位，以及各欄位的型別。"
+    },
+    {
+      "start": 10.88,
+      "end": 20.2,
+      "en": "The profile data frame function generates this context just like get_postgres_schema for a database table.",
+      "zh": "分析 DataFrame 的函式會產生這些背景資訊，就像資料庫資料表的 get_postgres_schema。"
+    },
+    {
+      "start": 20.2,
+      "end": 27.959,
+      "en": "Now we can provide this module on file and we have a file like a data frame query.",
+      "zh": "我們在檔案模組中提供這個功能，這裡有 DataFrame 查詢模組。"
+    },
+    {
+      "start": 27.959,
+      "end": 37.88,
+      "en": "This we have a profile data frame is here and then we populate the columns and we also",
+      "zh": "profile DataFrame 的功能就在這裡，列出欄位，再將"
+    },
+    {
+      "start": 37.88,
+      "end": 42.88,
+      "en": "return this to the profile here.",
+      "zh": "結果回傳為 profile。"
+    },
+    {
+      "start": 42.88,
+      "end": 50.08,
+      "en": "Then this profile text goes into the LLM prompt alongside the question.",
+      "zh": "這份 profile 文字會連同問題，一起放進 LLM 提示詞。"
+    },
+    {
+      "start": 50.08,
+      "end": 55.959,
+      "en": "With this context, the LLM can write a valid Pandas query expression without the column",
+      "zh": "有這些資訊，LLM 才能寫出有效的 pandas 查詢運算式；如果不知道欄位"
+    },
+    {
+      "start": 55.959,
+      "end": 65.68,
+      "en": "name and type, the LLM would have to guess and it would get the column's name wrong.",
+      "zh": "名稱與型別，它只能猜測，可能用錯欄位名稱。"
+    },
+    {
+      "start": 65.68,
+      "end": 74.03999999999999,
+      "en": "And to read this, to implement this, we have a tool.",
+      "zh": "要把這個流程實作出來，我們有一個工具。"
+    },
+    {
+      "start": 74.03999999999999,
+      "end": 83.319,
+      "en": "So this tool, we have a business file tool and then we have some prompts like monthly",
+      "zh": "也就是商務檔案工具，其中有每月"
+    },
+    {
+      "start": 83.319,
+      "end": 90.16,
+      "en": "sales here and then branch kpi, marketing budget, and shipment event.",
+      "zh": "業績目標、分店 KPI、行銷預算及出貨事件等提示資訊。"
+    },
+    {
+      "start": 90.16,
+      "end": 100.4,
+      "en": "This is our file and we can query on, for instance, when we have this run, this read",
+      "zh": "這些是檔案來源。執行查詢時，例如這裡的 run，會先讀取"
+    },
+    {
+      "start": 100.4,
+      "end": 110.519,
+      "en": "the file, then this check the file path, and then this load and we have file data frames",
+      "zh": "檔案、確認路徑並載入，得到對應 DataFrame，"
+    },
+    {
+      "start": 110.68,
+      "end": 121.239,
+      "en": "and then this is our prompts and then we can generate the LLM from this prompt here.",
+      "zh": "接著使用這裡的提示詞，請 LLM 產生查詢。"
+    },
+    {
+      "start": 121.239,
+      "end": 128.6,
+      "en": "The LLM generates the pandas.queries expression, not the SQL, for instance, for branches with",
+      "zh": "LLM 產生的是 pandas.query 運算式，不是 SQL。例如「申訴率"
+    },
+    {
+      "start": 128.6,
+      "end": 139.16,
+      "en": "a complaint rate of above 10% and then LLM may return the complaints rate above 0.1.",
+      "zh": "高於 10% 的分店」，它可能回傳 complaint_rate 大於 0.1 的條件。"
+    },
+    {
+      "start": 139.16,
+      "end": 145.639,
+      "en": "We apply this directly to the data frame and if not, the filter needed.",
+      "zh": "我們直接把它套用到 DataFrame。如果不需要篩選，"
+    },
+    {
+      "start": 145.639,
+      "end": 150.07999999999998,
+      "en": "So all KPI data and then the LLM return the alls.",
+      "zh": "例如要取得全部 KPI 資料，LLM 就會回傳代表全部資料的內容。"
+    },
+    {
+      "start": 150.07999999999998,
+      "end": 161.52,
+      "en": "And for demo, we have a test data frame query and we have a file here, test profile, test",
+      "zh": "示範使用 DataFrame 查詢測試，這裡有 profile 測試、"
+    },
+    {
+      "start": 161.52,
+      "end": 173.119,
+      "en": "query, and for demo, we have a branch KPI and read the branch KPI and then this queries",
+      "zh": "查詢測試。範例載入 branch KPI，再查詢"
+    },
+    {
+      "start": 173.119,
+      "end": 177.559,
+      "en": "a customer satisfaction score less than 80.",
+      "zh": "客戶滿意度分數小於 80 的資料。"
+    },
+    {
+      "start": 177.559,
+      "end": 185.24,
+      "en": "And then here, complaint rate and fulfillment rate, and then this performs a query and we",
+      "zh": "這裡也檢查 complaint rate 和 fulfillment rate，再執行查詢，"
+    },
+    {
+      "start": 185.24,
+      "end": 190.639,
+      "en": "record here, then we can see the profile test complete.",
+      "zh": "記錄結果，最後顯示 profile 測試完成。"
+    },
+    {
+      "start": 190.75900000000001,
+      "end": 198.07999999999998,
+      "en": "Now we can test this and here you can still use the Python virtual environment and we",
+      "zh": "現在可以測試，同樣使用 Python 虛擬環境，"
+    },
+    {
+      "start": 198.07999999999998,
+      "end": 205.279,
+      "en": "have this test data frame query and send to the application.",
+      "zh": "執行這個 DataFrame 查詢測試。"
+    },
+    {
+      "start": 205.279,
+      "end": 213.07999999999998,
+      "en": "So here we have a branch KPI CSV and we have this column and this KPI below 80%",
+      "zh": "這裡載入 branch KPI CSV，列出欄位，再查詢 KPI 分數低於 80 的資料。"
+    },
+    {
+      "start": 213.07999999999998,
+      "end": 219.119,
+      "en": "score, sorry, in here, and then the sample and the column complaint rate is not a data",
+      "zh": "這裡是分數，不是百分比。另外 complaint rate 欄位不在這份 DataFrame 裡，"
+    },
+    {
+      "start": 219.119,
+      "end": 228.839,
+      "en": "frame skipping and then fulfillment rate is the data frame skip.",
+      "zh": "所以略過；fulfillment rate 也同樣略過。"
+    },
+    {
+      "start": 228.839,
+      "end": 240.08,
+      "en": "And then this record the output record from the data frame to record or we can modify this query.",
+      "zh": "接著將 DataFrame 結果轉成紀錄，輸出在這裡，也可以修改查詢。"
+    },
+    {
+      "start": 240.08,
+      "end": 243.759,
+      "en": "I have another sample.",
+      "zh": "我還準備了另一個範例。"
+    },
+    {
+      "start": 243.759,
+      "end": 246.199,
+      "en": "So we have this sample.",
+      "zh": "這裡就是。"
+    },
+    {
+      "start": 246.199,
+      "end": 253.279,
+      "en": "For instance, we have the customer satisfaction score and then this actual revenue USD and",
+      "zh": "例如有 customer satisfaction score、actual revenue USD，"
+    },
+    {
+      "start": 253.279,
+      "end": 264,
+      "en": "the monthly USD and yeah, this is a sample and we can run again for the second program here.",
+      "zh": "以及 monthly target USD 等欄位，可以再執行第二個程式。"
+    },
+    {
+      "start": 264,
+      "end": 271.64,
+      "en": "So actually I see the columns and then we can make a low satisfaction and then this",
+      "zh": "實際先查看欄位，再查詢滿意度較低的資料、"
+    },
+    {
+      "start": 271.64,
+      "end": 280.799,
+      "en": "monthly target and then this high order volumes and then return the value.",
+      "zh": "每月目標或訂單量較高的資料，並回傳結果。"
+    },
+    {
+      "start": 280.799,
+      "end": 289.2,
+      "en": "But actually we can query on the pandas using this query based on the columns on the data frame.",
+      "zh": "所以可以依據 DataFrame 的欄位，透過 pandas 查詢資料。"
+    }
+  ]
+}

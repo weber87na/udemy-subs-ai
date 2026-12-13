@@ -1,0 +1,91 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057929",
+  "title": "Enforcing Limits and Safe Projections",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e2c43f774d8ff84b319e0e98e8b70d7404a9e3e436dc751ccda7b55ee3b82824",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.36,
+      "en": "two safety mechanism applied to every MongoDB query document count limit and",
+      "zh": "每個 MongoDB 查詢都會套用兩項安全機制：文件數量上限，"
+    },
+    {
+      "start": 7.36,
+      "end": 13.92,
+      "en": "field masking for sensitive data so we have this MongoDB tool in our",
+      "zh": "以及敏感欄位遮罩。在我們的"
+    },
+    {
+      "start": 13.92,
+      "end": 25.959,
+      "en": "framework we have the tool is a support MongoDB tool and we have a limit so for",
+      "zh": "框架中，Support MongoDB 工具會處理這些限制。例如，"
+    },
+    {
+      "start": 25.959,
+      "end": 32.479,
+      "en": "instance we run this and we",
+      "zh": "執行這個工具時，"
+    },
+    {
+      "start": 34.36,
+      "end": 44.279,
+      "en": "we limit query like this so after we generate the query from LLM we set a",
+      "zh": "先由模型產生查詢，再設定"
+    },
+    {
+      "start": 44.279,
+      "end": 52.599,
+      "en": "minimum limit is a get limit 50 then if operation is aggregate we sanitize",
+      "zh": "limit；這裡取得的預設限制是 50。若 operation 是 aggregate，就清理"
+    },
+    {
+      "start": 52.599,
+      "end": 60.639,
+      "en": "a pipeline otherwise we just a filter and projection on this year and you can",
+      "zh": "管線，否則使用篩選條件與 projection。另外，"
+    },
+    {
+      "start": 60.639,
+      "end": 70.839,
+      "en": "see here we also perform like make a sensitive field here so this is a part",
+      "zh": "這裡也會遮罩敏感欄位，這是"
+    },
+    {
+      "start": 70.839,
+      "end": 81.319,
+      "en": "of the nosql guard module so from the nosql guard here we have check make",
+      "zh": "NoSQL guard 模組的一部分。找到其中的 mask sensitive 處理，"
+    },
+    {
+      "start": 81.319,
+      "end": 89.08,
+      "en": "sensitive so we have a this check is document a part of this array and make a",
+      "zh": "它會檢查陣列中的文件，並將"
+    },
+    {
+      "start": 89.08,
+      "end": 96.559,
+      "en": "document on like this okay this is our",
+      "zh": "文件的敏感內容遮罩，做法如這裡所示。"
+    },
+    {
+      "start": 97,
+      "end": 106.47999999999999,
+      "en": "we are this a nosql guard and we applied to the MongoDB support tool to",
+      "zh": "這就是 NoSQL Guard，將它套用至 MongoDB 支援工具，"
+    },
+    {
+      "start": 106.47999999999999,
+      "end": 112.8,
+      "en": "enforce a limit and safe projection",
+      "zh": "強制執行上限限制與安全欄位投影。"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057933",
+  "title": "Summarizing MongoDB Results with an LLM",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ce9a4eb2c93fbea536145667f42df1e1769db028a9e7158ed6aab5144c37a363",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.639,
+      "en": "After the MongoDB query run, the result go to the answer synthesizer, the same synthesizer",
+      "zh": "MongoDB 查詢完成後，結果會送到與 SQL 相同的答案整合元件。"
+    },
+    {
+      "start": 7.639,
+      "end": 15.039,
+      "en": "process as SQL, but the LLM read the JSON result and then write the business-friendly summary.",
+      "zh": "不過這次模型讀取 JSON 結果，再撰寫容易理解的商務摘要。"
+    },
+    {
+      "start": 15.039,
+      "end": 22.159,
+      "en": "So for here we have a demo, like this test MongoDB tool end-to-end demo.",
+      "zh": "這裡提供 MongoDB 工具的端對端示範測試。"
+    },
+    {
+      "start": 22.159,
+      "end": 29.02,
+      "en": "So we have this question, summarize refund complaint from last month and which product and show",
+      "zh": "問題包括摘要上個月的退款客訴、哪些商品，以及列出"
+    },
+    {
+      "start": 29.02,
+      "end": 36.86,
+      "en": "high-priority ticket and how many tickets are there by category, and then we open the",
+      "zh": "高優先度工單、各類別有多少工單。接著開啟"
+    },
+    {
+      "start": 36.86,
+      "end": 46.979,
+      "en": "collection, then we loop each question here, check the query, and then we run this tool,",
+      "zh": "連線，逐一處理問題，檢查查詢、執行工具，"
+    },
+    {
+      "start": 46.979,
+      "end": 53.84,
+      "en": "this question tool, and then check the result and print the terminal.",
+      "zh": "再檢查結果，印在終端機。"
+    },
+    {
+      "start": 53.84,
+      "end": 66.599,
+      "en": "So we can test our demo, so we have a test section 7, test MongoDB tool end-to-end demo,",
+      "zh": "可以執行第七章的 MongoDB tool end-to-end demo。"
+    },
+    {
+      "start": 66.599,
+      "end": 75.239,
+      "en": "so this test summarize refund complaint from last month, so we have this question, and then",
+      "zh": "首先是「摘要上個月的退款客訴」，這裡有問題、"
+    },
+    {
+      "start": 75.239,
+      "end": 82.72,
+      "en": "this sample, and this query from the MongoDB, and then this is a question, and then we have",
+      "zh": "範例與 MongoDB 查詢；接著是另一個問題、"
+    },
+    {
+      "start": 82.72,
+      "end": 92.59899999999999,
+      "en": "a query, and then this is a sample, and this is many, how many, then we have a query, and this is a sample.",
+      "zh": "查詢與範例結果，然後是數量問題，也有對應查詢與範例。"
+    },
+    {
+      "start": 92.59899999999999,
+      "end": 102.03999999999999,
+      "en": "So we can see how we generate the summarization based on question from the user.",
+      "zh": "以上就是根據使用者問題產生摘要的方式。"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947975",
+  "title": "Moving File Data into PostgreSQL Staging Tables",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0bffe0b48a6c77ad60dd16f1878b216a23e7e717b90c0aeddae7103c4ee31665",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.199,
+      "en": "Sometimes, the file data is large enough that Pandas is not efficient, or we want to join",
+      "zh": "有時檔案資料太大，pandas 的效率不理想，或想使用 SQL 將"
+    },
+    {
+      "start": 8.199,
+      "end": 13.88,
+      "en": "file data with database table using SQL.",
+      "zh": "檔案資料與資料庫資料表聯結。"
+    },
+    {
+      "start": 13.88,
+      "end": 22.76,
+      "en": "In these cases, we load file into the PostgreSQL staging table, and we have already module.",
+      "zh": "這時就將檔案載入 PostgreSQL 暫存資料表，對應模組已經建立。"
+    },
+    {
+      "start": 22.76,
+      "end": 34.56,
+      "en": "This is staging loader.py, this loads our data frame into PostgreSQL inside the schema staging.",
+      "zh": "這是 staging loader.py，會將 DataFrame 載入 PostgreSQL 的 staging 結構描述。"
+    },
+    {
+      "start": 34.56,
+      "end": 48.84,
+      "en": "So this will be loaded in our staging schema here, then we want to run on our program on this script.",
+      "zh": "資料會載入這裡的 staging。接著執行對應指令稿。"
+    },
+    {
+      "start": 48.84,
+      "end": 67.879,
+      "en": "So we have a script data here, here we have a, we load the script like excel, CSV",
+      "zh": "這裡有資料載入指令稿，會將 Excel、CSV"
+    },
+    {
+      "start": 67.879,
+      "end": 70.4,
+      "en": "and json into the staging.",
+      "zh": "和 JSON 載入 staging。"
+    },
+    {
+      "start": 70.4,
+      "end": 85.279,
+      "en": "So firstly, we can check the staging, we have this table, we check the data, this is",
+      "zh": "先檢查 staging，可以看到這些資料表；查看內容，"
+    },
+    {
+      "start": 85.279,
+      "end": 96.44,
+      "en": "already existing data, based on our backup data, and we want to run on these programs.",
+      "zh": "目前已有從備份還原的資料，接著執行這個程式。"
+    },
+    {
+      "start": 96.44,
+      "end": 113.319,
+      "en": "So from this, we can run on scripts, first and then cd scripts, and we have this, we",
+      "zh": "從這裡進入 scripts 目錄，使用 cd scripts，然後有這個"
+    },
+    {
+      "start": 113.319,
+      "end": 121.919,
+      "en": "have load file stagings, then we can run this on programs.",
+      "zh": "載入檔案至暫存表的指令稿，執行即可。"
+    },
+    {
+      "start": 121.919,
+      "end": 132.6,
+      "en": "So from this, we load again a file to our database, and this is already inserted to",
+      "zh": "這樣再次把檔案資料載入資料庫，已經寫入"
+    },
+    {
+      "start": 132.6,
+      "end": 139.52,
+      "en": "the staging, monthly, sales, branch, KPI, and marketing budget, so you can see here.",
+      "zh": "staging，包含 monthly sales、branch KPI、marketing budget，這裡看得到。"
+    },
+    {
+      "start": 139.52,
+      "end": 154.07999999999998,
+      "en": "Now we can test the program, I already have this data on test staging loaders.",
+      "zh": "接著測試程式，我已經準備好 staging loader 測試。"
+    },
+    {
+      "start": 154.07999999999998,
+      "end": 169.36,
+      "en": "So we have these loaders, and this execution, staging, and we load data, and this test file",
+      "zh": "先建立載入器與執行環境、載入資料，再針對這些資料表測試。"
+    },
+    {
+      "start": 169.36,
+      "end": 184.16,
+      "en": "on these tables, then we also select this data, and populate here, after that, we create",
+      "zh": "也會 SELECT 資料並顯示結果；測試會建立"
+    },
+    {
+      "start": 184.16,
+      "end": 194.639,
+      "en": "this table, so from this, we can run again, we add here, and then we back to the backend,",
+      "zh": "這張表。回到後端，就能再次執行，"
+    },
+    {
+      "start": 194.639,
+      "end": 203.36,
+      "en": "and we can run on staging loaders, so we can see here, we can load our dataframe into",
+      "zh": "執行 staging loader 測試，看到 DataFrame 成功載入"
+    },
+    {
+      "start": 203.36,
+      "end": 210.039,
+      "en": "staging tables, after that, we delete this table, so as you can see here, we already",
+      "zh": "暫存資料表。完成後會刪除測試資料表，這裡可以看到已經處理了。"
+    }
+  ]
+}

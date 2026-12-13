@@ -154,6 +154,23 @@
         "sha256": "8ae5606ba9b30878ee03de0258fadef14e03d6f868ce6675c88b6333c902478e",
         "bytes": 537634
       }
+    },
+    {
+      "courseId": "7246069",
+      "slug": "chat-biz-llm",
+      "title": "Chat with Your Business Data: LLM, RAG, SQL and NoSQL",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 109,
+        "articles": 1,
+        "cues": 3160
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-ai/releases/download/course-7246069-v1.0.0/course-7246069-zh-Hant-v1.0.0.zip",
+        "sha256": "7bb88c2bf3462c84f1db4e44143e08dd2e658411c62378c920c1cf04519c1e14",
+        "bytes": 301948
+      }
     }
   ]
 }

@@ -1,0 +1,127 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947927",
+  "title": "Chunking Business Documents",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "04e7140355a08ec3e5b05d773e2eb0f21aa53114557fcc820adbb4547575ccc1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.559,
+      "en": "Documents are too long to send the LLM in one go and we split them into overlapping",
+      "zh": "文件太長，無法一次全部交給模型，所以切成互相重疊的"
+    },
+    {
+      "start": 7.559,
+      "end": 13.72,
+      "en": "chunks so we can retrieval only the most relevant section for the each question.",
+      "zh": "區塊，讓每個問題只檢索最相關的部分。"
+    },
+    {
+      "start": 13.72,
+      "end": 21.879,
+      "en": "And we implement the document chunker on our programs, app rag, and then the document chunker here.",
+      "zh": "程式中 apps 的 rag 模組有 document chunker。"
+    },
+    {
+      "start": 21.879,
+      "end": 28.44,
+      "en": "We have this class document chunks, filename, source type, title and chunk index and contents.",
+      "zh": "這裡的 DocumentChunk 類別包含檔名、來源型別、標題、區塊索引與內容。"
+    },
+    {
+      "start": 28.44,
+      "end": 36.119,
+      "en": "So we have this information for document and then chunks document when we call this",
+      "zh": "這些是文件資訊。呼叫 chunk_document 時，"
+    },
+    {
+      "start": 36.119,
+      "end": 45.939,
+      "en": "chunk document is refer to our documents and then this list chunk for list then this append",
+      "zh": "將文件切成區塊，組成串列，再依序加入"
+    },
+    {
+      "start": 45.939,
+      "end": 50.799,
+      "en": "to our chunks and then this turn the chunk from the server.",
+      "zh": "chunks，最後回傳區塊。"
+    },
+    {
+      "start": 50.799,
+      "end": 58.119,
+      "en": "So we can see here why it is very important we address for the overlap issue.",
+      "zh": "這也說明為何必須處理區塊重疊問題。"
+    },
+    {
+      "start": 58.119,
+      "end": 67.919,
+      "en": "And then for testing we can use the test chunks we have prepared this, this chunk document",
+      "zh": "測試可以使用準備好的 chunks 測試，載入文件，"
+    },
+    {
+      "start": 67.919,
+      "end": 77.239,
+      "en": "and then we have check the document this here make sure it is not from the path, so correct.",
+      "zh": "並檢查路徑，確定它指向正確位置。"
+    },
+    {
+      "start": 77.239,
+      "end": 86.76,
+      "en": "The data inside this data file and document and we load the document based on path here",
+      "zh": "資料位於 data、files、documents，依指定路徑載入，"
+    },
+    {
+      "start": 86.76,
+      "end": 97.63900000000001,
+      "en": "then we check the X document to read the chunk document and then print this total chunks",
+      "zh": "再逐一處理文件，呼叫 chunk_document，輸出區塊總數。"
+    },
+    {
+      "start": 97.63900000000001,
+      "end": 105.199,
+      "en": "and then for all document for the first document we can see the word from this.",
+      "zh": "接著以第一份文件為例，查看單字數。"
+    },
+    {
+      "start": 105.199,
+      "end": 111.239,
+      "en": "Then we can print like a sample chunk, chunk index and word count and then this contents.",
+      "zh": "也會印出範例區塊、索引、單字數和內容。"
+    },
+    {
+      "start": 111.72,
+      "end": 121.519,
+      "en": "Okay we can test this on our program, we see here we are python test section 8 test chunks.",
+      "zh": "現在用 Python 執行第八章的 test_chunks。"
+    },
+    {
+      "start": 121.519,
+      "end": 130.199,
+      "en": "So we have this, the document we have some document this and then we have word data and",
+      "zh": "這裡顯示已載入的文件，"
+    },
+    {
+      "start": 130.199,
+      "end": 139.199,
+      "en": "chunks and alphanumeric chunk here and then we pick one document and then we can see here",
+      "zh": "以及單字數、區塊和各區塊資訊。再選擇一份文件，"
+    },
+    {
+      "start": 139.199,
+      "end": 146.07999999999998,
+      "en": "check index, word count and then this sample content from this file.",
+      "zh": "查看索引、單字數與檔案的範例內容。"
+    },
+    {
+      "start": 146.07999999999998,
+      "end": 155.8,
+      "en": "So we can see here this our, how we can work on chunks document from markdown file the teaser demo for this.",
+      "zh": "以上示範如何將 Markdown 文件分塊並檢查結果。"
+    }
+  ]
+}

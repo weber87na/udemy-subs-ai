@@ -1,0 +1,463 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945415",
+  "title": "Course Architecture and Tech Stack",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b4361b74a1a3096962767d4e6922631a8cab2d0ace49ac2b2fda3c04bfd81e6c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.32,
+      "en": "Let us look at the full architecture of BizData AI Assistant.",
+      "zh": "來看看 BizData AI Assistant 的完整架構。"
+    },
+    {
+      "start": 7.32,
+      "end": 14.56,
+      "en": "I want to make sure you understand how every component fits together before we start building.",
+      "zh": "在開始建立之前，先確保你了解各元件如何配合。"
+    },
+    {
+      "start": 14.56,
+      "end": 23.44,
+      "en": "The architecture flows from the left to the right, starting with the user and ending with the database.",
+      "zh": "架構由左向右，從使用者一路連到資料庫。"
+    },
+    {
+      "start": 23.44,
+      "end": 28.159,
+      "en": "The user interacts with the Streamlit chat UI.",
+      "zh": "使用者透過 Streamlit 聊天介面操作，"
+    },
+    {
+      "start": 28.159,
+      "end": 31.92,
+      "en": "The web application we build in Section 3.",
+      "zh": "也就是第三章會建立的網頁應用程式。"
+    },
+    {
+      "start": 31.92,
+      "end": 40.04,
+      "en": "Every question that the user types is sent as an HTTP request to the FastAPI backend.",
+      "zh": "使用者輸入的每個問題，都會以 HTTP 請求送到 FastAPI 後端。"
+    },
+    {
+      "start": 40.04,
+      "end": 46.759,
+      "en": "The FastAPI backend is the brain of the system, it receives the question, passes it into the",
+      "zh": "FastAPI 後端是系統的大腦，接收問題，再送到"
+    },
+    {
+      "start": 46.759,
+      "end": 54.68,
+      "en": "question router, orchestrates the tool calls, and returns the final answer.",
+      "zh": "問題路由元件，協調工具呼叫並回傳最終答案。"
+    },
+    {
+      "start": 54.68,
+      "end": 60.119,
+      "en": "It also handles audit logging and conversation history.",
+      "zh": "它也負責稽核紀錄與對話歷程。"
+    },
+    {
+      "start": 60.119,
+      "end": 70.4,
+      "en": "The question router is powered by a language model, it reads the question and decides which tool or tools to use.",
+      "zh": "問題路由元件由語言模型驅動，讀取問題並決定使用哪個或哪些工具。"
+    },
+    {
+      "start": 70.4,
+      "end": 75.839,
+      "en": "These decisions happen in real-time for every question.",
+      "zh": "每個問題都會即時做出這些決策。"
+    },
+    {
+      "start": 75.839,
+      "end": 81.639,
+      "en": "The tool layer is where the actual data retrieval happens.",
+      "zh": "工具層負責實際取得資料。"
+    },
+    {
+      "start": 81.639,
+      "end": 91.16,
+      "en": "Each tool is responsible for one data source, the CRM tool handles SQL Server, the Commerce",
+      "zh": "每個工具各自負責一個來源：CRM 工具處理 SQL Server，Commerce"
+    },
+    {
+      "start": 91.16,
+      "end": 101.63900000000001,
+      "en": "tool handles PostgreSQL, the Support tool handles MongoDB, and the RAG tool handles pgvector.",
+      "zh": "工具處理 PostgreSQL，Support 工具處理 MongoDB，RAG 工具處理 pgvector。"
+    },
+    {
+      "start": 101.63900000000001,
+      "end": 110.319,
+      "en": "The File tool handles CSV and Excel files, the API tool handles the Mock Business API.",
+      "zh": "File 工具處理 CSV、Excel，API 工具處理模擬商務 API。"
+    },
+    {
+      "start": 110.319,
+      "end": 115.68,
+      "en": "Between every tool and every database, there are guardrails.",
+      "zh": "每個工具與資料庫之間，都有防護機制。"
+    },
+    {
+      "start": 115.68,
+      "end": 124.48,
+      "en": "This validates queries before the execution, enforces row limits, blocks write operations,",
+      "zh": "它會在執行前驗證查詢、強制限制資料列數、阻擋寫入操作，"
+    },
+    {
+      "start": 124.48,
+      "end": 127.76,
+      "en": "and masks PII in the output.",
+      "zh": "並遮罩輸出中的個人識別資訊。"
+    },
+    {
+      "start": 127.76,
+      "end": 135.559,
+      "en": "The guardrails are invisible to users but critical for safety.",
+      "zh": "使用者看不到這些防護，但它們對安全非常重要。"
+    },
+    {
+      "start": 135.559,
+      "end": 143.199,
+      "en": "All LLM calls for routing SQL generation, MongoDB query generation, RAG answering, and",
+      "zh": "無論是路由、產生 SQL、產生 MongoDB 查詢、RAG 回答，還是"
+    },
+    {
+      "start": 143.199,
+      "end": 151.88,
+      "en": "the answer synthesis go through the single provider-agnostic LLM gateway.",
+      "zh": "答案整合，所有 LLM 呼叫都經過同一個不綁定供應商的 LLM 閘道。"
+    },
+    {
+      "start": 151.88,
+      "end": 161.24,
+      "en": "This gateway can use Ollama locally or switch to OpenAI or Azure OpenAI with a single environment",
+      "zh": "這個閘道可以在本機使用 Ollama，也能只改一個環境"
+    },
+    {
+      "start": 161.24,
+      "end": 163.279,
+      "en": "variable change.",
+      "zh": "變數就切換成 OpenAI 或 Azure OpenAI。"
+    },
+    {
+      "start": 163.279,
+      "end": 168.88,
+      "en": "The architecture is clean, modular, and easy to extend.",
+      "zh": "架構清楚、模組化，而且容易擴充。"
+    },
+    {
+      "start": 168.88,
+      "end": 174.279,
+      "en": "Each component has clear responsibilities.",
+      "zh": "每個元件都有明確責任。"
+    },
+    {
+      "start": 174.279,
+      "end": 183.88,
+      "en": "Let me walk through the technology stack layer by layer, so you know exactly what tool and",
+      "zh": "我逐層介紹技術堆疊，讓你知道會用到哪些工具與"
+    },
+    {
+      "start": 183.88,
+      "end": 186.88,
+      "en": "framework you will be working with.",
+      "zh": "框架。"
+    },
+    {
+      "start": 186.88,
+      "end": 197.6,
+      "en": "For the UI, we use Streamlit version 1.5x or the latest.",
+      "zh": "介面使用 Streamlit 1.5x 或最新版本。"
+    },
+    {
+      "start": 197.6,
+      "end": 203.679,
+      "en": "Streamlit is a Python framework for building data applications quickly.",
+      "zh": "Streamlit 是用來快速建立資料應用程式的 Python 框架。"
+    },
+    {
+      "start": 203.679,
+      "end": 209.199,
+      "en": "It handles the web server, HTML rendering, and component layout.",
+      "zh": "它負責網頁伺服器、HTML 渲染與元件布局。"
+    },
+    {
+      "start": 209.199,
+      "end": 214.199,
+      "en": "You write pure Python, and Streamlit does the rest.",
+      "zh": "只需要撰寫純 Python，其餘由 Streamlit 處理。"
+    },
+    {
+      "start": 214.199,
+      "end": 221.8,
+      "en": "We build a chat interface with a sidebar, a dark light theme, expandable SQL and",
+      "zh": "我們會建立有側邊欄、深淺主題、可展開 SQL 與"
+    },
+    {
+      "start": 221.8,
+      "end": 226.279,
+      "en": "tool trace panels, and a feedback widget.",
+      "zh": "工具追蹤面板，以及回饋元件的聊天介面。"
+    },
+    {
+      "start": 226.279,
+      "end": 231.52,
+      "en": "For the backend API, we use FastAPI with Uvicorn.",
+      "zh": "後端 API 使用 FastAPI 搭配 Uvicorn。"
+    },
+    {
+      "start": 231.52,
+      "end": 236.72,
+      "en": "FastAPI is a modern, high-performance Python web framework.",
+      "zh": "FastAPI 是現代化、高效能的 Python 網頁框架。"
+    },
+    {
+      "start": 236.72,
+      "end": 248.47899999999998,
+      "en": "It gives us automatic API documentation with Swagger UI, full type validation with Pydantic,",
+      "zh": "它提供 Swagger UI 自動 API 文件、透過 Pydantic 完成型別驗證，"
+    },
+    {
+      "start": 248.47899999999998,
+      "end": 251,
+      "en": "and async request handling.",
+      "zh": "以及非同步請求處理。"
+    },
+    {
+      "start": 251,
+      "end": 262.44,
+      "en": "If you go to localhost:8000/docs while the backend is running, you can test every",
+      "zh": "後端執行時，開啟 localhost:8000/docs，就能互動式測試每個"
+    },
+    {
+      "start": 262.44,
+      "end": 264.88,
+      "en": "endpoint interactively.",
+      "zh": "端點。"
+    },
+    {
+      "start": 264.88,
+      "end": 276.239,
+      "en": "For the LLM, the default is Ollama with llama3.2, Ollama runs the language model completely locally on your machine.",
+      "zh": "LLM 預設使用 Ollama 搭配 llama3.2，完全在自己的電腦上執行語言模型。"
+    },
+    {
+      "start": 276.239,
+      "end": 280.279,
+      "en": "No API key, no internet connection, no cost.",
+      "zh": "不需要 API 金鑰、網路連線，也沒有費用。"
+    },
+    {
+      "start": 280.279,
+      "end": 287.799,
+      "en": "We also use Ollama for the embedding with a nomic-embed-text model.",
+      "zh": "嵌入也使用 Ollama，搭配 nomic-embed-text 模型。"
+    },
+    {
+      "start": 287.799,
+      "end": 295.64,
+      "en": "If you have a good internet connection and want better model quality, you can optionally",
+      "zh": "如果網路連線良好，又希望提高模型品質，也可以選擇"
+    },
+    {
+      "start": 295.64,
+      "end": 304.359,
+      "en": "switch to any OpenAI-compatible API by changing the two environment variables.",
+      "zh": "修改兩個環境變數，切換成相容 OpenAI 的 API。"
+    },
+    {
+      "start": 304.359,
+      "end": 316.92,
+      "en": "For Database, SQL Server 2022 runs in a Docker container on port 11433, PostgreSQL 16",
+      "zh": "資料庫方面，SQL Server 2022 在 Docker 容器中執行，使用連接埠 11433；PostgreSQL 16"
+    },
+    {
+      "start": 316.92,
+      "end": 333.799,
+      "en": "with the pgvector extension runs on port 15432, MongoDB 7 runs on port 17017.",
+      "zh": "搭配 pgvector 擴充，使用 15432；MongoDB 7 使用 17017。"
+    },
+    {
+      "start": 333.799,
+      "end": 338.519,
+      "en": "All three started with a single docker-compose command.",
+      "zh": "只要一個 docker-compose 指令，就能啟動這三個服務。"
+    },
+    {
+      "start": 338.519,
+      "end": 344,
+      "en": "You do not install any of these directly on your machine.",
+      "zh": "不需要把這些資料庫直接安裝在主機上。"
+    },
+    {
+      "start": 344,
+      "end": 351.76,
+      "en": "For SQL Validation, we use sqlglot, a Python parser that lets us validate",
+      "zh": "SQL 驗證使用 sqlglot，這個 Python 解析器可以在"
+    },
+    {
+      "start": 351.76,
+      "end": 357,
+      "en": "generated SQL before it ever reaches the database.",
+      "zh": "產生的 SQL 送進資料庫之前先驗證。"
+    },
+    {
+      "start": 357,
+      "end": 369,
+      "en": "It can also rewrite queries, enforce limit clauses, and detect dangerous statements like delete or drop.",
+      "zh": "它也能改寫查詢、強制加入限制子句，並偵測 DELETE、DROP 等危險敘述。"
+    },
+    {
+      "start": 369,
+      "end": 379.16,
+      "en": "This slide shows all the services that run during the course and the ports they use.",
+      "zh": "這張投影片列出課程執行的所有服務，以及各自使用的連接埠。"
+    },
+    {
+      "start": 379.16,
+      "end": 382.76,
+      "en": "Let me explain a few important decisions here.",
+      "zh": "我解釋幾項重要決策。"
+    },
+    {
+      "start": 382.76,
+      "end": 389.559,
+      "en": "First, you will notice that we use a non-standard port for all database services.",
+      "zh": "首先，你會注意到所有資料庫服務都使用非標準連接埠。"
+    },
+    {
+      "start": 389.559,
+      "end": 398.72,
+      "en": "SQL Server runs on 11433 instead of the default 1433.",
+      "zh": "SQL Server 用 11433，而不是預設的 1433。"
+    },
+    {
+      "start": 398.72,
+      "end": 411.04,
+      "en": "PostgreSQL runs on 15432 instead of 5432.",
+      "zh": "PostgreSQL 用 15432，而不是 5432。"
+    },
+    {
+      "start": 411.04,
+      "end": 421.92,
+      "en": "MongoDB runs on 17017 instead of 27017.",
+      "zh": "MongoDB 用 17017，而不是 27017。"
+    },
+    {
+      "start": 421.92,
+      "end": 433.239,
+      "en": "We do this intentionally to avoid conflict with any database or app you may have already installed natively on your machine.",
+      "zh": "這是刻意設計，避免和主機上原本安裝的資料庫或應用程式衝突。"
+    },
+    {
+      "start": 433.239,
+      "end": 445.64,
+      "en": "If you already have a local PostgreSQL running on 5432, our docker container also runs on",
+      "zh": "如果本機 PostgreSQL 已經在 5432 執行，這裡的 Docker 容器則使用"
+    },
+    {
+      "start": 445.64,
+      "end": 453.92,
+      "en": "15432, will not interfere with it.",
+      "zh": "15432，彼此不會干擾。"
+    },
+    {
+      "start": 453.92,
+      "end": 460.15999999999997,
+      "en": "The Mock Business API runs on port 8001.",
+      "zh": "模擬商務 API 使用連接埠 8001。"
+    },
+    {
+      "start": 460.15999999999997,
+      "end": 465.6,
+      "en": "This is a small FastAPI service we built in this course.",
+      "zh": "這是本課建立的小型 FastAPI 服務。"
+    },
+    {
+      "start": 465.6,
+      "end": 475.64,
+      "en": "It is a simulator for four external business endpoints, shipment tracking, payment gateway status, customer risk score, and real-time inventory.",
+      "zh": "它模擬四種外部商務端點：出貨追蹤、付款閘道狀態、客戶風險分數與即時庫存。"
+    },
+    {
+      "start": 475.64,
+      "end": 482.559,
+      "en": "It is read from a local JSON file, so it works completely offline.",
+      "zh": "資料從本機 JSON 檔案讀取，所以完全離線也能運作。"
+    },
+    {
+      "start": 482.64,
+      "end": 487.119,
+      "en": "Ollama runs on port 11434.",
+      "zh": "Ollama 使用連接埠 11434。"
+    },
+    {
+      "start": 487.119,
+      "end": 489.279,
+      "en": "This is a default Ollama port.",
+      "zh": "這是 Ollama 的預設連接埠。"
+    },
+    {
+      "start": 489.279,
+      "end": 497.679,
+      "en": "It serves both chat language models and embedded models.",
+      "zh": "它同時提供聊天語言模型與嵌入模型。"
+    },
+    {
+      "start": 497.679,
+      "end": 504.44,
+      "en": "Both models are downloaded locally when you run ollama pull.",
+      "zh": "執行 ollama pull 時，會將這兩個模型下載到本機。"
+    },
+    {
+      "start": 504.44,
+      "end": 516.4,
+      "en": "The FastAPI backend runs on port 8000, and the Streamlit UI runs on port 8501.",
+      "zh": "FastAPI 後端使用 8000，Streamlit 介面使用 8501。"
+    },
+    {
+      "start": 516.4,
+      "end": 520.2,
+      "en": "These are the standard ports for each framework.",
+      "zh": "這些是各框架的標準連接埠。"
+    },
+    {
+      "start": 520.2,
+      "end": 528.96,
+      "en": "For databases, Docker Compose handles the startup sequence and health checks, it waits for the",
+      "zh": "資料庫則由 Docker Compose 處理啟動順序與健康檢查，等到"
+    },
+    {
+      "start": 528.96,
+      "end": 535.119,
+      "en": "SQL Server to be fully ready before marking it healthy.",
+      "zh": "SQL Server 完全就緒，才將它標示為健康。"
+    },
+    {
+      "start": 535.119,
+      "end": 545.039,
+      "en": "SQL Server takes about 30 seconds to start up completely, the PostgreSQL container uses the",
+      "zh": "SQL Server 完整啟動大約需要 30 秒。PostgreSQL 容器使用"
+    },
+    {
+      "start": 545.039,
+      "end": 552.96,
+      "en": "pgvector image, which comes with the pgvector extension pre-installed.",
+      "zh": "pgvector 映像，已預先安裝 pgvector 擴充。"
+    },
+    {
+      "start": 552.96,
+      "end": 559.359,
+      "en": "Okay, this is our runtime using this bootcamp.",
+      "zh": "以上就是這門實作課程的執行環境。"
+    }
+  ]
+}

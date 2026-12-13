@@ -1,0 +1,97 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945527",
+  "title": "Validating the Restored Dataset",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6619dea6dbdb939b65c3ff7e91484d5812866ff05d39079aac689278e47ace78",
+  "cues": [
+    {
+      "start": 0,
+      "end": 13.079,
+      "en": "Before we start building the AI assistant, let us run a quick validation to confirm everything is in place.",
+      "zh": "建立 AI 助理前，先做一次快速驗證，確認所有東西已就緒。"
+    },
+    {
+      "start": 13.079,
+      "end": 24.36,
+      "en": "I have prepared a script, we can see here, we have checked the file, this check_pgvector.py",
+      "zh": "我準備了一個腳本，這裡可以看到 check_pgvector.py。"
+    },
+    {
+      "start": 24.36,
+      "end": 33.36,
+      "en": "and then this script to check all four data sources at once, this will check our database",
+      "zh": "這個腳本用來一起檢查四種資料來源，包含資料庫、"
+    },
+    {
+      "start": 33.36,
+      "end": 39.04,
+      "en": "and configuration and check this pgvector.",
+      "zh": "設定與 pgvector。"
+    },
+    {
+      "start": 39.04,
+      "end": 49.08,
+      "en": "And then to run here we can activate the backend, so for instance we already have this backend",
+      "zh": "執行前先啟用後端環境，例如這裡已經有 backend，"
+    },
+    {
+      "start": 49.08,
+      "end": 62.84,
+      "en": "and we can run on the open integrated terminal, so we have this and then we can activate the Python environment,",
+      "zh": "開啟整合式終端機，再啟用 Python 環境。"
+    },
+    {
+      "start": 62.84,
+      "end": 69.959,
+      "en": "so we have this activated, so we are running based on this backend environment.",
+      "zh": "環境已啟用，因此會在後端環境中執行。"
+    },
+    {
+      "start": 69.959,
+      "end": 83.919,
+      "en": "Now we can go back to the scripts_app, we can check dir and cd scripts_app, so we can see",
+      "zh": "接著回到 scripts_app，先用 dir 查看，再 cd scripts_app。"
+    },
+    {
+      "start": 83.919,
+      "end": 98.8,
+      "en": "here we have a dir and we have a check_pgvector, we can run python pg check here, check_pgvector.py",
+      "zh": "這裡能看到 check_pgvector，可以執行 python check_pgvector.py。"
+    },
+    {
+      "start": 98.8,
+      "end": 111.44,
+      "en": "and we can run this, this will be checked for our data, like this bizdata_commerce, this data pgvector registered",
+      "zh": "執行後，就會檢查資料，例如 bizdata_commerce，以及 pgvector 是否已註冊。"
+    },
+    {
+      "start": 111.44,
+      "end": 119,
+      "en": "and this is our schema and this is for data, actually this program read the environment",
+      "zh": "這裡顯示結構描述與資料資訊。這個程式實際上會讀取"
+    },
+    {
+      "start": 119,
+      "end": 132.417,
+      "en": "from the backend and make sure our dataset is already done, so we can next section we can perform",
+      "zh": "後端環境設定，確認資料集已經準備好。這樣下一章就能開始"
+    },
+    {
+      "start": 132.417,
+      "end": 136.981,
+      "en": "the LLM program in this bootcamp.",
+      "zh": "實作 LLM 程式。"
+    },
+    {
+      "start": 137.119,
+      "end": 145.88,
+      "en": "Okay, this is the end of our section to validate the restoring dataset.",
+      "zh": "好，這一節還原資料集的驗證就到這裡。"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945475",
+  "title": "Understanding the Student Docker Compose Package",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "75d9f31428d0e5d2e657095c1aaf63753b6b3b0a9350f98a18737726865c7f28",
+  "cues": [
+    {
+      "start": 0,
+      "end": 14.64,
+      "en": "After we prepare our required tool, now we can start in our infrastructure on this bootcamp.",
+      "zh": "必要工具準備好後，就能開始建立本次實作的基礎設施。"
+    },
+    {
+      "start": 14.64,
+      "end": 23.559,
+      "en": "Actually we already have here, oh yeah I remember, this we need also for Visual Studio Code,",
+      "zh": "其實這裡已經有了。對，我想起來了，也需要 Visual Studio Code，"
+    },
+    {
+      "start": 23.559,
+      "end": 35.4,
+      "en": "and make sure we already set up for Python add-on here, then also for Azure AD bug, and",
+      "zh": "並確認已安裝 Python 擴充套件，還有這裡提到的偵錯套件，"
+    },
+    {
+      "start": 35.4,
+      "end": 46.36,
+      "en": "here the Python from Microsoft, and the debugger also, then we need the docker, or container",
+      "zh": "例如 Microsoft 的 Python 與 Python Debugger。也需要 Docker 或容器"
+    },
+    {
+      "start": 46.36,
+      "end": 55.799,
+      "en": "here, this docker from the Microsoft.com, okay, this is here, and then this is our infrastructure",
+      "zh": "擴充套件，這裡是 Microsoft 提供的套件。接著是本次實作的基礎設施，"
+    },
+    {
+      "start": 55.799,
+      "end": 73.239,
+      "en": "from our bootcamp, you can see here we have this docker-compose, and we use three databases,",
+      "zh": "可以看到 docker-compose，使用三種資料庫，"
+    },
+    {
+      "start": 73.239,
+      "end": 86.76,
+      "en": "here we have a database, a SQL server, PostgreSQL, and MongoDB, we also prepare for network here,",
+      "zh": "SQL Server、PostgreSQL 與 MongoDB，另外也準備了網路。"
+    },
+    {
+      "start": 86.76,
+      "end": 98.959,
+      "en": "then we also need to prepare for volume on this SQL, PostgreSQL, MongoDB, and mock API",
+      "zh": "再設定 SQL Server、PostgreSQL、MongoDB 的 volume，以及 mock API"
+    },
+    {
+      "start": 98.959,
+      "end": 111.47999999999999,
+      "en": "config, and here we have image for the SQL server, we use SQL server 2022, and this using",
+      "zh": "設定。這裡是 SQL Server 映像檔，使用 SQL Server 2022"
+    },
+    {
+      "start": 111.47999999999999,
+      "end": 126.879,
+      "en": "the developer edition, so we set up this data, and this for restore, then this for PostgreSQL,",
+      "zh": "Developer 版本。這些是資料與還原目錄的設定。PostgreSQL"
+    },
+    {
+      "start": 126.879,
+      "end": 136.839,
+      "en": "we using the PostgreSQL 16, and we also need the Mongo, and then we using the Mongo 7 version,",
+      "zh": "使用第 16 版，MongoDB 則是第 7 版。"
+    },
+    {
+      "start": 136.839,
+      "end": 147.75900000000001,
+      "en": "and this our configuration, and this environment for our infrastructure, here for student,",
+      "zh": "這些就是基礎設施設定，以及提供給學員的環境檔。"
+    },
+    {
+      "start": 147.75900000000001,
+      "end": 156.24,
+      "en": "and maybe you can rename, like remove the student, or you can copy here, and then you",
+      "zh": "你可以重新命名，例如移除 student，或先複製一份，"
+    },
+    {
+      "start": 156.24,
+      "end": 170.47899999999998,
+      "en": "can rename to remove extension, just .env, this will be read by docker-compose, okay,",
+      "zh": "再將副檔名去除，只保留 .env，Docker Compose 就會讀取。"
+    },
+    {
+      "start": 170.47899999999998,
+      "end": 176.47899999999998,
+      "en": "so that's our docker-compose that will be run on this bootcamp.",
+      "zh": "這就是本次實作會使用的 Docker Compose 設定。"
+    }
+  ]
+}

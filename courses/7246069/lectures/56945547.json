@@ -1,0 +1,145 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945547",
+  "title": "Summarizing SQL Results with an LLM",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c418106f355ad6465d2a029e14012779c347893aa72b1adad3ffe4cac02f8cd3",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.199,
+      "en": "After the query runs, we have rows of raw data, we send those rows to the LLM with the",
+      "zh": "查詢完成後，會得到原始資料列，再搭配"
+    },
+    {
+      "start": 10.199,
+      "end": 18,
+      "en": "synthesis prompt to get a professional business answer, the user see the answer, not the",
+      "zh": "答案整合提示詞送給模型，取得專業商務答案。使用者看到的是答案，而不是"
+    },
+    {
+      "start": 18,
+      "end": 27.36,
+      "en": "raw data, so you can see here when we use the prompt on this, then we have a synthesis",
+      "zh": "原始資料。這裡使用這個提示詞，可以找到 synthesis"
+    },
+    {
+      "start": 27.36,
+      "end": 37.759,
+      "en": "prompt, this is our original prompt, you are BizData AI Assistant, enterprise data analyst,",
+      "zh": "prompt。原始提示詞先指定：「你是 BizData AI Assistant，是企業資料分析師。」"
+    },
+    {
+      "start": 37.759,
+      "end": 46.639,
+      "en": "and this is our rules, then we put the question, the data result and answer, this is our synthesis prompt.",
+      "zh": "再列出規則，放入問題、查詢結果和回答要求，組成答案整合提示詞。"
+    },
+    {
+      "start": 46.639,
+      "end": 55.919,
+      "en": "Then how to generate this, we use an app, and then we have a service, and then we have",
+      "zh": "那要如何產生答案？在 apps 下的 services，"
+    },
+    {
+      "start": 55.919,
+      "end": 68.08,
+      "en": "an answer synthesis here, so from this we have a synthesis prompt, and then from the",
+      "zh": "可以看到 answer synthesis 模組。這裡有答案整合提示詞，"
+    },
+    {
+      "start": 68.08,
+      "end": 82.48,
+      "en": "result we have here, so from this we run a loop on the result, we get the source, and",
+      "zh": "以及取得的結果。程式會逐一遍歷結果，取得來源，"
+    },
+    {
+      "start": 82.48,
+      "end": 92.44,
+      "en": "then is it instance, then we preview this, and then we check the answer on the output,",
+      "zh": "檢查物件型別、建立預覽，再檢查輸出中的答案，"
+    },
+    {
+      "start": 92.44,
+      "end": 105.559,
+      "en": "and then we append on the output right here, then we can return as a string on this, for",
+      "zh": "將內容加到輸出中，最後回傳字串。示範可以使用"
+    },
+    {
+      "start": 105.559,
+      "end": 117.959,
+      "en": "demo we can using this file, I already prepared this, the test SQL summarization, and then",
+      "zh": "這個已準備好的 SQL summarization 測試檔。"
+    },
+    {
+      "start": 117.959,
+      "end": 125.8,
+      "en": "we have this, we start getting the environment, like get the setting, this for testing only,",
+      "zh": "先取得環境與設定，這裡是為測試準備，"
+    },
+    {
+      "start": 125.8,
+      "end": 133.96,
+      "en": "and then our LLM gateway, this sample result, and then this is a synthesis prompt here,",
+      "zh": "接著建立 LLM 閘道、範例結果與答案整合提示詞。"
+    },
+    {
+      "start": 133.96,
+      "end": 141.96,
+      "en": "and then we can set like one question, like which CRM customer are classified as churn-risk",
+      "zh": "再設定一個問題，例如「哪些 CRM 客戶被歸類為有流失風險？」"
+    },
+    {
+      "start": 142.36,
+      "end": 153.96,
+      "en": "here, then result we join from this, okay, then we can run a synthesis prompt here, and",
+      "zh": "將這些結果組合起來，執行答案整合流程，"
+    },
+    {
+      "start": 153.96,
+      "end": 166.119,
+      "en": "then send to the LLM, after this we can LLM generate, we send this prompt to the LLM generate,",
+      "zh": "再將提示詞交給 LLM generate，"
+    },
+    {
+      "start": 166.119,
+      "end": 176.91899999999998,
+      "en": "and then we have the answer, and then print on this terminal, okay, we can test on our",
+      "zh": "取得答案並顯示在終端機。可以在"
+    },
+    {
+      "start": 176.91899999999998,
+      "end": 185.72,
+      "en": "programs here, sorry, I already copied this, then we can test Python, test section 5, test",
+      "zh": "這裡測試，我已複製好指令，透過 Python 執行第五章的"
+    },
+    {
+      "start": 185.72,
+      "end": 196.679,
+      "en": "SQL summarization, then we can run this, and then load the LLM provider, and this answer",
+      "zh": "SQL summarization 測試。執行後載入模型提供者，並依照"
+    },
+    {
+      "start": 196.679,
+      "end": 204.44,
+      "en": "from our template, based on here, we have the output this, and then this customer has been",
+      "zh": "範本與這裡的資料產生答案。輸出會列出辨識到的"
+    },
+    {
+      "start": 204.44,
+      "end": 211.16,
+      "en": "identified like this, blah, blah, blah, then the summarization working correctly, so you can see",
+      "zh": "客戶，以及相關說明，代表摘要流程運作正常。"
+    },
+    {
+      "start": 211.16,
+      "end": 221.559,
+      "en": "is how to this program running, and we perform summarization with the LLM provider.",
+      "zh": "以上就是程式運作的方式，以及如何使用模型提供者產生摘要。"
+    }
+  ]
+}

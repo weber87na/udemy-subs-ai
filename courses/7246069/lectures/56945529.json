@@ -1,0 +1,235 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945529",
+  "title": "How Text-to-SQL Works",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "68cbf9eb1a67183df1d682d2ffb052515912ce864874120a78cf231c01d8b282",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.8,
+      "en": "Welcome back, in this lecture, I explain how text-to-SQL works from start to finish.",
+      "zh": "歡迎回來，這堂課會從頭到尾說明 Text-to-SQL 的運作方式。"
+    },
+    {
+      "start": 8.8,
+      "end": 18.2,
+      "en": "This is the most important technique in this course because it powers two of our 5",
+      "zh": "這是本課最重要的技術，因為它支援五種"
+    },
+    {
+      "start": 18.2,
+      "end": 25.52,
+      "en": "data sources, SQL Server for CRM and PostgreSQL for Commerce data.",
+      "zh": "資料來源中的兩種：CRM 的 SQL Server，以及商務交易資料的 PostgreSQL。"
+    },
+    {
+      "start": 25.52,
+      "end": 33.72,
+      "en": "Text-to-SQL is the process of taking plain English question, generate a valid SQL query",
+      "zh": "Text-to-SQL 的流程，是接收一般英文問題，透過語言模型產生有效的 SQL 查詢，"
+    },
+    {
+      "start": 33.72,
+      "end": 45.72,
+      "en": "using language model, validating that query for safety, executing it against the database,",
+      "zh": "驗證查詢安全性，再對資料庫執行，"
+    },
+    {
+      "start": 45.72,
+      "end": 48.72,
+      "en": "and returning the clear business answer.",
+      "zh": "最後回傳清楚的商務答案。"
+    },
+    {
+      "start": 48.72,
+      "end": 55.279,
+      "en": "There are 6 steps in the pipeline, let me walk through each one.",
+      "zh": "這條管線有六個步驟，我逐一說明。"
+    },
+    {
+      "start": 55.279,
+      "end": 59.04,
+      "en": "Let me explain each step in detail.",
+      "zh": "接下來詳細介紹每一步。"
+    },
+    {
+      "start": 59.04,
+      "end": 69.959,
+      "en": "Step 1 is Schema Retrieval, before the LLM can generate a SQL, it needs to know what table and column exist in the database.",
+      "zh": "第一步是取得結構描述。大型語言模型產生 SQL 前，需要知道資料庫有哪些資料表和欄位。"
+    },
+    {
+      "start": 69.959,
+      "end": 78.76,
+      "en": "We query the information schema to get full table and column list, then format is readable text.",
+      "zh": "我們查詢 INFORMATION_SCHEMA，取得完整的資料表與欄位清單，再整理成可讀文字。"
+    },
+    {
+      "start": 79.36,
+      "end": 86.44,
+      "en": "Without this step, the LLM would have to guess the schema, which can lead to the error.",
+      "zh": "少了這一步，模型只能猜測結構，可能因此出錯。"
+    },
+    {
+      "start": 86.44,
+      "end": 94.59899999999999,
+      "en": "Step 2 is Prompt Building, we insert a schema and the user question in prompt template,",
+      "zh": "第二步是建立提示詞。將結構描述和使用者問題放進提示詞範本，"
+    },
+    {
+      "start": 94.59899999999999,
+      "end": 111.279,
+      "en": "the template tells the LLM its role, what rules to follow and what the output, and we",
+      "zh": "範本會告訴模型扮演什麼角色、遵循哪些規則，以及應該輸出什麼。"
+    },
+    {
+      "start": 111.279,
+      "end": 114.559,
+      "en": "will design this prompt in the next lecture.",
+      "zh": "下一堂課會設計這個提示詞。"
+    },
+    {
+      "start": 114.559,
+      "end": 123.959,
+      "en": "Step 3 is SQL Generation, we send a complete template to the language model, the LLM reads",
+      "zh": "第三步是產生 SQL。將完整範本傳給語言模型，模型讀取"
+    },
+    {
+      "start": 124.04,
+      "end": 131.399,
+      "en": "the schema, understand the question, and write the SQL SELECT statement that the answer is.",
+      "zh": "結構描述、理解問題，再撰寫能回答問題的 SQL SELECT 敘述。"
+    },
+    {
+      "start": 131.399,
+      "end": 140.6,
+      "en": "Step 4 is SQL Validation, this is a safety layer, we parse the generated SQL using sqlglot,",
+      "zh": "第四步是驗證 SQL。這是安全層，我們使用 Python SQL 解析器 sqlglot，"
+    },
+    {
+      "start": 140.6,
+      "end": 151.24,
+      "en": "a Python SQL Parser, if not a SELECT statement, we block it, if missing limit or top clause,",
+      "zh": "解析產生的 SQL。不是 SELECT 就阻擋；如果缺少 LIMIT 或 TOP 子句，"
+    },
+    {
+      "start": 151.24,
+      "end": 159.24,
+      "en": "we inject one, and any insert, update, delete, or drop is rejected immediately.",
+      "zh": "就補上一個。任何 INSERT、UPDATE、DELETE 或 DROP 都立刻拒絕。"
+    },
+    {
+      "start": 159.24,
+      "end": 169.559,
+      "en": "Step 5 is Execution, we run a validating SELECT query against SQL Server using a read-only",
+      "zh": "第五步是執行。透過唯讀的資料庫連線，對 SQL Server 執行通過驗證的"
+    },
+    {
+      "start": 169.559,
+      "end": 180.759,
+      "en": "database connection, the connection user has SELECT permission only, no write access.",
+      "zh": "SELECT 查詢。連線使用者只有 SELECT 權限，沒有寫入權限。"
+    },
+    {
+      "start": 180.759,
+      "end": 189.16,
+      "en": "Step 6 is Summarization, the raw SQL query result is a row of data, we send those rows",
+      "zh": "第六步是摘要。原始 SQL 結果是資料列，我們將這些資料列"
+    },
+    {
+      "start": 189.16,
+      "end": 196.52,
+      "en": "back to the LLM with the synthesis prompt, and get a clear, professional business answer,",
+      "zh": "搭配答案整合提示詞送回模型，取得清楚、專業的商務答案。"
+    },
+    {
+      "start": 196.52,
+      "end": 205.399,
+      "en": "and the user sees the answer, not a raw SQL result.",
+      "zh": "使用者看到的是答案，不是原始 SQL 結果。"
+    },
+    {
+      "start": 205.399,
+      "end": 213.47899999999998,
+      "en": "Let me walk through the complete example, the user type like which CRM customers are classified",
+      "zh": "來看完整範例。使用者輸入：「哪些 CRM 客戶被歸類為"
+    },
+    {
+      "start": 213.47899999999998,
+      "end": 223,
+      "en": "as churn-risk. Step 1, we write the schema for CRM customers and CRM customer segments,",
+      "zh": "有流失風險？」第一步，取得 CRM 客戶與客群資料表的結構描述，"
+    },
+    {
+      "start": 223.639,
+      "end": 231.16,
+      "en": "these tables are needed to answer this question, the schema tells the LLM customer ID,",
+      "zh": "因為回答這個問題需要這兩張表。結構描述告訴模型，客戶資料表中有 customer_id、"
+    },
+    {
+      "start": 231.16,
+      "end": 240.039,
+      "en": "customer name, segment ID, and columns in column in customer tables, and customer ID,",
+      "zh": "customer_name、segment_id 等欄位，而客群資料表中有 customer_id、"
+    },
+    {
+      "start": 240.039,
+      "end": 249.08,
+      "en": "segment name, risk level, and customer segments. Step 2, we build the prompt with the schema",
+      "zh": "segment_name、risk_level。第二步，將結構描述"
+    },
+    {
+      "start": 249.08,
+      "end": 259,
+      "en": "and the question, and step 3, the LLM generates a JOIN query, it knows to join the two tables",
+      "zh": "與問題組成提示詞；第三步，模型產生 JOIN 查詢，知道要透過"
+    },
+    {
+      "start": 259,
+      "end": 268.679,
+      "en": "on segment ID, and the filter by risk level equal to high, it also at the top 200 because",
+      "zh": "segment_id 聯結兩張表，並篩選 risk_level 等於 high，也加入 TOP 200，因為"
+    },
+    {
+      "start": 268.679,
+      "end": 276.279,
+      "en": "the prompt template instructs it to. Step 4, sqlglot parses the SQL,",
+      "zh": "提示詞範本要求這樣做。第四步，由 sqlglot 解析 SQL，"
+    },
+    {
+      "start": 276.279,
+      "end": 283.399,
+      "en": "it confirms the SELECT statement, it has a top and it has no write operation,",
+      "zh": "確認它是 SELECT、有 TOP，而且沒有寫入操作。"
+    },
+    {
+      "start": 284.119,
+      "end": 290.359,
+      "en": "all check passed, the query is safe. Step 5, we run it against the SQL server,",
+      "zh": "全部檢查通過，查詢是安全的。第五步，對 SQL Server 執行，"
+    },
+    {
+      "start": 291,
+      "end": 297.959,
+      "en": "the result is a list of rows. Step 6, we send rows to the LLM with the synthesis prompt,",
+      "zh": "取得資料列清單。第六步，將資料列和答案整合提示詞送給模型，"
+    },
+    {
+      "start": 298.6,
+      "end": 305.239,
+      "en": "and the LLM writes based on the CRM data, 8 customers are classified as churn-risk,",
+      "zh": "模型就寫出：「根據 CRM 資料，有八位客戶被歸類為有流失風險。」"
+    },
+    {
+      "start": 305.239,
+      "end": 313.72,
+      "en": "this is a complete pipeline, now let us design the prompt that makes step 2 and 3 work well.",
+      "zh": "這就是完整管線。接下來設計提示詞，讓第二、三步能順利運作。"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945537",
+  "title": "Generating SQL from Natural Language",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cfbb21feeb5266ac479a77674ed53cfdf66d647fc3bfe4a096a7a28d8baaf1e5",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.96,
+      "en": "now we put the schema into the prompts and ask the LLM to generate a SQL",
+      "zh": "現在把結構描述放進提示詞，請大型語言模型產生 SQL。"
+    },
+    {
+      "start": 8.96,
+      "end": 16.6,
+      "en": "this is a core of text to SQL let me so let me show you the prompt template and how",
+      "zh": "這就是 Text-to-SQL 的核心。我示範提示詞範本，以及"
+    },
+    {
+      "start": 16.6,
+      "end": 25.2,
+      "en": "it is used in our CRM SQL server tool so you can see here you can explore apps",
+      "zh": "CRM SQL Server 工具如何使用它。可以開啟 apps，"
+    },
+    {
+      "start": 25.2,
+      "end": 35.759,
+      "en": "and then we have prompts and then we can see here the our file SQL server text to",
+      "zh": "進入 prompts，找到 SQL Server Text-to-SQL"
+    },
+    {
+      "start": 35.759,
+      "end": 45,
+      "en": "prompt here so this our prompt so you can see here you are SQL expert for because",
+      "zh": "提示詞檔案。這裡就是提示詞，先指定模型是"
+    },
+    {
+      "start": 45,
+      "end": 51.08,
+      "en": "of SQL server and database and this is our information key here we have",
+      "zh": "SQL Server 資料庫的 SQL 專家，再提供重要資訊。"
+    },
+    {
+      "start": 51.08,
+      "end": 62.959,
+      "en": "customer information this data you can specify the pattern here if you you",
+      "zh": "這裡包含客戶資料，可以指定所需的模式；如果"
+    },
+    {
+      "start": 62.959,
+      "end": 70.12,
+      "en": "want to more specifics then we also can keep the sample like a churn or is",
+      "zh": "希望更具體，也可以保留例子，例如流失風險"
+    },
+    {
+      "start": 70.12,
+      "end": 77.16,
+      "en": "customer based on this and this a sample and this a sample of VIP customer or",
+      "zh": "客戶，以及 VIP 客戶或"
+    },
+    {
+      "start": 77.16,
+      "end": 84.919,
+      "en": "high value customer here then we have this output database database and schema and",
+      "zh": "高價值客戶。接著有輸出要求、資料庫與結構描述，"
+    },
+    {
+      "start": 84.919,
+      "end": 92.75999999999999,
+      "en": "the schema and business question on this this our template so from this just put",
+      "zh": "還有商務問題，組成這個範本。將它"
+    },
+    {
+      "start": 92.75999999999999,
+      "end": 105.319,
+      "en": "to the LLM then to generate this we can use the tool here we have to like a",
+      "zh": "送給模型即可產生 SQL。我們使用這裡的工具，"
+    },
+    {
+      "start": 105.47999999999999,
+      "end": 118.63900000000001,
+      "en": "CRM SQL Server tool so we",
+      "zh": "也就是 CRM SQL Server 工具。"
+    },
+    {
+      "start": 118.63900000000001,
+      "end": 127,
+      "en": "can see here we have a run and this question then we call a prompt template",
+      "zh": "這裡有 run 和 question，會呼叫提示詞範本，"
+    },
+    {
+      "start": 127,
+      "end": 132.399,
+      "en": "and then we can set here parameter database schema question and max rows",
+      "zh": "並設定 database、schema、question、max_rows 等參數。"
+    },
+    {
+      "start": 132.399,
+      "end": 143.559,
+      "en": "so from this schema we have we have parameter then we generate from the",
+      "zh": "取得結構描述並填入參數後，就能產生"
+    },
+    {
+      "start": 143.559,
+      "end": 150.399,
+      "en": "final prompts and then will be sent to LLM generate so this will be sent to the",
+      "zh": "最終提示詞，透過 LLM generate 送往"
+    },
+    {
+      "start": 150.399,
+      "end": 166.75900000000001,
+      "en": "our LLM server okay so yeah for test you can see our I prepared the test you",
+      "zh": "模型伺服器。測試方面，我也準備了程式，"
+    },
+    {
+      "start": 166.75900000000001,
+      "end": 177.399,
+      "en": "can see the test here then we have on section 5 then we have a file like a",
+      "zh": "在第五章的測試目錄中，有一個"
+    },
+    {
+      "start": 177.399,
+      "end": 189.399,
+      "en": "test SQL summarization so we have this then we have a sample result okay",
+      "zh": "SQL summarization 測試檔案，內含結果範例。"
+    },
+    {
+      "start": 189.399,
+      "end": 197.88,
+      "en": "this a sample result then synthesis these prompts our here and then",
+      "zh": "這裡是範例結果，以及答案整合提示詞，"
+    },
+    {
+      "start": 197.88,
+      "end": 208.399,
+      "en": "question and the results okay from this we get starting and we set the LLM",
+      "zh": "還有 question 與 results。從這裡開始，先設定 LLM"
+    },
+    {
+      "start": 208.399,
+      "end": 217.6,
+      "en": "gateway by default we using the local Ollama so make sure this already setting",
+      "zh": "閘道，預設使用本機 Ollama，所以要先確認"
+    },
+    {
+      "start": 217.6,
+      "end": 227.52,
+      "en": "from our Ollama and this our model okay then okay we can see here we have a set",
+      "zh": "Ollama 設定和模型都已準備好。接著設定"
+    },
+    {
+      "start": 227.52,
+      "end": 233.639,
+      "en": "and then we have a question which CRM customer are classified as a",
+      "zh": "問題：「哪些 CRM 客戶被歸類為"
+    },
+    {
+      "start": 233.639,
+      "end": 242.279,
+      "en": "churn and then this result based on here we are joined the sample then we",
+      "zh": "有流失風險？」這裡的結果是聯結後的範例，"
+    },
+    {
+      "start": 242.279,
+      "end": 251.24,
+      "en": "can synthesis form here and sending to LLM and we have a answer from the LLM",
+      "zh": "可以透過答案整合提示詞送給模型，取得回答。"
+    },
+    {
+      "start": 251.24,
+      "end": 262.359,
+      "en": "here okay we can test using terminal here make sure we already activate",
+      "zh": "在終端機測試之前，確定環境已啟用。"
+    },
+    {
+      "start": 262.359,
+      "end": 271.799,
+      "en": "then on the back end we can run Python section 5 test_sql_summarization.py so",
+      "zh": "接著在 backend 使用 Python 執行第五章的 test_sql_summarization.py。"
+    },
+    {
+      "start": 271.799,
+      "end": 283.76,
+      "en": "which send our LLM Ollama and this will be written like this so we can see from our",
+      "zh": "它會呼叫 Ollama，回傳這樣的內容。可以看到，"
+    },
+    {
+      "start": 283.92,
+      "end": 294.279,
+      "en": "prompts template sent to our Ollama LLM and this our result from the LLM this",
+      "zh": "提示詞範本傳給 Ollama 模型後，得到這個結果。"
+    },
+    {
+      "start": 294.279,
+      "end": 302.119,
+      "en": "is just a demo how to generate the prompt to a square query and then we can",
+      "zh": "這只是示範如何將提示詞轉成 SQL 查詢，"
+    },
+    {
+      "start": 302.119,
+      "end": 307.839,
+      "en": "get the text on the result",
+      "zh": "再以文字呈現結果。"
+    }
+  ]
+}

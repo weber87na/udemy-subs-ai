@@ -1,0 +1,103 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153361",
+  "title": "Output Guardrails and PII Masking",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ea727dffca265e5c89ac3da046b7bf2614875432b6f4e4fac651e7ca4f70fb19",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.64,
+      "en": "Even if every guardrail before this one worked perfectly, the final LLM-generated answer",
+      "zh": "即使前面的防護都正常運作，LLM 最後產生的答案，"
+    },
+    {
+      "start": 10.64,
+      "end": 18.079,
+      "en": "could still contain sensitive data, the LLM could quote an email from the result, or include a",
+      "zh": "仍可能包含敏感資料。例如引用結果中的電子郵件，或帶上"
+    },
+    {
+      "start": 18.079,
+      "end": 23.959,
+      "en": "phone number, and the output guardrails are the last line of defence.",
+      "zh": "電話號碼。輸出防護就是最後一道防線。"
+    },
+    {
+      "start": 23.959,
+      "end": 36.04,
+      "en": "So we have to check the output from the LLM, and we provide the PII guard for this, this",
+      "zh": "因此需要檢查 LLM 輸出，這裡提供 PII 防護，"
+    },
+    {
+      "start": 36.04,
+      "end": 47.36,
+      "en": "detects the output from our LLM, we check mask_pii_in_text, and mask_pii_in_rows,",
+      "zh": "透過 mask_pii_in_text 與 mask_pii_in_rows 檢查"
+    },
+    {
+      "start": 47.36,
+      "end": 55.959,
+      "en": "so this detects and masks like email and phone, this is our sensitive data, you can",
+      "zh": "並遮罩電子郵件、電話等敏感資料。你也能"
+    },
+    {
+      "start": 55.959,
+      "end": 66.239,
+      "en": "add more this information based on your requirements, then we test the output on here, test output",
+      "zh": "依需求加入其他類型。接著執行輸出防護"
+    },
+    {
+      "start": 66.239,
+      "end": 74.279,
+      "en": "guard, so we have a test case, and this is a row case, you can see here, and then this",
+      "zh": "測試，這裡有文字案例、資料列案例，"
+    },
+    {
+      "start": 74.279,
+      "end": 84.76,
+      "en": "is some credential cases, and we run this, first we can check mask in text, and then",
+      "zh": "以及憑證案例。先測試文字遮罩，"
+    },
+    {
+      "start": 84.76,
+      "end": 91.8,
+      "en": "this on rows for test second, that's true, and then test three is check the credential",
+      "zh": "第二組測資料列，第三組檢查最終答案中的"
+    },
+    {
+      "start": 91.8,
+      "end": 99.03999999999999,
+      "en": "on the final answer, and then you can see here we call sanitize_answer, and check this",
+      "zh": "憑證，這裡會呼叫 sanitize_answer，檢查"
+    },
+    {
+      "start": 99.03999999999999,
+      "end": 118.919,
+      "en": "is our output, okay, you can test this on programs, and you can run this, okay, and",
+      "zh": "輸出。來執行程式與測試。"
+    },
+    {
+      "start": 118.919,
+      "end": 128.52,
+      "en": "then you can see here on masking, PII masking in free text is okay, then this masking for",
+      "zh": "可以看到，自由文字的 PII 遮罩正常，接著是"
+    },
+    {
+      "start": 128.52,
+      "end": 139.839,
+      "en": "email, and then this for credential, this is showing password, so it's flagged, and you",
+      "zh": "電子郵件遮罩。這個憑證案例顯示密碼，因此被標記。"
+    },
+    {
+      "start": 139.839,
+      "end": 149.96,
+      "en": "can see here this output from our guard, so this is access to detect in our data, masking",
+      "zh": "這裡就是防護輸出，展示如何在資料中偵測並遮罩敏感內容。"
+    }
+  ]
+}

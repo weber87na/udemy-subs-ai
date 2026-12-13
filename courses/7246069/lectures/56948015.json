@@ -1,0 +1,109 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56948015",
+  "title": "Debugging Wrong Tool Selection",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f4efb179a4515518960daa6c160d02ed908e49a605b501fef714f1245e7fbd0f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.119,
+      "en": "Sometime the router pick the wrong tool, let me show how to diagnose routing error and",
+      "zh": "路由元件有時會選錯工具。我示範如何診斷路由錯誤，"
+    },
+    {
+      "start": 10.119,
+      "end": 15.239,
+      "en": "fix them by improving tool description in the router prompt.",
+      "zh": "並透過改善路由提示詞中的工具描述來修正。"
+    },
+    {
+      "start": 15.239,
+      "end": 23.36,
+      "en": "So actually the process can start by the routing question and then we can check the route using",
+      "zh": "流程可以從問題開始，檢查路由選了"
+    },
+    {
+      "start": 23.36,
+      "end": 37.56,
+      "en": "which tool and yeah we can see test debug, this is the test debug that we check the here",
+      "zh": "哪個工具。這裡有 debug 測試，用來檢查這件事。"
+    },
+    {
+      "start": 37.56,
+      "end": 45.04,
+      "en": "and we can run, I think we can check this here, this is tricky the some question and",
+      "zh": "可以執行看看，這裡有幾個比較難判斷的問題，"
+    },
+    {
+      "start": 45.04,
+      "end": 53.56,
+      "en": "then this is our aspect tool and then this is node and we can run this, check the route",
+      "zh": "以及預期工具、備註。執行後查看路由，"
+    },
+    {
+      "start": 53.56,
+      "end": 71,
+      "en": "to investigate, to decide which tool will be used in our query and you can test here.",
+      "zh": "調查系統決定用哪個工具處理查詢，也能自行測試。"
+    },
+    {
+      "start": 71,
+      "end": 80.08,
+      "en": "We can test the debugging and then we can see the show customer satisfaction KPI score",
+      "zh": "執行除錯測試，可以看到「顯示客戶滿意度 KPI 分數」，"
+    },
+    {
+      "start": 80.08,
+      "end": 89.319,
+      "en": "expected using business file tool and then this tool is correct and this which customer",
+      "zh": "預期使用商務檔案工具，實際結果正確。再問「哪些客戶"
+    },
+    {
+      "start": 89.319,
+      "end": 96.72,
+      "en": "have placed orders and then we expect using the Postgre, but we have to go to the SQL",
+      "zh": "曾經下單」，原本預期 PostgreSQL，實際會使用 SQL"
+    },
+    {
+      "start": 96.72,
+      "end": 107.319,
+      "en": "server and Postgre and show branch revenue versus target, we expect Postgre and then",
+      "zh": "Server 和 PostgreSQL。「分店營收與目標比較」預期 PostgreSQL，"
+    },
+    {
+      "start": 107.319,
+      "end": 117.4,
+      "en": "we got the Postgre and then this RAG problems refund policy and we have a RAG and we also",
+      "zh": "實際也得到 PostgreSQL。退款政策屬於 RAG 問題，"
+    },
+    {
+      "start": 117.4,
+      "end": 127.04,
+      "en": "get the RAG knowledge tool and then for the check is the customer is a high-risk customer,",
+      "zh": "結果選到 RAG 知識工具。至於「這名客戶是否高風險」，"
+    },
+    {
+      "start": 127.04,
+      "end": 135.75900000000001,
+      "en": "this will be checked on external API tool and then this external API tool, so we can",
+      "zh": "預期使用外部 API，實際也選到外部 API。"
+    },
+    {
+      "start": 135.75900000000001,
+      "end": 150.559,
+      "en": "see the case show the real IBGs and yeah this can be solved by tune our prompts, but",
+      "zh": "這些案例能反映實際的模糊情況，可以透過調整提示詞解決。"
+    },
+    {
+      "start": 150.559,
+      "end": 159.6,
+      "en": "we can see our debugging is correct, but if you get the problem I think you can check the template and then the tool",
+      "zh": "可以看到除錯流程運作正常。如果遇到問題，可以檢查範本與工具描述。"
+    }
+  ]
+}

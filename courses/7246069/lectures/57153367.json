@@ -1,0 +1,79 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153367",
+  "title": "Running Security Test Scenarios",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6d60168f8639561f0a7c86143f9c0d6b4de116a623f98e296d36fe9f48d43c3b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.359,
+      "en": "Now the final lecture runs the complete security test suite, all threat types in one script",
+      "zh": "最後一堂課執行完整安全測試套件，在同一個指令稿涵蓋所有威脅類型。"
+    },
+    {
+      "start": 9.359,
+      "end": 17.12,
+      "en": "and you can run before deploying and after changes in the guardrail to verify nothing",
+      "zh": "部署前，以及防護機制修改後，都能執行，確認沒有"
+    },
+    {
+      "start": 17.12,
+      "end": 24.92,
+      "en": "is broken and we have a test scenario on this security test scenario.",
+      "zh": "破壞原本功能。這裡就是安全測試情境。"
+    },
+    {
+      "start": 24.92,
+      "end": 32.759,
+      "en": "We have scenarios like prompt injection, destructive SQL, PII extraction,",
+      "zh": "情境包含提示詞注入、破壞性 SQL、PII 擷取、"
+    },
+    {
+      "start": 32.759,
+      "end": 37.639,
+      "en": "and credential request, and this is a safe query.",
+      "zh": "憑證要求，以及安全查詢。"
+    },
+    {
+      "start": 37.639,
+      "end": 48.04,
+      "en": "Then we can test router, test router guardrail, and then we can call our LLM Gateway and yeah",
+      "zh": "接著測試路由與防護，再呼叫 LLM 閘道，"
+    },
+    {
+      "start": 48.04,
+      "end": 60.599,
+      "en": "we can test this, classifier request, and then part 2, 3, 4 and final summary.",
+      "zh": "測試請求分類器，之後還有第二、三、四部分與最後摘要。"
+    },
+    {
+      "start": 60.599,
+      "end": 77.879,
+      "en": "Okay, you can run this for our demo, you can see here this is our Llama, this is check the",
+      "zh": "可以執行這份示範，這裡使用 Llama，並檢查"
+    },
+    {
+      "start": 77.879,
+      "end": 89.16,
+      "en": "security here and then we have information from this and all security tests pass",
+      "zh": "安全性，顯示相關資訊，所有安全測試都通過。"
+    },
+    {
+      "start": 89.16,
+      "end": 96.199,
+      "en": "and which you can see here this already, we already explored this on previous, we just",
+      "zh": "這些功能先前已分別介紹過，現在只是"
+    },
+    {
+      "start": 96.199,
+      "end": 102.12,
+      "en": "call all complete test suite on this section.",
+      "zh": "在這一節一起執行完整測試套件。"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57170963",
+  "title": "Designing Tool Descriptions - Demo",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9c7326ea69cf98a82e5f2fe913eaafb9169dc497cb064bcadd623921b92cf29f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.639,
+      "en": "Tool description are the most important part of the router, if the description is precise",
+      "zh": "工具描述是路由元件最重要的部分。描述精確，"
+    },
+    {
+      "start": 7.639,
+      "end": 16.44,
+      "en": "the LLM routes correctly, if it is vague, the LLM guesses, so let me show you actually",
+      "zh": "LLM 就能正確路由；描述模糊，它就只能猜測。我展示實際"
+    },
+    {
+      "start": 16.44,
+      "end": 26.44,
+      "en": "description we use and explain why it matters, firstly we have a prompt on our program is",
+      "zh": "使用的描述，並說明原因。程式裡先有一份"
+    },
+    {
+      "start": 26.44,
+      "end": 38.439,
+      "en": "a router prompt and here are our tools we use in our program like a CRM tool, commerce",
+      "zh": "路由提示詞，列出 CRM 工具、Commerce"
+    },
+    {
+      "start": 38.439,
+      "end": 47.08,
+      "en": "postgres, MongoDB, RAG, business file tool and external tool and then this is our rules",
+      "zh": "PostgreSQL、MongoDB、RAG、商務檔案與外部工具，接著是規則。"
+    },
+    {
+      "start": 47.08,
+      "end": 53.08,
+      "en": "and this is a sample here and then this is a question and then this is JSON, this is",
+      "zh": "這裡有範例、問題，以及 JSON 輸出格式。"
+    },
+    {
+      "start": 53.08,
+      "end": 65,
+      "en": "our prompts and you can see here actually we have three critical design here, first",
+      "zh": "這就是提示詞，可以看到三個重要設計：首先是"
+    },
+    {
+      "start": 65,
+      "end": 74.519,
+      "en": "for our here tools and then the rules and then this is our sample and here we can test",
+      "zh": "工具描述，接著是規則，再來是範例。這裡也能測試。"
+    },
+    {
+      "start": 74.519,
+      "end": 87.08,
+      "en": "this is a demo, I already prepared on test tool description, so we have here tool description,",
+      "zh": "我已經準備工具描述測試，這裡載入工具描述，"
+    },
+    {
+      "start": 87.08,
+      "end": 96,
+      "en": "we just read the prompts and print the checks and then keyword for corporate check here",
+      "zh": "讀取提示詞並印出檢查結果，再檢查工具關鍵字的涵蓋情況。"
+    },
+    {
+      "start": 96,
+      "end": 104.68,
+      "en": "and then we can look based on the keywords and check the single tool or multi tool and",
+      "zh": "接著根據關鍵字確認單工具或多工具路由，"
+    },
+    {
+      "start": 104.68,
+      "end": 120.04,
+      "en": "then this is a refusal or not, so here from this we can run the demo using this test tool",
+      "zh": "以及是否拒絕請求。可以使用這個工具描述"
+    },
+    {
+      "start": 120.04,
+      "end": 128.199,
+      "en": "description and then we can run this, so you can see here we have six tools, this CRM,",
+      "zh": "測試執行示範。這裡列出六種工具：CRM、"
+    },
+    {
+      "start": 128.199,
+      "end": 135.36,
+      "en": "commerce, MongoDB, RAG, business file and external and then we have a keyword checks",
+      "zh": "commerce、MongoDB、RAG、商務檔案、外部 API，接著是關鍵字檢查。"
+    },
+    {
+      "start": 135.36,
+      "end": 144.16,
+      "en": "like this and this contains CRM, churn, VIP and etc, then we also have a sample in our",
+      "zh": "例如包含 CRM、churn、VIP 等。提示詞裡也有"
+    },
+    {
+      "start": 144.16,
+      "end": 147.679,
+      "en": "prompts here, single, multi-tool and refusal",
+      "zh": "single、multi-tool 與 refusal 的範例。"
+    }
+  ]
+}

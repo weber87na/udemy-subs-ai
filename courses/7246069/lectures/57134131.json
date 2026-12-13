@@ -1,0 +1,163 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57134131",
+  "title": "Designing the MongoDB Query Prompt - Demo",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c44d61868783c95e5af7b1b7bfe258e8bcf0983c269507c233f3e76bdcd38880",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.399,
+      "en": "The MongoDB prompt is very different from the SQL prompts, instead of returning SQL,",
+      "zh": "MongoDB 的提示詞與 SQL 提示詞很不一樣，不回傳 SQL，"
+    },
+    {
+      "start": 9.399,
+      "end": 18.52,
+      "en": "the LLM must return a JSON object that specifies the collection, the operation, and filter or pipeline.",
+      "zh": "而是要求模型回傳 JSON 物件，指定集合、操作、篩選條件或管線。"
+    },
+    {
+      "start": 18.52,
+      "end": 23.559,
+      "en": "This structure output makes the validation straightforward, let me walk through the prompt",
+      "zh": "結構化輸出讓驗證更直接。接下來說明提示詞"
+    },
+    {
+      "start": 23.559,
+      "end": 32.759,
+      "en": "design and then we will run a live test to see full flow prompt template, filled prompt,",
+      "zh": "設計，再透過實際測試，觀察範本、填入參數的提示詞、"
+    },
+    {
+      "start": 32.759,
+      "end": 36.279,
+      "en": "LLM, and parsed JSON.",
+      "zh": "模型回應與解析後 JSON 的完整流程。"
+    },
+    {
+      "start": 36.279,
+      "end": 43.08,
+      "en": "We start from the prompt, we have this prompt for MongoDB prompt, you can see here we have",
+      "zh": "從 MongoDB 提示詞開始，這裡"
+    },
+    {
+      "start": 43.08,
+      "end": 53.319,
+      "en": "a you are MongoDB query expert, then this is our information, and we also has a sample.",
+      "zh": "先指定「你是 MongoDB 查詢專家」，再提供資訊與範例。"
+    },
+    {
+      "start": 53.319,
+      "end": 61.04,
+      "en": "The key decision is the LLM output structure is JSON, not the free text here, so you can",
+      "zh": "關鍵決策是：輸出必須是 JSON，不是自由文字。"
+    },
+    {
+      "start": 61.04,
+      "end": 70.599,
+      "en": "see here this output for valid JSON, no explanation, no markdown, no extra text, this is very important.",
+      "zh": "這裡要求只輸出有效 JSON，不要說明、Markdown 或額外文字，這很重要。"
+    },
+    {
+      "start": 70.599,
+      "end": 80.839,
+      "en": "Then to use this, we parse using the MongoDB tool, we provide this on this tool, and then",
+      "zh": "使用時會由 MongoDB 工具解析，相關程式"
+    },
+    {
+      "start": 80.839,
+      "end": 90,
+      "en": "you can find the support MongoDB tool here, so we have this MongoDB tool, and then we",
+      "zh": "可以在 Support MongoDB 工具找到。"
+    },
+    {
+      "start": 90,
+      "end": 98.16,
+      "en": "set the connection, LLM gateway, and setting, and when we run this, we have the collection,",
+      "zh": "先設定連線、LLM 閘道與設定；執行時，取得集合，"
+    },
+    {
+      "start": 98.16,
+      "end": 108.839,
+      "en": "this is our collection, then we have a prompt this, okay, and then we set this collection,",
+      "zh": "這裡就是集合，再取得提示詞，設定這些集合資訊。"
+    },
+    {
+      "start": 108.839,
+      "end": 115.559,
+      "en": "and this is our prompt, and then we can replace schema, question, max_docs,",
+      "zh": "接著替換 schema、question、max_docs，"
+    },
+    {
+      "start": 115.559,
+      "end": 131,
+      "en": "and send to the LLM provider, and then we can parse JSON on this, and return to the user.",
+      "zh": "送給模型提供者，再解析 JSON，回傳給呼叫端。"
+    },
+    {
+      "start": 131,
+      "end": 140.399,
+      "en": "So the software demo, I provide test for prompt design, so we have this collection, and",
+      "zh": "示範使用 prompt design 測試，這裡取得連線，"
+    },
+    {
+      "start": 140.399,
+      "end": 148.119,
+      "en": "then from MongoDB query prompt, and then this is our test question, and this initialize",
+      "zh": "載入 MongoDB query prompt，設定測試問題，並初始化"
+    },
+    {
+      "start": 148.119,
+      "end": 157.44,
+      "en": "parser JSON, so we start from the get the information for MongoDB, open the connection,",
+      "zh": "JSON 解析器。先取得 MongoDB 資訊、開啟連線，"
+    },
+    {
+      "start": 157.44,
+      "end": 167.47899999999998,
+      "en": "and then run the LLM gateway, then we can read the template, step, we load the template,",
+      "zh": "再設定 LLM 閘道。第一步是讀取範本，"
+    },
+    {
+      "start": 167.47899999999998,
+      "end": 174.52,
+      "en": "and the second, we build the schema from all collection, here, and then we can assembly",
+      "zh": "第二步由所有集合建立結構描述，然後組合"
+    },
+    {
+      "start": 174.52,
+      "end": 184.96,
+      "en": "prompt and call LLM, so from this, we run to generate the LLM, and then we parse a document,",
+      "zh": "提示詞、呼叫模型產生結果，再解析文件，"
+    },
+    {
+      "start": 184.96,
+      "end": 194.47899999999998,
+      "en": "and then show here the output, okay, now we can run test for demo, we can set the test",
+      "zh": "最後顯示輸出。現在執行示範，使用第七章的"
+    },
+    {
+      "start": 194.47899999999998,
+      "end": 204.36,
+      "en": "section 7, test prompt design, then we can run this, so we set the prompt template, inspection",
+      "zh": "prompt design 測試。這裡顯示提示詞範本、結構檢查、"
+    },
+    {
+      "start": 204.36,
+      "end": 212.839,
+      "en": "LLM query generation, this question 1, question 2, and question 3, so we can see here, we",
+      "zh": "模型產生查詢，以及第一、第二、第三個問題。"
+    },
+    {
+      "start": 212.839,
+      "end": 227.36,
+      "en": "already parse for here, so we can see here, how we design from the prompt to MongoDB JSON",
+      "zh": "可以看到已成功解析，以上就是從提示詞產生 MongoDB JSON 的流程。"
+    }
+  ]
+}

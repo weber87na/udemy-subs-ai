@@ -1,0 +1,247 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153371",
+  "title": "Final App Architecture Review",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b2b62297c03e4885eea19e93e1d99e9129dd8795915cc301fff47dff96ac5204",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.44,
+      "en": "Welcome back in this section, we are on the final stage.",
+      "zh": "歡迎回來，這一章進入最後階段。"
+    },
+    {
+      "start": 6.44,
+      "end": 17.399,
+      "en": "We have built eleven sections of the AI Data Assistant, like SQL Server Text-to-SQL, PostgreSQL,",
+      "zh": "我們已經完成 AI 資料助理的十一章內容，例如 SQL Server Text-to-SQL、PostgreSQL、"
+    },
+    {
+      "start": 17.399,
+      "end": 26.879,
+      "en": "MongoDB queries, pgvector, file analysis, Mock API, routing, orchestration, and guardrails.",
+      "zh": "MongoDB 查詢、pgvector、檔案分析、模擬 API、路由、協調與防護機制。"
+    },
+    {
+      "start": 26.879,
+      "end": 35.56,
+      "en": "Before we build the final chat interface that connects everything, let's step back and review the complete architecture.",
+      "zh": "在建立串接所有功能的最終聊天介面前，先退一步回顧完整架構。"
+    },
+    {
+      "start": 35.56,
+      "end": 39.24,
+      "en": "This lecture is a visual review, not new code.",
+      "zh": "這堂課是視覺化回顧，不新增程式碼。"
+    },
+    {
+      "start": 39.24,
+      "end": 47.52,
+      "en": "We are looking at how the pieces connect and where each one sits in the overall system.",
+      "zh": "重點是各部分如何連接，以及在整體系統中的位置。"
+    },
+    {
+      "start": 47.52,
+      "end": 51.319,
+      "en": "And this is the complete architecture of the BizData AI Assistant.",
+      "zh": "這就是 BizData AI Assistant 的完整架構。"
+    },
+    {
+      "start": 51.319,
+      "end": 55.279,
+      "en": "Let me walk through each layer from top to bottom.",
+      "zh": "我由上到下逐層說明。"
+    },
+    {
+      "start": 55.279,
+      "end": 57.959,
+      "en": "Layer 1 is User Interface and Backend API.",
+      "zh": "第一層是使用者介面與後端 API。"
+    },
+    {
+      "start": 57.959,
+      "end": 65.319,
+      "en": "The user types a question in the Streamlit Chat UI.",
+      "zh": "使用者在 Streamlit 聊天介面輸入問題。"
+    },
+    {
+      "start": 65.319,
+      "end": 70.03999999999999,
+      "en": "The UI sends the question to the FastAPI backend.",
+      "zh": "介面將問題送到 FastAPI 後端。"
+    },
+    {
+      "start": 70.03999999999999,
+      "end": 74.559,
+      "en": "The orchestrator receives it and starts the processing pipeline.",
+      "zh": "協調元件接收後，啟動處理管線。"
+    },
+    {
+      "start": 74.559,
+      "end": 77.76,
+      "en": "Layer 2 is Routing and the LLM.",
+      "zh": "第二層是路由與 LLM。"
+    },
+    {
+      "start": 77.76,
+      "end": 82.68,
+      "en": "The question router classifies the question and selects which data tool to run.",
+      "zh": "問題路由元件分類問題，選擇要執行哪個資料工具。"
+    },
+    {
+      "start": 82.68,
+      "end": 90.279,
+      "en": "The LLM Gateway provides the language model, Ollama locally, or Azure OpenAI / OpenAI in production.",
+      "zh": "LLM 閘道提供語言模型，本機使用 Ollama，正式環境則可使用 Azure OpenAI 或 OpenAI。"
+    },
+    {
+      "start": 90.279,
+      "end": 99.68,
+      "en": "The same LLM Gateway is used for SQL generation, MongoDB query generation, RAG answering, and the final synthesis.",
+      "zh": "SQL 生成、MongoDB 查詢生成、RAG 回答及最終答案整合，都使用相同的 LLM 閘道。"
+    },
+    {
+      "start": 99.68,
+      "end": 103.319,
+      "en": "The Layer 3 is a data tool.",
+      "zh": "第三層是資料工具。"
+    },
+    {
+      "start": 103.319,
+      "end": 112.63900000000001,
+      "en": "There are six tools, like a CRM SQL tool for SQL Server, Commerce SQL tool for",
+      "zh": "共有六種：SQL Server 的 CRM SQL 工具、"
+    },
+    {
+      "start": 112.63900000000001,
+      "end": 119.87899999999999,
+      "en": "PostgreSQL, MongoDB tool for support data, RAG tool for policy documents, file tool for",
+      "zh": "PostgreSQL 的 Commerce SQL 工具、客服資料的 MongoDB 工具、政策文件的 RAG 工具、"
+    },
+    {
+      "start": 119.87899999999999,
+      "end": 125.36,
+      "en": "CSV and Excel files, and Mock API tool for external services.",
+      "zh": "CSV 與 Excel 的檔案工具，以及外部服務的模擬 API 工具。"
+    },
+    {
+      "start": 125.36,
+      "end": 131.47899999999998,
+      "en": "Each tool handles one data source with its own schema introspection and query generation.",
+      "zh": "每個工具負責一種資料來源，擁有自己的結構內省與查詢生成流程。"
+    },
+    {
+      "start": 131.6,
+      "end": 134.119,
+      "en": "Layer 4 is a guardrail.",
+      "zh": "第四層是防護機制。"
+    },
+    {
+      "start": 134.119,
+      "end": 145,
+      "en": "Before any query reaches the database, it passes through guardrails, SQL guard validates select-only queries.",
+      "zh": "查詢送進資料庫之前必須通過防護；SQL 防護驗證只含 SELECT 的查詢。"
+    },
+    {
+      "start": 145,
+      "end": 152.399,
+      "en": "NoSQL guard checks the allowed collection list.",
+      "zh": "NoSQL 防護則檢查集合允許清單。"
+    },
+    {
+      "start": 152.399,
+      "end": 163.75900000000001,
+      "en": "Prompt injection guard blocks hostile input, the output guard, and PII masking clean the final answer.",
+      "zh": "提示詞注入防護阻擋惡意輸入，輸出防護與 PII 遮罩則清理最終答案。"
+    },
+    {
+      "start": 163.75900000000001,
+      "end": 166.16,
+      "en": "Layer 5 is a data source.",
+      "zh": "第五層是資料來源。"
+    },
+    {
+      "start": 166.16,
+      "end": 173,
+      "en": "SQL Server for CRM, PostgreSQL for commerce transactions, and pgvector for RAG,",
+      "zh": "SQL Server 放 CRM，PostgreSQL 放商務交易，pgvector 處理 RAG，"
+    },
+    {
+      "start": 173,
+      "end": 181.399,
+      "en": "MongoDB for support tickets and reviews, files for KPI and budget data, and Mock API for",
+      "zh": "MongoDB 放客服工單與評論，檔案保存 KPI 與預算，模擬 API 提供"
+    },
+    {
+      "start": 181.399,
+      "end": 188.399,
+      "en": "real-time shipment, payment, and inventory lookup.",
+      "zh": "即時出貨、付款及庫存查詢。"
+    },
+    {
+      "start": 188.399,
+      "end": 194.6,
+      "en": "Here is what we have already built versus what Section 12 adds.",
+      "zh": "接著比較目前已完成內容，以及第十二章要新增的部分。"
+    },
+    {
+      "start": 194.6,
+      "end": 200.399,
+      "en": "On the left is everything we built from the previous section.",
+      "zh": "左側是先前章節已經建立的功能，"
+    },
+    {
+      "start": 200.399,
+      "end": 211.36,
+      "en": "You can see here we have a CRM tool, Commerce tool, MongoDB, pgvector, business file tool, and on",
+      "zh": "包括 CRM 工具、commerce 工具、MongoDB、pgvector、商務檔案工具；"
+    },
+    {
+      "start": 211.36,
+      "end": 220.32,
+      "en": "the right we have a chat API endpoint, and we have a Streamlit chat interface, it's",
+      "zh": "右側會新增聊天 API 端點，以及 Streamlit 聊天"
+    },
+    {
+      "start": 220.32,
+      "end": 229.88,
+      "en": "a UI, but actually we don't focus on the UI, so we're using Streamlit, not built",
+      "zh": "介面。不過課程重點不是 UI，所以使用 Streamlit，"
+    },
+    {
+      "start": 229.88,
+      "end": 238.44,
+      "en": "from scratch like ReactJS, or VueJS, or NextJS, we don't use it.",
+      "zh": "不會像 ReactJS、VueJS、NextJS 那樣從頭開發。"
+    },
+    {
+      "start": 238.44,
+      "end": 245.72,
+      "en": "The result display components, conversation history, user feedback, and we build our whole",
+      "zh": "還會加入結果顯示元件、對話歷程與使用者回饋，並把整個"
+    },
+    {
+      "start": 245.72,
+      "end": 254.32,
+      "en": "system to run on Docker Compose, so we put the UI, backend, and all infrastructure like database",
+      "zh": "系統放進 Docker Compose，將 UI、後端及資料庫等基礎設施，"
+    },
+    {
+      "start": 254.32,
+      "end": 259.079,
+      "en": "into one Docker Compose app command.",
+      "zh": "透過同一個 Docker Compose 啟動指令執行。"
+    },
+    {
+      "start": 259.079,
+      "end": 263.519,
+      "en": "That is our final architecture on this bootcamp.",
+      "zh": "這就是這門實作課的最終架構。"
+    }
+  ]
+}

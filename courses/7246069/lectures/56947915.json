@@ -1,0 +1,331 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947915",
+  "title": "RAG Architecture for Business Documents",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5e26d4535a1be0279b57949b75190da1610b13ece21b3932ba254faab847349f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "In this lecture, I walk through the complete RAG architecture for our business document.",
+      "zh": "這堂課會介紹商務文件的完整 RAG 架構。"
+    },
+    {
+      "start": 8,
+      "end": 11,
+      "en": "RAG has two distinct phases.",
+      "zh": "RAG 分成兩個不同階段。"
+    },
+    {
+      "start": 11,
+      "end": 22,
+      "en": "The ingestion phase runs once when you first load your document or when you update policy and need to re-index it.",
+      "zh": "匯入階段在第一次載入文件，或更新政策後需要重新建立索引時執行。"
+    },
+    {
+      "start": 22,
+      "end": 32,
+      "en": "This phase is handled by ingest_documents.py script in scripts_app, and the POST API ingest document endpoint in backend.",
+      "zh": "由 scripts_app 的 ingest_documents.py，以及後端 POST 的文件匯入 API 端點處理。"
+    },
+    {
+      "start": 32,
+      "end": 39,
+      "en": "The query phase runs for every user question that involves policy topic.",
+      "zh": "查詢階段則在每次使用者提出政策相關問題時執行。"
+    },
+    {
+      "start": 39,
+      "end": 45,
+      "en": "The question router detects the question is about policy or SOP.",
+      "zh": "問題路由元件偵測到這是政策或 SOP 問題，"
+    },
+    {
+      "start": 45,
+      "end": 50,
+      "en": "It routes to the RAG Knowledge Tool and the RAG pipeline runs.",
+      "zh": "就交給 RAG Knowledge Tool，啟動 RAG 管線。"
+    },
+    {
+      "start": 51,
+      "end": 61,
+      "en": "Let me walk through the phases step-by-step and let me walk through the first step in",
+      "zh": "我逐步介紹這兩個階段，先看"
+    },
+    {
+      "start": 61,
+      "end": 63,
+      "en": "the ingestion pipeline.",
+      "zh": "匯入管線的步驟。"
+    },
+    {
+      "start": 63,
+      "end": 65,
+      "en": "The step one is loading.",
+      "zh": "第一步是載入。"
+    },
+    {
+      "start": 65,
+      "end": 70,
+      "en": "The document loader.py is read the file from the document folder.",
+      "zh": "document_loader.py 會從文件資料夾讀取檔案。"
+    },
+    {
+      "start": 70,
+      "end": 76,
+      "en": "For PDF, we use pypdf to extract text from each page.",
+      "zh": "PDF 使用 pypdf 擷取各頁文字，"
+    },
+    {
+      "start": 76,
+      "end": 80,
+      "en": "From markdown and text file read them directly.",
+      "zh": "Markdown 和文字檔則直接讀取。"
+    },
+    {
+      "start": 80,
+      "end": 87,
+      "en": "The output is raw document object with its file name and title and full context.",
+      "zh": "輸出是原始文件物件，包含檔名、標題與完整內容。"
+    },
+    {
+      "start": 87,
+      "end": 90,
+      "en": "The step two is chunking.",
+      "zh": "第二步是分塊。"
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "en": "The document chunker.py is split the document into overlapping word count chunks.",
+      "zh": "document_chunker.py 依單字數將文件切成互相重疊的區塊。"
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "en": "Each chunk is 500 words long with a 50-word overlap between adjacent chunks.",
+      "zh": "每塊長 500 個單字，相鄰區塊重疊 50 個單字。"
+    },
+    {
+      "start": 108,
+      "end": 116,
+      "en": "The overlap prevents a sentence from being cut in half at the chunk boundary.",
+      "zh": "重疊能避免句子在區塊邊界被切成兩半。"
+    },
+    {
+      "start": 116,
+      "end": 124,
+      "en": "If the answer spans two chunks, the overlap makes sure both chunks contain enough content.",
+      "zh": "若答案跨越兩塊，重疊也確保兩塊都有足夠上下文。"
+    },
+    {
+      "start": 124,
+      "end": 126,
+      "en": "The step three is embedding.",
+      "zh": "第三步是嵌入。"
+    },
+    {
+      "start": 126,
+      "end": 136,
+      "en": "The embedding gateway.py is called the Ollama API with the nomic-embed-text model.",
+      "zh": "embedding_gateway.py 會呼叫 Ollama API，使用 nomic-embed-text 模型。"
+    },
+    {
+      "start": 136,
+      "end": 143,
+      "en": "For each chunk, Ollama returns a 768-dimensional vector,",
+      "zh": "每個區塊會得到一個 768 維向量，"
+    },
+    {
+      "start": 143,
+      "end": 151,
+      "en": "a list of 768 floating point numbers that represent the semantic meaning of the chunk.",
+      "zh": "也就是 768 個浮點數組成的串列，代表區塊的語意。"
+    },
+    {
+      "start": 151,
+      "end": 154,
+      "en": "Similar content produces similar vectors.",
+      "zh": "相似內容會產生相似向量。"
+    },
+    {
+      "start": 154,
+      "end": 156,
+      "en": "The step four is storing.",
+      "zh": "第四步是儲存。"
+    },
+    {
+      "start": 156,
+      "end": 165,
+      "en": "pgvector_store.py inserts each chunk and its embedding into the rag.document_chunks table.",
+      "zh": "pgvector_store.py 將每個區塊及其嵌入寫入 rag.document_chunks 資料表。"
+    },
+    {
+      "start": 165,
+      "end": 177,
+      "en": "We also create an IVFFlat index on the embedding column, so the similarity search runs fast even with many chunks.",
+      "zh": "另外也在 embedding 欄位建立 IVFFlat 索引，讓大量區塊的相似度搜尋仍然快速。"
+    },
+    {
+      "start": 177,
+      "end": 183,
+      "en": "The four-step pipeline runs once when you first ingest a document.",
+      "zh": "這四步會在首次匯入文件時執行。"
+    },
+    {
+      "start": 183,
+      "end": 193,
+      "en": "Again, whenever you update the policy file, you can run in the command line using the API ingest document endpoint.",
+      "zh": "每次更新政策檔，也能透過命令列或文件匯入 API 端點重新執行。"
+    },
+    {
+      "start": 193,
+      "end": 199,
+      "en": "The query pipeline runs every time a user asks the policy question.",
+      "zh": "查詢管線則在使用者每次詢問政策問題時執行。"
+    },
+    {
+      "start": 199,
+      "end": 201,
+      "en": "Step one, embed the question.",
+      "zh": "第一步，將問題轉成嵌入。"
+    },
+    {
+      "start": 201,
+      "end": 207,
+      "en": "We call the Ollama nomic-embed-text API with the user question.",
+      "zh": "呼叫 Ollama 的 nomic-embed-text API，傳入使用者問題。"
+    },
+    {
+      "start": 207,
+      "end": 216,
+      "en": "The question is converted to the 768-dimensional vector, the query vector.",
+      "zh": "問題就會轉成 768 維向量，也就是查詢向量。"
+    },
+    {
+      "start": 216,
+      "end": 220,
+      "en": "The step two, similarity search in the pgvector.",
+      "zh": "第二步，在 pgvector 中搜尋相似內容。"
+    },
+    {
+      "start": 220,
+      "end": 227,
+      "en": "We run a select query against rag.document_chunks with the <=> operator,",
+      "zh": "對 rag.document_chunks 執行 SELECT 查詢，使用 <=> 運算子，"
+    },
+    {
+      "start": 227,
+      "end": 235,
+      "en": "and then we compute the cosine distance between the query vector and each chunk embedding.",
+      "zh": "計算查詢向量與各區塊嵌入之間的餘弦距離。"
+    },
+    {
+      "start": 235,
+      "end": 240,
+      "en": "We order by distance, and smaller distance means the most similar.",
+      "zh": "按距離排序，距離越小就越相似。"
+    },
+    {
+      "start": 240,
+      "end": 251,
+      "en": "We retrieve the top five chunks with the similarity above 0.3, and then step three, injection checks.",
+      "zh": "取得相似度高於 0.3 的前五個區塊。第三步，檢查注入內容。"
+    },
+    {
+      "start": 251,
+      "end": 258,
+      "en": "Before sending retrieval chunks to LLM, we can scan the prompt injection pattern.",
+      "zh": "將檢索區塊交給模型前，先掃描提示詞注入模式。"
+    },
+    {
+      "start": 259,
+      "end": 269,
+      "en": "If any chunk contains phrases like ignore the previous instruction, or reveal the password, we block the question.",
+      "zh": "若區塊包含「忽略之前的指示」或「洩漏密碼」等文字，就阻擋這個問題。"
+    },
+    {
+      "start": 269,
+      "end": 273,
+      "en": "A poisoned document cannot hijack the AI assistant.",
+      "zh": "避免遭污染的文件挾持 AI 助理。"
+    },
+    {
+      "start": 273,
+      "end": 275,
+      "en": "Step four, build the context.",
+      "zh": "第四步，建立上下文。"
+    },
+    {
+      "start": 275,
+      "end": 279,
+      "en": "We format the retrieval chunks into the structure context string.",
+      "zh": "將檢索到的區塊整理成結構化上下文字串，"
+    },
+    {
+      "start": 279,
+      "end": 284,
+      "en": "Each chunk is labeled with the source document name and chunk index.",
+      "zh": "每塊標示來源文件名稱與區塊索引，"
+    },
+    {
+      "start": 284,
+      "end": 288,
+      "en": "The context goes into a RAG answer prompt.",
+      "zh": "再放進 RAG 回答提示詞。"
+    },
+    {
+      "start": 288,
+      "end": 292,
+      "en": "Step five, LLM answers with the citation.",
+      "zh": "第五步，模型附上引用作答。"
+    },
+    {
+      "start": 292,
+      "end": 297,
+      "en": "The LLM reads the context and generates the answer grounded in the retrieval text.",
+      "zh": "模型讀取上下文，根據檢索文字產生答案。"
+    },
+    {
+      "start": 297,
+      "end": 304,
+      "en": "The response includes the source citations, file name, chunk index, similarity score.",
+      "zh": "回應包含引用來源、檔名、區塊索引與相似度分數，"
+    },
+    {
+      "start": 304,
+      "end": 309,
+      "en": "The user can verify the answer against the original document.",
+      "zh": "使用者可以對照原始文件驗證答案。"
+    },
+    {
+      "start": 310,
+      "end": 315,
+      "en": "At the bottom of the slide, you can see the complete example.",
+      "zh": "投影片底下有完整範例，"
+    },
+    {
+      "start": 315,
+      "end": 321,
+      "en": "You see the user asked about the refund after 14 days.",
+      "zh": "使用者詢問超過 14 天是否能退款，"
+    },
+    {
+      "start": 321,
+      "end": 336,
+      "en": "The top chunk from refund_policy.md is retrieved with the similarity 0.892.",
+      "zh": "系統從 refund_policy.md 找出最相關區塊，相似度是 0.892，"
+    },
+    {
+      "start": 336,
+      "end": 342,
+      "en": "The answer correctly states the 30 days policy with citation.",
+      "zh": "並正確回答 30 天政策，附上引用來源。"
+    }
+  ]
+}

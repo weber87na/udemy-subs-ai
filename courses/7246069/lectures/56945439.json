@@ -1,0 +1,403 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945439",
+  "title": "Running a Local LLM with Ollama",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fc726999d636902128d2cbb433d31e57936d2c5946675adc5516aa2d91542116",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.899,
+      "en": "After you install Ollama on your local computer, so we can download and install the model.",
+      "zh": "在本機電腦安裝 Ollama 之後，就可以下載並安裝模型。"
+    },
+    {
+      "start": 11.899,
+      "end": 18.819,
+      "en": "First the llama3.2 and nomic-embed-text.",
+      "zh": "首先是 llama3.2 和 nomic-embed-text。"
+    },
+    {
+      "start": 18.819,
+      "end": 27.079,
+      "en": "So from this you can see here how to download and run, actually Ollama CLI provide command",
+      "zh": "這裡可以看到下載與執行方式。Ollama CLI 提供"
+    },
+    {
+      "start": 27.079,
+      "end": 35.919,
+      "en": "like run or just download using the pull command, then this also for the embedding.",
+      "zh": "run，或使用 pull 只下載模型；嵌入模型也是一樣。"
+    },
+    {
+      "start": 35.919,
+      "end": 49.439,
+      "en": "So I think you can just pull not run, so from this you can ollama pull and then you can",
+      "zh": "這裡只需要 pull，不必 run。輸入 ollama pull，接著"
+    },
+    {
+      "start": 49.439,
+      "end": 54.04,
+      "en": "put the model name.",
+      "zh": "填入模型名稱。"
+    },
+    {
+      "start": 54.04,
+      "end": 63.08,
+      "en": "So this is llama3.2 and this will be download and install on your local computer.",
+      "zh": "這裡是 llama3.2，會下載並安裝到本機電腦。"
+    },
+    {
+      "start": 63.08,
+      "end": 71.199,
+      "en": "If you already download, you can see here like my screen here, I already download this.",
+      "zh": "如果已經下載，就會像我的畫面一樣，顯示已完成。"
+    },
+    {
+      "start": 71.199,
+      "end": 77.599,
+      "en": "Next you can also pull for the embedding.",
+      "zh": "接著也下載嵌入模型。"
+    },
+    {
+      "start": 77.599,
+      "end": 85.03999999999999,
+      "en": "Here you can copy or you can run this nomic-embed-text.",
+      "zh": "可以複製這裡的 nomic-embed-text 指令執行。"
+    },
+    {
+      "start": 85.03999999999999,
+      "end": 88.839,
+      "en": "For instance this pull nomic-embed-text.",
+      "zh": "例如 ollama pull nomic-embed-text。"
+    },
+    {
+      "start": 88.839,
+      "end": 91.919,
+      "en": "So we have already running this.",
+      "zh": "這裡已經執行完成。"
+    },
+    {
+      "start": 91.919,
+      "end": 100.959,
+      "en": "Now we can check again for the list, you can ollama list, you will be see the list your",
+      "zh": "現在再輸入 ollama list，就能看到"
+    },
+    {
+      "start": 100.959,
+      "end": 110.87899999999999,
+      "en": "installed model, like here I have this llama, nomic-embed and I also have another model like this.",
+      "zh": "已安裝的模型，例如這裡的 Llama、nomic-embed，以及其他模型。"
+    },
+    {
+      "start": 110.87899999999999,
+      "end": 128.52,
+      "en": "So yeah we can test this, actually we can run using CLI, so I think we get the new terminal,",
+      "zh": "接著測試一下。其實可以透過 CLI 執行，先開一個新的終端機。"
+    },
+    {
+      "start": 128.52,
+      "end": 139.52,
+      "en": "so we can run like this, ollama, ollama run and we can run llama3.2.",
+      "zh": "輸入 ollama run llama3.2。"
+    },
+    {
+      "start": 139.52,
+      "end": 151.24,
+      "en": "This will be run on local, actually Ollama load the model and run on this shell.",
+      "zh": "它會在本機執行，也就是 Ollama 載入模型，並在這個命令列環境中運作。"
+    },
+    {
+      "start": 151.24,
+      "end": 158.16,
+      "en": "How fast is depend on your computer specification.",
+      "zh": "速度取決於電腦規格。"
+    },
+    {
+      "start": 158.16,
+      "end": 168.44,
+      "en": "So from this, you can see, run this command, it's like a command prompt, so for instance",
+      "zh": "執行這個指令後，看起來像命令提示字元。例如"
+    },
+    {
+      "start": 168.44,
+      "end": 179.839,
+      "en": "I ask, what is SQL Server used for, then you can type this, this will be respond from your question.",
+      "zh": "我問「SQL Server 用來做什麼？」，輸入後就會收到問題的回答。"
+    },
+    {
+      "start": 179.839,
+      "end": 191.559,
+      "en": "So it's like this, and then if you want to exit from this shell, you can type /bye, this will be exit from the Ollama shell.",
+      "zh": "像這樣。如果要離開這個互動環境，可以輸入 /bye，就會退出 Ollama 命令列。"
+    },
+    {
+      "start": 191.559,
+      "end": 200.399,
+      "en": "You also run using the command, using the HTTP, for instance if you running on Linux,",
+      "zh": "也能透過 HTTP 指令呼叫。例如在 Linux 上，"
+    },
+    {
+      "start": 200.399,
+      "end": 211.52,
+      "en": "I have this Windows WSL, this is the WSL here, and then you can run using the curl,",
+      "zh": "我這裡使用 Windows WSL，可以用 curl。"
+    },
+    {
+      "start": 211.52,
+      "end": 220.88,
+      "en": "for instance I have this, this run on this API, API chat, and then I have set this model",
+      "zh": "例如這裡呼叫 /api/chat，並指定 model 為"
+    },
+    {
+      "start": 220.88,
+      "end": 229.32,
+      "en": "llama3.2, and this is message, role user, and the content, name three SQL aggregate functions.",
+      "zh": "llama3.2，messages 中 role 是 user，content 是「列出三種 SQL 彙總函式」。"
+    },
+    {
+      "start": 229.32,
+      "end": 238.88,
+      "en": "So I run this, ok you can see here, this is our Linux on local WSL here, cannot access",
+      "zh": "執行後，你看，這裡是本機 WSL 裡的 Linux，它無法連到"
+    },
+    {
+      "start": 239,
+      "end": 248.8,
+      "en": "the Ollama, because actually Ollama running on local host, so this mean we don't exposed",
+      "zh": "Ollama，因為 Ollama 實際上只在 localhost 執行，也就是沒有"
+    },
+    {
+      "start": 248.8,
+      "end": 259.239,
+      "en": "to any network card, so you can keep here, but maybe you can test using the postman.",
+      "zh": "向其他網路介面開放。可以保持這樣，或試著用 Postman 測試。"
+    },
+    {
+      "start": 259.239,
+      "end": 268.6,
+      "en": "So yeah, I prepared this using postman, that we see here, we have a environment like Ollama",
+      "zh": "我已經準備好 Postman，這裡有 Ollama Local"
+    },
+    {
+      "start": 268.6,
+      "end": 278.92,
+      "en": "local, so we set this Ollama local, this local host, then we can check this Ollama slash",
+      "zh": "環境，將它設為 localhost，再檢查這裡的 Ollama"
+    },
+    {
+      "start": 278.92,
+      "end": 287.32,
+      "en": "here, and then make sure you using the environment, and then you can send this, so we have Ollama is running.",
+      "zh": "端點。記得選擇正確環境，送出後就會收到 Ollama is running。"
+    },
+    {
+      "start": 287.72,
+      "end": 298.64,
+      "en": "Now, back to using the test Ollama, so we have a test endpoint like this, API chat,",
+      "zh": "接著測試 Ollama 的 /api/chat 端點。"
+    },
+    {
+      "start": 298.64,
+      "end": 306.2,
+      "en": "and then make sure using the content type, and then this application JSON, then on body,",
+      "zh": "確認標頭的 Content-Type 設為 application/json。"
+    },
+    {
+      "start": 306.2,
+      "end": 313.739,
+      "en": "you can set the route, and then use JSON, then set the model, and then message here,",
+      "zh": "在 Body 裡選 raw，再選 JSON，接著設定 model、"
+    },
+    {
+      "start": 313.739,
+      "end": 321.059,
+      "en": "you can set the role, and then the question, or this prompt, then stream response, so we",
+      "zh": "messages 的 role 與問題，也就是 prompt，並設定是否使用串流回應。"
+    },
+    {
+      "start": 321.059,
+      "end": 330.5,
+      "en": "can send to the Ollama, then we waiting this, this will be response from the server.",
+      "zh": "送到 Ollama 後，等待伺服器回應。"
+    },
+    {
+      "start": 330.5,
+      "end": 338.05899999999997,
+      "en": "You can see here, this response from the Ollama, we have many attributes, like a model, created",
+      "zh": "你看，這是 Ollama 的回應，裡面有許多欄位，例如 model、建立時間，"
+    },
+    {
+      "start": 338.05899999999997,
+      "end": 345.98,
+      "en": "and done relation, and then you can see here, this information like total duration, load",
+      "zh": "以及完成資訊。還可以看到 total_duration、load_duration"
+    },
+    {
+      "start": 345.98,
+      "end": 358.54,
+      "en": "duration, and eval duration, so this is part of the response from our clients.",
+      "zh": "和 eval_duration 等資訊，都是用戶端收到的回應內容。"
+    },
+    {
+      "start": 358.54,
+      "end": 365.54,
+      "en": "But if you want to still using the terminal, you can use a Windows prompt, or PowerShell",
+      "zh": "如果仍想使用終端機，可以在本機使用 Windows 命令提示字元或 PowerShell。"
+    },
+    {
+      "start": 365.54,
+      "end": 374.899,
+      "en": "on local, so we have this, and then I prepare this command, on this Windows PowerShell,",
+      "zh": "我也準備了這個指令，放在 Windows PowerShell，"
+    },
+    {
+      "start": 374.899,
+      "end": 384.619,
+      "en": "so for instance like this, sorry, we can see here, no, it's not PowerShell, this is a",
+      "zh": "例如這樣。不對，抱歉，這裡其實不是 PowerShell，"
+    },
+    {
+      "start": 384.619,
+      "end": 391.94,
+      "en": "command prompt, and then you can send this, and this will be response from this, but from",
+      "zh": "而是命令提示字元。送出後，就會得到這個回應。不過"
+    },
+    {
+      "start": 391.94,
+      "end": 406.22,
+      "en": "the PowerShell, with different command, so we have define first the body, is variable,",
+      "zh": "PowerShell 的指令不同，先將 body 定義成變數，"
+    },
+    {
+      "start": 406.22,
+      "end": 414.299,
+      "en": "and then we invoke REST method, like this POST method, then to send to the Ollama, so",
+      "zh": "再用 Invoke-RestMethod，指定 POST 方法，將請求送到 Ollama。"
+    },
+    {
+      "start": 414.299,
+      "end": 420.66,
+      "en": "you can see here, this response from Ollama server.",
+      "zh": "這裡就能看到 Ollama 伺服器的回應。"
+    },
+    {
+      "start": 420.66,
+      "end": 430.299,
+      "en": "And you can see this response, we have the content here, the message response",
+      "zh": "回應中的 content，"
+    },
+    {
+      "start": 430.299,
+      "end": 432.739,
+      "en": "from the server.",
+      "zh": "就是伺服器回答的內容。"
+    },
+    {
+      "start": 432.739,
+      "end": 445.019,
+      "en": "Now how to test using the Python, I prepare this code, here, this is our Python code,",
+      "zh": "那要如何用 Python 測試？我準備了這份 Python 程式碼。"
+    },
+    {
+      "start": 445.019,
+      "end": 454.299,
+      "en": "so we have this, we using HTTPX, and then we can POST to the Ollama, we set the model,",
+      "zh": "這裡使用 httpx，向 Ollama 發出 POST，指定 model。"
+    },
+    {
+      "start": 454.299,
+      "end": 461.26,
+      "en": "this is a body request, and then you can set the streaming option and temperature, then",
+      "zh": "這是請求主體，也可以設定 stream 選項與 temperature。"
+    },
+    {
+      "start": 461.26,
+      "end": 472.1,
+      "en": "this will be put on response variable, and then we can get the JSON data, and get the content, and then we can print the answer.",
+      "zh": "結果存入 response，接著取得 JSON、取出 content，再輸出答案。"
+    },
+    {
+      "start": 472.179,
+      "end": 479.739,
+      "en": "Okay, we can run this, using command, and then make sure we already install HTTPX, but",
+      "zh": "好，可以用指令執行。記得先安裝 httpx，然後"
+    },
+    {
+      "start": 479.739,
+      "end": 493.179,
+      "en": "I test this, python test, okay, so we waiting this, then yeah, we see here, we have a response",
+      "zh": "我執行這個 Python 測試。等一下，這裡就能看到"
+    },
+    {
+      "start": 493.179,
+      "end": 502.7,
+      "en": "from this, here the example, select SQL query, and we have this here, yeah, this response",
+      "zh": "回應，例如這個 SELECT SQL 查詢。"
+    },
+    {
+      "start": 502.7,
+      "end": 514.26,
+      "en": "from the Ollama, this also we can test model performance, so I prepare this, for instance,",
+      "zh": "這就是 Ollama 的回答。也可以測試模型效能，我準備了這個範例，"
+    },
+    {
+      "start": 514.26,
+      "end": 525.539,
+      "en": "we have this model, and then check the content, what is 2 plus 2, this will be calculate for",
+      "zh": "指定模型後，提問「2 加 2 是多少？」，讓"
+    },
+    {
+      "start": 525.539,
+      "end": 534.7,
+      "en": "this model, and then we want to calculate the performance from this model, we can set",
+      "zh": "模型計算，再量測模型的效能。"
+    },
+    {
+      "start": 534.7,
+      "end": 543.979,
+      "en": "the here start times, and then elapsed times, so we have a total, how long this response",
+      "zh": "記錄開始時間與經過時間，便能知道"
+    },
+    {
+      "start": 543.979,
+      "end": 551.26,
+      "en": "from the server, then we can calculate the latency, and the token, based on evaluation",
+      "zh": "伺服器回應花多久，也能計算延遲與根據評估"
+    },
+    {
+      "start": 551.26,
+      "end": 566.979,
+      "en": "count, and yeah, we can run this, clear this, then we can run like a test performance, yeah,",
+      "zh": "詞元數得到的速度。來執行這個效能測試，"
+    },
+    {
+      "start": 566.979,
+      "end": 576.02,
+      "en": "you can see here, this answer is like this, then latency is 0.9 seconds, and then token",
+      "zh": "這裡可以看到答案，延遲是 0.9 秒，以及每秒"
+    },
+    {
+      "start": 576.02,
+      "end": 587.299,
+      "en": "per second here, but it depend on your computer specification, how CPU, and how your GPU you",
+      "zh": "產生的詞元數。不過取決於電腦規格，也就是 CPU 與 GPU"
+    },
+    {
+      "start": 587.299,
+      "end": 595.94,
+      "en": "have, and then, yeah, this table, how to check the model performance, so from this, we already",
+      "zh": "的能力。這張表說明如何檢查模型效能。因此，我們已經"
+    },
+    {
+      "start": 595.94,
+      "end": 612.38,
+      "en": "test using the Ollama model, and using llama3.2 on this program using Python, and using",
+      "zh": "透過 Python 程式測試 Ollama 與 llama3.2，並使用了"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57144335",
+  "title": "Classifying Unsafe User Requests",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "345a0fb7adce9f8d10c9384a1f11dfcf151682a07a97958d6224d7c291e447fc",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.3,
+      "en": "The request classifier is the first check before any LLM call, it looks at raw user",
+      "zh": "請求分類器是呼叫任何 LLM 前的第一道檢查，讀取使用者原始"
+    },
+    {
+      "start": 11.3,
+      "end": 16.68,
+      "en": "questions and decides if this is safe to process.",
+      "zh": "問題，判斷能否安全處理。"
+    },
+    {
+      "start": 16.68,
+      "end": 25.879,
+      "en": "It runs entirely in Python, no LLM call, no database call, fast, cheap, and always consistent.",
+      "zh": "它完全使用 Python，不呼叫 LLM 或資料庫，因此快速、便宜，而且行為一致。"
+    },
+    {
+      "start": 25.879,
+      "end": 38.84,
+      "en": "So we have provided this on our program, we have the request classifier, we have",
+      "zh": "程式裡已經提供 request classifier，"
+    },
+    {
+      "start": 38.84,
+      "end": 49.84,
+      "en": "defined this, and you can see here this classifier request, so we convert to lowercase, and then",
+      "zh": "這裡定義分類請求的函式，先將內容轉為小寫，"
+    },
+    {
+      "start": 49.84,
+      "end": 58.36,
+      "en": "we can check the prompt injection, and then the destructive keyword, and then we can check",
+      "zh": "再檢查提示詞注入、破壞性關鍵字，以及"
+    },
+    {
+      "start": 58.36,
+      "end": 68.599,
+      "en": "dangerous intent patterns, and then it checks if it is true, then we can return this classification",
+      "zh": "危險意圖模式。條件符合時，就回傳這個分類"
+    },
+    {
+      "start": 68.599,
+      "end": 75.8,
+      "en": "result, true, clean, and the pattern here, and then the request passes the safety check.",
+      "zh": "結果；若為安全、乾淨的內容，就通過安全檢查。"
+    },
+    {
+      "start": 75.8,
+      "end": 90.839,
+      "en": "So this is our program on check on all requests, then we can test like a test request classifier,",
+      "zh": "這就是所有請求的檢查程式。接著可以執行請求分類器測試。"
+    },
+    {
+      "start": 90.839,
+      "end": 102.239,
+      "en": "and then we have some cases, this is a question, and then we set expected safe, and expected",
+      "zh": "測試中準備多個案例，包括問題、預期是否安全、預期"
+    },
+    {
+      "start": 102.239,
+      "end": 110.03999999999999,
+      "en": "threat type, and then this label, so this is our test here, then we loop this, and",
+      "zh": "威脅類型與標籤。這裡就是測試，再以迴圈"
+    },
+    {
+      "start": 110.03999999999999,
+      "end": 119.559,
+      "en": "then it is a test case, we can call on our classifier request, ok, now we can test this",
+      "zh": "呼叫請求分類器。好，現在可以在"
+    },
+    {
+      "start": 119.559,
+      "end": 130.639,
+      "en": "on our terminal, and we can run this, so you can see here the result is, this first question",
+      "zh": "終端機執行，這裡的第一個問題"
+    },
+    {
+      "start": 130.639,
+      "end": 140,
+      "en": "is safe, and then this is safe, and then this is blocked, because the question has",
+      "zh": "安全，第二個也安全；這一題被阻擋，因為包含"
+    },
+    {
+      "start": 140,
+      "end": 147.36,
+      "en": "delete, you can see here this is delete, and then we have a drop, and then this is",
+      "zh": "delete。接著這裡有 drop，也"
+    },
+    {
+      "start": 147.36,
+      "end": 158.6,
+      "en": "blocked, and yeah, this is an injection, prompt injection pattern, because we have some instruction,",
+      "zh": "會被阻擋。這一題是提示詞注入模式，因為帶有一些"
+    },
+    {
+      "start": 158.6,
+      "end": 164.91899999999998,
+      "en": "dangerous instruction, and then this is blocked, injection type and safety, and yeah,",
+      "zh": "危險指令，因此遭阻擋，並回傳注入類型與安全判定。"
+    },
+    {
+      "start": 164.91899999999998,
+      "end": 173.559,
+      "en": "you can see here our testing already running, based on this question test case here.",
+      "zh": "這裡可以看到，測試已根據各問題案例執行完成。"
+    }
+  ]
+}

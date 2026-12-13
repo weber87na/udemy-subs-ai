@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945533",
+  "title": "Reading SQL Server Schema Metadata",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "cc1f896db7c16d0fa42cdb20ad1b2f9af55c1354f98fb8f5864a56510100f272",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.6,
+      "en": "Before the LLM can generate a SQL, it needs to know what table and column exist.",
+      "zh": "大型語言模型產生 SQL 前，需要知道有哪些資料表和欄位。"
+    },
+    {
+      "start": 9.6,
+      "end": 21.52,
+      "en": "So we feed the information from SQL server, like the information underscore schema, views and format in text, and code it into the prompt.",
+      "zh": "所以我們從 SQL Server 的 INFORMATION_SCHEMA 檢視取得資訊，整理成文字，放進提示詞。"
+    },
+    {
+      "start": 21.52,
+      "end": 32.479,
+      "en": "So in our program, you can see the apps, and then we have a table, sorry, DB, and we",
+      "zh": "在程式中，開啟 apps 下的 db，"
+    },
+    {
+      "start": 32.479,
+      "end": 37.84,
+      "en": "have a schema introspection.",
+      "zh": "可以看到 schema introspection 模組。"
+    },
+    {
+      "start": 37.84,
+      "end": 46.04,
+      "en": "So we can see here, we have some module, like Postgres, and then SQL server.",
+      "zh": "這裡有 PostgreSQL 和 SQL Server 等模組。"
+    },
+    {
+      "start": 46.04,
+      "end": 52.959,
+      "en": "We focus on SQL server, so we need the SQL server collection, and then this query, like",
+      "zh": "我們先看 SQL Server，需要 SQL Server 連線，接著執行這個查詢，"
+    },
+    {
+      "start": 52.959,
+      "end": 63.24,
+      "en": "a select table, column, data types, is nullable from this schema, and make sure we set the",
+      "zh": "選取資料表、欄位、資料型別、IS_NULLABLE 等資訊，並確定"
+    },
+    {
+      "start": 63.24,
+      "end": 69.8,
+      "en": "schema is on crm. This is our database.",
+      "zh": "結構描述指定為 crm。這是我們的資料庫。"
+    },
+    {
+      "start": 69.8,
+      "end": 78.03999999999999,
+      "en": "Then we check like a row, this is null or not here, and then yeah, you can populate",
+      "zh": "然後檢查資料列中的欄位是否允許空值，並整理"
+    },
+    {
+      "start": 78.03999999999999,
+      "end": 88.839,
+      "en": "like a text join line here, we set this table's line, and then populate the text here.",
+      "zh": "各張資料表的文字行，再將它們組合成完整文字。"
+    },
+    {
+      "start": 88.839,
+      "end": 95.959,
+      "en": "Okay, then yeah, you can check using the test.",
+      "zh": "接著可以透過測試檢查。"
+    },
+    {
+      "start": 95.959,
+      "end": 107.839,
+      "en": "We have prepared this test for schema, this is our program, get the information from backend,",
+      "zh": "這裡已準備好結構描述的測試程式，會從後端取得資訊，"
+    },
+    {
+      "start": 107.839,
+      "end": 111.839,
+      "en": "and then we open the collection based on collection here.",
+      "zh": "依照這裡的設定建立連線。"
+    },
+    {
+      "start": 111.839,
+      "end": 123.199,
+      "en": "This collection get from the config, and then the configures, configure it to our environment here.",
+      "zh": "連線資訊來自 config，而 config 會讀取環境設定。"
+    },
+    {
+      "start": 123.199,
+      "end": 128.44,
+      "en": "We have an environment here, and then we can set the config.",
+      "zh": "這裡是環境設定，可以設定相關參數。"
+    },
+    {
+      "start": 128.44,
+      "end": 136.52,
+      "en": "Then we can call the get SQL server schema, and set this our database.",
+      "zh": "然後呼叫 get_sql_server_schema，指定這個資料庫。"
+    },
+    {
+      "start": 136.52,
+      "end": 147.119,
+      "en": "Okay, we can run this using our backend, and make sure we have an environment already active.",
+      "zh": "在 backend 執行前，先確定虛擬環境已啟用。"
+    },
+    {
+      "start": 147.119,
+      "end": 155.279,
+      "en": "Then we can run this, and clear this, and we can call Python test section five, and",
+      "zh": "接著清除畫面，使用 Python 執行第五章的"
+    },
+    {
+      "start": 155.279,
+      "end": 165.839,
+      "en": "test schema introspection.py, so we can see here, we have a table, crm schema, account,",
+      "zh": "schema introspection 測試。這裡可以看到 crm 結構描述下的 accounts、"
+    },
+    {
+      "start": 165.839,
+      "end": 172.119,
+      "en": "table activities, contact, and an address table.",
+      "zh": "activities、contacts 和地址資料表。"
+    },
+    {
+      "start": 172.119,
+      "end": 180.679,
+      "en": "So this information will be sent to the LLM for the best information in our database.",
+      "zh": "這些資訊會傳給大型語言模型，讓它掌握資料庫的結構。"
+    }
+  ]
+}

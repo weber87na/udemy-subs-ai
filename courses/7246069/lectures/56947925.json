@@ -1,0 +1,181 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947925",
+  "title": "Loading Markdown, and Text Documents",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "be6901d6787206e149d6dab069a21ce3c5e6b843b26e78a87d37c587223c3755",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.96,
+      "en": "the document loader read the file from the document folder it is support three",
+      "zh": "文件載入器會讀取文件資料夾中的檔案，支援三種"
+    },
+    {
+      "start": 6.96,
+      "end": 13.56,
+      "en": "format pdf, Markdown and plain text let me walk through the code and run the",
+      "zh": "格式：PDF、Markdown 和純文字。接著說明程式碼並執行"
+    },
+    {
+      "start": 13.56,
+      "end": 22.079,
+      "en": "loader test and in our application we have apps backend and then we can see",
+      "zh": "載入器測試。在後端 apps 中，"
+    },
+    {
+      "start": 23.079,
+      "end": 30.319,
+      "en": "then we have a document loaders and document loader here we have a raw",
+      "zh": "可以找到 document loader，裡面有 raw"
+    },
+    {
+      "start": 30.319,
+      "end": 35.72,
+      "en": "document here like a source type file name title and content and then we have",
+      "zh": "document，包含 source_type、filename、title、content 等欄位，以及"
+    },
+    {
+      "start": 35.72,
+      "end": 44.24,
+      "en": "a function like a load document so from this we check the extension is a pdf",
+      "zh": "load_document 函式。它先檢查副檔名是 PDF、"
+    },
+    {
+      "start": 44.24,
+      "end": 53.639,
+      "en": "Markdown or txt then we can set this here for the pdf we can load the pdf and we",
+      "zh": "Markdown 還是 txt。若是 PDF，就使用 PDF"
+    },
+    {
+      "start": 53.639,
+      "end": 65.699,
+      "en": "have a user pdf reader okay and then and then Markdown we only load text normally",
+      "zh": "讀取器載入；Markdown 則正常讀取文字，"
+    },
+    {
+      "start": 65.699,
+      "end": 75.339,
+      "en": "like read text and then for txt also for this this is our loader then yeah you can",
+      "zh": "txt 也一樣。這就是載入器的處理方式。"
+    },
+    {
+      "start": 75.339,
+      "end": 82.779,
+      "en": "see for the only for pdf we add some",
+      "zh": "只有 PDF 需要另外加入"
+    },
+    {
+      "start": 83.779,
+      "end": 99.819,
+      "en": "requirement txt for requirement txt you can see here on backend and we have API for this",
+      "zh": "requirements.txt 套件相依性。可以在 backend 的 requirements.txt 看到。"
+    },
+    {
+      "start": 101.819,
+      "end": 110.9,
+      "en": "yeah this is a free pdf for pdf generation and test here and then we",
+      "zh": "這裡的 fpdf2 用於產生 PDF 及測試，"
+    },
+    {
+      "start": 110.9,
+      "end": 119.13900000000001,
+      "en": "have pdf to read the document from pdf file so make sure we already run this",
+      "zh": "pypdf 則用來讀取 PDF 文件，所以確定已經安裝。"
+    },
+    {
+      "start": 119.13900000000001,
+      "end": 133.94,
+      "en": "and we have this and we can navigate on backend so yeah make sure you already",
+      "zh": "可以切換到 backend，"
+    },
+    {
+      "start": 133.94,
+      "end": 141.97899999999998,
+      "en": "install the pdf if you forget you can run again the requirement.txt to",
+      "zh": "如果忘了安裝，重新執行 requirements.txt 的安裝指令，"
+    },
+    {
+      "start": 141.97899999999998,
+      "end": 151.46,
+      "en": "ensure the pdf already loaded on python virtual environment",
+      "zh": "確認 Python 虛擬環境已有 PDF 相關套件。"
+    },
+    {
+      "start": 153.02,
+      "end": 162.25900000000001,
+      "en": "okay this you can see this missing for the pdf data like a free pdf like this",
+      "zh": "若缺少產生 PDF 的套件，像這裡的 fpdf2，"
+    },
+    {
+      "start": 162.25900000000001,
+      "end": 173.179,
+      "en": "then you can run again for demo we have prepared for demo on this test document",
+      "zh": "也要補安裝。接著示範已準備好的 document"
+    },
+    {
+      "start": 173.179,
+      "end": 179.74,
+      "en": "unloading and we have this for demo we have a some file document then we can",
+      "zh": "loading 測試，提供一些文件檔案，"
+    },
+    {
+      "start": 179.74,
+      "end": 189.339,
+      "en": "load the document for this and you can run for our testing so from this we can",
+      "zh": "呼叫載入器，再進行測試。"
+    },
+    {
+      "start": 189.339,
+      "end": 198.5,
+      "en": "run python test section 8 test document loading you can see here okay",
+      "zh": "使用 Python 執行第八章的 test_document_loading。"
+    },
+    {
+      "start": 198.5,
+      "end": 204.66,
+      "en": "I think it's wrong the path this test for the test document loading so it",
+      "zh": "這裡路徑不對，這是文件載入測試，"
+    },
+    {
+      "start": 204.66,
+      "end": 216.86,
+      "en": "should be the data is only on this data you can see here we have a data file and",
+      "zh": "資料應該位於這裡的 data、files、"
+    },
+    {
+      "start": 216.86,
+      "end": 223.41899999999998,
+      "en": "documents okay we can run again",
+      "zh": "documents 目錄。修正後再執行。"
+    },
+    {
+      "start": 224.1,
+      "end": 230.38,
+      "en": "yeah so you can see here we can loading the data if we have a file document",
+      "zh": "現在可以看到已成功載入文件。"
+    },
+    {
+      "start": 230.38,
+      "end": 239.3,
+      "en": "markdown and we check this effective date and etc in this markdown and you",
+      "zh": "若文件是 Markdown，就會讀到 effective date 等文字內容。"
+    },
+    {
+      "start": 239.3,
+      "end": 245.94,
+      "en": "can see here we can load the document on our application but actually we don't",
+      "zh": "所以應用程式可以載入文件，但目前還沒有"
+    },
+    {
+      "start": 245.94,
+      "end": 253.339,
+      "en": "insert to the database just load the document in our programs",
+      "zh": "寫入資料庫，只是在程式裡載入。"
+    }
+  ]
+}

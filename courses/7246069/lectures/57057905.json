@@ -1,0 +1,277 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057905",
+  "title": "Why MongoDB Needs a Different Query Strategy",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "934ee49190ac7503bcdf0860ac677f5480485f3d37697b39287c7098603a699e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.439,
+      "en": "Welcome back, so far in this course we have built text to SQL tool for SQL Server and PostgreSQL.",
+      "zh": "歡迎回來。到目前為止，已替 SQL Server 和 PostgreSQL 建立 Text-to-SQL 工具。"
+    },
+    {
+      "start": 10.439,
+      "end": 18.479,
+      "en": "Both of those tools follow the same pattern, take the user question, ask the LLM to write",
+      "zh": "兩者都遵循相同模式：接收使用者問題，請模型撰寫"
+    },
+    {
+      "start": 18.479,
+      "end": 23.719,
+      "en": "a SQL SELECT, validate the SQL and execute it.",
+      "zh": "SQL SELECT，驗證後執行。"
+    },
+    {
+      "start": 23.719,
+      "end": 31.319,
+      "en": "MongoDB is fundamentally different, MongoDB doesn't use SQL, it uses documents, JSON-like",
+      "zh": "MongoDB 則有根本差異。它不使用 SQL，而是使用文件，也就是類似 JSON 的"
+    },
+    {
+      "start": 31.319,
+      "end": 39.08,
+      "en": "objects where each document can have different fields, nested arrays, and embedded objects.",
+      "zh": "物件，每份文件可以有不同欄位、巢狀陣列與內嵌物件。"
+    },
+    {
+      "start": 39.08,
+      "end": 45.119,
+      "en": "That means we need a completely different query strategy instead of asking LLM to write",
+      "zh": "所以需要完全不同的查詢策略。不再請模型撰寫"
+    },
+    {
+      "start": 45.119,
+      "end": 53.159,
+      "en": "a SQL string, we ask LLM to return JSON objects that describe the query, which collection",
+      "zh": "SQL 字串，而是回傳描述查詢的 JSON 物件，指定使用哪個集合、"
+    },
+    {
+      "start": 53.159,
+      "end": 61.599,
+      "en": "to use, whether to find aggregates, or what filter to apply, and this lecture we explore",
+      "zh": "執行 find 還是 aggregate，以及套用什麼篩選條件。這堂課會探討"
+    },
+    {
+      "start": 61.599,
+      "end": 69.559,
+      "en": "why this shift is necessary and what it looks like in practice.",
+      "zh": "為什麼必須轉換策略，以及實際做法。"
+    },
+    {
+      "start": 69.559,
+      "end": 78.03999999999999,
+      "en": "Here the core difference, as a SQL table has fixed schema, every row has exactly the same",
+      "zh": "核心差異如下。SQL 資料表有固定結構，每一列都有完全相同的"
+    },
+    {
+      "start": 78.03999999999999,
+      "end": 87.199,
+      "en": "columns, each cell holds a single scalar value, string, number, or another data type, you",
+      "zh": "欄位，每個儲存格保存單一純量值，例如字串、數字或其他資料型別，"
+    },
+    {
+      "start": 87.199,
+      "end": 91.199,
+      "en": "can query it with SELECT, JOIN, OR WHERE.",
+      "zh": "可以用 SELECT、JOIN 或 WHERE 查詢。"
+    },
+    {
+      "start": 91.199,
+      "end": 98.59899999999999,
+      "en": "MongoDB document is JSON object, it can have many fields, fields can hold arrays, like",
+      "zh": "MongoDB 文件則是 JSON 物件，可以有許多欄位，欄位可以保存陣列，像"
+    },
+    {
+      "start": 98.59899999999999,
+      "end": 107,
+      "en": "the message field here, which is a list of chat messages, each message is an object",
+      "zh": "這裡的 messages 欄位，就是聊天訊息清單。每則訊息都是物件，"
+    },
+    {
+      "start": 107,
+      "end": 116.36,
+      "en": "with a role, and a text field, the tags field is an array of strings, this flexible nested structure",
+      "zh": "包含 role 和 text 欄位；tags 則是字串陣列。這種彈性巢狀結構"
+    },
+    {
+      "start": 116.36,
+      "end": 124.519,
+      "en": "is perfect for support tickets, where one ticket may have 3 messages, and another may",
+      "zh": "很適合客服工單，有些工單可能有三則訊息，另一些可能"
+    },
+    {
+      "start": 124.519,
+      "end": 134.119,
+      "en": "have 20, in the SQL table, you would need a separate message table, and a JOIN, in",
+      "zh": "有二十則。若用 SQL 資料表，需要獨立的訊息表和 JOIN；"
+    },
+    {
+      "start": 134.119,
+      "end": 145.72,
+      "en": "the MongoDB, it's all in one document, but this flexibility means SQL doesn't work here,",
+      "zh": "MongoDB 則能全部放在一份文件中。不過，這份彈性也代表這裡不能使用 SQL，"
+    },
+    {
+      "start": 145.72,
+      "end": 153.44,
+      "en": "you cannot write SELECT over MongoDB collection, you need a different query mechanism, and",
+      "zh": "不能直接對集合寫 SELECT，需要不同的查詢機制。"
+    },
+    {
+      "start": 153.44,
+      "end": 161.039,
+      "en": "our MongoDB database is called bizdata_support, and it has four collections, the",
+      "zh": "我們的 MongoDB 資料庫叫做 bizdata_support，有四個集合。"
+    },
+    {
+      "start": 161.039,
+      "end": 168.039,
+      "en": "first support ticket is hold a customer support request, each ticket has a category, refund,",
+      "zh": "第一個 support_tickets 保存客戶支援請求。每張工單都有分類，例如退款、"
+    },
+    {
+      "start": 168.039,
+      "end": 174.8,
+      "en": "shipment, payment, product, quality, account, and general, each ticket also has a message",
+      "zh": "出貨、付款、商品品質、帳戶與一般問題；也有 messages"
+    },
+    {
+      "start": 174.8,
+      "end": 183.399,
+      "en": "array, the full conversation between customer and agent, the second is product review, this",
+      "zh": "陣列，保存客戶與客服的完整對話。第二個是 product_reviews，"
+    },
+    {
+      "start": 183.399,
+      "end": 192.119,
+      "en": "hold customer reviews of products, with rating 1 to 5, and a sentimental label, the third",
+      "zh": "保存商品評論、1 到 5 分評分及情緒標籤。第三個"
+    },
+    {
+      "start": 192.119,
+      "end": 200.36,
+      "en": "is customer chat, it is a raw live chat transcripts from the support website, each",
+      "zh": "customer_chats 保存客服網站的原始即時聊天紀錄，每個"
+    },
+    {
+      "start": 200.36,
+      "end": 207.72,
+      "en": "chat session has a message array of the individual messages with a timestamp, the fourth is agent",
+      "zh": "聊天工作階段有 messages 陣列，包含各則訊息與時間戳記。第四個是 agent_notes，"
+    },
+    {
+      "start": 207.88,
+      "end": 214.44,
+      "en": "note, this is an internal note that support agent writes the ticket, escalation, resolution,",
+      "zh": "保存客服人員寫在工單上的內部筆記，例如升級處理、解決方式"
+    },
+    {
+      "start": 214.44,
+      "end": 222.75900000000001,
+      "en": "and then internal comments, and when the LLM generates the query, it must choose the right",
+      "zh": "與內部註解。模型產生查詢時，必須為問題選擇正確"
+    },
+    {
+      "start": 222.75900000000001,
+      "end": 229.399,
+      "en": "collection for the question, the question about the refund complaint goes to the support ticket,",
+      "zh": "集合。詢問退款客訴，就查 support_tickets；"
+    },
+    {
+      "start": 229.399,
+      "end": 235.399,
+      "en": "the question about the negative product feedback goes to the product review,",
+      "zh": "詢問負面商品意見，就查 product_reviews。"
+    },
+    {
+      "start": 237.24,
+      "end": 245.16,
+      "en": "here a key difference shows the concrete example, the question is a show open refund a ticket",
+      "zh": "這裡用具體例子呈現差異。問題是「列出尚未結案的退款工單，"
+    },
+    {
+      "start": 245.16,
+      "end": 254.36,
+      "en": "sorted by a priority, so we can see this on the left is based on a query approach, but",
+      "zh": "依優先順序排序」。左側是 SQL 查詢方式，"
+    },
+    {
+      "start": 255.32,
+      "end": 261.079,
+      "en": "when we are using the MongoDB, we have a collection, and this operation is find,",
+      "zh": "MongoDB 則指定集合，operation 為 find，"
+    },
+    {
+      "start": 261.079,
+      "end": 271.239,
+      "en": "and it filters by category and status, and then we can order sorting by priority, and",
+      "zh": "依 category 和 status 篩選，再按 priority 排序，"
+    },
+    {
+      "start": 271.239,
+      "end": 283.399,
+      "en": "we also limit 50, this JSON format has a bigger difference, and here the two pipelines are side",
+      "zh": "並限制 50 筆。這種 JSON 格式差別很大。接著將兩條管線並排，"
+    },
+    {
+      "start": 283.399,
+      "end": 291.959,
+      "en": "by side, the SQL pipeline which is built in the previous section, like get the question,",
+      "zh": "SQL 管線是先前建立的流程：取得問題，"
+    },
+    {
+      "start": 291.959,
+      "end": 299.15999999999997,
+      "en": "inspect the database schema, use the information schema, ask the LLM to generate a SQL string,",
+      "zh": "透過 INFORMATION_SCHEMA 檢查結構描述，請模型產生 SQL 字串，"
+    },
+    {
+      "start": 300.76,
+      "end": 311.16,
+      "en": "parser, validate with sqlglot, execute with asyncpg or pymssql, and summarize the",
+      "zh": "用 sqlglot 解析、驗證，再用 asyncpg 或 pymssql 執行，最後摘要"
+    },
+    {
+      "start": 311.16,
+      "end": 323.64,
+      "en": "rows, the MongoDB pipeline is almost identical, but the difference, the schema introspection,",
+      "zh": "資料列。MongoDB 管線幾乎相同，但結構描述檢查"
+    },
+    {
+      "start": 323.64,
+      "end": 329.88,
+      "en": "now use the sample document instead of the information schema, the LLM generates the JSON",
+      "zh": "改用範例文件，而不是 INFORMATION_SCHEMA；模型產生 JSON"
+    },
+    {
+      "start": 329.88,
+      "end": 339.399,
+      "en": "object instead of the SQL string, validation check, an allowlist instead of parsing SQL,",
+      "zh": "物件，而不是 SQL 字串；驗證使用允許清單，不解析 SQL；"
+    },
+    {
+      "start": 340.119,
+      "end": 349.799,
+      "en": "and execute use motor instead of asyncpg, summarization step is exactly the same,",
+      "zh": "執行使用 motor，而非 asyncpg；摘要步驟則完全相同。"
+    },
+    {
+      "start": 349.799,
+      "end": 357.799,
+      "en": "the important insight the overall architecture is consistent across all data source,",
+      "zh": "重要觀念是：所有資料來源的整體架構保持一致，"
+    },
+    {
+      "start": 357.799,
+      "end": 366.2,
+      "en": "we change the query format and the validator, not the whole pattern.",
+      "zh": "改變的是查詢格式與驗證器，不是整個模式。"
+    }
+  ]
+}

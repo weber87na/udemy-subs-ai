@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945589",
+  "title": "Adding LIMIT, Timeout, and Safety Rules",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "551ee4e724dfd554f3eb0416c57805afe2e7dd705f677a068aad699e6361b352",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "3 safety mechanism protect every PostgreSQL query",
+      "zh": "每個 PostgreSQL 查詢都由三種安全機制保護。"
+    },
+    {
+      "start": 7,
+      "end": 18,
+      "en": "we set row limit with limit injection, query timeout via asyncpg and set read-only access via database user permission",
+      "zh": "包括補入 LIMIT 限制筆數、透過 asyncpg 設定查詢逾時，以及透過資料庫使用者權限限制唯讀。"
+    },
+    {
+      "start": 18,
+      "end": 28,
+      "en": "then we have like a SQL guard from the guard here, we have a SQL guard here",
+      "zh": "這裡可以在 guardrails 中找到 SQL Guard。"
+    },
+    {
+      "start": 28,
+      "end": 38,
+      "en": "we set enforce row limit we already explored this before we enforce row limit",
+      "zh": "先前已看過 enforce_row_limit，負責強制資料列上限。"
+    },
+    {
+      "start": 38,
+      "end": 48,
+      "en": "firstly, we check the parse here based on dialect if not, statement is written so check the SQL",
+      "zh": "首先依 dialect 解析 SQL，檢查敘述並處理回傳內容；原字幕此處細節不清。"
+    },
+    {
+      "start": 48,
+      "end": 59,
+      "en": "or another is Postgre and then we set the limit limit max from this we can set limit this",
+      "zh": "若使用 PostgreSQL，就套用對應的 LIMIT 上限。"
+    },
+    {
+      "start": 59,
+      "end": 68,
+      "en": "and then we also set the timeout from Postgre connection we have this Postgre connection",
+      "zh": "另外也在 PostgreSQL 連線設定逾時，這裡是連線模組，"
+    },
+    {
+      "start": 68,
+      "end": 77,
+      "en": "and we set timeout here the command timeout is set at pool creation",
+      "zh": "command_timeout 在建立連線池時設定。"
+    },
+    {
+      "start": 77,
+      "end": 85,
+      "en": "and every query that run longer than 30 seconds is automatically cancelled",
+      "zh": "任何執行超過 30 秒的查詢，都會自動取消。"
+    },
+    {
+      "start": 85,
+      "end": 93,
+      "en": "this prevent a slow or runaway query from blocking event loop",
+      "zh": "避免緩慢或失控的查詢阻塞事件迴圈。"
+    },
+    {
+      "start": 93,
+      "end": 104,
+      "en": "and you can test also using this test validation we already test also",
+      "zh": "同樣可以用先前的 validation 測試檢查。"
+    },
+    {
+      "start": 104,
+      "end": 114,
+      "en": "then this validation per query and this demo also for the enforce limit query",
+      "zh": "它會驗證各個查詢，也示範如何強制限制回傳筆數。"
+    },
+    {
+      "start": 114,
+      "end": 125,
+      "en": "so for instance, we have this query then we enforce and set max is 200 and dialect is Postgre",
+      "zh": "例如這個查詢，最大值設成 200，dialect 指定為 PostgreSQL，"
+    },
+    {
+      "start": 125,
+      "end": 135,
+      "en": "this we output on terminal we have also set the top here",
+      "zh": "再把套用上限後的查詢印在終端機。"
+    },
+    {
+      "start": 136,
+      "end": 145,
+      "en": "then we also can run this validation with validation valid the limit enforcement",
+      "zh": "接著也能執行驗證與上限限制測試，"
+    },
+    {
+      "start": 145,
+      "end": 151,
+      "en": "so we have this query and we set this limit 200",
+      "zh": "這裡將查詢限制為 200 筆。"
+    },
+    {
+      "start": 151,
+      "end": 159,
+      "en": "so it's very useful to address about the limitation and timeout",
+      "zh": "這對筆數與逾時的限制非常有用。"
+    },
+    {
+      "start": 159,
+      "end": 167,
+      "en": "and for the safety rule like read-only user we will explain in the next section",
+      "zh": "至於唯讀使用者這類安全規則，下一節再說明。"
+    }
+  ]
+}

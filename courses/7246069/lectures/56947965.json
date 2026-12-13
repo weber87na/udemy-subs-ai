@@ -1,0 +1,169 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947965",
+  "title": "Loading Excel Files with openpyxl and pandas",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8a5aeb2fe1822c9c179bb4e8fe6a726a1621c939dc3f69b9b0e28b63b1e8b694",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6,
+      "en": "Excel is the standard format for financial and planning data.",
+      "zh": "Excel 是財務與規劃資料的標準格式。"
+    },
+    {
+      "start": 6,
+      "end": 13,
+      "en": "Pandas uses openpyxl under the hood for .xlsx files.",
+      "zh": "pandas 在底層使用 openpyxl 讀取 .xlsx 檔案。"
+    },
+    {
+      "start": 13,
+      "end": 19,
+      "en": "Let me show how to loader and manually sales target file.",
+      "zh": "我來示範載入器，以及每月業績目標檔案。"
+    },
+    {
+      "start": 19,
+      "end": 24,
+      "en": "So for here we already provide on our module.",
+      "zh": "我們已經在模組中提供這個功能。"
+    },
+    {
+      "start": 24,
+      "end": 26,
+      "en": "This is Excel loader.",
+      "zh": "這就是 Excel 載入器。"
+    },
+    {
+      "start": 26,
+      "end": 32,
+      "en": "In Excel loader we are using Pandas.",
+      "zh": "Excel 載入器同樣使用 pandas，"
+    },
+    {
+      "start": 32,
+      "end": 36,
+      "en": "But we need additional module.",
+      "zh": "不過需要額外的模組。"
+    },
+    {
+      "start": 36,
+      "end": 42,
+      "en": "And make sure we already install for this Excel.",
+      "zh": "所以請確認已安裝 Excel 所需套件，"
+    },
+    {
+      "start": 42,
+      "end": 47,
+      "en": "Like the openpyxl and it is a minimum version.",
+      "zh": "例如 openpyxl，並符合這裡指定的最低版本。"
+    },
+    {
+      "start": 47,
+      "end": 53,
+      "en": "And on this Excel loader here.",
+      "zh": "看看這個 Excel 載入器，"
+    },
+    {
+      "start": 53,
+      "end": 57,
+      "en": "We see here we use the Pandas to read Excel.",
+      "zh": "它使用 pandas 讀取 Excel。"
+    },
+    {
+      "start": 57,
+      "end": 61,
+      "en": "And then we specify the sheet name here.",
+      "zh": "這裡也指定了工作表名稱。"
+    },
+    {
+      "start": 61,
+      "end": 66,
+      "en": "Then for a demo we have Excel file.",
+      "zh": "示範資料中有一個 Excel 檔案，"
+    },
+    {
+      "start": 66,
+      "end": 72,
+      "en": "Excel file is a monthly sales target Excel here.",
+      "zh": "就是這裡的 monthly sales target，每月業績目標。"
+    },
+    {
+      "start": 72,
+      "end": 78,
+      "en": "Then for testing we also use the test file loading.",
+      "zh": "測試時同樣使用檔案載入測試。"
+    },
+    {
+      "start": 78,
+      "end": 83,
+      "en": "Here when we on previews we already read the CSV file.",
+      "zh": "先前已經讀取 CSV，"
+    },
+    {
+      "start": 83,
+      "end": 88,
+      "en": "Now in the Excel we also read the Excel file.",
+      "zh": "現在也加入 Excel 的讀取。"
+    },
+    {
+      "start": 88,
+      "end": 94,
+      "en": "And we load the Excel and put the path the Excel file.",
+      "zh": "載入 Excel，並提供檔案路徑，"
+    },
+    {
+      "start": 94,
+      "end": 99,
+      "en": "Then we can populate this.",
+      "zh": "就能將資料顯示出來。"
+    },
+    {
+      "start": 100,
+      "end": 107,
+      "en": "And for this we can run again like previous section.",
+      "zh": "可以像上一節那樣再執行一次。"
+    },
+    {
+      "start": 107,
+      "end": 109,
+      "en": "And then we can run this.",
+      "zh": "接著執行這個測試。"
+    },
+    {
+      "start": 109,
+      "end": 111,
+      "en": "And we have the Excel file.",
+      "zh": "這裡就有 Excel 檔案的資料。"
+    },
+    {
+      "start": 111,
+      "end": 113,
+      "en": "This Excel file.",
+      "zh": "這份 Excel 檔案，"
+    },
+    {
+      "start": 113,
+      "end": 115,
+      "en": "We have this columns.",
+      "zh": "有這些欄位，"
+    },
+    {
+      "start": 115,
+      "end": 118,
+      "en": "And then this sample data from the Excel.",
+      "zh": "以及這些範例資料。"
+    },
+    {
+      "start": 118,
+      "end": 124,
+      "en": "This is a demo for how to load our Excel file into our application.",
+      "zh": "這就是將 Excel 檔案載入應用程式的示範。"
+    }
+  ]
+}

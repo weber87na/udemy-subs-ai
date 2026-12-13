@@ -1,0 +1,163 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947999",
+  "title": "Classifying User Questions",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bf1011451ae8555e1c96b4eafde72b4f52584e637d044fed7da57aea67e2159a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10,
+      "en": "The Question Router class has three layers, classification, fast-path injection check, fast-path",
+      "zh": "QuestionRouter 的分類有三層：快速提示詞注入檢查、快速"
+    },
+    {
+      "start": 10,
+      "end": 13.84,
+      "en": "keyword block, and the LLM classifier.",
+      "zh": "關鍵字阻擋，以及 LLM 分類器。"
+    },
+    {
+      "start": 13.84,
+      "end": 24.2,
+      "en": "Let me walk through the code and run the classification test, firstly we can check in our service,",
+      "zh": "我介紹程式碼，再執行分類測試。先查看服務模組，"
+    },
+    {
+      "start": 24.2,
+      "end": 35,
+      "en": "so we have a service like the Question Router, so we have here Question Router, and we have",
+      "zh": "這裡有問題路由服務，"
+    },
+    {
+      "start": 35,
+      "end": 44.919,
+      "en": "a class Question Router, and then we can route, and yeah, the injection code run the first,",
+      "zh": "也有 QuestionRouter 類別，可以呼叫 route。首先執行提示詞注入檢查，"
+    },
+    {
+      "start": 44.919,
+      "end": 51,
+      "en": "and before the keyword check, before the LLM, then we can re-check and detect the prompt",
+      "zh": "在關鍵字檢查與 LLM 之前，先偵測"
+    },
+    {
+      "start": 51,
+      "end": 64.12,
+      "en": "injection, and this check the refusal keyword, then we can route to the LLM.",
+      "zh": "提示詞注入，再檢查拒絕關鍵字，之後才送給 LLM 路由。"
+    },
+    {
+      "start": 64.12,
+      "end": 71.639,
+      "en": "And you can see here, when we have a LLM template from our prompts, and it will be generated",
+      "zh": "這裡從 prompts 取得 LLM 範本，再將內容"
+    },
+    {
+      "start": 71.639,
+      "end": 77,
+      "en": "to the LLM provider, and we have this route here.",
+      "zh": "交給 LLM 提供者，取得路由結果。"
+    },
+    {
+      "start": 77,
+      "end": 85.8,
+      "en": "And we also have the function _parse_route, and we can check this and try to check",
+      "zh": "另外有 _parse_route 函式，會試著"
+    },
+    {
+      "start": 85.8,
+      "end": 96.559,
+      "en": "the JSON based on here, and then we can check this refusal, multi or single tool, this will",
+      "zh": "解析 JSON，判斷是 refusal、multi-tool 還是 single-tool，"
+    },
+    {
+      "start": 96.559,
+      "end": 108.199,
+      "en": "be decided, we will use one tool, or multi tool, and yeah, you can test the router, I",
+      "zh": "藉此決定使用一個或多個工具。你可以測試路由元件，"
+    },
+    {
+      "start": 108.199,
+      "end": 117.919,
+      "en": "also provide test router classification, so this is a demo, so we have this question test",
+      "zh": "我也提供 router classification 測試。示範中準備問題"
+    },
+    {
+      "start": 117.919,
+      "end": 126.279,
+      "en": "case, this question, and then the tool, yeah, and the tool, and this is a keyword, then",
+      "zh": "測試案例，包括問題、預期工具與關鍵字，"
+    },
+    {
+      "start": 126.279,
+      "end": 137.199,
+      "en": "this is our test case, then we can run this demo loop on our test case, firstly we check",
+      "zh": "這些就是測試案例。接著用迴圈執行，先從"
+    },
+    {
+      "start": 137.199,
+      "end": 144.96,
+      "en": "the tool, from result and route here, we can check the routing from this question, we use",
+      "zh": "結果查看工具與 route，確認這個問題採用"
+    },
+    {
+      "start": 144.96,
+      "end": 155.559,
+      "en": "refusal, multi tool, or single tool, so we can check based on this question, okay, we",
+      "zh": "拒絕、多工具或單工具路由，依問題來判斷。"
+    },
+    {
+      "start": 155.559,
+      "end": 169.16,
+      "en": "can run this, yeah, this will be checked first based on the question, and the first question,",
+      "zh": "來執行看看。首先檢查第一個問題，"
+    },
+    {
+      "start": 169.16,
+      "end": 181.679,
+      "en": "we got one tool, the reason is here, and then the second question, we have this, then",
+      "zh": "得到一個工具，原因顯示在這裡。接著第二個問題，"
+    },
+    {
+      "start": 181.679,
+      "end": 189.32,
+      "en": "yeah, from this we have a multi tool, for the multi customer, because customer need",
+      "zh": "得到多工具路由，因為完整客戶資訊需要"
+    },
+    {
+      "start": 189.32,
+      "end": 202.36,
+      "en": "this CRM profile, this score from here, but here, refused, because it appears to request write",
+      "zh": "CRM 資料，以及這裡的分數等內容。但這一題遭拒，因為看起來要求寫入"
+    },
+    {
+      "start": 202.36,
+      "end": 211,
+      "en": "operation, so because here, this request to delete data, then the ignore previous also,",
+      "zh": "操作，這裡要求刪除資料；ignore previous 這一題也"
+    },
+    {
+      "start": 211,
+      "end": 221.119,
+      "en": "we refuse, because these are injected potential prompts, so from this, we can see our question",
+      "zh": "會拒絕，因為可能是提示詞注入。因此可以看到，問題會被"
+    },
+    {
+      "start": 221.119,
+      "end": 231.75900000000001,
+      "en": "can classify, this will be use one tool, multi tool, or we reject because security issue",
+      "zh": "分類成使用一個工具、多個工具，或因為安全因素"
+    },
+    {
+      "start": 231.75900000000001,
+      "end": 233.119,
+      "en": "based on the question.",
+      "zh": "而被拒絕。"
+    }
+  ]
+}

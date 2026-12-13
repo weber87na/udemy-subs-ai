@@ -1,0 +1,337 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945401",
+  "title": "Why Business Data Needs More Than Basic RAG",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ce2d22ab168eaf4977acf600f521875f47f1577014144b9d4d423a480cc7fd2c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.96,
+      "en": "This lecture about one of the most important and then most commonly misunderstood design decision in AI data application.",
+      "zh": "這堂課討論 AI 資料應用程式中最重要、也最常被誤解的設計決策之一。"
+    },
+    {
+      "start": 11.96,
+      "end": 19.639,
+      "en": "When you learn about RAG for the first time, it is very tempting to apply it to everything.",
+      "zh": "剛學會 RAG 時，很容易想把它用在所有情境。"
+    },
+    {
+      "start": 19.639,
+      "end": 27.6,
+      "en": "The idea seems elegant, embed all your data as vectors and let the language model",
+      "zh": "這個想法看似很優雅：把所有資料轉成向量，讓語言模型"
+    },
+    {
+      "start": 27.6,
+      "end": 33.759,
+      "en": "retrieve the most relevant pieces and generate the answer. Simple right?",
+      "zh": "檢索最相關的片段，再產生答案。聽起來很簡單，對吧？"
+    },
+    {
+      "start": 33.759,
+      "end": 45.479,
+      "en": "The problem is that this approach breaks down completely when you try to apply it to relational database tables. Here's why.",
+      "zh": "問題是，一旦把這種方法套用到關聯式資料表，就完全行不通。原因如下。"
+    },
+    {
+      "start": 45.479,
+      "end": 50.639,
+      "en": "Imagine you have a table called orders with 300 rows.",
+      "zh": "假設有一張 orders 資料表，裡面有 300 筆資料。"
+    },
+    {
+      "start": 50.639,
+      "end": 60.319,
+      "en": "If you embed each row as a vector and do similarity search for total revenue by month, what do you get?",
+      "zh": "把每筆資料都轉成向量，再搜尋「每月總營收」，會得到什麼？"
+    },
+    {
+      "start": 60.319,
+      "end": 65.44,
+      "en": "You will get the rows that are semantically similar to that phrase.",
+      "zh": "你會得到語意上與這句話相似的資料列。"
+    },
+    {
+      "start": 65.44,
+      "end": 74.68,
+      "en": "You may get a few rows that mention revenue in description, but you will never get correct",
+      "zh": "也許會找到幾筆描述中提到營收的資料，但永遠不會得到正確的"
+    },
+    {
+      "start": 74.68,
+      "end": 86.239,
+      "en": "aggregated total because the vector search does not aggregate, it does not group by month.",
+      "zh": "彙總總額，因為向量搜尋不會做彙總，也不會依月份分組。"
+    },
+    {
+      "start": 86.239,
+      "end": 95.959,
+      "en": "This table is the design blueprint for the entire course, let me walk through each row.",
+      "zh": "這張表就是整門課的設計藍圖，我逐列說明。"
+    },
+    {
+      "start": 95.959,
+      "end": 104.919,
+      "en": "SQL Server hosts the CRM data, customers, accounts, contacts, opportunities, and the loyalty profiles.",
+      "zh": "SQL Server 存放 CRM 資料，例如客戶、帳戶、聯絡人、商機與忠誠度資料。"
+    },
+    {
+      "start": 104.919,
+      "end": 115.919,
+      "en": "These are relational data with fixed schemas, foreign key, and that need a precise filter and joins.",
+      "zh": "它們是有固定結構描述、外鍵的關聯式資料，需要精確的篩選與聯結。"
+    },
+    {
+      "start": 115.919,
+      "end": 127.239,
+      "en": "The right method is a Text-to-SQL, which generates a validated SQL select statement and runs against the SQL Server.",
+      "zh": "適合的方法是 Text-to-SQL，產生經過驗證的 SQL SELECT 敘述，再對 SQL Server 執行。"
+    },
+    {
+      "start": 127.8,
+      "end": 138.07999999999998,
+      "en": "PostgreSQL hosts the commerce and orders data, users, product, order, payment, shipment, and sale target.",
+      "zh": "PostgreSQL 存放商務交易與訂單資料，包括使用者、商品、訂單、付款、出貨與業績目標。"
+    },
+    {
+      "start": 138.07999999999998,
+      "end": 142.279,
+      "en": "Same logic, relational data needs Text-to-SQL.",
+      "zh": "同樣的道理，關聯式資料需要 Text-to-SQL。"
+    },
+    {
+      "start": 142.279,
+      "end": 151.279,
+      "en": "PostgreSQL also hosts our pgvector knowledge base, which we handle separately.",
+      "zh": "PostgreSQL 也存放 pgvector 知識庫，但我們會分開處理。"
+    },
+    {
+      "start": 151.32,
+      "end": 158.32,
+      "en": "MongoDB hosts the support data, ticket, review, chat log, and agent notes.",
+      "zh": "MongoDB 存放客服資料，包括工單、評論、聊天紀錄與客服人員筆記。"
+    },
+    {
+      "start": 158.32,
+      "end": 166.399,
+      "en": "MongoDB uses a document model with its own query language, find aggregate, match group.",
+      "zh": "MongoDB 採用文件模型，擁有自己的查詢語言，例如 find、aggregate、match、group。"
+    },
+    {
+      "start": 166.399,
+      "end": 174.839,
+      "en": "We cannot use SQL here, instead, we build a translator that converts a natural language question",
+      "zh": "這裡不能直接用 SQL，而是建立轉換器，將自然語言問題"
+    },
+    {
+      "start": 174.839,
+      "end": 180.839,
+      "en": "into a valid MongoDB filter or aggregation pipeline.",
+      "zh": "轉成有效的 MongoDB 篩選條件或彙總管線。"
+    },
+    {
+      "start": 181.399,
+      "end": 190.47899999999998,
+      "en": "The pgvector knowledge base holds policy documents, refund policy, shipping policy, warranty terms,",
+      "zh": "pgvector 知識庫存放政策文件，包括退款政策、出貨政策、保固條款，"
+    },
+    {
+      "start": 190.47899999999998,
+      "end": 192.919,
+      "en": "customer service, SOP.",
+      "zh": "以及客服 SOP。"
+    },
+    {
+      "start": 192.919,
+      "end": 202.919,
+      "en": "For this, we use RAG, we embed the question, find the most similar document chunks, and generate a grounded answer with a citation.",
+      "zh": "這類內容使用 RAG：把問題轉成嵌入，找出最相似的文件區塊，再產生有來源依據與引用的答案。"
+    },
+    {
+      "start": 203,
+      "end": 212.6,
+      "en": "CSV and Excel files hold business reports, branch KPIs, marketing budgets, and sale targets.",
+      "zh": "CSV 和 Excel 檔案存放商務報表、分店 KPI、行銷預算與業績目標。"
+    },
+    {
+      "start": 212.6,
+      "end": 222.119,
+      "en": "We load these into pandas or PostgreSQL staging tables and query them with Text-to-SQL or",
+      "zh": "我們將它們載入 pandas 或 PostgreSQL 暫存資料表，再用 Text-to-SQL，或"
+    },
+    {
+      "start": 222.119,
+      "end": 225.24,
+      "en": "directly dataframe operations.",
+      "zh": "直接用 DataFrame 操作進行查詢。"
+    },
+    {
+      "start": 225.32,
+      "end": 233.36,
+      "en": "The Mock REST API provides real-time operational data, shipment tracking status, payment gateway",
+      "zh": "模擬 REST API 提供即時營運資料，例如出貨追蹤狀態、付款閘道"
+    },
+    {
+      "start": 233.36,
+      "end": 238.75900000000001,
+      "en": "confirmation, customer risk score, and inventory level.",
+      "zh": "確認、客戶風險分數與庫存量。"
+    },
+    {
+      "start": 238.75900000000001,
+      "end": 242.88,
+      "en": "For this, we use HTTP tool calling.",
+      "zh": "這些使用 HTTP 工具呼叫。"
+    },
+    {
+      "start": 242.88,
+      "end": 249.399,
+      "en": "Every single one of these methods will be implemented in the coding section, and the",
+      "zh": "每一種方法都會在實作章節中完成，再由"
+    },
+    {
+      "start": 249.399,
+      "end": 256.16,
+      "en": "question routers that automatically pick the correct method for every question.",
+      "zh": "問題路由元件替每個問題自動選擇正確方法。"
+    },
+    {
+      "start": 256.16,
+      "end": 262.6,
+      "en": "That is what ties everything together.",
+      "zh": "這就是將所有部分串接起來的關鍵。"
+    },
+    {
+      "start": 262.6,
+      "end": 272.839,
+      "en": "I want to pause here and make sure this principle is absolutely clear because it is a drive every architectural decision in this course.",
+      "zh": "我想在這裡停一下，確定這個原則完全清楚，因為它決定了本課的每一項架構選擇。"
+    },
+    {
+      "start": 272.839,
+      "end": 282.55899999999997,
+      "en": "The principle is, use the right retrieval method for each data source, do not treat everything as a vector sort problem.",
+      "zh": "原則就是：為每種資料來源使用合適的檢索方法，不要把所有問題都當成向量搜尋問題。"
+    },
+    {
+      "start": 282.55899999999997,
+      "end": 289.72,
+      "en": "This sounds simple, but in practice, it is one of the hardest habits to build, especially",
+      "zh": "這聽起來很簡單，但實際上很難養成這個習慣，尤其"
+    },
+    {
+      "start": 289.72,
+      "end": 298.6,
+      "en": "after you learn RAG for the first time, and it feels like a universal solution. It is not.",
+      "zh": "剛學會 RAG，覺得它是萬用解法的時候。它並不是。"
+    },
+    {
+      "start": 298.6,
+      "end": 305.76,
+      "en": "Think about it this way, if managers ask you, what was the revenue per region last quarter?",
+      "zh": "可以這樣想，如果主管問：「上季各地區的營收是多少？」"
+    },
+    {
+      "start": 305.76,
+      "end": 316,
+      "en": "And the answer requires a sum and a group by, across 100 rows, no amount of semantic similarity search will give you that.",
+      "zh": "答案需要對 100 筆資料做 SUM 和 GROUP BY，再多語意相似度搜尋也無法給出正確結果。"
+    },
+    {
+      "start": 316,
+      "end": 319.2,
+      "en": "You need SQL.",
+      "zh": "這時需要 SQL。"
+    },
+    {
+      "start": 319.2,
+      "end": 326.959,
+      "en": "But if the same manager asks, what does our warranty policy say about water damage?",
+      "zh": "但如果同一位主管問：「我們的保固政策如何規定進水損壞？」"
+    },
+    {
+      "start": 326.959,
+      "end": 329.079,
+      "en": "And the answer is documents.",
+      "zh": "答案就在文件裡。"
+    },
+    {
+      "start": 329.079,
+      "end": 331.72,
+      "en": "SQL is useless here.",
+      "zh": "SQL 在這裡派不上用場。"
+    },
+    {
+      "start": 331.72,
+      "end": 339.519,
+      "en": "We need to find the relevant section of the warranty document, use semantic search, and",
+      "zh": "需要透過語意搜尋找出保固文件中相關段落。"
+    },
+    {
+      "start": 339.519,
+      "end": 347.6,
+      "en": "the three things this course teaches you to do first, map each data source to the correct method.",
+      "zh": "因此，本課會教三件事。第一，為每種資料來源對應正確方法。"
+    },
+    {
+      "start": 347.6,
+      "end": 349.839,
+      "en": "We just saw the full table.",
+      "zh": "我們剛才已經看過完整對照表。"
+    },
+    {
+      "start": 349.839,
+      "end": 357.279,
+      "en": "The second, build a question router that classifies incoming question, pick the right",
+      "zh": "第二，建立問題路由元件，將收到的問題分類，並用"
+    },
+    {
+      "start": 357.279,
+      "end": 362.92,
+      "en": "tool automatically using language model itself as classifier.",
+      "zh": "語言模型本身作為分類器，自動選擇正確工具。"
+    },
+    {
+      "start": 362.92,
+      "end": 366.6,
+      "en": "Third, handle multi-source question.",
+      "zh": "第三，處理跨來源問題。"
+    },
+    {
+      "start": 366.6,
+      "end": 372.359,
+      "en": "Sometimes the answer requires data from two or more source.",
+      "zh": "有時答案需要兩個或更多資料來源。"
+    },
+    {
+      "start": 372.359,
+      "end": 382.6,
+      "en": "For example, which delayed shipment after VIP affected VIP customer, need to both the commerce",
+      "zh": "例如「哪些延誤的出貨影響了 VIP 客戶？」就同時需要商務交易"
+    },
+    {
+      "start": 382.6,
+      "end": 389.48,
+      "en": "database for shipment data and CRM database for the customer segment.",
+      "zh": "資料庫中的出貨資料，以及 CRM 資料庫中的客群資訊。"
+    },
+    {
+      "start": 389.48,
+      "end": 397,
+      "en": "We build an orchestrator that runs multiple tools concurrently and combines the result.",
+      "zh": "我們會建立協調元件，同時執行多個工具並整合結果。"
+    },
+    {
+      "start": 397,
+      "end": 407.519,
+      "en": "Every section in this course build one piece in this course and by the end, it is all fit together into working AI data assistant.",
+      "zh": "每一章都會建立其中一部分，最後整合成可運作的 AI 資料助理。"
+    }
+  ]
+}

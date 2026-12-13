@@ -1,0 +1,241 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947921",
+  "title": "Inspecting Document and Chunk Tables",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3949e7254a6d93b13db5893cc3f2a18c8c469156780d05302ed8e1fe9b6eb368",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.559,
+      "en": "After ingestion, the RAG tables are populated.",
+      "zh": "匯入之後，RAG 資料表就會有資料。"
+    },
+    {
+      "start": 6.559,
+      "end": 15.96,
+      "en": "Let me run the ingest script first and then inspect the table structure to understand how documents and chunks are stored.",
+      "zh": "先執行匯入指令碼，再檢查資料表結構，了解文件與區塊如何儲存。"
+    },
+    {
+      "start": 15.96,
+      "end": 21.12,
+      "en": "We already provide this and we have a scripts_app.",
+      "zh": "專案中已提供 scripts_app，"
+    },
+    {
+      "start": 21.12,
+      "end": 26.04,
+      "en": "Then we have a file like an ingest document.",
+      "zh": "裡面有 ingest document"
+    },
+    {
+      "start": 26.04,
+      "end": 29.639,
+      "en": "Here we have an ingest document.",
+      "zh": "指令碼。"
+    },
+    {
+      "start": 30.28,
+      "end": 42.4,
+      "en": "We can see here we have some information for a backend like getSettings.",
+      "zh": "這裡先從 backend 取得設定，例如 get_settings，"
+    },
+    {
+      "start": 42.4,
+      "end": 47.4,
+      "en": "And then we have data, file, and document.",
+      "zh": "再指定 data、files、documents 目錄。"
+    },
+    {
+      "start": 47.4,
+      "end": 58.279,
+      "en": "Here we have data, file, and document.",
+      "zh": "這裡就是 data、files、documents，"
+    },
+    {
+      "start": 58.279,
+      "end": 62.319,
+      "en": "This is our document.",
+      "zh": "裡面放著我們的文件。"
+    },
+    {
+      "start": 62.319,
+      "end": 70.839,
+      "en": "Then we embed using the LLM Embedding Gateway and show the RAG here.",
+      "zh": "接著透過 LLM Embedding Gateway 產生嵌入，這裡也有 RAG"
+    },
+    {
+      "start": 70.839,
+      "end": 79.519,
+      "en": "This is about the database.",
+      "zh": "資料庫相關操作。"
+    },
+    {
+      "start": 79.519,
+      "end": 85.48,
+      "en": "We have this like a pgvector store and show this table is correct.",
+      "zh": "使用 pgvector store，確認資料表已正確建立。"
+    },
+    {
+      "start": 85.48,
+      "end": 90.239,
+      "en": "Then we resolve the path and then we load the document.",
+      "zh": "然後解析路徑、載入文件。"
+    },
+    {
+      "start": 90.239,
+      "end": 92.4,
+      "en": "This is a load document.",
+      "zh": "這裡是載入文件的呼叫，"
+    },
+    {
+      "start": 92.4,
+      "end": 97.68,
+      "en": "From this, a load document for loader for RAG here.",
+      "zh": "使用 RAG 的 document loader。"
+    },
+    {
+      "start": 97.68,
+      "end": 104.839,
+      "en": "We have a RAG for pgDocumentLoader.",
+      "zh": "可以看到 RAG 的文件載入元件，"
+    },
+    {
+      "start": 104.839,
+      "end": 110.72,
+      "en": "We have a document loader and then document chunks and then pgvector store.",
+      "zh": "以及 document loader、document chunker 和 pgvector store。"
+    },
+    {
+      "start": 110.959,
+      "end": 117.72,
+      "en": "Here we call this and put to the server.",
+      "zh": "在這裡呼叫它們，再將資料存入伺服器。"
+    },
+    {
+      "start": 117.72,
+      "end": 134.639,
+      "en": "From this, we navigate to script, cd script here, and we check here we have an ingest",
+      "zh": "接著切換到指令碼目錄，檢查 ingest"
+    },
+    {
+      "start": 134.639,
+      "end": 140.679,
+      "en": "document and then we can call Python ingest document.",
+      "zh": "document 檔案，再以 Python 執行。"
+    },
+    {
+      "start": 140.679,
+      "end": 144.72,
+      "en": "We have this, Python ingest document.py.",
+      "zh": "也就是執行 ingest_documents.py。"
+    },
+    {
+      "start": 144.72,
+      "end": 163.36,
+      "en": "This will read our file and then we perform embedding on LLM and put the database in Postgres.",
+      "zh": "它會讀取檔案、透過模型產生嵌入，並寫入 PostgreSQL 資料庫。"
+    },
+    {
+      "start": 163.36,
+      "end": 168.839,
+      "en": "And then you can see here this is our data already done.",
+      "zh": "現在可以看到資料已經處理完成。"
+    },
+    {
+      "start": 168.839,
+      "end": 174.75900000000001,
+      "en": "We have some files here.",
+      "zh": "這裡有幾個檔案。"
+    },
+    {
+      "start": 174.75900000000001,
+      "end": 181.559,
+      "en": "Now we can inspect our result on the database.",
+      "zh": "接著檢查資料庫中的結果。"
+    },
+    {
+      "start": 181.559,
+      "end": 184.16,
+      "en": "We have this script.",
+      "zh": "我已經準備好查詢"
+    },
+    {
+      "start": 184.16,
+      "end": 185.919,
+      "en": "I already prepared this.",
+      "zh": "指令碼。"
+    },
+    {
+      "start": 185.919,
+      "end": 195,
+      "en": "Just copy this and then move to our here.",
+      "zh": "複製這段，再切換到這裡。"
+    },
+    {
+      "start": 195,
+      "end": 204.32,
+      "en": "Then we can check the ingest job history and we have one is already completed.",
+      "zh": "先查看匯入工作的歷程，有一筆已經完成。"
+    },
+    {
+      "start": 204.32,
+      "end": 210.399,
+      "en": "Then we can check the document stores.",
+      "zh": "接著查看保存的文件。"
+    },
+    {
+      "start": 210.399,
+      "end": 218.07999999999998,
+      "en": "Here we have some documents, it's a source type, markdown, and text, and then this title.",
+      "zh": "這裡有幾份文件，來源型別包括 Markdown 和文字檔，也顯示標題。"
+    },
+    {
+      "start": 218.07999999999998,
+      "end": 222.559,
+      "en": "Then this is a chunk per document.",
+      "zh": "然後檢查每份文件的區塊。"
+    },
+    {
+      "start": 222.559,
+      "end": 233.44,
+      "en": "We have this document, we have two chunks, first chunk here, and zero, and then we can check the sample of the chunks.",
+      "zh": "這份文件有兩個區塊，可以看到編號，再查看區塊範例。"
+    },
+    {
+      "start": 233.44,
+      "end": 239.44,
+      "en": "Okay, it's wrong about the dimension, I forget to set this here.",
+      "zh": "這裡的維度有錯，我忘了在這裡設定。"
+    },
+    {
+      "start": 239.44,
+      "end": 248.679,
+      "en": "Okay, the new one is we set the dimension vector on this, and we can test again, sample here.",
+      "zh": "新版會設定向量維度，再測試一次。"
+    },
+    {
+      "start": 249.279,
+      "end": 262.559,
+      "en": "So we have this sample chunk content, actually we set this vector is 768 for the vector",
+      "zh": "這裡有範例區塊內容；向量維度設為 768，"
+    },
+    {
+      "start": 262.559,
+      "end": 270.679,
+      "en": "dimension, and then we set the file refund policy.md, and then we have a show here.",
+      "zh": "再指定 refund_policy.md，就能看到結果。"
+    },
+    {
+      "start": 270.679,
+      "end": 281,
+      "en": "Okay, this is a sample how to inspect the data after we ingest document to the pgvector.",
+      "zh": "以上就是將文件匯入 pgvector 後，檢查資料的方式。"
+    }
+  ]
+}

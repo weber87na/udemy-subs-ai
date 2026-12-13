@@ -1,0 +1,73 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153379",
+  "title": "Showing Retrieved RAG Sources",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "eeb0c2e1f7c2dc89f5f3637940995c29ea1cd7cc865e6ce54bca457e1c2aa81c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9,
+      "en": "when the router selects the RAG knowledge tool, the response includes citations",
+      "zh": "路由元件選擇 RAG 知識工具時，回應會包含引用來源，"
+    },
+    {
+      "start": 9,
+      "end": 15,
+      "en": "showing which document was retrieved and how similar it was to the question",
+      "zh": "顯示檢索了哪些文件，以及與問題的相似程度。"
+    },
+    {
+      "start": 15,
+      "end": 27,
+      "en": "so from this actually we already provide a component like source viewer so let's activate the source viewer",
+      "zh": "我們已提供 source viewer 元件，先啟用來源檢視器。"
+    },
+    {
+      "start": 28,
+      "end": 35,
+      "en": "and you can test this demo for instance I stop it this",
+      "zh": "可以測試這個示範，先停止這裡的操作，"
+    },
+    {
+      "start": 35,
+      "end": 41,
+      "en": "and we can run the question like",
+      "zh": "再輸入問題，例如"
+    },
+    {
+      "start": 41,
+      "end": 52,
+      "en": "can a customer request a refund after 14 days you can send this this will be thinking",
+      "zh": "「超過 14 天，客戶還能申請退款嗎？」送出後會開始處理。"
+    },
+    {
+      "start": 57,
+      "end": 68,
+      "en": "ok you can see here when we request the LLM provide this response and we have this response citation",
+      "zh": "這裡可以看到 LLM 的回應，以及附帶的引用。"
+    },
+    {
+      "start": 68,
+      "end": 75,
+      "en": "so you can see here this is citation for our response",
+      "zh": "這就是回答的引用來源，"
+    },
+    {
+      "start": 75,
+      "end": 82,
+      "en": "so we have here similarity level and then this is from this document",
+      "zh": "包含相似程度，以及來自哪份文件。"
+    },
+    {
+      "start": 82,
+      "end": 88,
+      "en": "you can see here how we can showing the citation on our chat",
+      "zh": "這就是在聊天介面顯示引用來源的方法。"
+    }
+  ]
+}

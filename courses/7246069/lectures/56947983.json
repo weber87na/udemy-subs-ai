@@ -1,0 +1,103 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947983",
+  "title": "Building the Mock Business API",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f258a0f5712c2d198e979ec3881676c7d9bcf62fd4dc88d44aa1b4be8600ee4f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.319,
+      "en": "Mock Business API is a small FastAPI service that simulates four external enterprise system.",
+      "zh": "模擬商務 API 是一個小型 FastAPI 服務，用來模擬四個外部企業系統。"
+    },
+    {
+      "start": 10.319,
+      "end": 18.879,
+      "en": "Let me show how the code structure and then start it and test all four endpoint.",
+      "zh": "我示範程式結構，再啟動服務並測試四個端點。"
+    },
+    {
+      "start": 18.879,
+      "end": 29.319,
+      "en": "So here on previous section, we already discussed about the mock API.",
+      "zh": "前面已介紹過這個模擬 API。"
+    },
+    {
+      "start": 29.319,
+      "end": 40.36,
+      "en": "So you have a mock API here, then we already activate for the Python virtual environment.",
+      "zh": "這裡有 mock API，也已經準備好 Python 虛擬環境。"
+    },
+    {
+      "start": 40.36,
+      "end": 52.919,
+      "en": "So from this, we can navigate to mock API and you can activate the Python virtual environment",
+      "zh": "進入 mock API 目錄，可以透過 activate"
+    },
+    {
+      "start": 52.919,
+      "end": 58.919,
+      "en": "using activate and you can run the mock API.",
+      "zh": "啟用虛擬環境，再執行模擬 API。"
+    },
+    {
+      "start": 58.919,
+      "end": 64.12,
+      "en": "I set this port to 18001.",
+      "zh": "我把連接埠設為 18001。"
+    },
+    {
+      "start": 64.12,
+      "end": 75.68,
+      "en": "So we can run this and you can see the programs and then you can check the check the swagger.",
+      "zh": "執行後可以看到程式啟動，也能查看 Swagger。"
+    },
+    {
+      "start": 75.68,
+      "end": 85.12,
+      "en": "So we have this and then we can also check the sample request like this shipment and",
+      "zh": "這裡還能測試範例請求，例如出貨，"
+    },
+    {
+      "start": 85.12,
+      "end": 91.44,
+      "en": "then we also can run using the Python.",
+      "zh": "也可以使用 Python 執行測試。"
+    },
+    {
+      "start": 91.44,
+      "end": 97.87899999999999,
+      "en": "So we have this Python on test mock API.",
+      "zh": "這裡有模擬 API 的 Python 測試。"
+    },
+    {
+      "start": 97.87899999999999,
+      "end": 108.919,
+      "en": "We have the information like this shipment, payment, release and inventory and then we can perform this to the mock API.",
+      "zh": "它準備出貨、付款、風險及庫存資訊，再呼叫模擬 API。"
+    },
+    {
+      "start": 108.919,
+      "end": 116.63900000000001,
+      "en": "So from this, we can run these programs, these are running on here, the new terminal and",
+      "zh": "先在這個終端機執行服務，再開另一個終端機，"
+    },
+    {
+      "start": 116.63900000000001,
+      "end": 126.599,
+      "en": "then you can run on this backend that you can test for test mock API and we can see",
+      "zh": "進入後端執行 mock API 測試，就能看到"
+    },
+    {
+      "start": 126.599,
+      "end": 131.47899999999998,
+      "en": "here this response from our mock API.",
+      "zh": "模擬 API 回傳的結果。"
+    }
+  ]
+}

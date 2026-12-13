@@ -1,0 +1,337 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947959",
+  "title": "File-Based Business Data in AI Apps",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "254a955e98adf2a9d19e879a9f39c18c43510ebc9934774c9d0fa6c346dc4898",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.5,
+      "en": "In this lecture, I explain how file-based business data is different from database data and from the policy document.",
+      "zh": "這堂課說明檔案型商務資料，與資料庫資料及政策文件有何不同。"
+    },
+    {
+      "start": 10.5,
+      "end": 16.5,
+      "en": "In the real enterprise, a lot of important data live in file, not database.",
+      "zh": "真實企業中，許多重要資料存放在檔案，而不是資料庫。"
+    },
+    {
+      "start": 16.5,
+      "end": 23.5,
+      "en": "Branch KPI report in Excel, marketing budget in CSV, shipment event log in JSON.",
+      "zh": "例如 Excel 分店 KPI 報表、CSV 行銷預算，以及 JSON 出貨事件紀錄。"
+    },
+    {
+      "start": 24.5,
+      "end": 34.5,
+      "en": "These files are often created by operation team, finance team, or external system and shared via email or shared drive.",
+      "zh": "這些檔案通常由營運團隊、財務團隊或外部系統建立，再透過電子郵件或共用磁碟分享。"
+    },
+    {
+      "start": 34.5,
+      "end": 43.5,
+      "en": "Our AI assistants need to query this data too, but the method is different from SQL query and RAG.",
+      "zh": "AI 助理也需要查詢它們，但做法與 SQL 查詢、RAG 不同。"
+    },
+    {
+      "start": 43.5,
+      "end": 47.5,
+      "en": "SQL is relational table, RAG is for the text document.",
+      "zh": "SQL 適合關聯式資料表，RAG 適合文字文件。"
+    },
+    {
+      "start": 47.5,
+      "end": 52.5,
+      "en": "For structure file, we use Pandas Python data analysis library.",
+      "zh": "結構化檔案則使用 Python 資料分析程式庫 pandas。"
+    },
+    {
+      "start": 52.5,
+      "end": 61.5,
+      "en": "The key design decision in this section is CSV and Excel files are analytic data.",
+      "zh": "這一章的關鍵設計決策是，將 CSV、Excel 視為分析資料。"
+    },
+    {
+      "start": 61.5,
+      "end": 64.5,
+      "en": "They have rows and columns, numbers and dates.",
+      "zh": "它們有資料列、欄位、數字和日期。"
+    },
+    {
+      "start": 64.5,
+      "end": 69.5,
+      "en": "We load them into the Pandas data frame and query them directly.",
+      "zh": "我們把它們載入 pandas DataFrame，直接查詢。"
+    },
+    {
+      "start": 69.5,
+      "end": 77.5,
+      "en": "Or we load them into the PostgreSQL staging tables for text to SQL.",
+      "zh": "或者載入 PostgreSQL 暫存資料表，再使用 Text-to-SQL。"
+    },
+    {
+      "start": 77.5,
+      "end": 81.5,
+      "en": "PDF, Markdown, and text file are unstructured documents.",
+      "zh": "PDF、Markdown、純文字檔則是非結構化文件。"
+    },
+    {
+      "start": 81.5,
+      "end": 83.5,
+      "en": "They contain natural language.",
+      "zh": "它們包含自然語言內容。"
+    },
+    {
+      "start": 83.5,
+      "end": 88.5,
+      "en": "We index them into pgvector and use RAG for retrieval.",
+      "zh": "我們將它們建立索引、放入 pgvector，透過 RAG 檢索。"
+    },
+    {
+      "start": 88.5,
+      "end": 91.5,
+      "en": "This distinction is critical.",
+      "zh": "這個區別非常重要。"
+    },
+    {
+      "start": 91.5,
+      "end": 94.5,
+      "en": "Do not use RAG on CSV file.",
+      "zh": "不要對 CSV 檔案使用 RAG，"
+    },
+    {
+      "start": 94.5,
+      "end": 99.5,
+      "en": "We will lose all aggregation capability.",
+      "zh": "否則會失去彙總能力。"
+    },
+    {
+      "start": 99.5,
+      "end": 101.5,
+      "en": "Do not use SQL on policy document.",
+      "zh": "也不要拿 SQL 來處理政策文件，"
+    },
+    {
+      "start": 101.5,
+      "end": 104.5,
+      "en": "You will get nothing useful.",
+      "zh": "那樣得不到有用的結果。"
+    },
+    {
+      "start": 104.5,
+      "end": 108.5,
+      "en": "We will match the method to the data type.",
+      "zh": "我們要讓處理方法配合資料類型。"
+    },
+    {
+      "start": 108.5,
+      "end": 114.5,
+      "en": "Here are the actual files, our dataset, split into the categories.",
+      "zh": "這裡是資料集中的實際檔案，已分成兩類。"
+    },
+    {
+      "start": 114.5,
+      "end": 119.5,
+      "en": "On the left are the four structure business files.",
+      "zh": "左側是四個結構化商務檔案。"
+    },
+    {
+      "start": 119.5,
+      "end": 122.5,
+      "en": "Monthly sales target here.",
+      "zh": "這裡有每月業績目標，"
+    },
+    {
+      "start": 122.5,
+      "end": 125.5,
+      "en": "Branch KPI, marketing budget.",
+      "zh": "還有分店 KPI、行銷預算。"
+    },
+    {
+      "start": 125.5,
+      "end": 132.5,
+      "en": "All four of these files have rows and columns, numbers and dates.",
+      "zh": "這四個檔案都有資料列、欄位、數字和日期。"
+    },
+    {
+      "start": 132.5,
+      "end": 137.5,
+      "en": "We load them into the Pandas data frame for directly queries.",
+      "zh": "可以將它們載入 pandas DataFrame，直接查詢。"
+    },
+    {
+      "start": 137.5,
+      "end": 144.5,
+      "en": "Or we load them into PostgreSQL staging tables so we can use text to SQL on them.",
+      "zh": "也可以載入 PostgreSQL 暫存資料表，使用 Text-to-SQL。"
+    },
+    {
+      "start": 144.5,
+      "end": 147.5,
+      "en": "On the right are the five policy documents.",
+      "zh": "右側是五份政策文件。"
+    },
+    {
+      "start": 147.5,
+      "end": 150.5,
+      "en": "These are unstructured text files.",
+      "zh": "它們是非結構化文字檔，"
+    },
+    {
+      "start": 150.5,
+      "end": 154.5,
+      "en": "They contain stances, paragraphs, and procedures.",
+      "zh": "包含句子、段落與作業程序。"
+    },
+    {
+      "start": 154.5,
+      "end": 160.5,
+      "en": "They are also already in our pgvector knowledge base on previous section.",
+      "zh": "前一章已將它們放進 pgvector 知識庫。"
+    },
+    {
+      "start": 160.5,
+      "end": 165.5,
+      "en": "We do not use Pandas or SQL for this. We use RAG.",
+      "zh": "這類資料不使用 pandas 或 SQL，而是 RAG。"
+    },
+    {
+      "start": 165.5,
+      "end": 169.5,
+      "en": "The distinction is simple.",
+      "zh": "區別很簡單。"
+    },
+    {
+      "start": 169.5,
+      "end": 178.5,
+      "en": "If data has rows and columns, you want to aggregate, filter, or sort, use Pandas or staging.",
+      "zh": "資料若有列與欄，而且需要彙總、篩選、排序，就用 pandas 或暫存資料表。"
+    },
+    {
+      "start": 178.5,
+      "end": 184.5,
+      "en": "If data is written language, you want to answer a question from, use RAG.",
+      "zh": "如果資料是書面文字，想根據內容回答問題，就用 RAG。"
+    },
+    {
+      "start": 185.5,
+      "end": 193.5,
+      "en": "This slide here, you can see two processing paths for the structured file data.",
+      "zh": "這張投影片展示結構化檔案的兩條處理路徑。"
+    },
+    {
+      "start": 193.5,
+      "end": 198.5,
+      "en": "The path A is the direct Pandas approach.",
+      "zh": "路徑 A 是直接使用 pandas。"
+    },
+    {
+      "start": 198.5,
+      "end": 205.441,
+      "en": "We load files into the Pandas data frame, profile the columns, and ask the LLM to generate the Pandas query expression.",
+      "zh": "將檔案載入 DataFrame、分析欄位，再請 LLM 產生 pandas 查詢運算式。"
+    },
+    {
+      "start": 205.5,
+      "end": 209.5,
+      "en": "For example, which branch has KPI below 80.",
+      "zh": "例如，「哪些分店的 KPI 低於 80？」"
+    },
+    {
+      "start": 210.5,
+      "end": 219.5,
+      "en": "The LLM generated expression, customer satisfaction score, lower 80.",
+      "zh": "LLM 會產生客戶滿意度分數小於 80 的運算式。"
+    },
+    {
+      "start": 219.5,
+      "end": 223.5,
+      "en": "We apply this filter to the data frame and return the matching rows.",
+      "zh": "將條件套用到 DataFrame，再回傳符合的資料列。"
+    },
+    {
+      "start": 223.5,
+      "end": 229.5,
+      "en": "This is a path without any database, just Pandas, just Python and Pandas.",
+      "zh": "這條路徑不需要資料庫，只使用 Python 和 pandas。"
+    },
+    {
+      "start": 229.5,
+      "end": 232.5,
+      "en": "It is fast and simple for a small file.",
+      "zh": "對小型檔案而言，快速又簡單。"
+    },
+    {
+      "start": 232.5,
+      "end": 236.5,
+      "en": "Path B, load the file into the PostgreSQL staging table.",
+      "zh": "路徑 B 是將檔案載入 PostgreSQL 暫存資料表。"
+    },
+    {
+      "start": 236.5,
+      "end": 241.5,
+      "en": "We use Pandas data frame to SQL.",
+      "zh": "使用 pandas DataFrame 的 to_sql，"
+    },
+    {
+      "start": 241.5,
+      "end": 244.5,
+      "en": "Insert data frame into staging schema.",
+      "zh": "把 DataFrame 寫入 staging 結構描述。"
+    },
+    {
+      "start": 244.5,
+      "end": 255.5,
+      "en": "After that, we use the same Text-to-SQL pipeline we built in the previous section to generate and execute a SQL query against the staging table.",
+      "zh": "之後沿用前一章建立的 Text-to-SQL 管線，產生並執行對暫存資料表的 SQL 查詢。"
+    },
+    {
+      "start": 255.5,
+      "end": 265.5,
+      "en": "The path is better for large files, compact aggregation, or cases where you want to join file data.",
+      "zh": "這條路徑比較適合大型檔案、複雜彙總，或需要聯結檔案資料的情況。"
+    },
+    {
+      "start": 266.5,
+      "end": 270.5,
+      "en": "The business file tool handles both paths.",
+      "zh": "商務檔案工具能處理這兩條路徑。"
+    },
+    {
+      "start": 270.5,
+      "end": 282.5,
+      "en": "If you first try to identify which file the question is about, using keyword detection like KPI, performance, marketing, budget, target,",
+      "zh": "它會先透過 KPI、performance、marketing、budget、target 等關鍵字，辨認問題對應哪個檔案，"
+    },
+    {
+      "start": 282.5,
+      "end": 288.5,
+      "en": "this will load the file and apply the Pandas query path by default.",
+      "zh": "再載入檔案，預設採用 pandas 查詢路徑。"
+    },
+    {
+      "start": 288.5,
+      "end": 296.5,
+      "en": "The staging path is available via the load_files_to_staging.py script in the scripts_app.",
+      "zh": "暫存路徑則透過 scripts_app 裡的 load_files_to_staging.py 指令稿使用。"
+    },
+    {
+      "start": 296.5,
+      "end": 302.5,
+      "en": "The file path is configured by the data file path and environment variable.",
+      "zh": "檔案路徑由資料檔案路徑的環境變數設定。"
+    },
+    {
+      "start": 302.5,
+      "end": 308.5,
+      "en": "We will discuss this on the next lecture.",
+      "zh": "下一堂課會繼續討論。"
+    }
+  ]
+}

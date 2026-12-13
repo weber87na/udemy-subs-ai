@@ -1,0 +1,325 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56944731",
+  "title": "Welcome to the Course",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d823177b4c133aceb3ff63e80b1bbf6c8bac6e771cee3f43509d9ca49d5c115f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.159,
+      "en": "Welcome, before we write a single line of code, this entire section is dedicated to giving",
+      "zh": "歡迎。在寫下第一行程式碼之前，這個章節會先帶你"
+    },
+    {
+      "start": 8.159,
+      "end": 13.84,
+      "en": "you the complete picture of what we are building together.",
+      "zh": "完整了解我們將一起建立什麼系統。"
+    },
+    {
+      "start": 13.84,
+      "end": 20.44,
+      "en": "We want you to understand the why, the what, and the how before we touch any keyboard.",
+      "zh": "在動手操作之前，希望你先理解為什麼要做、要做什麼，以及如何實作。"
+    },
+    {
+      "start": 20.44,
+      "end": 28.28,
+      "en": "This is important because in my experience, students who jump straight into the coding without",
+      "zh": "這非常重要。根據我的經驗，沒有先了解架構就直接開始寫程式的學員，"
+    },
+    {
+      "start": 28.28,
+      "end": 35.779,
+      "en": "understanding the architecture often get lost half way through.",
+      "zh": "往往做到一半就迷失方向。"
+    },
+    {
+      "start": 35.779,
+      "end": 41.419,
+      "en": "They write code without knowing how the pieces connect, so we are going to spend this section",
+      "zh": "他們寫了程式，卻不知道各部分如何串接。因此，這個章節會先"
+    },
+    {
+      "start": 41.419,
+      "end": 50.819,
+      "en": "making sure you have a solid mental model of the entire system.",
+      "zh": "幫助你建立對整個系統清楚而扎實的理解。"
+    },
+    {
+      "start": 50.819,
+      "end": 57.22,
+      "en": "In the next seven lectures, we will see the final project running, understand the architecture,",
+      "zh": "接下來七堂課會展示最終專案的運作方式、了解架構、"
+    },
+    {
+      "start": 57.22,
+      "end": 67.9,
+      "en": "learn why different data sources need different retrieval methods, and get familiar with the repository layout, and dataset.",
+      "zh": "學習不同資料來源為何需要不同檢索方法，並熟悉儲存庫布局與資料集。"
+    },
+    {
+      "start": 67.9,
+      "end": 74.5,
+      "en": "Everything we cover here will be referenced throughout the rest of the course.",
+      "zh": "這裡介紹的內容，後續課程都會反覆用到。"
+    },
+    {
+      "start": 74.5,
+      "end": 77.53999999999999,
+      "en": "Let's get started.",
+      "zh": "我們開始吧。"
+    },
+    {
+      "start": 77.53999999999999,
+      "end": 82.3,
+      "en": "Welcome everyone, I am really glad you are here.",
+      "zh": "歡迎各位，很高興你們來到這裡。"
+    },
+    {
+      "start": 82.3,
+      "end": 90.3,
+      "en": "This course is called Chat with Your Business Data, and the title means exactly what it says.",
+      "zh": "這門課叫做 Chat with Your Business Data，意思正如課名所示。"
+    },
+    {
+      "start": 90.3,
+      "end": 95.94,
+      "en": "By the end of this course, you will be able to have a conversation with your business",
+      "zh": "學完後，你就能透過同一個聊天介面，與商務"
+    },
+    {
+      "start": 95.94,
+      "end": 105.18,
+      "en": "database, your document, your file, and your external services, all from one chat interface.",
+      "zh": "資料庫、文件、檔案及外部服務進行對話。"
+    },
+    {
+      "start": 105.18,
+      "end": 109.839,
+      "en": "Now I want to be very clear about what this course is not.",
+      "zh": "首先要清楚說明，這門課不是什麼。"
+    },
+    {
+      "start": 109.839,
+      "end": 117.559,
+      "en": "It is not a tutorial that shows you one trick like how to do RAG with a PDF, it is not",
+      "zh": "它不是只教一個小技巧，例如對 PDF 做 RAG 的教學，也不是"
+    },
+    {
+      "start": 117.559,
+      "end": 125.639,
+      "en": "a beginner Python course, and it is definitely not another LLM hello world demo.",
+      "zh": "Python 入門課，更不是另一個大型語言模型的 Hello World 示範。"
+    },
+    {
+      "start": 125.639,
+      "end": 135.039,
+      "en": "What this course is, it is a complete AI data system built with professional software engineering practices.",
+      "zh": "這門課會採用專業軟體工程實務，建立完整的 AI 資料系統。"
+    },
+    {
+      "start": 135.039,
+      "end": 141.32,
+      "en": "You will learn how to pick the right retrieval method for each type of data source.",
+      "zh": "你會學會為各種資料來源選擇適合的檢索方式。"
+    },
+    {
+      "start": 141.32,
+      "end": 152.07999999999998,
+      "en": "You will learn how to build safety guardrails that prevent dangerous queries from reaching your database.",
+      "zh": "也會學習建立防護機制，阻止危險查詢送進資料庫。"
+    },
+    {
+      "start": 152.07999999999998,
+      "end": 158.639,
+      "en": "You will learn how to connect everything into a real running application that you can actually",
+      "zh": "你會學會把所有部分整合成真正可以執行、實際使用，"
+    },
+    {
+      "start": 158.639,
+      "end": 164.88,
+      "en": "use and how to show your team or employees.",
+      "zh": "也能展示給團隊或員工看的應用程式。"
+    },
+    {
+      "start": 165.72,
+      "end": 170.72,
+      "en": "The final project is called BizData AI Assistant.",
+      "zh": "最終專案叫做 BizData AI Assistant。"
+    },
+    {
+      "start": 170.72,
+      "end": 179.36,
+      "en": "It is a simulated real enterprise scenario with a CRM system, an e-commerce platform,",
+      "zh": "它模擬真實企業情境，包含 CRM 系統、電子商務平台、"
+    },
+    {
+      "start": 179.36,
+      "end": 185.96,
+      "en": "customer support database, knowledge base, business file, and external API.",
+      "zh": "客服資料庫、知識庫、商務檔案與外部 API。"
+    },
+    {
+      "start": 185.96,
+      "end": 193.96,
+      "en": "Every piece we will build solves a real problem that engineers and AI developers face every day.",
+      "zh": "我們建立的每個部分，都用來解決工程師和 AI 開發者每天面對的真實問題。"
+    },
+    {
+      "start": 194.039,
+      "end": 201.039,
+      "en": "Let's look at exactly what you will have to build at the end.",
+      "zh": "來看看課程結束時，究竟會完成哪些內容。"
+    },
+    {
+      "start": 201.039,
+      "end": 208.47899999999998,
+      "en": "Let me walk you through each item on this list.",
+      "zh": "我逐項說明這份清單。"
+    },
+    {
+      "start": 208.47899999999998,
+      "end": 216.75900000000001,
+      "en": "First, the AI Assistant is connected to more than five different enterprise data sources.",
+      "zh": "首先，AI 助理會連接超過五種不同的企業資料來源。"
+    },
+    {
+      "start": 216.75900000000001,
+      "end": 225.07999999999998,
+      "en": "Each one uses different technologies, SQL Server for CRM, PostgreSQL for e-commerce,",
+      "zh": "每個來源使用不同技術：CRM 使用 SQL Server，電子商務使用 PostgreSQL，"
+    },
+    {
+      "start": 225.07999999999998,
+      "end": 235.16,
+      "en": "MongoDB for support tickets, pgvector for policy documents, and REST API for real-time operational data.",
+      "zh": "客服工單使用 MongoDB，政策文件使用 pgvector，即時營運資料則來自 REST API。"
+    },
+    {
+      "start": 235.16,
+      "end": 240.96,
+      "en": "These are the actual technology choices you find in real enterprise companies.",
+      "zh": "這些都是企業中實際會看到的技術選擇。"
+    },
+    {
+      "start": 241.16,
+      "end": 243.559,
+      "en": "Second, Text-to-SQL.",
+      "zh": "第二，Text-to-SQL。"
+    },
+    {
+      "start": 243.559,
+      "end": 249.08,
+      "en": "This is one of the most powerful techniques in this course.",
+      "zh": "這是本課最強大的技術之一。"
+    },
+    {
+      "start": 249.08,
+      "end": 259.359,
+      "en": "The Assistant converts a plain English question into a SQL query, validates it, runs it, and returns the business answer.",
+      "zh": "助理將一般英文問題轉成 SQL 查詢，經過驗證、執行，再回傳商務問題的答案。"
+    },
+    {
+      "start": 259.359,
+      "end": 268.959,
+      "en": "We do this for both the SQL Server and PostgreSQL, and you will see why each database needs its own approach.",
+      "zh": "我們會分別替 SQL Server 和 PostgreSQL 實作，也會了解為何兩種資料庫需要各自處理。"
+    },
+    {
+      "start": 268.959,
+      "end": 272.359,
+      "en": "Third, the natural language to MongoDB query.",
+      "zh": "第三，將自然語言轉成 MongoDB 查詢。"
+    },
+    {
+      "start": 272.359,
+      "end": 282.079,
+      "en": "MongoDB uses a completely different query structure than SQL, so we build dedicated translators for each.",
+      "zh": "MongoDB 的查詢結構與 SQL 完全不同，所以我們會分別建立專用轉換器。"
+    },
+    {
+      "start": 282.079,
+      "end": 292.15999999999997,
+      "en": "For RAG with pgvector, for policy documents, and SOP, we will use retrieval-augmented",
+      "zh": "接著是使用 pgvector 做 RAG。對於政策文件與 SOP，會使用檢索增強"
+    },
+    {
+      "start": 292.15999999999997,
+      "end": 300.32,
+      "en": "generation so the Assistant can answer questions like, what is a warranty claim process, and",
+      "zh": "生成，讓助理能回答「保固申請流程是什麼？」之類的問題，"
+    },
+    {
+      "start": 300.32,
+      "end": 306.16,
+      "en": "give you the exact answer with citations pointing to the original documents.",
+      "zh": "並提供明確答案與引用，指向原始文件。"
+    },
+    {
+      "start": 306.16,
+      "end": 310.279,
+      "en": "Fourth, tool calling for real-time.",
+      "zh": "第四，透過工具呼叫取得即時資訊。"
+    },
+    {
+      "start": 310.279,
+      "end": 320.799,
+      "en": "When users ask about a specific shipment or payment status, the Assistant makes an HTTP call to external APIs and returns live data.",
+      "zh": "當使用者詢問某筆出貨或付款狀態，助理就以 HTTP 呼叫外部 API，回傳即時資料。"
+    },
+    {
+      "start": 321.04,
+      "end": 324.04,
+      "en": "Sixth, a guardrail.",
+      "zh": "第六，防護機制。"
+    },
+    {
+      "start": 324.04,
+      "end": 326.079,
+      "en": "This is the safety layer.",
+      "zh": "這就是安全層。"
+    },
+    {
+      "start": 326.079,
+      "end": 333,
+      "en": "The system blocks any queries that try to modify or delete data.",
+      "zh": "系統會阻擋任何試圖修改或刪除資料的查詢。"
+    },
+    {
+      "start": 333,
+      "end": 340.2,
+      "en": "It also masks personal information like email and phone numbers in the output.",
+      "zh": "也會將輸出中的電子郵件、電話號碼等個人資訊遮罩。"
+    },
+    {
+      "start": 340.2,
+      "end": 343.2,
+      "en": "This is critical for production use.",
+      "zh": "這對正式環境非常重要。"
+    },
+    {
+      "start": 343.2,
+      "end": 350.2,
+      "en": "And seventh, the Streamlit Chat UI, a clean, professional interface with a dark and light",
+      "zh": "第七，Streamlit 聊天介面。它提供簡潔專業的介面、深色與淺色"
+    },
+    {
+      "start": 350.2,
+      "end": 358.2,
+      "en": "theme, SQL viewer, tool trace, and source citations.",
+      "zh": "主題、SQL 檢視器、工具執行追蹤及引用來源。"
+    },
+    {
+      "start": 358.2,
+      "end": 361.2,
+      "en": "This is a complete package.",
+      "zh": "這是一套完整的系統。"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945451",
+  "title": "Configuring Azure OpenAI as an Optional Cloud Provider",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "863f6ec3189c7cb702b10d63d0e6f3a79d39ca574962d4efbb66a9404ec7a2bd",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.079,
+      "en": "Azure OpenAI is optional in this course, you do not need this to complete the lab, but many enterprise",
+      "zh": "Azure OpenAI 在本課程是選用項目，不需要它也能完成實作，不過許多企業"
+    },
+    {
+      "start": 10.079,
+      "end": 21.559,
+      "en": "environment use Azure OpenAI because it is integrated with the Azure Governance, Networking, Identity and Compliance Control.",
+      "zh": "會使用它，因為能整合 Azure 的治理、網路、身分識別與法遵控制。"
+    },
+    {
+      "start": 21.559,
+      "end": 28.399,
+      "en": "This lecture shows the configuration pattern, we are not installing Azure OpenAI locally.",
+      "zh": "這堂課示範設定模式，不是將 Azure OpenAI 安裝到本機。"
+    },
+    {
+      "start": 28.399,
+      "end": 40.08,
+      "en": "Azure OpenAI is managed cloud service, what we configure are endpoint, API key, deployment name and API version.",
+      "zh": "它是代管雲端服務，我們設定的是端點、API 金鑰、部署名稱與 API 版本。"
+    },
+    {
+      "start": 40.08,
+      "end": 48,
+      "en": "That OpenAI is like a phone, call is phone free, then you can see here when we call this,",
+      "zh": "這裡會透過 Azure AI Foundry 來操作，"
+    },
+    {
+      "start": 48,
+      "end": 55.04,
+      "en": "we have this portal, ai.azure.com slash home, so we have this.",
+      "zh": "開啟 ai.azure.com/home 這個入口網站。"
+    },
+    {
+      "start": 55.04,
+      "end": 66.48,
+      "en": "You can see the list of model catalog for OpenAI, so you can see a list of model, even",
+      "zh": "可以看到模型目錄，裡面有 OpenAI 模型，"
+    },
+    {
+      "start": 66.48,
+      "end": 76.12,
+      "en": "this commercial model you can see here, like OpenGPT, then also we can see the open source",
+      "zh": "也有其他商用模型，以及開源模型，"
+    },
+    {
+      "start": 76.12,
+      "end": 88.839,
+      "en": "like DeepSeek, Llama and Qwen, so you can use this for your open LLM model.",
+      "zh": "例如 DeepSeek、Llama 和 Qwen，可以將它們用在自己的 LLM 應用程式。"
+    },
+    {
+      "start": 88.839,
+      "end": 96.959,
+      "en": "So from this, you can get the agent, so for instance, I get the agent and then you can",
+      "zh": "接著可以取得代理程式，例如進入這裡，"
+    },
+    {
+      "start": 96.959,
+      "end": 109.44,
+      "en": "advance here, you can use the existing resource group from Azure portal, make sure you set",
+      "zh": "使用 Azure 入口網站裡現有的資源群組。記得先設定"
+    },
+    {
+      "start": 109.44,
+      "end": 122.959,
+      "en": "your billing account for this, then you can set here for instance, it's a training demo.",
+      "zh": "計費帳戶，再設定專案，例如 Training Demo。"
+    },
+    {
+      "start": 122.959,
+      "end": 140.32,
+      "en": "Yeah, okay, then show the, okay, so we have this resource, the resource, found the resource",
+      "zh": "好，這裡有資源與 Foundry 資源，"
+    },
+    {
+      "start": 140.32,
+      "end": 149.47899999999998,
+      "en": "and this project name, then this region, if you think it's correct, then you can create this here.",
+      "zh": "還有專案名稱和區域。確認正確後，就能在這裡建立。"
+    },
+    {
+      "start": 149.47899999999998,
+      "end": 160.119,
+      "en": "So actually this Azure AI Foundry is a part of Azure OpenAI, so you can use many model",
+      "zh": "講師這裡將 Azure AI Foundry 介紹為 Azure OpenAI 的一部分，可在"
+    },
+    {
+      "start": 160.119,
+      "end": 171.199,
+      "en": "on your application, you waiting this for the setup, the project, then you can see here,",
+      "zh": "應用程式中使用多種模型。等待專案設定完成後，"
+    },
+    {
+      "start": 171.199,
+      "end": 182.279,
+      "en": "this is our project on AI Foundry, then you can see this is our model, then we should",
+      "zh": "這裡就是 AI Foundry 專案，以及模型。我們需要"
+    },
+    {
+      "start": 182.279,
+      "end": 199.119,
+      "en": "set up here, like explore the model, yeah, then we can activate the model, for instance,",
+      "zh": "在這裡設定，瀏覽模型並啟用，例如"
+    },
+    {
+      "start": 199.119,
+      "end": 211.24,
+      "en": "we want to deploy the model, you can select the model what you want on this Azure AI Foundry.",
+      "zh": "從 Azure AI Foundry 中選擇想部署的模型。"
+    },
+    {
+      "start": 211.24,
+      "end": 218.96,
+      "en": "Okay, we can start to deploy the model, from your model, you can view model, so we have",
+      "zh": "好，開始部署模型。先查看模型，"
+    },
+    {
+      "start": 218.96,
+      "end": 227.24,
+      "en": "this list of model, because this is the first time we don't have a model in this form, so",
+      "zh": "這裡是模型清單；因為第一次使用，目前還沒有模型，"
+    },
+    {
+      "start": 227.24,
+      "end": 233.96,
+      "en": "you can create a new model using base model, and then select your model here, you can use",
+      "zh": "可以透過基礎模型建立，然後在這裡選擇"
+    },
+    {
+      "start": 233.96,
+      "end": 245.919,
+      "en": "the open source or commercial model, so I use the simple, yeah, you can see here we",
+      "zh": "開源或商用模型。我先選簡單的，這裡顯示"
+    },
+    {
+      "start": 245.919,
+      "end": 263.839,
+      "en": "have duplicated, so we cannot deploy this, then we can use, maybe you can search like",
+      "zh": "重複，無法部署，所以也許可以搜尋"
+    },
+    {
+      "start": 263.839,
+      "end": 272.279,
+      "en": "mini here, so we have some model based on the mini model, because we don't need more",
+      "zh": "mini，會出現一些小型模型。因為本次實作不需要太多"
+    },
+    {
+      "start": 272.279,
+      "end": 283,
+      "en": "feature for this lab, so I can select this for 5.4 mini, then you can see, if you don't",
+      "zh": "功能，我選擇這裡的 5.4 mini。如果沒有看到這個"
+    },
+    {
+      "start": 283,
+      "end": 291.799,
+      "en": "see this button, it means the model is duplicated, then you cannot use this model, so from this,",
+      "zh": "按鈕，依這裡的說法，是因為模型重複而不能使用。接著"
+    },
+    {
+      "start": 291.799,
+      "end": 301.44,
+      "en": "I deploy this, you can use the default setting, or custom here, so for instance, I deploy",
+      "zh": "我進行部署，可以選預設或自訂設定。例如選自訂，"
+    },
+    {
+      "start": 301.6,
+      "end": 312,
+      "en": "using custom, you can set the deploy name, then you can read limit for this, and set",
+      "zh": "設定部署名稱，以及速率限制，"
+    },
+    {
+      "start": 312,
+      "end": 323,
+      "en": "here for the last 1000, and then you can get real here, default using this, then you can",
+      "zh": "這裡將值設為 1,000，其餘先沿用預設。"
+    },
+    {
+      "start": 323,
+      "end": 331.359,
+      "en": "read it for deploy, if you think it's correct, then you can click deploy button, that will",
+      "zh": "再檢查部署設定，如果正確，就按 Deploy，"
+    },
+    {
+      "start": 331.359,
+      "end": 346,
+      "en": "be deployed on your Azure, so we waiting this, okay, we have already done, and then",
+      "zh": "模型便會部署到 Azure。等一下，好，已經完成。"
+    },
+    {
+      "start": 346,
+      "end": 358.959,
+      "en": "we can test this, so for instance, I use this command, name three SQL aggregate function,",
+      "zh": "接著可以測試，例如使用「列出三種 SQL 彙總函式」"
+    },
+    {
+      "start": 358.959,
+      "end": 373.079,
+      "en": "then you can check command to the here, so we have this, then if you want to deploy to",
+      "zh": "這個提示詞，在這裡檢查回應。如果想整合到"
+    },
+    {
+      "start": 373.079,
+      "end": 395.72,
+      "en": "the program, we have this model training, so we have this, our resource, this endpoint,",
+      "zh": "程式，可以查看模型資源、端點，"
+    },
+    {
+      "start": 395.72,
+      "end": 407.519,
+      "en": "and then this Azure OpenAI endpoint, then this API key, so we can use this for endpoint,",
+      "zh": "以及 Azure OpenAI endpoint 和 API key，供程式使用。"
+    },
+    {
+      "start": 407.519,
+      "end": 419.76,
+      "en": "OpenAI endpoint, okay, you can using this model, and then you can view the model here,",
+      "zh": "這是 OpenAI 端點，接著就能使用這個模型，也可以在這裡檢視，"
+    },
+    {
+      "start": 419.76,
+      "end": 430.04,
+      "en": "and then you can see this our model, then you can see here is this model deployment,",
+      "zh": "這裡是模型與部署資訊，"
+    },
+    {
+      "start": 430.04,
+      "end": 440.76,
+      "en": "we have this GPT 5.4, then you have this project endpoint, then you can check this curl,",
+      "zh": "顯示 GPT 5.4，還有專案端點，可以查看 curl 範例。"
+    },
+    {
+      "start": 440.76,
+      "end": 449.04,
+      "en": "you have a sample like this endpoint, and then this API key, from this, you can set",
+      "zh": "範例包含端點與 API key，根據這些資訊，"
+    },
+    {
+      "start": 449.04,
+      "end": 456.239,
+      "en": "using postman like Azure OpenAI endpoint, we have this, then we can make a request,",
+      "zh": "就能在 Postman 設定 Azure OpenAI 端點。"
+    },
+    {
+      "start": 456.239,
+      "end": 465.88,
+      "en": "post HTTP, HTTP post here, then we have OpenAI v1 chat completions, then you can set",
+      "zh": "發出 HTTP POST 請求，這裡是 OpenAI v1 的 chat/completions，再設定"
+    },
+    {
+      "start": 465.88,
+      "end": 473.519,
+      "en": "the header like a content type authorization, this API key, you can copy from this, then",
+      "zh": "Content-Type 與 Authorization 等標頭，API key 可以從這裡複製，"
+    },
+    {
+      "start": 473.519,
+      "end": 484,
+      "en": "you can make a request like this model, and then we have this prompt, then you can send",
+      "zh": "接著指定模型與提示詞，送出"
+    },
+    {
+      "start": 484,
+      "end": 498.04,
+      "en": "to the server, so we have this response, the response from the OpenAI on Azure, so yeah,",
+      "zh": "到伺服器。這裡就收到 Azure 上 OpenAI 的回應，"
+    },
+    {
+      "start": 498.04,
+      "end": 504.32,
+      "en": "this is using the postman.",
+      "zh": "以上是 Postman 的做法。"
+    },
+    {
+      "start": 504.32,
+      "end": 513.32,
+      "en": "Now for the Python program, we use the same like the OpenAI compatible, but we just",
+      "zh": "Python 程式則與先前 OpenAI 相容 API 的範例相同，只需要"
+    },
+    {
+      "start": 513.32,
+      "end": 521.88,
+      "en": "modify the endpoint for the Azure and then this OpenAI key and then we",
+      "zh": "將端點改為 Azure，並設定 API 金鑰，"
+    },
+    {
+      "start": 521.88,
+      "end": 532.76,
+      "en": "have this model, then you can set this URL is different from the OpenAI default, then",
+      "zh": "以及模型。這裡的 URL 與 OpenAI 預設端點不同，"
+    },
+    {
+      "start": 532.76,
+      "end": 540.119,
+      "en": "you can set this header, then the bearer for API key, make sure we set this model, then",
+      "zh": "再設定標頭，以 Bearer 方式帶入 API key，並確認模型名稱。"
+    },
+    {
+      "start": 540.119,
+      "end": 552.719,
+      "en": "you can test the program like here, so we have this request, then this is our response",
+      "zh": "然後像這樣執行程式，送出請求後，這就是"
+    },
+    {
+      "start": 552.719,
+      "end": 561.599,
+      "en": "from the Azure OpenAI, okay, so you can see here, we have just deployed and set up and",
+      "zh": "Azure OpenAI 回應。現在已完成部署、設定，並用"
+    },
+    {
+      "start": 561.599,
+      "end": 569.479,
+      "en": "configure and test using the postman and then this Python program, but this is optional",
+      "zh": "Postman 與 Python 測試。不過這是本課的選用內容，"
+    },
+    {
+      "start": 569.479,
+      "end": 579.44,
+      "en": "for this course, but this for the demo, you can use this Azure OpenAI to run our LLM program.",
+      "zh": "只作示範，你也可以用 Azure OpenAI 執行我們的 LLM 程式。"
+    }
+  ]
+}

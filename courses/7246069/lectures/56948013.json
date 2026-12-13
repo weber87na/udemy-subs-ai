@@ -1,0 +1,169 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56948013",
+  "title": "Combining Multi-Source Answers",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8c25571b3899f4b7ba3a383e25371fcfe840af1ef2fd7ada283e68ac309473ab",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "Multisource questions require the multiple tools running concurrently.",
+      "zh": "跨來源問題需要同時執行多個工具。"
+    },
+    {
+      "start": 8,
+      "end": 13.88,
+      "en": "The orchestrator fends out to all required tools simultaneously.",
+      "zh": "協調元件會同時分派給所有必要工具，"
+    },
+    {
+      "start": 13.88,
+      "end": 20.559,
+      "en": "And the synthesizer combines the results into one business answer.",
+      "zh": "再由答案整合元件合併成一份商務答案。"
+    },
+    {
+      "start": 20.559,
+      "end": 28.719,
+      "en": "So from this we can get our service.",
+      "zh": "來看看對應服務。"
+    },
+    {
+      "start": 28.719,
+      "end": 35.08,
+      "en": "So I provide this service like the answer synthesizer.",
+      "zh": "我提供了 answer synthesizer 服務。"
+    },
+    {
+      "start": 35.08,
+      "end": 43.799,
+      "en": "So we have this answer synthesizer and then we have this function and this will be based",
+      "zh": "這裡的答案整合元件，有一個函式會根據"
+    },
+    {
+      "start": 43.799,
+      "end": 56.639,
+      "en": "on the question and this check the success or not and this format result.",
+      "zh": "問題檢查工具是否成功，並格式化結果。"
+    },
+    {
+      "start": 56.639,
+      "end": 68.4,
+      "en": "And then we can get a prompt template and then the LLM generate and check the answer and we also get warning or not.",
+      "zh": "接著取得提示詞範本，由 LLM 產生答案，也會確認是否有警告。"
+    },
+    {
+      "start": 68.4,
+      "end": 75.44,
+      "en": "So from this we can check the test using test multisource.",
+      "zh": "可以用多來源測試來檢查。"
+    },
+    {
+      "start": 75.44,
+      "end": 84.08,
+      "en": "So we define our configuration and load our tools like the CRM, Commerce, MongoDB,",
+      "zh": "先定義設定，再載入 CRM、commerce、MongoDB、"
+    },
+    {
+      "start": 84.08,
+      "end": 90.72,
+      "en": "RAG, File and API and we loop the question.",
+      "zh": "RAG、檔案與 API 工具，逐題執行。"
+    },
+    {
+      "start": 90.72,
+      "end": 96.87899999999999,
+      "en": "Firstly we get the question, did we use single or multi-tools?",
+      "zh": "先取得問題，確認使用單工具還是多工具。"
+    },
+    {
+      "start": 96.87899999999999,
+      "end": 104.4,
+      "en": "Then we can execute based on the route and we synthesize here from the answer.",
+      "zh": "接著依路由執行，最後整合答案。"
+    },
+    {
+      "start": 104.4,
+      "end": 112.959,
+      "en": "So we have the answer and then if you got a warning this will be showing on the terminal.",
+      "zh": "得到答案後，若有警告，也會顯示在終端機。"
+    },
+    {
+      "start": 112.959,
+      "end": 129.199,
+      "en": "Okay we can test this on the programs, you can see here give me the customer 360 summaries",
+      "zh": "來執行程式。例如要求某個客戶的 360 度"
+    },
+    {
+      "start": 129.199,
+      "end": 130.24,
+      "en": "for the customer.",
+      "zh": "完整摘要。"
+    },
+    {
+      "start": 130.24,
+      "end": 138.639,
+      "en": "So we can here see the multi-tool on CRM tool and external API and Commerce Postgres tool",
+      "zh": "這裡會用 CRM 工具、外部 API 與 Commerce PostgreSQL 工具，"
+    },
+    {
+      "start": 138.88,
+      "end": 150.16,
+      "en": "and then the reason here and then we have data for 1 and 3 and then the answer will be synthesized here.",
+      "zh": "列出原因，取得對應資料，再在這裡整合答案。"
+    },
+    {
+      "start": 150.16,
+      "end": 156.119,
+      "en": "So we can see here this original answer from our LLM.",
+      "zh": "這就是 LLM 產生的原始回答。"
+    },
+    {
+      "start": 156.119,
+      "end": 163.52,
+      "en": "And then the second question, which delayed shipments affect VIP customer and we have",
+      "zh": "第二個問題是「哪些延誤出貨影響了 VIP 客戶？」會得到"
+    },
+    {
+      "start": 163.52,
+      "end": 171.039,
+      "en": "a route multi-tool, we have a SQL server, external API and Commerce Postgre and this",
+      "zh": "多工具路由，使用 SQL Server、外部 API 與 Commerce PostgreSQL，"
+    },
+    {
+      "start": 171.039,
+      "end": 182.479,
+      "en": "reason and then this is our tool and then this answer here, but it's empty.",
+      "zh": "顯示原因與使用工具，但這裡的答案是空的。"
+    },
+    {
+      "start": 182.479,
+      "end": 188.88,
+      "en": "Actually we can tune this and then this is our question, the next question, which product",
+      "zh": "其實可以再調整。接著下一題：「哪些商品"
+    },
+    {
+      "start": 188.88,
+      "end": 198.16,
+      "en": "have high sales but poor review and we have two tools and then the data is as a row here",
+      "zh": "銷售高，但評價不好？」這次使用兩個工具，原始資料列在這裡，"
+    },
+    {
+      "start": 198.16,
+      "end": 202.47899999999998,
+      "en": "then we have answer here.",
+      "zh": "再產生答案。"
+    },
+    {
+      "start": 202.47899999999998,
+      "end": 211.839,
+      "en": "So you can see here this is our demo can work with multiple source, with multiple tool.",
+      "zh": "這就是使用多個來源、多個工具的示範。"
+    }
+  ]
+}

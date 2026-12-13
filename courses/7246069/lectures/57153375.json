@@ -1,0 +1,193 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153375",
+  "title": "Connecting the Streamlit Chat UI",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "958fb2596609238236db50f93973de6ea0723c46305f52aba821569208b91966",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.159,
+      "en": "In this section, we explore the UI using the Streamlit apps and then we provide the application",
+      "zh": "這一節使用 Streamlit 探索 UI，應用程式已經提供，"
+    },
+    {
+      "start": 11.159,
+      "end": 14.159,
+      "en": "and this is our project UI here.",
+      "zh": "這裡就是 UI 專案。"
+    },
+    {
+      "start": 14.159,
+      "end": 23.36,
+      "en": "Then we have some components, chat panel, feedback widget, chat bar, source viewer, SQL viewer",
+      "zh": "有聊天面板、回饋元件、聊天列、來源檢視器、SQL 檢視器，"
+    },
+    {
+      "start": 23.36,
+      "end": 27.2,
+      "en": "and themes and tool trace here.",
+      "zh": "以及主題與工具執行追蹤等元件。"
+    },
+    {
+      "start": 27.2,
+      "end": 38.24,
+      "en": "And actually we don't focus this but this just show you how to our backend interact with the Streamlit here.",
+      "zh": "我們不以 UI 開發為重點，只示範後端如何與 Streamlit 互動。"
+    },
+    {
+      "start": 38.24,
+      "end": 48,
+      "en": "So from this, we can see here our backend.",
+      "zh": "先看這裡的後端。"
+    },
+    {
+      "start": 48,
+      "end": 52.04,
+      "en": "We have a backend client, this is a backend client.",
+      "zh": "這裡有 backend client，"
+    },
+    {
+      "start": 52.04,
+      "end": 64.36,
+      "en": "We have a backend, our AI, this is our backend and this run on like this and then we generate",
+      "zh": "會呼叫我們的 AI 後端，像這樣執行，並產生"
+    },
+    {
+      "start": 64.36,
+      "end": 70.03999999999999,
+      "en": "the chats and this ingestion documents.",
+      "zh": "聊天請求，以及文件匯入請求。"
+    },
+    {
+      "start": 70.03999999999999,
+      "end": 76.519,
+      "en": "Okay, this is store for source.",
+      "zh": "這裡也有來源相關的儲存。"
+    },
+    {
+      "start": 76.519,
+      "end": 90,
+      "en": "Okay, now we can run this but before run, we run for the backend.",
+      "zh": "現在可以執行，但要先啟動後端。"
+    },
+    {
+      "start": 90,
+      "end": 101.59899999999999,
+      "en": "So this is our backend, we already running this on backend and for UI, you can maybe",
+      "zh": "這是已經在執行的後端。UI 可以另外"
+    },
+    {
+      "start": 101.59899999999999,
+      "end": 111.839,
+      "en": "open the new terminal.",
+      "zh": "開一個新終端機。"
+    },
+    {
+      "start": 111.839,
+      "end": 124.319,
+      "en": "Then you can see here the UI and we activate virtual environment, you can use this but",
+      "zh": "進入 UI 目錄並啟用虛擬環境；可以用既有環境，"
+    },
+    {
+      "start": 124.319,
+      "end": 140.6,
+      "en": "if not running, you can generate the Python virtual environment like this.",
+      "zh": "若尚未建立，就像這樣建立 Python 虛擬環境。"
+    },
+    {
+      "start": 140.6,
+      "end": 148.839,
+      "en": "After this, we can install the requirement, I provide this the requirement on UI.",
+      "zh": "之後安裝 requirements，我也提供了 UI 的套件需求檔。"
+    },
+    {
+      "start": 148.839,
+      "end": 165.07999999999998,
+      "en": "So yeah, from this, we can activate the first, we activate the Windows here, after activate,",
+      "zh": "先啟用，這裡示範 Windows 的方式；啟用後，"
+    },
+    {
+      "start": 165.07999999999998,
+      "end": 182.52,
+      "en": "we can install the required library on Python like this.",
+      "zh": "就能安裝 Python 所需程式庫。"
+    },
+    {
+      "start": 182.52,
+      "end": 191.16,
+      "en": "This already installed, now we can run our Streamlit, we have a CLI like a Streamlit",
+      "zh": "套件已安裝，接著啟動 Streamlit，使用命令列的 streamlit"
+    },
+    {
+      "start": 191.16,
+      "end": 198.839,
+      "en": "run and then this is our program, Streamlit apps and make sure you already run on the",
+      "zh": "run 加上這個應用程式檔案；也要確認後端已在"
+    },
+    {
+      "start": 198.839,
+      "end": 219.199,
+      "en": "backgrounds and yeah, this is running on this, we can, okay, you can see this is our Streamlit",
+      "zh": "背景執行。好，現在 Streamlit 已啟動，"
+    },
+    {
+      "start": 219.199,
+      "end": 227.16,
+      "en": "apps, we have a piece data and this is our themes and then this is our LLM setting, we",
+      "zh": "這就是應用程式，有 BizData、主題選項和 LLM 設定，"
+    },
+    {
+      "start": 227.16,
+      "end": 234.96,
+      "en": "using the local or cloud and this is showing generate SQL or showing the tool trace and",
+      "zh": "可以選本機或雲端，設定顯示產生的 SQL 或工具追蹤。"
+    },
+    {
+      "start": 234.96,
+      "end": 241.72,
+      "en": "this is our tool like PostgreSQL, MongoDB, Llama and this is our session and this is",
+      "zh": "這裡還有 PostgreSQL、MongoDB、Ollama 等工具狀態、工作階段，"
+    },
+    {
+      "start": 241.72,
+      "end": 255.8,
+      "en": "the document path and you can type on this, so for instance, we run this or you can show",
+      "zh": "以及文件路徑。接著就能在這裡輸入問題，例如"
+    },
+    {
+      "start": 255.8,
+      "end": 269.44,
+      "en": "here, so revenue by month, this will be sent to the backend and return to our user.",
+      "zh": "每月營收，請求會送到後端，再回傳給使用者。"
+    },
+    {
+      "start": 269.76,
+      "end": 276.44,
+      "en": "Okay, you can see here, this is showing revenue by month and then this is showing the report",
+      "zh": "可以看到，這裡顯示每月營收報表，"
+    },
+    {
+      "start": 276.44,
+      "end": 289.88,
+      "en": "based on data on PostgreSQL and this is our data. Okay, actually you can modify the name,",
+      "zh": "根據 PostgreSQL 中的資料產生，這就是結果。其實可以修改顯示名稱，"
+    },
+    {
+      "start": 290.64,
+      "end": 301,
+      "en": "it's not the PostgreSQL because maybe it's about the privacy, data privacy for this but",
+      "zh": "不用直接顯示 PostgreSQL，因為可能涉及資料隱私。"
+    },
+    {
+      "start": 301,
+      "end": 304.72,
+      "en": "actually this already work on our UI.",
+      "zh": "不過目前功能已經能在 UI 中運作。"
+    }
+  ]
+}

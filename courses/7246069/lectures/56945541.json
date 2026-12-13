@@ -1,0 +1,199 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945541",
+  "title": "Enforcing Read-Only Queries",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6c49001bedc3f7538359bb4051796e4407892f0d893a44b470b10eed01e51799",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.8,
+      "en": "Validation blocks dangerous SQL at the code level, but we also enforce read-only access",
+      "zh": "驗證會在程式碼層面阻擋危險 SQL，但我們也會在"
+    },
+    {
+      "start": 8.8,
+      "end": 15.84,
+      "en": "at the database level, and this is defence in depth, two independent layers.",
+      "zh": "資料庫層面強制唯讀存取，這就是縱深防禦，兩個彼此獨立的層次。"
+    },
+    {
+      "start": 15.84,
+      "end": 28.92,
+      "en": "So from this, we can use enforcement via the program, you can see the apps here, we have",
+      "zh": "程式中的限制可以在 apps 裡看到，這裡有"
+    },
+    {
+      "start": 28.92,
+      "end": 45.159,
+      "en": "apps and guardrails, and then we also have a SQL guard here, we have this our enforcement.",
+      "zh": "guardrails 下的 SQL guard，負責執行這些限制。"
+    },
+    {
+      "start": 45.159,
+      "end": 53.36,
+      "en": "And on previous, we also use this keyword from SQL, we block this query.",
+      "zh": "先前已用 SQL 關鍵字阻擋不允許的查詢。"
+    },
+    {
+      "start": 53.36,
+      "end": 65.639,
+      "en": "And we also perform to limit this query limit, so we can limit the query, make sure user",
+      "zh": "另外也限制查詢回傳的資料列數，確保使用者"
+    },
+    {
+      "start": 65.639,
+      "end": 78.919,
+      "en": "don't query all data, and then here we set a SQL maximum 200 for SQL, so you can change",
+      "zh": "不會查出全部資料。這裡將最大筆數設為 200，可以依照"
+    },
+    {
+      "start": 78.919,
+      "end": 89.639,
+      "en": "this based on your requirement, this to ensure our query is not keep all data.",
+      "zh": "需求調整，避免一次取得所有資料。"
+    },
+    {
+      "start": 89.639,
+      "end": 102.47999999999999,
+      "en": "And another option, we also can generate, create new user, this user for read-only user.",
+      "zh": "另一個做法是建立新使用者，專門作為唯讀使用者。"
+    },
+    {
+      "start": 102.47999999999999,
+      "end": 113.08,
+      "en": "In worst case, for instance, our application is hijacked, and the attacker get our account,",
+      "zh": "即使最壞情況下應用程式遭入侵、攻擊者取得帳號，"
+    },
+    {
+      "start": 113.08,
+      "end": 121.76,
+      "en": "this account just for the read-only user, cannot delete or modify the data.",
+      "zh": "這個帳號也只有讀取權限，不能刪除或修改資料。"
+    },
+    {
+      "start": 121.76,
+      "end": 134.75900000000001,
+      "en": "So from this, we create a new user, read-only user from this, and then I also prepare for",
+      "zh": "因此這裡建立新的唯讀使用者，我也為"
+    },
+    {
+      "start": 134.75900000000001,
+      "end": 139.8,
+      "en": "this data in SQL database.",
+      "zh": "SQL 資料庫準備了相關指令。"
+    },
+    {
+      "start": 139.8,
+      "end": 151.679,
+      "en": "So from this, we can create a new query, then we can set this, and we set to bizdata_readonly.",
+      "zh": "開啟新查詢，將帳號設為 bizdata_readonly。"
+    },
+    {
+      "start": 151.679,
+      "end": 160.279,
+      "en": "Okay, now we can create the bizdata_readonly and then the our password, and we",
+      "zh": "現在建立 bizdata_readonly 並設定密碼，"
+    },
+    {
+      "start": 160.279,
+      "end": 175.679,
+      "en": "also create the bizdata_readonly for here, okay, we can create this, and then we create a schema on this user.",
+      "zh": "也在這裡建立對應使用者，再為該使用者設定結構描述的存取。"
+    },
+    {
+      "start": 175.679,
+      "end": 188.279,
+      "en": "Okay, now we can deny write permission explicitly for bizdata_readonly, we can run this,",
+      "zh": "接著明確拒絕 bizdata_readonly 的寫入權限，執行這段。"
+    },
+    {
+      "start": 188.279,
+      "end": 198.6,
+      "en": "yeah, okay, now you can see, we already create this, and then actually you can verify on SQL server.",
+      "zh": "好，已經建立，也可以在 SQL Server 中確認。"
+    },
+    {
+      "start": 198.6,
+      "end": 210.119,
+      "en": "Then for demo, I also create a sample, this actually we connect to the application, using",
+      "zh": "接著準備一個示範，從應用程式使用"
+    },
+    {
+      "start": 210.119,
+      "end": 213.32,
+      "en": "the read-only user.",
+      "zh": "唯讀使用者連線。"
+    },
+    {
+      "start": 213.36,
+      "end": 227.75900000000001,
+      "en": "So we define the environment on backend, so we set this, and we set the SQL server, bizdata_readonly,",
+      "zh": "在 backend 的環境設定中，將 SQL Server 使用者改成 bizdata_readonly，"
+    },
+    {
+      "start": 227.75900000000001,
+      "end": 238.88,
+      "en": "and the password this, and then we modify for the connection, this SQL",
+      "zh": "並填入密碼，再修改 SQL Server"
+    },
+    {
+      "start": 238.88,
+      "end": 253,
+      "en": "server, and then we get the user with the user, read-only user, and then we can set",
+      "zh": "連線，改成使用這個唯讀使用者。"
+    },
+    {
+      "start": 253,
+      "end": 262.16,
+      "en": "the user and password, user using the read-only user, and read-only user password, then we can perform here.",
+      "zh": "設定唯讀帳號及其密碼後，就能執行。"
+    },
+    {
+      "start": 262.559,
+      "end": 270.48,
+      "en": "Okay, and then actually it's running using this environment.",
+      "zh": "現在使用的是這組環境設定。"
+    },
+    {
+      "start": 270.48,
+      "end": 280.55899999999997,
+      "en": "Okay, to test, we also use this still on environment, make sure we run on environment from Python.",
+      "zh": "測試時也要使用 Python 的虛擬環境。"
+    },
+    {
+      "start": 280.55899999999997,
+      "end": 291.04,
+      "en": "Okay, we can test using test SQL server read-only, then we can perform the query.",
+      "zh": "可以執行 SQL Server read-only 測試，進行查詢。"
+    },
+    {
+      "start": 291.279,
+      "end": 301.92,
+      "en": "You can see here, we still able to perform query using read-only user.",
+      "zh": "可以看到，使用唯讀帳號仍然能正常查詢。"
+    },
+    {
+      "start": 301.92,
+      "end": 314.16,
+      "en": "So we already implement two layer, we two layer of security, we limit the query, block",
+      "zh": "所以現在實作了兩層安全機制：限制查詢數量、阻擋 SQL 中的"
+    },
+    {
+      "start": 314.239,
+      "end": 325.44,
+      "en": "dangerous keyword from the SQL, and then we also create a new user for the read-only user.",
+      "zh": "危險關鍵字，以及另外建立唯讀使用者。"
+    },
+    {
+      "start": 325.44,
+      "end": 339.359,
+      "en": "So this double security, and we still define for this scenario for protection.",
+      "zh": "這就是雙層安全保護，用來保護這個情境中的資料。"
+    }
+  ]
+}

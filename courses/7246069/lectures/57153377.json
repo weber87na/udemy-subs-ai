@@ -1,0 +1,67 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153377",
+  "title": "Showing SQL Query Results",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4908cd9a462dc4c023e479d315b8ac6e8e4fc0504c3d141ca48f892cf7b6e81c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.039,
+      "en": "when the user enables Show SQL, so in the sidebar we can see it is a show",
+      "zh": "當使用者啟用 Show SQL，也就是側邊欄的"
+    },
+    {
+      "start": 9.039,
+      "end": 15.6,
+      "en": "generated SQL and we can return the generated query and we render it inside",
+      "zh": "Show Generated SQL，就會回傳產生的查詢，"
+    },
+    {
+      "start": 15.6,
+      "end": 22.239,
+      "en": "expander with the syntax highlight and the data table for the result so for",
+      "zh": "並在可展開區塊中以語法醒目提示顯示，搭配結果資料表。"
+    },
+    {
+      "start": 22.239,
+      "end": 31.399,
+      "en": "instance we activate this here then we can call again",
+      "zh": "例如，在這裡啟用後再送一次請求。"
+    },
+    {
+      "start": 41.759,
+      "end": 50.24,
+      "en": "yeah so on the first request we don't include the generated query but for this",
+      "zh": "第一次請求沒有包含產生的查詢，這次則"
+    },
+    {
+      "start": 50.24,
+      "end": 60.319,
+      "en": "which get the generated query this from our from our LLM provider provide this",
+      "zh": "取得 LLM 提供者產生的查詢，"
+    },
+    {
+      "start": 60.319,
+      "end": 67.72,
+      "en": "and this generated query from here so yeah seeing the generated SQL is",
+      "zh": "並顯示在這裡。查看產生的 SQL，"
+    },
+    {
+      "start": 67.72,
+      "end": 74.959,
+      "en": "educational during development, it shows exactly what the LLM created and let you",
+      "zh": "對開發與學習很有幫助，能看清 LLM 產生什麼，驗證是否正確。"
+    },
+    {
+      "start": 74.959,
+      "end": 86.599,
+      "en": "verify correctness but for production you should delete this or disable this feature on production environment",
+      "zh": "不過正式環境應移除或停用這個功能。"
+    }
+  ]
+}

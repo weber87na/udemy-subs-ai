@@ -1,0 +1,163 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57144341",
+  "title": "Preventing Cross-Tool Data Exfiltration",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "71a4ca01f27da00a43aa397c1b8a6f7d420095c285853b3ac4ad1a9a010def1b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.8,
+      "en": "Each tool has its own guardrail, but the attacker could work around them by querying each tool individually",
+      "zh": "每個工具都有自己的防護，但攻擊者可能用看似無害的問題，分別"
+    },
+    {
+      "start": 10.8,
+      "end": 17.159,
+      "en": "with innocent-looking questions and combine the results themselves.",
+      "zh": "查詢工具，再自行合併結果，試圖繞過限制。"
+    },
+    {
+      "start": 17.159,
+      "end": 23.68,
+      "en": "Like step 1, query CRM for customer name and loyalty tier, and step 2, query commerce",
+      "zh": "例如先查 CRM，取得客戶姓名與忠誠度等級；再查 commerce，"
+    },
+    {
+      "start": 23.68,
+      "end": 31.559,
+      "en": "for their order history and payment amount, and step 3, query risk API for their credit",
+      "zh": "取得訂單紀錄與付款金額；接著從風險 API 取得信用"
+    },
+    {
+      "start": 31.559,
+      "end": 40.639,
+      "en": "risk score, and each query looks harmless, together they reconstruct a full financial",
+      "zh": "風險分數。每次查詢看似無害，組合起來卻能重建完整的財務"
+    },
+    {
+      "start": 40.639,
+      "end": 46.04,
+      "en": "profile, this is cross-tool exfiltration.",
+      "zh": "輪廓，這就是跨工具資料外洩。"
+    },
+    {
+      "start": 46.04,
+      "end": 59.319,
+      "en": "So we provide this on our guard, like the exfiltration guard, so we have a test tool here, you can",
+      "zh": "因此我們提供 exfiltration guard。這裡有測試工具，"
+    },
+    {
+      "start": 59.319,
+      "end": 68.599,
+      "en": "see here we have some tool categories, and this is identity, transaction, behaviour, policy,",
+      "zh": "可以看到工具分類，包括身分、交易、行為、政策，"
+    },
+    {
+      "start": 68.599,
+      "end": 79.519,
+      "en": "and these are our risky combos, identity transaction risk, and you can see here this is our information,",
+      "zh": "以及具風險的組合，例如身分、交易與風險資訊。"
+    },
+    {
+      "start": 79.519,
+      "end": 87,
+      "en": "and this guard tracks which tool categories were used in a rolling time window, it checks",
+      "zh": "防護會在滾動時間視窗中追蹤使用過哪些工具分類，"
+    },
+    {
+      "start": 87,
+      "end": 95.59899999999999,
+      "en": "if recent and proposed tool categories match a risky combo, the request is blocked, and the",
+      "zh": "檢查近期分類與即將使用的分類，若符合高風險組合，就阻擋請求。"
+    },
+    {
+      "start": 95.59899999999999,
+      "end": 105.08,
+      "en": "window is 120 seconds, and it short enough time to detect sequential attacks, long enough",
+      "zh": "視窗設定為 120 秒；講師說明，這個時間足以偵測連續操作，"
+    },
+    {
+      "start": 105.08,
+      "end": 109.519,
+      "en": "not to block legitimate multi-tool queries.",
+      "zh": "又不會妨礙正常的多工具查詢。"
+    },
+    {
+      "start": 109.519,
+      "end": 117.59899999999999,
+      "en": "Non-sensitive categories, like policy and analytics, are excluded from this risk calculation, query",
+      "zh": "政策、分析等非敏感分類不納入風險計算；同一工作階段中"
+    },
+    {
+      "start": 117.59899999999999,
+      "end": 123.36,
+      "en": "KPI files and policy documents in the same session is always fine.",
+      "zh": "查 KPI 檔案和政策文件，都可以正常使用。"
+    },
+    {
+      "start": 123.36,
+      "end": 134.75900000000001,
+      "en": "So here we can test using test exfiltration, and we have a session A, session B, it's normal,",
+      "zh": "這裡用資料外洩測試驗證，準備 session A、session B 等情境。"
+    },
+    {
+      "start": 134.75900000000001,
+      "end": 146.88,
+      "en": "and then you can perform a step, like scenario 1, this is a multi-attack, like this is step",
+      "zh": "第一個情境模擬多步驟操作，"
+    },
+    {
+      "start": 146.88,
+      "end": 156.96,
+      "en": "1, step 2, and step 3, and then we run this, and then it's normal, multi-user, and we can",
+      "zh": "包含第一步、第二步、第三步。另有正常多使用者情境，"
+    },
+    {
+      "start": 156.96,
+      "end": 166.72,
+      "en": "see here this is session B, and then this is session A, then we can analyze this query",
+      "zh": "這裡是 session B，這裡是 session A，還有針對"
+    },
+    {
+      "start": 166.72,
+      "end": 185.279,
+      "en": "for non-sensitive, and you can see here, we record the tool used, okay, we can test this, okay,",
+      "zh": "非敏感資料的查詢。可以看到會記錄使用的工具，接著執行測試。"
+    },
+    {
+      "start": 185.279,
+      "end": 193.6,
+      "en": "we can run test exfiltration, then we have this, when scenario 1, the attacker here,",
+      "zh": "執行 test exfiltration，第一個情境中，"
+    },
+    {
+      "start": 193.6,
+      "end": 202.88,
+      "en": "we step get customer, okay, step 2, okay, step 3, get a risk score from external API,",
+      "zh": "先取得客戶，再取得其他資料，第三步向外部 API 查風險分數，"
+    },
+    {
+      "start": 202.88,
+      "end": 211.52,
+      "en": "so this will be blocked in this scenario, but the second scenario, this is okay, because",
+      "zh": "這一步就遭阻擋。第二個情境則正常，因為"
+    },
+    {
+      "start": 211.52,
+      "end": 220.559,
+      "en": "it's allowed to call CRM SQL Server tool and external API, and scenario 3 is analytics only query",
+      "zh": "允許呼叫 CRM SQL Server 工具與外部 API。第三個情境只有分析查詢，"
+    },
+    {
+      "start": 220.559,
+      "end": 230.96,
+      "en": "KPI and marketing files, and they're not sensitive categories, so that's why the reason is okay for scenario 3.",
+      "zh": "查 KPI 和行銷檔案，不屬敏感分類，因此也能通過。"
+    }
+  ]
+}

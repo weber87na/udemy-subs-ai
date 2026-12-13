@@ -1,0 +1,223 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945525",
+  "title": "Mock API JSON Data Walkthrough",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5f9b91ce457a93c9fa009cf3b4b4d8a00250db7e3281bf09196764791b0e3d36",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.56,
+      "en": "The mock business API simulates four external business services.",
+      "zh": "模擬商務 API 用來模擬四種外部商務服務。"
+    },
+    {
+      "start": 8.56,
+      "end": 15.8,
+      "en": "In the real company, this would be separate system, logistic provider for the shipment,",
+      "zh": "真實公司中，這些通常是獨立系統，例如處理貨件的物流商、"
+    },
+    {
+      "start": 15.8,
+      "end": 26.2,
+      "en": "payment gateway for payment status, risk analytics platform for customers, and warehouse system for inventory.",
+      "zh": "提供付款狀態的付款閘道、顧客風險分析平台，以及庫存倉儲系統。"
+    },
+    {
+      "start": 26.2,
+      "end": 33.799,
+      "en": "In our course, all four are simulated by a small FastAPI service.",
+      "zh": "本課程用一個小型 FastAPI 服務模擬這四種服務。"
+    },
+    {
+      "start": 33.799,
+      "end": 40.36,
+      "en": "This reads from local JSON files, and let me show you the data and the endpoint.",
+      "zh": "它會讀取本機 JSON 檔，我來展示資料與端點。"
+    },
+    {
+      "start": 40.36,
+      "end": 44,
+      "en": "And then we can see our mock API.",
+      "zh": "這裡就是 mock API。"
+    },
+    {
+      "start": 44,
+      "end": 54.159,
+      "en": "We have a data, this is actually data for demo, it's like a customer inventory, payment gateway, and shipment status.",
+      "zh": "這些是示範資料，包括顧客、庫存、付款閘道與貨件狀態。"
+    },
+    {
+      "start": 54.159,
+      "end": 59.959,
+      "en": "And we're running as a backend API, using FastAPI.",
+      "zh": "它以 FastAPI 後端服務的形式執行。"
+    },
+    {
+      "start": 59.959,
+      "end": 62.36,
+      "en": "So this is our endpoint.",
+      "zh": "這裡是端點，"
+    },
+    {
+      "start": 62.36,
+      "end": 72.879,
+      "en": "Then we have here, I provide the information to run here.",
+      "zh": "我也提供了啟動方式。"
+    },
+    {
+      "start": 72.879,
+      "end": 79.72,
+      "en": "We have a requirement for the Python environment.",
+      "zh": "需要先準備 Python 環境。"
+    },
+    {
+      "start": 79.72,
+      "end": 88.03999999999999,
+      "en": "So we have this, and then you can navigate on this terminal.",
+      "zh": "可以在這裡開啟終端機，"
+    },
+    {
+      "start": 88.03999999999999,
+      "end": 98.279,
+      "en": "So we have this, and then we can create a Python environment using this command here.",
+      "zh": "再使用這個指令建立 Python 環境。"
+    },
+    {
+      "start": 98.279,
+      "end": 104.36,
+      "en": "And then we can see to deploy this.",
+      "zh": "接著就能準備執行。"
+    },
+    {
+      "start": 104.36,
+      "end": 114.44,
+      "en": "So we can wait in this, and then you can see the environment on this mock test, mock API.",
+      "zh": "稍等一下，就會看到 mock API 使用的環境。"
+    },
+    {
+      "start": 114.44,
+      "end": 124.04,
+      "en": "Okay, we have this environment, then we can activate this environment.",
+      "zh": "好，環境已建立，接著啟用它。"
+    },
+    {
+      "start": 124.04,
+      "end": 138.279,
+      "en": "Then we can install for the first time to install our requirement on this mock API application.",
+      "zh": "第一次使用時，需要安裝這個 mock API 應用程式的相依套件。"
+    },
+    {
+      "start": 138.279,
+      "end": 144.16,
+      "en": "Okay, you can see here, we're already running.",
+      "zh": "這裡已經安裝完成。"
+    },
+    {
+      "start": 144.16,
+      "end": 153.72,
+      "en": "Then you can run like a python -m uvicorn app.main, and then we can run on this port.",
+      "zh": "然後執行類似 python -m uvicorn app.main 的指令，指定這個埠號。"
+    },
+    {
+      "start": 153.72,
+      "end": 159.24,
+      "en": "I run it on this terminal from Visual Studio Code.",
+      "zh": "我在 Visual Studio Code 的終端機執行。"
+    },
+    {
+      "start": 159.24,
+      "end": 164.96,
+      "en": "You can see here we have running this and then it's starting on this port.",
+      "zh": "可以看到服務已經啟動，使用這個連接埠。"
+    },
+    {
+      "start": 164.96,
+      "end": 175.52,
+      "en": "Then you can check using this port, I think we can select this localhost, then we have",
+      "zh": "接著透過這個埠號檢查 localhost，"
+    },
+    {
+      "start": 175.52,
+      "end": 184.32,
+      "en": "here, it's not available, but you can check out here.",
+      "zh": "直接開啟這裡會顯示不可用，不過可以看這個位置。"
+    },
+    {
+      "start": 184.32,
+      "end": 193.039,
+      "en": "So we have this, the service, this data, mock business API, then we have a data shipment,",
+      "zh": "這就是 Mock Business API，包含貨件、"
+    },
+    {
+      "start": 193.039,
+      "end": 196.8,
+      "en": "payment, risk score, and products.",
+      "zh": "付款、風險分數與產品等資料。"
+    },
+    {
+      "start": 196.8,
+      "end": 199.52,
+      "en": "We have this information.",
+      "zh": "這裡有相關資訊。"
+    },
+    {
+      "start": 199.52,
+      "end": 210.119,
+      "en": "Then you can check again, for instance, the API external.",
+      "zh": "接著查看外部 API 的範例。"
+    },
+    {
+      "start": 210.119,
+      "end": 225.75900000000001,
+      "en": "So we have this transaction for, sorry, shipment ID here, then you can also for payment gateway.",
+      "zh": "例如交易，不好意思，是 shipment ID，另外還有付款閘道，"
+    },
+    {
+      "start": 225.75900000000001,
+      "end": 229.32,
+      "en": "The API payment gateway here.",
+      "zh": "也就是 payment gateway API。"
+    },
+    {
+      "start": 229.32,
+      "end": 237.32,
+      "en": "So we have this information and also for the customer risk score.",
+      "zh": "這裡有付款資訊，也有顧客風險分數。"
+    },
+    {
+      "start": 237.32,
+      "end": 256.959,
+      "en": "So from this, we can run this for the customer 0001, then also for the API inventory level.",
+      "zh": "可以查詢 customer 0001，另外也能查庫存量 API。"
+    },
+    {
+      "start": 257.16,
+      "end": 261.16,
+      "en": "You can see here the information.",
+      "zh": "相關資訊顯示在這裡。"
+    },
+    {
+      "start": 261.16,
+      "end": 266.799,
+      "en": "And also we can check the swagger for this API.",
+      "zh": "也能查看這個 API 的 Swagger。"
+    },
+    {
+      "start": 266.799,
+      "end": 274.399,
+      "en": "So you can see here we have API for the shipment, payment, risk, inventory, and health here.",
+      "zh": "裡面有 shipment、payment、risk、inventory 和 health 端點。"
+    },
+    {
+      "start": 274.399,
+      "end": 281.399,
+      "en": "So this is just simulation for the external API that will be used in our LLM program.",
+      "zh": "這些只是模擬外部 API，之後會供 LLM 程式使用。"
+    }
+  ]
+}

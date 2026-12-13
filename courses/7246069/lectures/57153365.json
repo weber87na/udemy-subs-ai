@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153365",
+  "title": "Security Audit Logging",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "472a937876856f87199adfc5897e90073dfa4c0b375f9fe4ff2470c4e9c829ac",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.079,
+      "en": "Guardrails block attacks, but logging proves they worked.",
+      "zh": "防護機制阻擋攻擊，紀錄則用來證明它們有作用。"
+    },
+    {
+      "start": 7.079,
+      "end": 10.68,
+      "en": "Security audit logs are mandatory in regulated environments.",
+      "zh": "講師指出，在受規範的環境中，安全稽核紀錄是必要的。"
+    },
+    {
+      "start": 10.68,
+      "end": 21.159,
+      "en": "For every interaction, allowed or blocked, we record what was asked, what tool was selected,",
+      "zh": "每次互動，無論允許或阻擋，都要記錄問題、選定工具、"
+    },
+    {
+      "start": 21.159,
+      "end": 25.239,
+      "en": "and what the safety status is, and how long it took.",
+      "zh": "安全狀態及耗時。"
+    },
+    {
+      "start": 25.239,
+      "end": 42.479,
+      "en": "We have an audit logger, and then we have a set of information, this is a session, question,",
+      "zh": "我們有稽核紀錄器，這裡列出 session、question、"
+    },
+    {
+      "start": 42.479,
+      "end": 53.04,
+      "en": "route_type, tools, safety_status, refusal_reason, tool_results, and total_latency_ms, and this information.",
+      "zh": "route_type、tools、safety_status、refusal_reason、tool_results、total_latency_ms 等資訊。"
+    },
+    {
+      "start": 53.04,
+      "end": 60.08,
+      "en": "We put this on the logger, this logger, log_request, in our Python program here.",
+      "zh": "將這些資訊交給 Python 程式中的紀錄器，透過 log_request 記錄。"
+    },
+    {
+      "start": 60.08,
+      "end": 74.879,
+      "en": "Okay, for demo, we can test like a test audit logger, so this is our information, and interaction,",
+      "zh": "示範使用 audit logger 測試，先準備互動"
+    },
+    {
+      "start": 74.879,
+      "end": 82.16,
+      "en": "put this information, and then we can log via log_request, and put this, and then this",
+      "zh": "資訊，再呼叫 log_request 寫入，"
+    },
+    {
+      "start": 82.16,
+      "end": 93.279,
+      "en": "entry data, and then we print this, and then we also get blocked entries, so you",
+      "zh": "接著印出紀錄，也取得遭阻擋的項目。"
+    },
+    {
+      "start": 93.279,
+      "end": 104,
+      "en": "can show all logs, and we also show the blocked entries, and then summarize,",
+      "zh": "可以顯示全部紀錄、只顯示阻擋項目，並產生摘要。"
+    },
+    {
+      "start": 104.239,
+      "end": 111.839,
+      "en": "and then we can verify the required fields, based on get_recent_entries.",
+      "zh": "再依 get_recent_entries 驗證必要欄位。"
+    },
+    {
+      "start": 113.59899999999999,
+      "end": 121.519,
+      "en": "Okay, we can check this in our programs, and we can call a test audit logger,",
+      "zh": "接著執行程式，呼叫稽核紀錄器測試。"
+    },
+    {
+      "start": 122.559,
+      "end": 130.399,
+      "en": "and you can see here, we have a security logger based on this, and we also can,",
+      "zh": "這裡會看到安全紀錄器的輸出，也可以查看"
+    },
+    {
+      "start": 131.119,
+      "end": 139.52,
+      "en": "this all recent audit requests, last five, this information, and then this blocked entry,",
+      "zh": "最近五筆稽核請求，以及遭阻擋的項目。"
+    },
+    {
+      "start": 139.52,
+      "end": 146.639,
+      "en": "we can query based on this of our logger, and then this our summary based on our logger,",
+      "zh": "透過紀錄器查詢，並查看彙總結果。"
+    },
+    {
+      "start": 147.839,
+      "end": 155.36,
+      "en": "and yeah, we can see here, field verification is present, it's okay, so this is our",
+      "zh": "欄位驗證也顯示必要資訊都有提供，這就是"
+    },
+    {
+      "start": 155.36,
+      "end": 167.91899999999998,
+      "en": "test audit logger, and you can store in file or database for your audit log here.",
+      "zh": "稽核紀錄器測試。稽核紀錄可以存到檔案或資料庫。"
+    }
+  ]
+}

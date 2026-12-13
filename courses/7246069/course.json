@@ -1,0 +1,1006 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7246069:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7246069",
+    "slug": "chat-biz-llm",
+    "title": "Chat with Your Business Data: LLM, RAG, SQL and NoSQL",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 109,
+    "articles": 1,
+    "cues": 3160
+  },
+  "lectures": [
+    {
+      "lectureId": "56944731",
+      "title": "Welcome to the Course",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56944731.json",
+      "sha256": "20f22cb10dbfc9710432a1f68e80cb7216f9e6010182af9dc4dde0862af28ce6",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "56945399",
+      "title": "What Is an AI Data Assistant?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56945399.json",
+      "sha256": "c1f0f9bc5b294cf402a084f1b2c30768863bf6560cf46fd2c2022a74a973c9bd",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "56945401",
+      "title": "Why Business Data Needs More Than Basic RAG",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56945401.json",
+      "sha256": "66950819cc4a198151c5984aa66a51e1da650a02d850fcb70eb2c3c8c57a624f",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56945405",
+      "title": "Text-to-SQL vs RAG vs Tool-Calling Agents",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56945405.json",
+      "sha256": "f46964b50a1a052f7d3c7d8068e1103b488f5506a691c137e36e05b66434b3d3",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "56945411",
+      "title": "Final Project Demo: BizData AI Assistant",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56945411.json",
+      "sha256": "f6767c8204d7175b6156ec1ba71f867721a07f83641697165ed88e3a05684a6b",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56945415",
+      "title": "Course Architecture and Tech Stack",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/56945415.json",
+      "sha256": "4031fa400f5c881f244f563c03604b028026d92ced1d77c05adc83387f268941",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "57173913",
+      "title": "Source Codes & Slides",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "56945427",
+      "title": "Choosing the Right LLM Runtime",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945427.json",
+      "sha256": "144369b4372e902ec01f9914fb94c8a306a902d4b19cc61ddbf1e22949763535",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "56945431",
+      "title": "Ollama for Local Development",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945431.json",
+      "sha256": "7d378492cf6deaee38a285c18eab2c7403e56fb794db4f2fd9bac2db1c1d3cd9",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "56945439",
+      "title": "Running a Local LLM with Ollama",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945439.json",
+      "sha256": "cd1247dc49062003d41911cfbdf5a969e8b53f390e8127ffcb2c6d11bdfca485",
+      "cueCount": 65
+    },
+    {
+      "lectureId": "56945441",
+      "title": "Running Local Embeddings with Ollama",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945441.json",
+      "sha256": "b29b02c4dc75150c979180340091be6f2db6505914014e8d69f7c404fd8b03f8",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "56945445",
+      "title": "Using OpenAI-Compatible Cloud APIs",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945445.json",
+      "sha256": "2faa50a6d377bd434b0b138b576ddbc8681c7f999a097a9a9271f54703bcd1a8",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56945451",
+      "title": "Configuring Azure OpenAI as an Optional Cloud Provider",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945451.json",
+      "sha256": "da8a09fdad059aefc617df382b21db603b08da784705437b24f88fce4264b40b",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56945459",
+      "title": "Understanding vLLM for Production-Style Model Serving",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/56945459.json",
+      "sha256": "f461f9e817eefe489d0ae7e475c8814f1dfc1a0c6b5a88f92025b0fca1abb7cf",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "57064757",
+      "title": "Building the LLM and Embedding Gateway",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/57064757.json",
+      "sha256": "9fb83aba861f7aada068fd0446d1a6b2bd02a3af1d447315183769fbd9f48d87",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56945473",
+      "title": "Installing Python and Required Tools",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945473.json",
+      "sha256": "41a24a6172fdabbf4eddb83fe0a9b71149db52c5ec16a39cd7d74c764bcb9286",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56945475",
+      "title": "Understanding the Student Docker Compose Package",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945475.json",
+      "sha256": "e1aefbc61609aab0fbc6bd2183d50e983e05376ab4e4778b5a14896bd5722ba4",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "56945479",
+      "title": "Setting Up the Project Structure",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945479.json",
+      "sha256": "8fc185765fdbc1461f0dc92db5042a9ee829328de047b3e4d8842b08bf3646f1",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "56945487",
+      "title": "Starting and Configuring Student Infrastructure",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945487.json",
+      "sha256": "45f9cb87097c3af92377b834a5876ec8d952ccbeb9275565dfb8f9c60409885f",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "56945491",
+      "title": "Restoring SQL Server Database",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945491.json",
+      "sha256": "e226fb2ce825868087fffe51bcc185bac123f3fde62756275abc6f9e5b9d0308",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "56945493",
+      "title": "Restoring PostgreSQL Database",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945493.json",
+      "sha256": "dc933f2de2532ce84f3185c0b7ff5a51bdcb534918641db9f949d092cab1b9b6",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "56945495",
+      "title": "Restoring MongoDB Data",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945495.json",
+      "sha256": "5bd9e6f68786cc0920c7ed0e15d6ae798d2bba2fe11e003719479f6f30e9b6e4",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "56945501",
+      "title": "Preparing Environment Variables",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945501.json",
+      "sha256": "63179c34b56aaeb4bdf278936a96eefe27ce6789839536e917a21db29280949a",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "56945505",
+      "title": "Testing the First API Endpoint on Backend App",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/56945505.json",
+      "sha256": "393d75b7fa7204f63f41fc8d18a955307d29d87709e58b9917753ca32813cd79",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "56945513",
+      "title": "Understanding the BizData Enterprise Scenario",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945513.json",
+      "sha256": "ebdc8093edb4b91e2e5be8913cc301740a1ea2874d3692a21b02a430da5d4b57",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "56945515",
+      "title": "SQL Server CRM Database Walkthrough",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945515.json",
+      "sha256": "4d36efe7772bf342dfe48836f4dd941b380e91cb0181f4e655541ed75d57105e",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56945519",
+      "title": "PostgreSQL Commerce Database Walkthrough",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945519.json",
+      "sha256": "4c1c1fad38b3ac87807f5e59e9558beffee379477f7b3c2b6c466f42b4c1bcfa",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "56945521",
+      "title": "MongoDB Support Database Walkthrough",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945521.json",
+      "sha256": "9cd9d2cdc8c8f0a4ed2f8bbecf1b5e1fb03ae6096cb4f1f947bedaa9b86f3e42",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "56945523",
+      "title": "pgvector Knowledge Base Walkthrough",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945523.json",
+      "sha256": "a765f4b4045546e75234fe713e942f74850d683e38482b3ad3f95900f23146ce",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56945525",
+      "title": "Mock API JSON Data Walkthrough",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945525.json",
+      "sha256": "2966689eb4752ab81cebf964a201f4aa27af12cd92206f80bb18fcc9b2aa30c3",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "56945527",
+      "title": "Validating the Restored Dataset",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/56945527.json",
+      "sha256": "6998567d882a8a2d8f5fa1aa40201cc99b0e16e912a4f0b22be2f8ea3c3d94bc",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "56945529",
+      "title": "How Text-to-SQL Works",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945529.json",
+      "sha256": "c5d4072c4fad2e4806a83b3229cdc561da2d62dcbb1441187df2487a18c092b1",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "56945531",
+      "title": "Connecting Python to SQL Server",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945531.json",
+      "sha256": "3d6e86eb3f222fd962bc9b0fc4cb42c2806d4e49eee51aed5e6d202e221d8458",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56945533",
+      "title": "Reading SQL Server Schema Metadata",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945533.json",
+      "sha256": "932598bb79fb26cb7833c93ea2bd65ae74090bd2f852f8032da16754d5d120fc",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56945535",
+      "title": "Designing the CRM Text-to-SQL Prompt",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945535.json",
+      "sha256": "ce2afff816fc3cc6948bdd72260d324703525022456c0ebe08cf29da1725fb48",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "56945537",
+      "title": "Generating SQL from Natural Language",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945537.json",
+      "sha256": "a7bc6df79e06b6a02e719746f91cf61b726f5fd5dcb618933cda481a018e9b32",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "56945539",
+      "title": "Validating SQL Before Execution",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945539.json",
+      "sha256": "8c3da9cfee9d8a8852b0e7d8884aa7868155bdae9ebefb0e26b89fed74ee7a6f",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56945541",
+      "title": "Enforcing Read-Only Queries",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945541.json",
+      "sha256": "13bfa2ca2a5f4ae9a12453e3b2254d8b6f712f5ee28231bbc39e061b1d588c59",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "56945543",
+      "title": "Executing SQL Server Queries Safely",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945543.json",
+      "sha256": "0117b8dbfc081b6077a924b25fc73e003bce61eab541f2f6684d92891bf04c96",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56945547",
+      "title": "Summarizing SQL Results with an LLM",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945547.json",
+      "sha256": "8ce7e79ec08c48c854b33452b925abf0f6fd461cf6ccec2d6e9dc84d7603d203",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56945549",
+      "title": "Handling SQL Errors and Ambiguous Questions",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/56945549.json",
+      "sha256": "b2a3ae9bfa765ec5c98527f81ba7ccb50cbac7959f89241330f4bdaff30308da",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "56945573",
+      "title": "PostgreSQL in AI Data Applications",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945573.json",
+      "sha256": "7b8f1560ee81c050b171a8d443025933c7cf0fdd1257c200d01aadcba10311f6",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "56945577",
+      "title": "Connecting Python to PostgreSQL",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945577.json",
+      "sha256": "15c6d0f850dce031711a2726a309952e2aee1c14f571f0e7ccc53a120b8fb505",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "56945581",
+      "title": "Inspecting PostgreSQL Tables and Columns",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945581.json",
+      "sha256": "899568d2b16dce2115b016f72fb648583ea5bc9f0ff3e7b5033304bcbfab70a5",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "56945583",
+      "title": "Generating PostgreSQL Queries from User Questions",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945583.json",
+      "sha256": "135951d5f2229919eaacd0079bb86dbb48027b65c939b561df1a15e2c5d643de",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56945587",
+      "title": "Validating PostgreSQL SQL Statements",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945587.json",
+      "sha256": "4f1ea8e6f9f330621555295449fb629f704ccbf074ea22d985cd6d028bab6f0d",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "56945589",
+      "title": "Adding LIMIT, Timeout, and Safety Rules",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945589.json",
+      "sha256": "18ad8528ebf4b6c85e499ee12419f4c64e3ab85eada9dc1a83bd113455ba8a05",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "57048867",
+      "title": "Enforcing Read-Only Queries",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/57048867.json",
+      "sha256": "ae88ec0b14d76de96ac70e8101b706e656b14f655360cda667c8a7da1ee57cf9",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "56945593",
+      "title": "Querying Products, Orders, Branches, and Sales Data",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945593.json",
+      "sha256": "e198e1ab2d765854811c282c564359aa43cb27da2ee8582e376eb1594a187c49",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "56945595",
+      "title": "Summarizing PostgreSQL Query Results",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945595.json",
+      "sha256": "b274554cc6491e6969ec0332c66ad18e8a8a82aca487d0c92cd8b5092c75ad57",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "56945599",
+      "title": "Comparing SQL Server and PostgreSQL Query Behavior",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/56945599.json",
+      "sha256": "232c6af251f26322246a8c5d5977896503816646f693ca5501a9af459c6e9365",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "57057905",
+      "title": "Why MongoDB Needs a Different Query Strategy",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057905.json",
+      "sha256": "135b4db04c8a687db4f42a303548d3e1bbb50e6eefb77a5f7ec8d0724f3a491a",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "57057907",
+      "title": "Connecting Python to MongoDB",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057907.json",
+      "sha256": "3e4fee7e4e12490496983369f3de215f64e7c60477f98f0284343130526568af",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "57057909",
+      "title": "Inspecting Collections and Sample Documents",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057909.json",
+      "sha256": "51f2f219699c1222c13029daa635f0b4afee64ff2969f51280e425c7d91a749c",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "57057911",
+      "title": "Designing the MongoDB Query Prompt",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057911.json",
+      "sha256": "aa5a777a875ebeb4e4db2f8ad12f7978ef5c4a8591cef81503bb19adddca5f73",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "57134131",
+      "title": "Designing the MongoDB Query Prompt - Demo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57134131.json",
+      "sha256": "2af3733c3f4170b6c7c73a30a7f63375659e6c5f69c6eaf61cd620856e36197d",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "57057913",
+      "title": "Generating MongoDB Filters from User Questions",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057913.json",
+      "sha256": "5f2ddf10032db9f0ad17d76e51369a1413e0760e15b37a1b13a3d5f48f2aa743",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "57057917",
+      "title": "Generating MongoDB Aggregation Pipelines",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057917.json",
+      "sha256": "e0d461903880aa45a3c319f34f0a842716be2a265d05758f987d0825023f6a59",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "57057923",
+      "title": "Validating MongoDB Queries Before Execution",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057923.json",
+      "sha256": "5244a401dc5fcd52b2aa8a24470c83d7667f4edd4533bc545af154a931de75c7",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "57057929",
+      "title": "Enforcing Limits and Safe Projections",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057929.json",
+      "sha256": "e11bb004e7bbba35498102f65d780e0235e4ff9ecb9ef7cedd8217d3bf16333f",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "57057931",
+      "title": "Querying Support Tickets and Product Reviews",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057931.json",
+      "sha256": "48ade6cb3fe15f384cfe35b369c6ac783366a1efc30d8e1dd1eb1c325a53c29e",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "57057933",
+      "title": "Summarizing MongoDB Results with an LLM",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057933.json",
+      "sha256": "de8f518f3e0d5d7292c5833feb59d70c20349264fa6b883f240a2c4c73b96a16",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "57057935",
+      "title": "Handling Ambiguous Support Questions",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/57057935.json",
+      "sha256": "7e41138385a25fe95121019060351e5009c3e229632d8c0af1d5403d0745ae64",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "56945607",
+      "title": "What pgvector Solves in AI Data Apps",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56945607.json",
+      "sha256": "afce671985d20593291d08058184b74bbd624e21122065c7b42435ff7cc84b86",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "56947915",
+      "title": "RAG Architecture for Business Documents",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947915.json",
+      "sha256": "6589af863967f6c4135b38a3b5eb71b5d1f41c449ebd1282ca556f8f2369b1c1",
+      "cueCount": 53
+    },
+    {
+      "lectureId": "56947919",
+      "title": "Enabling pgvector in PostgreSQL",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947919.json",
+      "sha256": "94f00113738218f64c782320a7d1175467f9ad1d0df5043530c41df7a3ab39c1",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "56947921",
+      "title": "Inspecting Document and Chunk Tables",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947921.json",
+      "sha256": "540ec0ba76c91049bf932fadedfee48f66f19e5f727287547670b3d84f0e0d33",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "56947925",
+      "title": "Loading Markdown, and Text Documents",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947925.json",
+      "sha256": "1a997ef741f702f85ab4421e98dbc4dc57e6049cd05136e1e23de5ecca372916",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "57153959",
+      "title": "Loading PDF Documents",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/57153959.json",
+      "sha256": "c3e0aa93a456e5eb72dabb8bc134deeece448ce267997987fef54a1ee026b489",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "56947927",
+      "title": "Chunking Business Documents",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947927.json",
+      "sha256": "778784acfbb35b943c27263b88851d252da80ddc290dfca16b77a1af727f9d78",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "56947931",
+      "title": "Generating Embeddings",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947931.json",
+      "sha256": "c09debe31e2cb4e5a9230f3c77af249508942b6c07ed8d846f8685f04080790f",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "56947933",
+      "title": "Storing Embeddings in pgvector",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947933.json",
+      "sha256": "0dc2311a30f7807eeb86d3a888ed8031acd694a34f08e9fa8b03f06340ed3021",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56947937",
+      "title": "Running Similarity Search",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947937.json",
+      "sha256": "545c685b86cbf01d55316924de8aa83d91e5fa0b27df504589dbbe1be122e647",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "56947941",
+      "title": "Generating Answers with Retrieved Context",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947941.json",
+      "sha256": "47218875d5c185c1fdeac7b5873419682f82604bf47ea283e5d84d5ca943292d",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56947945",
+      "title": "Returning Sources and Citations",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/56947945.json",
+      "sha256": "93f88ceeca2dadc9c0b07f3a8755238f10b707926639e39dd4f4479ab78e787c",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56947959",
+      "title": "File-Based Business Data in AI Apps",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947959.json",
+      "sha256": "3bd9987b6f2e16aeaa3ff18b18bebebac56b84f1e9d091999506e0e152835048",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56947961",
+      "title": "Loading CSV Files with pandas",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947961.json",
+      "sha256": "1194deaa8cee4cfec446cbcb91c4ab126a63b4e2b2a4cb47e1325c46541507ed",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "56947965",
+      "title": "Loading Excel Files with openpyxl and pandas",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947965.json",
+      "sha256": "2fc3c13dbb805bd2932e7abe920bb86a74096868cb42b169ed90a682bba21aca",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56947967",
+      "title": "Loading JSON Business Events",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947967.json",
+      "sha256": "5f1482cdcdaeea2afe6840dac80559e2d6dbc21e343768b12b81080c03aa0d09",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "56947969",
+      "title": "Profiling Columns and Data Types",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947969.json",
+      "sha256": "9042067ebad51fa7f3e8276ec528d4e76095d9ebf5456f76c25a205ca04ea278",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "56947971",
+      "title": "Asking Questions over DataFrames",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947971.json",
+      "sha256": "c253cfaf1f874685eb5271537cbbf5bfef61061439145f7dda2514255aa41b56",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56947975",
+      "title": "Moving File Data into PostgreSQL Staging Tables",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947975.json",
+      "sha256": "fe2debe43b0cf46dc2438ef1c39825d9af4e433f512e348368bbcf3a00927228",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "56947979",
+      "title": "Querying Staged File Data with SQL",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947979.json",
+      "sha256": "f65d973610d0ca942b291105f2ac7f0662ad154d0ac707c37ba1e60aa04316be",
+      "cueCount": 13
+    },
+    {
+      "lectureId": "56947983",
+      "title": "Building the Mock Business API",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947983.json",
+      "sha256": "8cbab7fecaef680888ce9e8fc1aa169d614f0d2084e431268e58527192d0cab1",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "56947985",
+      "title": "Combining File and API Results with Database Results",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/56947985.json",
+      "sha256": "7dd0c450363bd279c051b155ca63eedb33f0ca64a8143a465d1f68e3c03758b4",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "56947991",
+      "title": "Why AI Data Assistants Need a Router",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56947991.json",
+      "sha256": "cb9639c1949837730b9ef1c8e37466e69010fbc68fa6e42f5ae021d0dbe008a5",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "56947993",
+      "title": "Tool Calling and Agent Routing Concepts",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56947993.json",
+      "sha256": "808bda556c479d2fc4fb165ffacf222ed6a0277b4734f54d5152065030f06a68",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56947995",
+      "title": "Designing Tool Descriptions",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56947995.json",
+      "sha256": "cd6b63168ff948f5862eff020e7ae15a8d9111e245580292cdb22ea777f061bf",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "57170963",
+      "title": "Designing Tool Descriptions - Demo",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/57170963.json",
+      "sha256": "51761f2bd02516f3fd2d059a05dd4757931097135b2c54a622bc0062b84ce26f",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "56947999",
+      "title": "Classifying User Questions",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56947999.json",
+      "sha256": "9c9a7bd6a6f6ea7bc4950d11822352a796e7928d92cabf369ec012e89b9ef4b6",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "56948001",
+      "title": "Routing to Each Data Source (SQL Server, PostgreSQL, MongoDB, RAG, File, API)",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56948001.json",
+      "sha256": "743210a15cba1cc16710736e5c79175af60aecb3f43ba6721f8ad78ee6a309d0",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56948013",
+      "title": "Combining Multi-Source Answers",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56948013.json",
+      "sha256": "022dbe230349590ee783d16b26b7a9910a19f2f0161fb6a561366d04b55baf31",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "56948015",
+      "title": "Debugging Wrong Tool Selection",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56948015.json",
+      "sha256": "a658c63e682c9ccfa2c7aa6ca437cb66ce9f804915142dbd56cd6c0bd99c0a65",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "57144327",
+      "title": "End-to-End Security Risks in AI Data Assistants",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57144327.json",
+      "sha256": "5064be6a46f3db5fe28c71370e84d694e404574e316aab7f8c92527068223a76",
+      "cueCount": 28
+    },
+    {
+      "lectureId": "57144331",
+      "title": "Designing a Central Safety Policy",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57144331.json",
+      "sha256": "2728f080b6d9bd455ad49a72a6ad7e6f0a71d18fb72e00f3a978a9ad19d25750",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "57144335",
+      "title": "Classifying Unsafe User Requests",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57144335.json",
+      "sha256": "9dde8d10bb2d0351b71b8d2ed628526647acaf6011e65c3c63f09ff822e01c91",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "57144337",
+      "title": "Prompt Injection Against RAG and Tool Routing",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57144337.json",
+      "sha256": "05e8280e1c124ecc6cc8013db649717d34e0d14111d43574d5c9a811ff4dc263",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "57144341",
+      "title": "Preventing Cross-Tool Data Exfiltration",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57144341.json",
+      "sha256": "d0c27a2c64247eb43cfdf8575b04cebbaa20fd4457bfdbf626e2faa887045f15",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "57153361",
+      "title": "Output Guardrails and PII Masking",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57153361.json",
+      "sha256": "7f530e65a548347ee461b354d8c6349ab0147d40f51a700d559da24cee21a08c",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "57153365",
+      "title": "Security Audit Logging",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57153365.json",
+      "sha256": "fc84eed0145f285969f5365dd780b002ae1807fbd5eb675759247a61af0ea0c6",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "57153367",
+      "title": "Running Security Test Scenarios",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/57153367.json",
+      "sha256": "e6751649105e8f915cf8cc772b3396db4f46635899e3500394601f5648b8f4c6",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "57153371",
+      "title": "Final App Architecture Review",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153371.json",
+      "sha256": "427a01ef57aa259bd44dbf6ed02039eed1e632d2ea7b3ab6d07435cc92f60468",
+      "cueCount": 39
+    },
+    {
+      "lectureId": "57153373",
+      "title": "Creating the Chat API Endpoint",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153373.json",
+      "sha256": "9102add9fc5d89faf5ca1899d4982cd56d0a559dc26ba79711790af238833817",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "57153375",
+      "title": "Connecting the Streamlit Chat UI",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153375.json",
+      "sha256": "7ae888397da2951d6c61fa2fef295b9143e1a4f887f83355a2d6f2eae5872685",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "57153377",
+      "title": "Showing SQL Query Results",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153377.json",
+      "sha256": "0de6aaf9d0a4cf6d94936410d2ea6b033e4b2114cf0a113062b4cb871666a6fc",
+      "cueCount": 9
+    },
+    {
+      "lectureId": "57153379",
+      "title": "Showing Retrieved RAG Sources",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153379.json",
+      "sha256": "899872af3a7be79df5ced6630c7a73ed629e8e10d8783c1a841ad9d97b09ff6a",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "57153381",
+      "title": "Showing Tool Execution Steps",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153381.json",
+      "sha256": "510404dd6a35b1cf0845827fabbab2555fe4567336dd92f1f18c78455c7fe77e",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "57153385",
+      "title": "Adding Conversation History",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153385.json",
+      "sha256": "1749dd1859441b5e0673405c3bf0680eaa343bcdcf2e6c511db7bfa5a84f0f9f",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "57153387",
+      "title": "Adding User Feedback",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153387.json",
+      "sha256": "8c860ee49efc71bdba1bd576081384201e932510547e6dcf307815b808cb4bd4",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "57153391",
+      "title": "Final Demo: Ask Questions Across All Data Sources",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/57153391.json",
+      "sha256": "178c8a11515d80a60fbf9e6bfe1c8e996ed9ec4cf5e7026b2216d363f5daa9a6",
+      "cueCount": 15
+    }
+  ]
+}

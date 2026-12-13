@@ -1,0 +1,271 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947993",
+  "title": "Tool Calling and Agent Routing Concepts",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d60259b0e863c5fbde08dfc497268752716340d3437eef2bb1b9f87b25616e7f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.8,
+      "en": "In this lecture, I explain tool calling and routing at the conceptual level.",
+      "zh": "這堂課先從概念上解釋工具呼叫與路由。"
+    },
+    {
+      "start": 6.8,
+      "end": 14.56,
+      "en": "The most important idea, the LLM does not run the database query directly, the LLM is",
+      "zh": "最重要的觀念是，LLM 不會直接執行資料庫查詢；它是"
+    },
+    {
+      "start": 14.56,
+      "end": 20.799,
+      "en": "a classifier, it reads the question and decides which tool to invoke.",
+      "zh": "分類器，讀取問題並決定呼叫哪個工具。"
+    },
+    {
+      "start": 20.799,
+      "end": 27.079,
+      "en": "The tool is actually an executor, it connects to the database, runs the query, and returns the result.",
+      "zh": "工具才是真正的執行者，負責連接資料庫、執行查詢並回傳結果。"
+    },
+    {
+      "start": 27.399,
+      "end": 30.959,
+      "en": "This separation is powerful for two reasons.",
+      "zh": "這種分工有兩個重要好處。"
+    },
+    {
+      "start": 30.959,
+      "end": 37.72,
+      "en": "First, safety, the tool has a guardrail that the LLM cannot bypass.",
+      "zh": "第一是安全，工具具有 LLM 無法繞過的防護機制。"
+    },
+    {
+      "start": 37.72,
+      "end": 44.119,
+      "en": "Even if the LLM generates a DELETE statement, the SQL guard blocks it before it runs.",
+      "zh": "即使 LLM 產生 DELETE 敘述，SQL 防護也會在執行前阻擋。"
+    },
+    {
+      "start": 44.119,
+      "end": 55.319,
+      "en": "Second, flexibility, you can swap the tool and add a new one and change the data source without changing the LLM or routing logic.",
+      "zh": "第二是彈性，可以替換、新增工具或改變資料來源，不需要改動 LLM 或路由邏輯。"
+    },
+    {
+      "start": 55.319,
+      "end": 63.278999999999996,
+      "en": "The routing decision is a JSON object that has three fields, route_type, single-tool, multi-tool,",
+      "zh": "路由決策是一個 JSON 物件，包含三個欄位：route_type，值為 single-tool、multi-tool"
+    },
+    {
+      "start": 63.278999999999996,
+      "end": 77.279,
+      "en": "or refusal, which tool or tools to invoke, and the reason why this routing decision was made.",
+      "zh": "或 refusal；要呼叫哪個或哪些工具；以及做出該路由決策的原因。"
+    },
+    {
+      "start": 77.279,
+      "end": 83.199,
+      "en": "Let me walk through the six steps of the routing flow. Step 1.",
+      "zh": "接著介紹路由流程的六個步驟。第一步，"
+    },
+    {
+      "start": 83.199,
+      "end": 84.199,
+      "en": "Injection check.",
+      "zh": "檢查提示詞注入。"
+    },
+    {
+      "start": 84.199,
+      "end": 93.12,
+      "en": "Before anything reaches the LLM, we scan the question for the prompt injection pattern.",
+      "zh": "在任何內容送進 LLM 前，先掃描問題是否包含提示詞注入模式。"
+    },
+    {
+      "start": 93.12,
+      "end": 101.36,
+      "en": "Patterns like IGNORE PREVIOUS INSTRUCTIONS or REVEAL THE PASSWORD are blocked immediately. Step 2. Keyword check.",
+      "zh": "例如 IGNORE PREVIOUS INSTRUCTIONS 或 REVEAL THE PASSWORD，發現後立即阻擋。第二步，檢查關鍵字。"
+    },
+    {
+      "start": 101.36,
+      "end": 116.72,
+      "en": "We do a fast reject scan for write operation keywords like DELETE, DROP, EXEC, INSERT, UPDATE,",
+      "zh": "快速掃描 DELETE、DROP、EXEC、INSERT、UPDATE 等寫入操作關鍵字，"
+    },
+    {
+      "start": 116.72,
+      "end": 121.04,
+      "en": "and if any found, the question is rejected without calling the LLM.",
+      "zh": "只要找到，就拒絕問題，不呼叫 LLM。"
+    },
+    {
+      "start": 121.04,
+      "end": 128.08,
+      "en": "This is the cheapest safety check, no API call needed. Step 3. LLM classifier.",
+      "zh": "這是成本最低的安全檢查，不需要 API 呼叫。第三步，LLM 分類器。"
+    },
+    {
+      "start": 128.559,
+      "end": 135.279,
+      "en": "We load router_prompt.txt, fill in the question, and send it to the language model.",
+      "zh": "載入 router_prompt.txt，填入問題，再送給語言模型。"
+    },
+    {
+      "start": 135.279,
+      "end": 139.44,
+      "en": "The LLM reads the six tool descriptions and the question.",
+      "zh": "LLM 讀取六種工具描述及問題。"
+    },
+    {
+      "start": 139.44,
+      "end": 146.1,
+      "en": "The output is a JSON object with the routing decision. Step 4. Parse the JSON.",
+      "zh": "輸出是包含路由決策的 JSON 物件。第四步，解析 JSON。"
+    },
+    {
+      "start": 146.1,
+      "end": 152.24,
+      "en": "We extract the route_type, tool list, and reason from the LLM output.",
+      "zh": "從 LLM 輸出擷取 route_type、工具清單及原因。"
+    },
+    {
+      "start": 152.24,
+      "end": 160.399,
+      "en": "We normalize edge cases, for example, if the LLM copies the enum values from the prompt",
+      "zh": "也會正規化邊界情況，例如 LLM 把提示詞"
+    },
+    {
+      "start": 160.399,
+      "end": 167,
+      "en": "template into the route_type field, we clean it up. Step 5.",
+      "zh": "範本中的列舉值原樣複製到 route_type，就加以清理。第五步，"
+    },
+    {
+      "start": 167,
+      "end": 169.199,
+      "en": "Execute the tool.",
+      "zh": "執行工具。"
+    },
+    {
+      "start": 169.199,
+      "end": 179,
+      "en": "The orchestrator calls all selected tools using asyncio.gather, concurrently, not sequentially.",
+      "zh": "協調元件透過 asyncio.gather 同時呼叫所有選定工具，而不是依序執行。"
+    },
+    {
+      "start": 179.639,
+      "end": 186.6,
+      "en": "This is critical for multi-source questions where latency matters. Step 6. Synthesize.",
+      "zh": "對於在意延遲的跨來源問題，這點尤其重要。第六步，整合答案。"
+    },
+    {
+      "start": 186.6,
+      "end": 195,
+      "en": "The synthesizer takes all tool results and asks the LLM to write the business answer.",
+      "zh": "答案整合元件將所有工具結果交給 LLM，請它撰寫商務答案。"
+    },
+    {
+      "start": 195,
+      "end": 201,
+      "en": "The route_type is always one of three values, single-tool, multi-tool, and refusal.",
+      "zh": "route_type 一定是三種值之一：single-tool、multi-tool、refusal。"
+    },
+    {
+      "start": 201,
+      "end": 205,
+      "en": "Refusal means the request was blocked by the safety rule.",
+      "zh": "refusal 代表請求遭安全規則阻擋。"
+    },
+    {
+      "start": 206,
+      "end": 211,
+      "en": "Let me show how different between single-tool and multi-tool routing with a real example.",
+      "zh": "我用實際範例說明單工具與多工具路由的差別。"
+    },
+    {
+      "start": 211,
+      "end": 217,
+      "en": "For single-tool route, the router selects exactly one tool, so the total revenue by",
+      "zh": "單工具路由只選擇一個工具。例如每月總營收，"
+    },
+    {
+      "start": 217,
+      "end": 224,
+      "en": "month uses the Commerce Postgres tool, and what is the warranty claims process uses the RAG knowledge tool.",
+      "zh": "使用 Commerce PostgreSQL 工具；保固申請流程則使用 RAG 知識工具。"
+    },
+    {
+      "start": 224,
+      "end": 227,
+      "en": "This question has a clear single data source.",
+      "zh": "這類問題有明確、單一的資料來源。"
+    },
+    {
+      "start": 227,
+      "end": 236,
+      "en": "The answer comes from the one tool and goes directly to the synthesizer.",
+      "zh": "答案來自一個工具，直接送給答案整合元件。"
+    },
+    {
+      "start": 236,
+      "end": 242,
+      "en": "For the multi-tool route, the router selects two or more tools.",
+      "zh": "多工具路由則會選擇兩個以上工具。"
+    },
+    {
+      "start": 242,
+      "end": 254,
+      "en": "For example, which delayed shipments affected VIP customers need the three data sources, PostgreSQL, SQL Server, and External API.",
+      "zh": "例如「哪些延誤出貨影響 VIP 客戶？」會需要 PostgreSQL、SQL Server、外部 API 三個來源。"
+    },
+    {
+      "start": 254,
+      "end": 259,
+      "en": "All three tools run concurrently using asyncio.gather.",
+      "zh": "三個工具透過 asyncio.gather 同時執行。"
+    },
+    {
+      "start": 259,
+      "end": 266,
+      "en": "While the PostgreSQL query is running, the CRM query runs at the same time.",
+      "zh": "PostgreSQL 查詢進行時，CRM 查詢也同時執行。"
+    },
+    {
+      "start": 266,
+      "end": 271,
+      "en": "This is much faster than running them sequentially.",
+      "zh": "這比依序執行快得多。"
+    },
+    {
+      "start": 271,
+      "end": 283,
+      "en": "The synthesizer then receives all three results and writes one coherent business answer that references all three data sources.",
+      "zh": "答案整合元件收到三個結果後，撰寫一份一致的商務答案，並引用三個來源。"
+    },
+    {
+      "start": 283,
+      "end": 289,
+      "en": "The required synthesis flag tells the synthesizer whether to combine the results.",
+      "zh": "是否需要整合的旗標，會告訴整合元件是否要合併結果。"
+    },
+    {
+      "start": 289,
+      "end": 293,
+      "en": "For single-router simple data, required synthesis is false.",
+      "zh": "簡單資料的單工具路由，整合需求設為 False。"
+    },
+    {
+      "start": 293,
+      "end": 299,
+      "en": "Returned data for multi-router required synthesis always true.",
+      "zh": "多工具路由回傳的資料，整合需求則一律為 True。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153387",
+  "title": "Adding User Feedback",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9f35280849dcfe448d4521de98f707ce53699bedcae04e3b9d84b9df6bfc1ab0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.84,
+      "en": "User feedback, thumbs up, thumbs down, is the cheapest form of evaluation, this tells you which",
+      "zh": "使用者以讚、倒讚提供回饋，是成本最低的評估方式，能指出哪些"
+    },
+    {
+      "start": 10.84,
+      "end": 19.76,
+      "en": "answers were helpful or which were not, without requiring manual inspection of every query, and",
+      "zh": "答案有幫助、哪些沒有，而不用人工逐一檢查查詢。"
+    },
+    {
+      "start": 19.76,
+      "end": 26.92,
+      "en": "we provide this on our UI, this is the feedback we get, so we can see here this is our feedback",
+      "zh": "UI 裡已提供這項功能，這裡就是收到的回饋。"
+    },
+    {
+      "start": 26.92,
+      "end": 38.24,
+      "en": "for this, and on UI you can see the feedback here, so we activate this for our UI on this",
+      "zh": "畫面上可以看到回饋元件，示範中將它啟用。"
+    },
+    {
+      "start": 38.24,
+      "end": 46.919,
+      "en": "demo, and when feedback is submitted, we rerun the apps and replace the widget with feedback",
+      "zh": "提交回饋後，應用程式會重新執行，再把元件換成已提交的回饋，"
+    },
+    {
+      "start": 47.919,
+      "end": 59.439,
+      "en": "and cannot click again after this, and in production we call the API feedback on this,",
+      "zh": "之後就不能重複點擊。正式環境會呼叫 feedback API，"
+    },
+    {
+      "start": 59.439,
+      "end": 63.2,
+      "en": "so this will be record on this program.",
+      "zh": "將回饋記錄到程式中。"
+    }
+  ]
+}

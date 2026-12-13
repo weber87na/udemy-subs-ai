@@ -1,0 +1,169 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947933",
+  "title": "Storing Embeddings in pgvector",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fca4f2c8100eae43e83656583eb090b559cc3d255728ce8b1a8f51ecc41016bd",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.719,
+      "en": "After generating embedding, we insert chunk and their vector into the rag.document_chunks",
+      "zh": "產生嵌入後，將區塊及其向量寫入 rag.document_chunks。"
+    },
+    {
+      "start": 7.719,
+      "end": 18.84,
+      "en": "and then we can see the vector column is 768, then this is a column store floating on the Postgres.",
+      "zh": "這裡向量欄位的維度是 768，在 PostgreSQL 中保存浮點數。"
+    },
+    {
+      "start": 18.84,
+      "end": 28.04,
+      "en": "And then to implement this, we already build like a pgvector store.",
+      "zh": "相關實作已放在 pgvector store。"
+    },
+    {
+      "start": 28.04,
+      "end": 38.439,
+      "en": "This is actually the schema and then we have like the store chunks, here our store chunks",
+      "zh": "這裡有結構描述，以及 store_chunks，"
+    },
+    {
+      "start": 38.439,
+      "end": 43.479,
+      "en": "to insert our document to pgvector.",
+      "zh": "用來將文件寫入 pgvector。"
+    },
+    {
+      "start": 43.479,
+      "end": 53.919,
+      "en": "And we pass the embedding as a plain Python list of float and then the Python will be inserted to the database.",
+      "zh": "嵌入以一般 Python 浮點數串列傳入，再寫進資料庫。"
+    },
+    {
+      "start": 53.919,
+      "end": 68.72,
+      "en": "And we also create the IVFFlat index separately to speed up our similarity search.",
+      "zh": "另外獨立建立 IVFFlat 索引，加速相似度搜尋。"
+    },
+    {
+      "start": 68.72,
+      "end": 87.44,
+      "en": "And for demo, we can test here for test pgvector, here we test pgvector document and we get",
+      "zh": "示範可執行 pgvector store 測試，先取得"
+    },
+    {
+      "start": 87.44,
+      "end": 95.03999999999999,
+      "en": "information embedding and we ensure the table is correct and this we load the document and",
+      "zh": "嵌入相關設定、確認資料表正確，再載入文件，"
+    },
+    {
+      "start": 95.03999999999999,
+      "end": 101.959,
+      "en": "then test load the file.",
+      "zh": "讀取測試檔案。"
+    },
+    {
+      "start": 101.959,
+      "end": 111.08,
+      "en": "And then this document and then we check here, you can see here, we first chunk the document",
+      "zh": "這裡先將文件分塊，"
+    },
+    {
+      "start": 111.08,
+      "end": 120.239,
+      "en": "and then we generate the embed from the LLM embedding, this is our embedding and then",
+      "zh": "再透過 LLM embedding 產生各塊的嵌入，"
+    },
+    {
+      "start": 120.239,
+      "end": 128.6,
+      "en": "we can store, create the ingest job and then store the chunks and then we verify the document here.",
+      "zh": "建立匯入工作、保存區塊，最後驗證文件。"
+    },
+    {
+      "start": 128.6,
+      "end": 136.199,
+      "en": "Okay, before we run the program, we check the document, you can see here we have a document,",
+      "zh": "執行前先查看文件，可以看到"
+    },
+    {
+      "start": 136.199,
+      "end": 145.559,
+      "en": "we have four like the warranty policy doc testing and our program is running this using",
+      "zh": "有幾份保固政策測試文件。測試又會載入同一份保固政策，"
+    },
+    {
+      "start": 145.559,
+      "end": 152.839,
+      "en": "the test for the warranty policy, so this will be duplicate, so I modify to clear first",
+      "zh": "可能造成重複，所以我先修改程式，"
+    },
+    {
+      "start": 152.839,
+      "end": 163.16,
+      "en": "for this document file name to ensure we don't duplicate in our database, so this will be",
+      "zh": "依檔名清除已有的文件，確保資料庫不會有重複資料。"
+    },
+    {
+      "start": 163.16,
+      "end": 168.47899999999998,
+      "en": "problem on the next lab because we have a duplicate document.",
+      "zh": "否則下一個實作練習會受重複文件影響。"
+    },
+    {
+      "start": 168.47899999999998,
+      "end": 175.119,
+      "en": "So from this we add the clear document and then we can store the chunk again, the warranty document.",
+      "zh": "所以新增 clear document，再保存保固文件的區塊。"
+    },
+    {
+      "start": 175.679,
+      "end": 191.399,
+      "en": "Okay, now we can run this for our document to call the test, sorry, we can call test",
+      "zh": "現在執行這個測試，"
+    },
+    {
+      "start": 191.399,
+      "end": 198.279,
+      "en": "pgvector store and then we can call this, this will be read the document, call embedding",
+      "zh": "呼叫 test_pgvector_store，讀取文件、產生嵌入，"
+    },
+    {
+      "start": 198.6,
+      "end": 205.52,
+      "en": "and then store using document id here and then you can check again on previews, we have",
+      "zh": "再依文件 ID 保存。接著回到前面的畫面檢查，"
+    },
+    {
+      "start": 205.52,
+      "end": 216.839,
+      "en": "a teaser warranty and this is a guide, then we can see here we have another guide and",
+      "zh": "可以看到保固文件及其識別碼，"
+    },
+    {
+      "start": 216.839,
+      "end": 219.559,
+      "en": "then you can refresh this.",
+      "zh": "重新整理後，"
+    },
+    {
+      "start": 219.559,
+      "end": 231.16,
+      "en": "Here we have a similar like the x6d, here is x6d here, similar, okay, so we don't duplicate",
+      "zh": "比對這裡的識別碼，就能確認"
+    },
+    {
+      "start": 231.16,
+      "end": 233.24,
+      "en": "on this our database.",
+      "zh": "資料庫沒有重複文件。"
+    }
+  ]
+}

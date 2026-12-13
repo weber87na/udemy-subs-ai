@@ -1,0 +1,85 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947967",
+  "title": "Loading JSON Business Events",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b71c1285f615e6cfad76a9778b54e6090370990d58e3da3121bd17831046e45f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "JSON files are common for event logs, API export, and integration files.",
+      "zh": "JSON 檔案常見於事件紀錄、API 匯出資料與系統整合檔案。"
+    },
+    {
+      "start": 8,
+      "end": 16.94,
+      "en": "Our shipment event.json is the flat array of event records and let me show how to handle this JSON file.",
+      "zh": "shipment event.json 是由事件紀錄組成的平面陣列，來看看如何處理。"
+    },
+    {
+      "start": 16.94,
+      "end": 26.52,
+      "en": "We already provide the JSON loader, this is our function, loadJSON record, read the JSON",
+      "zh": "我們已經提供 JSON 載入器；這個讀取 JSON 紀錄的函式會讀取"
+    },
+    {
+      "start": 26.52,
+      "end": 33.24,
+      "en": "file, and this return the record array of JSON here.",
+      "zh": "JSON 檔案，再回傳這裡的紀錄陣列。"
+    },
+    {
+      "start": 33.24,
+      "end": 43.56,
+      "en": "But for this function, loadJSON as DataFrame, we using the pandas and normalize the record and then we have return the DataFrame.",
+      "zh": "另一個將 JSON 載入為 DataFrame 的函式，會使用 pandas 將紀錄正規化，再回傳 DataFrame。"
+    },
+    {
+      "start": 43.56,
+      "end": 54.919,
+      "en": "And for demo, we have a sample file, this is a shipment event.json, and then this is a sample for our demo.",
+      "zh": "示範檔案就是這裡的 shipment event.json，這是示範資料。"
+    },
+    {
+      "start": 54.919,
+      "end": 63.759,
+      "en": "And for testing, we already have a test file loading, and then this is a demo to read the",
+      "zh": "測試則使用已經建立的檔案載入測試，這一段會讀取"
+    },
+    {
+      "start": 63.759,
+      "end": 72.76,
+      "en": "file, JSON file, and then this we can record, JSON record is a record, and then we can also",
+      "zh": "JSON 檔案，可以取得一般 JSON 紀錄，也能"
+    },
+    {
+      "start": 72.76,
+      "end": 81.12,
+      "en": "read as DataFrame, and then this is a data record, and this is for the DataFrame format.",
+      "zh": "讀成 DataFrame。這裡是紀錄內容，這裡則是 DataFrame 格式。"
+    },
+    {
+      "start": 81.12,
+      "end": 90.03999999999999,
+      "en": "And then we can test again, we run the python test file loading, and then we will read here",
+      "zh": "再次執行 Python 檔案載入測試，就會讀取"
+    },
+    {
+      "start": 90.03999999999999,
+      "end": 101.87899999999999,
+      "en": "the shipment event.json, and then we have this 12 records, and then this column, and this is a sample data from JSON file.",
+      "zh": "shipment event.json；總共有 12 筆紀錄，這些是欄位，下面是 JSON 的範例資料。"
+    },
+    {
+      "start": 101.87899999999999,
+      "end": 106.279,
+      "en": "So you can see here, our module can read the JSON file.",
+      "zh": "可以看到，我們的模組已能讀取 JSON 檔案。"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945459",
+  "title": "Understanding vLLM for Production-Style Model Serving",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2e727021ee7467caa8cccf91439bf94b6a963eca4725b680f6cc2c8f04f75379",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.76,
+      "en": "We have now tested 4 LLM providers, Ollama, OpenAI, Azure OpenAI, and VLLM.",
+      "zh": "目前已經測試四種 LLM 提供者：Ollama、OpenAI、Azure OpenAI 和 vLLM。"
+    },
+    {
+      "start": 11.76,
+      "end": 18.6,
+      "en": "Each one uses slightly different URL, authentication header, and request format.",
+      "zh": "它們的 URL、驗證標頭與請求格式略有不同。"
+    },
+    {
+      "start": 18.6,
+      "end": 27.399,
+      "en": "Without a gateway, every tool and service in the backend would need to know which provider",
+      "zh": "如果沒有閘道，後端的每個工具與服務都必須知道目前啟用哪個"
+    },
+    {
+      "start": 27.399,
+      "end": 31.44,
+      "en": "is active and call it correctly.",
+      "zh": "提供者，以及正確的呼叫方式。"
+    },
+    {
+      "start": 31.44,
+      "end": 38.56,
+      "en": "If we switch from the Ollama to Azure, we would need to update every call site.",
+      "zh": "如果從 Ollama 切換成 Azure，就需要更新所有呼叫位置。"
+    },
+    {
+      "start": 38.56,
+      "end": 43,
+      "en": "The gateway solves this with a single abstraction.",
+      "zh": "閘道透過單一抽象介面解決這個問題。"
+    },
+    {
+      "start": 43,
+      "end": 49.959,
+      "en": "The rest of the app calls gateway.generate() with the prompt parameter.",
+      "zh": "應用程式其他部分只需要呼叫 gateway.generate()，傳入 prompt。"
+    },
+    {
+      "start": 49.959,
+      "end": 61.04,
+      "en": "Just one line, and then the gateway picks up the right backend based on the environment and switching provider, it just changes the LLM provider in the environment file.",
+      "zh": "只需這一行，閘道就會依環境設定選擇正確後端；切換提供者時，只要修改環境檔中的 LLM provider。"
+    },
+    {
+      "start": 61.04,
+      "end": 69.4,
+      "en": "You can see here is our architecture, actually I want to discuss this in the next section,",
+      "zh": "這裡是我們的架構，實際上會在下一章詳細討論，"
+    },
+    {
+      "start": 69.4,
+      "end": 75.519,
+      "en": "but this is the introduction for the LLM gateway.",
+      "zh": "這裡先介紹 LLM 閘道。"
+    },
+    {
+      "start": 75.519,
+      "end": 84.76,
+      "en": "You can see here, we have the environment variable, set our system using Ollama, VLLM,",
+      "zh": "透過環境變數，設定系統使用 Ollama、vLLM、"
+    },
+    {
+      "start": 84.76,
+      "end": 88.4,
+      "en": "OpenAI, or Azure.",
+      "zh": "OpenAI 或 Azure。"
+    },
+    {
+      "start": 88.4,
+      "end": 99.16,
+      "en": "Then the LLM gateway will be check build backend based on this environment, and then this will be select the backend client.",
+      "zh": "LLM 閘道會根據環境設定建立後端，並選擇對應的後端用戶端。"
+    },
+    {
+      "start": 99.16,
+      "end": 106.839,
+      "en": "If you use the Ollama, this will be activated for the Ollama client here, and then this",
+      "zh": "例如使用 Ollama，就會啟用這裡的 Ollama 用戶端；接著"
+    },
+    {
+      "start": 106.839,
+      "end": 114.239,
+      "en": "for the OpenAI, and then this VLLM, and this the last is the Azure.",
+      "zh": "分別是 OpenAI、vLLM，最後是 Azure。"
+    },
+    {
+      "start": 114.239,
+      "end": 125.68,
+      "en": "Then this will be injected to the gateway to generate from, based on this LLM provider.",
+      "zh": "再根據 LLM provider，將它注入閘道，供產生回應時使用。"
+    },
+    {
+      "start": 125.68,
+      "end": 137.07999999999998,
+      "en": "Then this will be run as well, as is run like a call the router, service, and call an address here.",
+      "zh": "這樣路由元件與服務就能透過這個介面呼叫。"
+    },
+    {
+      "start": 137.07999999999998,
+      "end": 141.96,
+      "en": "Okay, this how to implement this, you can see here, this is our, actually it's part",
+      "zh": "那如何實作？這裡是後端的一部分，"
+    },
+    {
+      "start": 141.96,
+      "end": 153.279,
+      "en": "of our backend, and then you can see here, this we have apps, and then we have the LLMs,",
+      "zh": "可以看到 apps 裡的 llm 模組，"
+    },
+    {
+      "start": 153.279,
+      "end": 157.36,
+      "en": "and we have this LLM gateway.",
+      "zh": "其中有 LLM gateway。"
+    },
+    {
+      "start": 157.36,
+      "end": 167.36,
+      "en": "So this LLM gateway class is provide the agnostic LLM gateway, then you can see this set based",
+      "zh": "LLMGateway 類別提供不綁定模型提供者的閘道，根據"
+    },
+    {
+      "start": 167.36,
+      "end": 172.119,
+      "en": "on the setting, the setting from the environment file.",
+      "zh": "環境檔載入的設定運作。"
+    },
+    {
+      "start": 172.119,
+      "end": 180.479,
+      "en": "Then we can build based on configuration file, either we using the Ollama, OpenAI, Azure,",
+      "zh": "再依設定建立後端，不論使用 Ollama、OpenAI、Azure"
+    },
+    {
+      "start": 180.479,
+      "end": 191.47899999999998,
+      "en": "or VLLM, then this activate for like a definition like chat, generate, and ping.",
+      "zh": "還是 vLLM，都啟用相同的 chat、generate、ping 等介面。"
+    },
+    {
+      "start": 191.47899999999998,
+      "end": 199.32,
+      "en": "And you can see here, when activate Ollama, this Ollama client, for the, sorry, back",
+      "zh": "例如啟用 Ollama 時，會使用 Ollama 用戶端。抱歉，先回到"
+    },
+    {
+      "start": 199.32,
+      "end": 209.07999999999998,
+      "en": "to the configuration, yeah, this configuration for Ollama, this LLM provider for, now we",
+      "zh": "設定，這裡目前的 LLM provider"
+    },
+    {
+      "start": 209.07999999999998,
+      "end": 217.47899999999998,
+      "en": "activate for Ollama, and then this is a model, and then this is a base URL, and temperature, and timeout.",
+      "zh": "是 Ollama，也指定了 model、base URL、temperature 與 timeout。"
+    },
+    {
+      "start": 217.47899999999998,
+      "end": 226.399,
+      "en": "And then another option for the clients, like the OpenAI, Azure, and Embedding also.",
+      "zh": "另外還有 OpenAI、Azure 等用戶端選項，以及嵌入設定。"
+    },
+    {
+      "start": 226.399,
+      "end": 235.679,
+      "en": "So this for Embedding, you can see here, it's similar, just read the configuration, we using",
+      "zh": "嵌入也是類似方式，讀取設定，選擇"
+    },
+    {
+      "start": 235.679,
+      "end": 246.199,
+      "en": "Ollama, OpenAI, or Azure, then we activate Embedding provider, and yeah, you can see",
+      "zh": "Ollama、OpenAI 或 Azure，啟用對應的 embedding provider。"
+    },
+    {
+      "start": 246.199,
+      "end": 255.08,
+      "en": "here, this is our Embedding gateway from Python, then this Azure OpenAI client, and",
+      "zh": "這裡是 Python 裡的 EmbeddingGateway，以及 Azure OpenAI 用戶端、"
+    },
+    {
+      "start": 255.08,
+      "end": 262.839,
+      "en": "then OpenAI compatibility here, then this Ollama client.",
+      "zh": "OpenAI 相容用戶端與 Ollama 用戶端。"
+    },
+    {
+      "start": 262.839,
+      "end": 277.55899999999997,
+      "en": "Okay, for demo, I already prepare on test, and section two, we have a test for gateway,",
+      "zh": "為了示範，我已經在 tests 的第二節準備了閘道測試。"
+    },
+    {
+      "start": 277.55899999999997,
+      "end": 287.6,
+      "en": "here test gateway, okay, then you can see here, we already set Ollama, VLLM, OpenAI,",
+      "zh": "這裡的 test_gateway，設定了 Ollama、vLLM、OpenAI，"
+    },
+    {
+      "start": 287.6,
+      "end": 294.92,
+      "en": "and then, yeah, you can test provider, we using provider, and we generate the prompt,",
+      "zh": "接著就能測試提供者，送出 prompt 產生內容，"
+    },
+    {
+      "start": 294.92,
+      "end": 302.519,
+      "en": "and chat, and also we test Embedding too, and this configuration for our main, you can",
+      "zh": "也測試 chat 和 embedding。這是主要設定，"
+    },
+    {
+      "start": 302.519,
+      "end": 313.92,
+      "en": "see here, we can start from get environment, this actually get from this config, this activate",
+      "zh": "可以先取得環境資訊，實際上是從這裡的設定讀取，以啟用"
+    },
+    {
+      "start": 313.92,
+      "end": 325.119,
+      "en": "Ollama, and yeah, next, we can read the current provider based on configuration, like",
+      "zh": "Ollama。接著根據設定讀取目前的提供者，像是"
+    },
+    {
+      "start": 325.119,
+      "end": 335.88,
+      "en": "provider, model, Ollama, or VLLM, or any provider here, then we can run the test Ollama gateway,",
+      "zh": "provider、model，可以是 Ollama、vLLM 或其他提供者，再執行 Ollama 閘道測試。"
+    },
+    {
+      "start": 335.88,
+      "end": 347.6,
+      "en": "and then we can checking, and this run our test, to run this, we use environment, because",
+      "zh": "接著檢查並執行測試。執行時要使用環境，"
+    },
+    {
+      "start": 347.6,
+      "end": 359.519,
+      "en": "yeah, we can run for this user environment here, to run this demo, I use to another folder,",
+      "zh": "所以我們在這裡透過對應環境來執行。示範時，我使用另一個資料夾，"
+    },
+    {
+      "start": 359.519,
+      "end": 366.72,
+      "en": "because this already activate for environment, to activate environment, you can look at the",
+      "zh": "因為環境已經啟用。如何啟用環境，請看"
+    },
+    {
+      "start": 366.72,
+      "end": 375.239,
+      "en": "section, the next section, so I show how to prepare the setup, web, and configure our",
+      "zh": "下一章，會示範如何準備、設定並配置"
+    },
+    {
+      "start": 375.239,
+      "end": 391.16,
+      "en": "applications, so I using this, and this is our environment, we can activate this, yeah,",
+      "zh": "應用程式。我在這裡使用並啟用這個環境。"
+    },
+    {
+      "start": 391.16,
+      "end": 399.519,
+      "en": "so we have this our environment, now from this, I just run our program on test gateway,",
+      "zh": "現在環境就緒，接著執行 test_gateway 程式。"
+    },
+    {
+      "start": 399.519,
+      "end": 409.04,
+      "en": "so from this, I run just Python, test section 2, test underscore gateway, and .py, then",
+      "zh": "這裡使用 Python 執行 tests 第二節的 test_gateway.py。"
+    },
+    {
+      "start": 409.04,
+      "end": 414.839,
+      "en": "you can run this, this will be check, oh, new configuration using Ollama, and then",
+      "zh": "執行後，會檢查目前使用 Ollama 的新設定，"
+    },
+    {
+      "start": 414.839,
+      "end": 422.04,
+      "en": "you can see here, we have information from the environment file, then we can perform",
+      "zh": "可以看到從環境檔讀到的資訊，再進行"
+    },
+    {
+      "start": 422.04,
+      "end": 430.959,
+      "en": "to test our gateway, like embedding gateway, and then switch to summary for testing here,",
+      "zh": "閘道測試，例如 EmbeddingGateway，最後切到測試摘要。"
+    },
+    {
+      "start": 430.959,
+      "end": 440,
+      "en": "so you can see here, this is our application running well, for detail, we discuss for the",
+      "zh": "如你所見，應用程式正常運作，詳細內容會在"
+    },
+    {
+      "start": 440,
+      "end": 455.679,
+      "en": "next section to discuss here, but the idea is, we provide the gateway to select the LLM",
+      "zh": "下一章討論。核心概念是用閘道選擇 LLM"
+    },
+    {
+      "start": 455.679,
+      "end": 468.44,
+      "en": "provider, this can be used for agnostic LLM gateway, we can choose Ollama, OpenAI",
+      "zh": "提供者，建立不綁定提供者的 LLM 閘道。可以選 Ollama、OpenAI"
+    },
+    {
+      "start": 468.44,
+      "end": 479.48,
+      "en": "capability, local VLLM, and Azure OpenAI, and maybe you can add more another VLLM gateway,",
+      "zh": "相容服務、本機 vLLM 或 Azure OpenAI，也可以加入其他閘道、"
+    },
+    {
+      "start": 479.48,
+      "end": 489.2,
+      "en": "another VLLM provider, okay, this idea here, and next will be prepared here for the testing",
+      "zh": "其他模型提供者。概念就是如此，接著會準備測試。"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945493",
+  "title": "Restoring PostgreSQL Database",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f653268f484be43e232d483f42c6cb96c75150c7727a9babc739cc170f64fd05",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12,
+      "en": "on this section we want to restore our database on Postgres so we can see here this our Postgres currently have",
+      "zh": "這一節要還原 PostgreSQL 資料庫。現在這裡的 PostgreSQL"
+    },
+    {
+      "start": 12,
+      "end": 24,
+      "en": "only one database then we want to restore and you can see here our database on Postgres",
+      "zh": "只有一個資料庫，我們要還原準備好的備份。"
+    },
+    {
+      "start": 24,
+      "end": 36,
+      "en": "we have this dump file and then it will be restore on Postgres and then I prepare one document for restore",
+      "zh": "這裡有 dump 檔，可以還原到 PostgreSQL，我也準備了操作文件。"
+    },
+    {
+      "start": 36,
+      "end": 46,
+      "en": "then you can see here this our Postgres and we have this dump file should be restore",
+      "zh": "文件中有 PostgreSQL 還原方式，以及要還原的 dump 檔。"
+    },
+    {
+      "start": 46,
+      "end": 57,
+      "en": "this is command using pg restore and this is command for linux or macOS",
+      "zh": "指令使用 pg_restore，這組是 Linux 或 macOS 的寫法。"
+    },
+    {
+      "start": 57,
+      "end": 67,
+      "en": "and for windows we have one line here and this is for testing we want to check using command",
+      "zh": "Windows 則使用這裡的一行指令，也有測試用的檢查指令。"
+    },
+    {
+      "start": 67,
+      "end": 78,
+      "en": "okay you can run this make sure we here have running on this actually if you see the docker-compose",
+      "zh": "執行前確認環境已啟動。如果查看 Docker Compose，"
+    },
+    {
+      "start": 78,
+      "end": 89,
+      "en": "for the Postgres we already set the volume on this restore and this restore from the Postgres here",
+      "zh": "PostgreSQL 已設定 restore 的 volume，並映射這裡的備份資料夾，"
+    },
+    {
+      "start": 89,
+      "end": 96,
+      "en": "then we can restore this for our database",
+      "zh": "接著就能將備份還原進資料庫。"
+    },
+    {
+      "start": 96,
+      "end": 103,
+      "en": "okay we can using command like this",
+      "zh": "好，可以使用這個指令。"
+    },
+    {
+      "start": 104,
+      "end": 111,
+      "en": "we copy this and run in our here",
+      "zh": "把它複製過來執行。"
+    },
+    {
+      "start": 111,
+      "end": 117,
+      "en": "you can docker-exec and run using pg restore",
+      "zh": "使用 docker exec，並透過 pg_restore 進行還原，"
+    },
+    {
+      "start": 117,
+      "end": 129,
+      "en": "and then you can set the origin our database dumps here okay we can restore this, this already done",
+      "zh": "指定原本的資料庫 dump。現在還原已經完成。"
+    },
+    {
+      "start": 129,
+      "end": 140,
+      "en": "then you can verify for this you can set here then we refresh so we have this BizData",
+      "zh": "接著可以驗證，設定顯示後重新整理，就會出現 BizData。"
+    },
+    {
+      "start": 140,
+      "end": 144,
+      "en": "and then here we have this data",
+      "zh": "裡面有這些資料，"
+    },
+    {
+      "start": 144,
+      "end": 155,
+      "en": "and we have some schema we set all here for our demo",
+      "zh": "也有幾個結構描述，示範先全部顯示。"
+    },
+    {
+      "start": 155,
+      "end": 164,
+      "en": "so we have this commerce and this is our rag for the vector",
+      "zh": "這是 commerce，這裡的 rag 則用來存放向量，"
+    },
+    {
+      "start": 164,
+      "end": 176,
+      "en": "this will be used on the next section and then this is our commerce and this is our staging",
+      "zh": "下一章會用到。另外還有 commerce 和 staging，"
+    },
+    {
+      "start": 176,
+      "end": 187,
+      "en": "this will be used in the next section for this but actually we already restore and you can see here",
+      "zh": "之後的章節也會使用。不過現在資料庫已經還原完成。"
+    },
+    {
+      "start": 187,
+      "end": 199,
+      "en": "we can running using the command on the PowerShell here okay this is how to restore database on Postgres",
+      "zh": "這裡可以看到透過 PowerShell 執行的指令。以上是 PostgreSQL 還原方式。"
+    }
+  ]
+}

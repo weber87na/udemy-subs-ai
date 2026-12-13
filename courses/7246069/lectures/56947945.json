@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947945",
+  "title": "Returning Sources and Citations",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8a30d3dd1c5fd3fc12564b3703972e0ecc4983620be4f2790b5ba078b966594b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.64,
+      "en": "After LLM generate the answer, we attach the source metadata, each citation include the filename",
+      "zh": "模型產生答案後，會附上來源中繼資料。每個引用都包含檔名、"
+    },
+    {
+      "start": 8.64,
+      "end": 15.039,
+      "en": "chunk index similarity score and the excerpt from the retrieved chunk.",
+      "zh": "區塊索引、相似度分數，以及檢索區塊的節錄。"
+    },
+    {
+      "start": 15.039,
+      "end": 18.319,
+      "en": "This make every RAG answer verifiable.",
+      "zh": "這讓每個 RAG 答案都能驗證。"
+    },
+    {
+      "start": 18.319,
+      "end": 23.479,
+      "en": "So from this, we have already know the citation builder.",
+      "zh": "前面已經介紹 citation builder，"
+    },
+    {
+      "start": 23.479,
+      "end": 31.2,
+      "en": "This citation builder to our have generated context and citation.",
+      "zh": "它會同時產生上下文與引用。"
+    },
+    {
+      "start": 31.2,
+      "end": 41.319,
+      "en": "And then we test demo for here, we already prepared this RAG here.",
+      "zh": "這裡準備了 RAG 示範測試，"
+    },
+    {
+      "start": 41.319,
+      "end": 52.24,
+      "en": "So we get information like LLM gateway, embedding gateway, and tool, RAG knowledge tool that you can hear.",
+      "zh": "先取得 LLM 閘道、Embedding Gateway 與 RAG Knowledge Tool 等資訊。"
+    },
+    {
+      "start": 52.24,
+      "end": 58.479,
+      "en": "And then we have three questions like this, can customer request refund, what is warranty",
+      "zh": "再設定三個問題，例如「客戶是否能退款？」、「保固"
+    },
+    {
+      "start": 58.479,
+      "end": 65.04,
+      "en": "claim process, and what should support agent do for product retrieval damage.",
+      "zh": "申請流程是什麼？」以及「客服應如何處理商品損壞？」"
+    },
+    {
+      "start": 65.04,
+      "end": 76.919,
+      "en": "So from this, we can run the question and we can print the output on this terminal.",
+      "zh": "逐一執行問題，再將輸出印在終端機。"
+    },
+    {
+      "start": 77.599,
+      "end": 85.319,
+      "en": "Okay, we can run the demo.",
+      "zh": "現在執行示範。"
+    },
+    {
+      "start": 85.319,
+      "end": 95.279,
+      "en": "So we have this test RAG tool end to end and the pgvector, we can run this, this is the first question.",
+      "zh": "使用 RAG 工具的端對端測試並連接 pgvector，這是第一個問題。"
+    },
+    {
+      "start": 95.279,
+      "end": 107.59899999999999,
+      "en": "This will be embed, after to embed the vector and then set the database and then send to the LLM.",
+      "zh": "先將問題轉成嵌入、查詢資料庫，再交給模型。"
+    },
+    {
+      "start": 107.59899999999999,
+      "end": 115,
+      "en": "So from this, we can see here, this answer from the LLMs, we have a two step here and",
+      "zh": "這裡可以看到模型回答，顯示兩個步驟，"
+    },
+    {
+      "start": 115,
+      "end": 123.76,
+      "en": "then we have a citation based on the question and then this what should be agent here and the answer like this.",
+      "zh": "以及與問題相關的引用。接著也能看到客服該如何處理的回答，"
+    },
+    {
+      "start": 123.76,
+      "end": 130,
+      "en": "And we have a source based on this.",
+      "zh": "並附上對應來源。"
+    },
+    {
+      "start": 130,
+      "end": 134.399,
+      "en": "And this question one, question two, and then question three.",
+      "zh": "這裡依序是第一、第二和第三個問題。"
+    },
+    {
+      "start": 134.399,
+      "end": 142.919,
+      "en": "So you can see our LLM respond or keep the answer and also keep the citation based on",
+      "zh": "因此，模型回應不只保留答案，也保留"
+    },
+    {
+      "start": 142.919,
+      "end": 146.72,
+      "en": "our retrieval RAG retrieval.",
+      "zh": "RAG 檢索結果的引用來源。"
+    },
+    {
+      "start": 146.72,
+      "end": 153.96,
+      "en": "And yeah, this is very good and then we can trace the output from the citation.",
+      "zh": "這很好，可以透過引用追溯輸出。"
+    },
+    {
+      "start": 153.96,
+      "end": 156.679,
+      "en": "This our demo for the RAG tool.",
+      "zh": "以上就是 RAG 工具的示範。"
+    }
+  ]
+}

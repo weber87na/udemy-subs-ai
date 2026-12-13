@@ -1,0 +1,115 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057909",
+  "title": "Inspecting Collections and Sample Documents",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "69b661d8bfa9b980d10edbee578ca836da2fe51c52de5f091da400f4ee3e4426",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "MongoDB is schema-free, every document can have different fields.",
+      "zh": "MongoDB 沒有固定結構，每份文件都可能有不同欄位。"
+    },
+    {
+      "start": 7,
+      "end": 18.2,
+      "en": "To give the LLM context for query generation, we inspect the sample document from a collection and infer the name and type.",
+      "zh": "為了提供模型產生查詢所需的上下文，我們會檢查集合中的範例文件，推論欄位名稱與型別。"
+    },
+    {
+      "start": 18.2,
+      "end": 24.479,
+      "en": "So we have these apps on our backend.",
+      "zh": "在後端 apps 中，"
+    },
+    {
+      "start": 24.479,
+      "end": 27.399,
+      "en": "And then we have a schema introspection.",
+      "zh": "可以找到 schema introspection。"
+    },
+    {
+      "start": 28.399,
+      "end": 36.4,
+      "en": "This is a schema introspection, and we have a schema for MongoDB.",
+      "zh": "這裡有 MongoDB 的結構描述檢查程式。"
+    },
+    {
+      "start": 36.4,
+      "end": 45.4,
+      "en": "So we have this, we select the collection name, and then we find one, for instance, a sample",
+      "zh": "選擇集合名稱，再用 find_one 取得一份"
+    },
+    {
+      "start": 45.4,
+      "end": 51.4,
+      "en": "document, and to infer field type and value range.",
+      "zh": "範例文件，以推論欄位型別與值的範圍。"
+    },
+    {
+      "start": 51.4,
+      "end": 61.4,
+      "en": "Then, yeah, it's just showing a line of forms, and then return to user.",
+      "zh": "接著整理成文字行，回傳給呼叫端。"
+    },
+    {
+      "start": 61.4,
+      "end": 69.4,
+      "en": "Then, for demo, we have a test for collection inspection.",
+      "zh": "示範使用 collection inspection 測試。"
+    },
+    {
+      "start": 69.4,
+      "end": 77.4,
+      "en": "We have this, and we test for the collection disk, and look based on this data.",
+      "zh": "這裡會依這些資料測試集合，"
+    },
+    {
+      "start": 77.4,
+      "end": 88.4,
+      "en": "And firstly, we can check the MongoDB schema based on this array, and populate and print on the terminal. Okay.",
+      "zh": "先根據清單檢查 MongoDB 結構，再整理並顯示在終端機。"
+    },
+    {
+      "start": 88.4,
+      "end": 100.4,
+      "en": "So from this, we run on terminal, make sure we have this virtual Python, virtual environment.",
+      "zh": "在終端機執行前，先確定 Python 虛擬環境已啟用。"
+    },
+    {
+      "start": 100.4,
+      "end": 104.4,
+      "en": "Then we can run this test collection inspection.",
+      "zh": "接著執行 collection inspection 測試。"
+    },
+    {
+      "start": 104.4,
+      "end": 115.4,
+      "en": "So we can see here, we have a support ticket, and then this is the schema, the collection",
+      "zh": "可以看到 support_tickets 的結構描述與"
+    },
+    {
+      "start": 115.4,
+      "end": 123.4,
+      "en": "document, and then we have a product review, the schema, and then the sample data.",
+      "zh": "文件，再來是 product_reviews 的結構描述與範例資料，"
+    },
+    {
+      "start": 123.4,
+      "end": 129.399,
+      "en": "And then we have a customer chats here, then agent notes.",
+      "zh": "以及 customer_chats 和 agent_notes。"
+    },
+    {
+      "start": 129.399,
+      "end": 143.399,
+      "en": "That's how we explore the MongoDB schema using some document, and then we show on terminal.",
+      "zh": "以上就是利用範例文件探索 MongoDB 結構，再顯示在終端機的方式。"
+    }
+  ]
+}

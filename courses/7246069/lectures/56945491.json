@@ -1,0 +1,193 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945491",
+  "title": "Restoring SQL Server Database",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "c566dc0d7104f6c11ed5771519633e977583593ad87ac280fa6ed0758445e4b9",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.399,
+      "en": "on this section we restore our database for SQL server this SQL server will be used for the CRM database",
+      "zh": "這一節會還原 SQL Server 資料庫，供 CRM 系統使用。"
+    },
+    {
+      "start": 11.399,
+      "end": 18,
+      "en": "and if you check currently we have only one master",
+      "zh": "目前這裡只看到 master，"
+    },
+    {
+      "start": 18,
+      "end": 25,
+      "en": "so we can set here default here",
+      "zh": "可以先設定預設值。"
+    },
+    {
+      "start": 25,
+      "end": 31,
+      "en": "here we can see here",
+      "zh": "這裡看得到，"
+    },
+    {
+      "start": 31,
+      "end": 39,
+      "en": "we only see the master model",
+      "zh": "目前只有 master、model 等系統資料庫。"
+    },
+    {
+      "start": 39,
+      "end": 44,
+      "en": "here and we can set this database",
+      "zh": "我們可以在這裡設定資料庫。"
+    },
+    {
+      "start": 44,
+      "end": 56,
+      "en": "now for demo we already prepare for our database here we can see this folder",
+      "zh": "示範已經準備好備份，查看這個資料夾，"
+    },
+    {
+      "start": 56,
+      "end": 65,
+      "en": "you can see here which folder SQL server and we have this BizDataCRM.bak",
+      "zh": "SQL Server 子目錄中有 BizDataCRM.bak。"
+    },
+    {
+      "start": 65,
+      "end": 72,
+      "en": "we can restore using command line but also you can use the tool",
+      "zh": "可以用命令列還原，也可以使用工具。"
+    },
+    {
+      "start": 72,
+      "end": 78,
+      "en": "and we can use the command line for this demo",
+      "zh": "這次示範會採用命令列。"
+    },
+    {
+      "start": 78,
+      "end": 88,
+      "en": "and I prepared this document to restore our database",
+      "zh": "我已準備還原資料庫的文件。"
+    },
+    {
+      "start": 88,
+      "end": 100,
+      "en": "you can view this for restore SQL server here you can see here if you run on linux or macOS you can run this",
+      "zh": "在還原 SQL Server 的部分，如果使用 Linux 或 macOS，就執行這組指令。"
+    },
+    {
+      "start": 100,
+      "end": 109,
+      "en": "but for windows you just one line here to run for database here",
+      "zh": "Windows 則使用這裡的一行指令。"
+    },
+    {
+      "start": 109,
+      "end": 121,
+      "en": "okay we can see here I copy this command here",
+      "zh": "好，我先複製這個指令。"
+    },
+    {
+      "start": 121,
+      "end": 130,
+      "en": "so make sure we run on your path here you can check the detail",
+      "zh": "記得在自己的正確路徑下執行，可以查看詳細內容。"
+    },
+    {
+      "start": 130,
+      "end": 141,
+      "en": "and we see our folder restore then you can copy paste our programs then you can see here we have docker here",
+      "zh": "這裡有 restore 資料夾，接著複製、貼上指令，可以看到使用 Docker。"
+    },
+    {
+      "start": 141,
+      "end": 153,
+      "en": "actually on docker-compose we already map the volumes like here the star",
+      "zh": "其實 Docker Compose 已經設定 volume 映射，"
+    },
+    {
+      "start": 153,
+      "end": 162,
+      "en": "on SQL server on local docker so this mean actually the folder is already map",
+      "zh": "將本機的 SQL Server 還原資料夾映射到容器，"
+    },
+    {
+      "start": 162,
+      "end": 173,
+      "en": "on internally SQL server then we can run this using the command using the SQL cmd",
+      "zh": "所以 SQL Server 內部已能取得備份，接著透過 sqlcmd"
+    },
+    {
+      "start": 173,
+      "end": 179,
+      "en": "and run using the password",
+      "zh": "與設定的密碼執行。"
+    },
+    {
+      "start": 179,
+      "end": 187,
+      "en": "and then we want to we want restore database from this disk",
+      "zh": "我們要從這個備份磁碟檔還原資料庫，"
+    },
+    {
+      "start": 187,
+      "end": 197,
+      "en": "and we also replace if we exist okay you can run this and this will be restore",
+      "zh": "如果資料庫已存在，也會取代。執行後就會還原，"
+    },
+    {
+      "start": 197,
+      "end": 207,
+      "en": "then back to our database we can refresh",
+      "zh": "再回到資料庫，重新整理。"
+    },
+    {
+      "start": 207,
+      "end": 219,
+      "en": "and refresh this so we have this BizData okay from this I don't want to show any here just BizDataCRM and master",
+      "zh": "這裡已出現 BizData；我只想顯示 BizDataCRM 與 master。"
+    },
+    {
+      "start": 219,
+      "end": 224,
+      "en": "and then you can see here we have BizDataCRM",
+      "zh": "現在可以看到 BizDataCRM。"
+    },
+    {
+      "start": 224,
+      "end": 236,
+      "en": "then here we can set the all schema okay yeah so we have this all schema",
+      "zh": "接著設定要顯示的結構描述，這裡先選全部。"
+    },
+    {
+      "start": 236,
+      "end": 247,
+      "en": "sorry we don't show all schema just dbo and crm and okay just do here",
+      "zh": "抱歉，不顯示全部，只選 dbo 與 crm，再確定。"
+    },
+    {
+      "start": 247,
+      "end": 254,
+      "en": "so we have see dbo is empty but the crm is 7 table",
+      "zh": "可以看到 dbo 是空的，crm 則有七個資料表。"
+    },
+    {
+      "start": 254,
+      "end": 266,
+      "en": "so this our crm schema on SQL server so this simulation like we have CRM application",
+      "zh": "這就是 SQL Server 中的 crm 結構描述，模擬 CRM 應用程式"
+    },
+    {
+      "start": 266,
+      "end": 274,
+      "en": "on this database okay this how to restore database to SQL server",
+      "zh": "所使用的資料庫。這就是還原 SQL Server 資料庫的方式。"
+    }
+  ]
+}

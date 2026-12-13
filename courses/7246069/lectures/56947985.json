@@ -1,0 +1,139 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947985",
+  "title": "Combining File and API Results with Database Results",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "203b4ff7f3c64782bb0790bc164d7797e7f0da9d8712fea862bfa598a8bcba25",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.52,
+      "en": "The most powerful capability of the AI assistant is combining multiple data sources in one answer.",
+      "zh": "AI 助理最強大的能力，就是在同一個答案中整合多個資料來源。"
+    },
+    {
+      "start": 9.52,
+      "end": 18.239,
+      "en": "Let me show you how Orchestrator runs multiple tools concurrently and Synthesizer combines the results.",
+      "zh": "我示範協調元件如何並行執行工具，再由答案整合元件彙整結果。"
+    },
+    {
+      "start": 18.959,
+      "end": 26.479,
+      "en": "You can see we have our application on service and assistant.",
+      "zh": "應用程式的 service 裡已有 assistant，"
+    },
+    {
+      "start": 26.479,
+      "end": 32.68,
+      "en": "Here we have service and assistant orchestration.",
+      "zh": "這裡是助理協調服務。"
+    },
+    {
+      "start": 32.68,
+      "end": 36.959,
+      "en": "So we have many tools here.",
+      "zh": "其中有多個工具。"
+    },
+    {
+      "start": 36.959,
+      "end": 48.119,
+      "en": "All selected tools can run concurrently using asyncio.gather and if the router",
+      "zh": "所有選定工具都能透過 asyncio.gather 並行執行。如果路由元件"
+    },
+    {
+      "start": 48.119,
+      "end": 56.799,
+      "en": "selects the three tools, commerce, file, and API, all three run in the same time, not sequentially.",
+      "zh": "選出 commerce、file、API 三個工具，就會同時執行，而不是依序執行。"
+    },
+    {
+      "start": 56.799,
+      "end": 61.52,
+      "en": "This makes multi-source query much faster.",
+      "zh": "這讓跨來源查詢快很多。"
+    },
+    {
+      "start": 61.52,
+      "end": 65.76,
+      "en": "Then we have a synthesis prompt on this.",
+      "zh": "接著使用答案整合提示詞。"
+    },
+    {
+      "start": 65.76,
+      "end": 80.03999999999999,
+      "en": "We have also synthesis prompt with the prompt and the rules and then we can put the question and the result.",
+      "zh": "這裡有整合用的提示詞與規則，並放入問題和結果。"
+    },
+    {
+      "start": 80.03999999999999,
+      "end": 90.44,
+      "en": "Then you can see we involve some tools like commerce and business tools.",
+      "zh": "可以看到，過程會呼叫 commerce 與商務檔案等工具。"
+    },
+    {
+      "start": 90.44,
+      "end": 97.839,
+      "en": "So we can test this, the program, like test multi combines.",
+      "zh": "接著測試這個多來源整合程式。"
+    },
+    {
+      "start": 97.839,
+      "end": 104.959,
+      "en": "So we load this Postgres tool, connect and the LLM gateway.",
+      "zh": "先載入 PostgreSQL 工具、建立連線，以及 LLM 閘道。"
+    },
+    {
+      "start": 104.959,
+      "end": 114.959,
+      "en": "And also we have connect to here, commerce, and this API tool, file, and synthesizers",
+      "zh": "也會連接 commerce、API 工具、檔案工具及答案整合元件，"
+    },
+    {
+      "start": 114.959,
+      "end": 123.959,
+      "en": "that we test run like which branch is missed sales target in 2026.",
+      "zh": "再測試例如「哪些分店未達到 2026 年業績目標？」"
+    },
+    {
+      "start": 123.959,
+      "end": 132.72,
+      "en": "And then this is for KPI data and then this is for API shipment checks and then this synthesizers.",
+      "zh": "這裡還有 KPI 資料、API 出貨查詢，以及答案整合。"
+    },
+    {
+      "start": 132.72,
+      "end": 139.199,
+      "en": "So we can see how this program run with involve multi-tool.",
+      "zh": "可以看到程式如何同時使用多個工具。"
+    },
+    {
+      "start": 139.199,
+      "end": 150.36,
+      "en": "So we can run this, make sure this already runs and we can test using Python test multi-source",
+      "zh": "執行前先確認服務已啟動，再用 Python 執行多來源"
+    },
+    {
+      "start": 150.36,
+      "end": 160.119,
+      "en": "combines and this run, check to the commerce tools and yeah, you can check this here and",
+      "zh": "整合測試，查詢 commerce 工具，也能在這裡查看"
+    },
+    {
+      "start": 160.119,
+      "end": 163.52,
+      "en": "then synthesis answer here.",
+      "zh": "整合後的答案。"
+    },
+    {
+      "start": 163.52,
+      "end": 170.07999999999998,
+      "en": "So we can see here, we have some data for KPI here.",
+      "zh": "這裡還能看到部分 KPI 資料。"
+    }
+  ]
+}

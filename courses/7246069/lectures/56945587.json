@@ -1,0 +1,205 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945587",
+  "title": "Validating PostgreSQL SQL Statements",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "090f3b4d53bdbe3bfc7dab1056f2893badbcb6670b0c37fb185e441a5c095465",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.679,
+      "en": "The same SQL Guard handles both the SQL Server and PostgreSQL.",
+      "zh": "SQL Server 與 PostgreSQL 共用同一個 SQL Guard。"
+    },
+    {
+      "start": 7.679,
+      "end": 15.079,
+      "en": "The dialect parameter tells sqlglot which syntax to expect.",
+      "zh": "dialect 參數會告訴 sqlglot 應該使用哪種語法。"
+    },
+    {
+      "start": 15.079,
+      "end": 18.36,
+      "en": "The keyword block list is identical.",
+      "zh": "阻擋關鍵字清單相同，"
+    },
+    {
+      "start": 18.36,
+      "end": 22,
+      "en": "Same dangerous operation and same approach.",
+      "zh": "危險操作與處理方式也相同。"
+    },
+    {
+      "start": 22,
+      "end": 29.719,
+      "en": "So on this section, we can see we want to guard here using the SQL Guard.",
+      "zh": "這裡要使用 SQL Guard 進行防護，"
+    },
+    {
+      "start": 29.719,
+      "end": 43.72,
+      "en": "And we also block some keywords and we see here, the dialect here, we set to sqlglot",
+      "zh": "同樣阻擋某些關鍵字。可以看到 dialect 參數會傳給 sqlglot，"
+    },
+    {
+      "start": 43.72,
+      "end": 47.759,
+      "en": "to parse and the dialect is information from this.",
+      "zh": "用來解析對應方言。"
+    },
+    {
+      "start": 47.759,
+      "end": 62.119,
+      "en": "Firstly, we block some keywords based on general SQL query, then we can validate using sqlglot here.",
+      "zh": "先依一般 SQL 關鍵字進行阻擋，再由 sqlglot 驗證。"
+    },
+    {
+      "start": 62.119,
+      "end": 73.319,
+      "en": "And for testing, we using test validation here.",
+      "zh": "測試方面，使用這個 validation 測試，"
+    },
+    {
+      "start": 73.319,
+      "end": 84.12,
+      "en": "We have some test cases here like select and we also have this some query.",
+      "zh": "裡面有 SELECT 等不同查詢案例。"
+    },
+    {
+      "start": 84.12,
+      "end": 93.63900000000001,
+      "en": "Then we run this test case on loop and then we can set the dialect here.",
+      "zh": "透過迴圈跑過案例，並設定 dialect。"
+    },
+    {
+      "start": 93.63900000000001,
+      "end": 97.63900000000001,
+      "en": "Then the dialect is PostgreSQL here.",
+      "zh": "這裡的方言是 PostgreSQL，"
+    },
+    {
+      "start": 97.63900000000001,
+      "end": 103.68,
+      "en": "We have a parameter like PostgreSQL and then this is for the dialects.",
+      "zh": "用這個參數指定解析語法。"
+    },
+    {
+      "start": 103.68,
+      "end": 111.559,
+      "en": "Then this is expected, then we check this is valid or not.",
+      "zh": "接著列出預期結果，再檢查是否有效，"
+    },
+    {
+      "start": 111.559,
+      "end": 115.59899999999999,
+      "en": "And then it's correct as expected or not here.",
+      "zh": "以及實際結果是否符合預期。"
+    },
+    {
+      "start": 115.59899999999999,
+      "end": 116.59899999999999,
+      "en": "Then we can check.",
+      "zh": "然後確認檢查結果。"
+    },
+    {
+      "start": 116.59899999999999,
+      "end": 128.24,
+      "en": "And we also check the limit enforcement, like enforce row limit based on SQL Guard.",
+      "zh": "也會測試資料列數量限制，使用 SQL Guard 的 enforce row limit。"
+    },
+    {
+      "start": 128.24,
+      "end": 132.839,
+      "en": "We check this SQL Guard on enforce row limit.",
+      "zh": "這裡檢查 SQL Guard 如何強制限制回傳筆數。"
+    },
+    {
+      "start": 132.839,
+      "end": 139.839,
+      "en": "This is for row limit here and then we can check the sqlglot parse.",
+      "zh": "先設定資料列上限，再檢查 sqlglot 的解析結果，"
+    },
+    {
+      "start": 139.839,
+      "end": 144.279,
+      "en": "Then we can check the SQL query and this is a dialect.",
+      "zh": "以及 SQL 查詢和指定方言。"
+    },
+    {
+      "start": 144.279,
+      "end": 154.279,
+      "en": "Then check this to enforce and then we set our limit based on row here.",
+      "zh": "然後根據這裡的筆數限制套用。"
+    },
+    {
+      "start": 154.279,
+      "end": 164.72,
+      "en": "Then we can test using test SQL validation here.",
+      "zh": "可以執行 SQL validation 測試，"
+    },
+    {
+      "start": 164.72,
+      "end": 171.52,
+      "en": "We have information and we can run the demo.",
+      "zh": "這裡有相關資訊，我們來示範。"
+    },
+    {
+      "start": 171.52,
+      "end": 174.32,
+      "en": "We can run this.",
+      "zh": "執行這個程式。"
+    },
+    {
+      "start": 174.32,
+      "end": 178.24,
+      "en": "We have a test SQL validation pattern.",
+      "zh": "這裡是 SQL validation 的測試結果。"
+    },
+    {
+      "start": 178.24,
+      "end": 186.36,
+      "en": "Then we parse valid select with limit and then parse valid aggregation and then valid join.",
+      "zh": "有效且含 LIMIT 的 SELECT 會通過，有效的彙總與 JOIN 也會通過。"
+    },
+    {
+      "start": 186.52,
+      "end": 196.07999999999998,
+      "en": "Then we valid join and then this is SQL block keyword delete and this is parse delete block.",
+      "zh": "接著 JOIN 也通過，含 DELETE 的 SQL 則因阻擋關鍵字被拒絕。"
+    },
+    {
+      "start": 196.07999999999998,
+      "end": 203.96,
+      "en": "Then this is a drop and then it also can block a statement on this query.",
+      "zh": "DROP 同樣被阻擋。"
+    },
+    {
+      "start": 203.96,
+      "end": 210.36,
+      "en": "Then also multi-statement we also block and then yeah it is a mapping.",
+      "zh": "多個敘述也會阻擋，這裡顯示對應結果。"
+    },
+    {
+      "start": 210.36,
+      "end": 217.559,
+      "en": "Then we also limit enforcement like here select star from commerce orders.",
+      "zh": "另外測試上限限制，例如 SELECT * FROM commerce.orders。"
+    },
+    {
+      "start": 217.559,
+      "end": 223.24,
+      "en": "That output is we set a limit on this query.",
+      "zh": "輸出會替這個查詢加上 LIMIT。"
+    },
+    {
+      "start": 223.24,
+      "end": 230.839,
+      "en": "So this is our validation on SQL on the PostgreSQL.",
+      "zh": "這就是 PostgreSQL 的 SQL 驗證方式。"
+    }
+  ]
+}

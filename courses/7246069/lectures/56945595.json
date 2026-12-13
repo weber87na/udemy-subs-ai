@@ -1,0 +1,181 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945595",
+  "title": "Summarizing PostgreSQL Query Results",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "39640dd6b0393cd922f602ebc7d3e38df9ced2e7071df4c81a9309d3295ab786",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.64,
+      "en": "after the query runs, raw rows go to the answer synthesizer the",
+      "zh": "查詢完成後，將原始資料列交給答案整合元件。"
+    },
+    {
+      "start": 8.64,
+      "end": 14.039,
+      "en": "synthesizer send to the data to the LLM with the business focus prompts and",
+      "zh": "它會用聚焦商務情境的提示詞，將資料傳給模型，"
+    },
+    {
+      "start": 14.039,
+      "end": 21.76,
+      "en": "return and return the professional answer let me test directly and we have",
+      "zh": "回傳專業答案。我直接示範測試，這裡有"
+    },
+    {
+      "start": 21.76,
+      "end": 30.479,
+      "en": "a sample is a test summarization and then yeah this is our synthesis prompt you",
+      "zh": "summarization 測試，以及答案整合提示詞：「你是"
+    },
+    {
+      "start": 30.479,
+      "end": 36.68,
+      "en": "are BizData AI Assistant enterprise data analyst and then we",
+      "zh": "BizData AI Assistant，是企業資料分析師。」"
+    },
+    {
+      "start": 36.68,
+      "end": 44.119,
+      "en": "have this template from and the question is so total revenue by month and then this",
+      "zh": "接著填入範本，問題是「顯示每月總營收」，再將"
+    },
+    {
+      "start": 44.119,
+      "end": 55.56,
+      "en": "set the format from here and then send to LLM generate from based on this",
+      "zh": "這裡的資料整理成指定格式，交給 LLM generate。"
+    },
+    {
+      "start": 56.159,
+      "end": 64.239,
+      "en": "then we can run this on terminal like a Python test section 6 test_summarization",
+      "zh": "在終端機使用 Python 執行第六章的 test_summarization，"
+    },
+    {
+      "start": 64.239,
+      "end": 75.72,
+      "en": "and this call our LLM provider then yeah we can see here this a monthly revenue",
+      "zh": "它會呼叫模型提供者。這裡可看到每月營收"
+    },
+    {
+      "start": 75.72,
+      "end": 83.879,
+      "en": "analysis based on this blah blah blah we have this data from data our database on",
+      "zh": "分析，內容是根據 PostgreSQL"
+    },
+    {
+      "start": 83.879,
+      "end": 89.879,
+      "en": "Postgres then we have a recommendation and you can see here this summarization",
+      "zh": "資料庫中的資料，也會提出建議。這裡顯示摘要"
+    },
+    {
+      "start": 89.879,
+      "end": 100.559,
+      "en": "is working correctly and also you can see here when a question router wrote",
+      "zh": "運作正常。另外，當問題路由元件一次呼叫"
+    },
+    {
+      "start": 100.559,
+      "end": 106.199,
+      "en": "the multiple tool at once the synthesizer receive result from another",
+      "zh": "多個工具，答案整合元件會接收"
+    },
+    {
+      "start": 106.199,
+      "end": 114.87899999999999,
+      "en": "from all of them for example query about delay shipment that affected the VIP",
+      "zh": "所有工具的結果。例如詢問延誤出貨影響哪些 VIP"
+    },
+    {
+      "start": 114.87899999999999,
+      "end": 122.08,
+      "en": "customer send a result from both commerce Postgre tool and CRM SQL",
+      "zh": "客戶，就會將 Commerce PostgreSQL 工具與 CRM SQL"
+    },
+    {
+      "start": 122.08,
+      "end": 129.24,
+      "en": "Server tool the synthesizer at the same time then synthesis combine them into the",
+      "zh": "Server 工具的結果，同時交給整合元件，組成"
+    },
+    {
+      "start": 129.24,
+      "end": 137.6,
+      "en": "coherent business answer so for demo I have provide this here we have a like a",
+      "zh": "一致的商務答案。我也提供這裡的示範，像是"
+    },
+    {
+      "start": 137.96,
+      "end": 146,
+      "en": "so total revenue which product highest sales and branch miss here then you can",
+      "zh": "總營收、銷售最高的商品，以及未達標分店。"
+    },
+    {
+      "start": 146,
+      "end": 157.07999999999998,
+      "en": "see here we have a Postgres correct here and then yeah can you can see here we",
+      "zh": "這裡設定 PostgreSQL 連線，"
+    },
+    {
+      "start": 157.07999999999998,
+      "end": 167.07999999999998,
+      "en": "have a provider LLM and DB and then this question then we can run on this demo",
+      "zh": "再設定模型提供者、資料庫與問題，就能執行。"
+    },
+    {
+      "start": 168,
+      "end": 176.839,
+      "en": "okay we can test this on here using our terminal and then we can test commerce",
+      "zh": "可以在終端機執行 commerce"
+    },
+    {
+      "start": 176.839,
+      "end": 185.839,
+      "en": "tool on here we can see here so total revenue by months and then we can query",
+      "zh": "工具測試。這裡問每月總營收，再查詢"
+    },
+    {
+      "start": 185.839,
+      "end": 196.559,
+      "en": "on this on commerce orders then we also which product have highest sales here then we",
+      "zh": "commerce.orders；接著詢問哪些商品銷售最高，"
+    },
+    {
+      "start": 196.559,
+      "end": 203.32,
+      "en": "return a sample here we have 41 and which branch missed the monthly target this",
+      "zh": "這裡回傳範例結果 41。再問哪些分店沒有達到月目標，"
+    },
+    {
+      "start": 203.32,
+      "end": 214.039,
+      "en": "will be so it's zero return and which orders delay but already paid it's already",
+      "zh": "結果是 0 筆；「哪些訂單已付款但出貨延誤？」也已經"
+    },
+    {
+      "start": 214.039,
+      "end": 223.32,
+      "en": "you can see here we commerce orders and payment but it's written zero",
+      "zh": "查詢 orders 和 payments，但這裡回傳 0。"
+    },
+    {
+      "start": 224.32,
+      "end": 233.91899999999998,
+      "en": "okay this a table for our summer session possibly query and you can see",
+      "zh": "以上是 PostgreSQL 查詢摘要的示範，"
+    },
+    {
+      "start": 233.91899999999998,
+      "end": 240.52,
+      "en": "the output based on our question from here",
+      "zh": "可以看到依各個問題產生的輸出。"
+    }
+  ]
+}

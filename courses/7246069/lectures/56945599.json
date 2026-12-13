@@ -1,0 +1,145 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945599",
+  "title": "Comparing SQL Server and PostgreSQL Query Behavior",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e687cb31c7871f72ece5e6be65ba89a9825aad9d1fc150fcebb0bf2268e8de3c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "In this lecture, I compare SQL Server and PostgreSQL query syntax.",
+      "zh": "這堂課比較 SQL Server 和 PostgreSQL 的查詢語法。"
+    },
+    {
+      "start": 7,
+      "end": 14,
+      "en": "This matter because both database in our system and both use text-to-SQL.",
+      "zh": "這很重要，因為系統同時使用這兩種資料庫，也都使用 Text-to-SQL。"
+    },
+    {
+      "start": 14,
+      "end": 22,
+      "en": "But they have different dialects and if you use the wrong syntax, the queries will be failed.",
+      "zh": "它們有不同方言，用錯語法就會查詢失敗。"
+    },
+    {
+      "start": 22,
+      "end": 31,
+      "en": "That's why we have two separate prompt templates, one for SQL Server and one for PostgreSQL.",
+      "zh": "因此需要兩份獨立提示詞範本，一份給 SQL Server，一份給 PostgreSQL。"
+    },
+    {
+      "start": 31,
+      "end": 35,
+      "en": "Each prompt tells the LLM which dialect to use.",
+      "zh": "每份提示詞都會告訴模型使用哪種方言。"
+    },
+    {
+      "start": 35,
+      "end": 41,
+      "en": "Let me show you the key differences and why they matter.",
+      "zh": "來看重要差異，以及它們為什麼重要。"
+    },
+    {
+      "start": 41,
+      "end": 47,
+      "en": "Here are the nine most important syntax differences between SQL Server and PostgreSQL.",
+      "zh": "這裡列出 SQL Server 與 PostgreSQL 九種最重要的語法差異。"
+    },
+    {
+      "start": 47,
+      "end": 58,
+      "en": "You can see here on the SQL Server column and PostgreSQL.",
+      "zh": "可以對照 SQL Server 與 PostgreSQL 兩欄。"
+    },
+    {
+      "start": 58,
+      "end": 67.921,
+      "en": "It uses nine syntax like the row limit, current date, string concat, null check, date format, month extract, schema-prefix.",
+      "zh": "包含筆數限制、目前日期、字串串接、空值檢查、日期格式、月份擷取、結構描述前綴等。"
+    },
+    {
+      "start": 68,
+      "end": 75,
+      "en": "This is a different syntax from SQL Server and PostgreSQL.",
+      "zh": "這些都是兩種資料庫不同的語法。"
+    },
+    {
+      "start": 75,
+      "end": 83,
+      "en": "This slide shows the two prompt files side-by-side and concrete examples are different.",
+      "zh": "這張投影片將兩份提示詞並排，展示具體差異。"
+    },
+    {
+      "start": 83,
+      "end": 93.911,
+      "en": "Both prompts follow the same structure, role statement, safety rule, schema, question, but the critical instructions differ.",
+      "zh": "結構相同，都有角色宣告、安全規則、結構描述與問題，但重要指示不同。"
+    },
+    {
+      "start": 94,
+      "end": 103,
+      "en": "SQL Server prompt says use TOP, PostgreSQL prompt uses limit.",
+      "zh": "SQL Server 提示詞要求 TOP，PostgreSQL 則使用 LIMIT。"
+    },
+    {
+      "start": 103,
+      "end": 115,
+      "en": "SQL Server prompt specifies SQL function and PostgreSQL prompt specifies PostgreSQL function.",
+      "zh": "SQL Server 提示詞指定對應 SQL 函式，PostgreSQL 則使用 PostgreSQL 函式。"
+    },
+    {
+      "start": 115,
+      "end": 120,
+      "en": "At the bottom, you can see the same question.",
+      "zh": "底下可以看到相同問題："
+    },
+    {
+      "start": 120,
+      "end": 127,
+      "en": "Total revenue by month and generate different SQL for each database.",
+      "zh": "「每月總營收」，但兩種資料庫產生不同 SQL。"
+    },
+    {
+      "start": 127,
+      "end": 136,
+      "en": "For SQL Server, we would use format for data formatting and group by with the format expression.",
+      "zh": "SQL Server 使用 FORMAT 處理日期格式，GROUP BY 也使用同樣的 FORMAT 運算式。"
+    },
+    {
+      "start": 136,
+      "end": 142,
+      "en": "Notice, TO_CHAR doesn't exist in SQL Server.",
+      "zh": "注意，SQL Server 沒有 TO_CHAR。"
+    },
+    {
+      "start": 142,
+      "end": 152,
+      "en": "For PostgreSQL, we use TO_CHAR and the date format.",
+      "zh": "PostgreSQL 則使用 TO_CHAR 與日期格式。"
+    },
+    {
+      "start": 152,
+      "end": 157,
+      "en": "We use the LIMIT clause here.",
+      "zh": "這裡也使用 LIMIT 子句。"
+    },
+    {
+      "start": 157,
+      "end": 169,
+      "en": "As you can see, we never use a single generic prompt for multiple database dialects.",
+      "zh": "所以，不會拿同一份通用提示詞處理多種資料庫方言。"
+    },
+    {
+      "start": 169,
+      "end": 175,
+      "en": "Always use a separate prompt with the dialect specific instructions.",
+      "zh": "應分別使用包含特定方言指示的提示詞。"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945427",
+  "title": "Choosing the Right LLM Runtime",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b6bd328e6cc066f5ebde946129b12258320326b63bf810661028356ea731ccab",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "en": "Welcome, we focus entirely on the LLM layer of our AI data system.",
+      "zh": "歡迎，這一堂會專注在 AI 資料系統的大型語言模型層。"
+    },
+    {
+      "start": 8,
+      "end": 16,
+      "en": "This is a critical lecture because the language model is the engine that powers everything.",
+      "zh": "這堂課很重要，因為語言模型就是驅動整個系統的引擎。"
+    },
+    {
+      "start": 16,
+      "end": 24,
+      "en": "It generates the SQL query, MongoDB filter, RAG answer, and the final synthesis response.",
+      "zh": "它會產生 SQL 查詢、MongoDB 篩選條件、RAG 回答，以及最後整合後的回應。"
+    },
+    {
+      "start": 24,
+      "end": 35,
+      "en": "The quality, speed, privacy, and cost of your application depends heavily on which LLM runtime you choose.",
+      "zh": "應用程式的品質、速度、隱私與成本，很大程度取決於選擇哪一種 LLM 執行環境。"
+    },
+    {
+      "start": 35,
+      "end": 41,
+      "en": "In this lecture, we cover our four runtime options.",
+      "zh": "這堂課會介紹四種執行環境。"
+    },
+    {
+      "start": 41,
+      "end": 50,
+      "en": "Ollama for the local development, OpenAI compatible, Cloud API for optional cloud use,",
+      "zh": "用於本機開發的 Ollama、供選擇使用雲端時採用的 OpenAI 相容雲端 API，"
+    },
+    {
+      "start": 50,
+      "end": 59,
+      "en": "Azure OpenAI for enterprise requirements, and VLLM for production-scale serving.",
+      "zh": "滿足企業需求的 Azure OpenAI，以及用於正式環境大規模服務的 vLLM。"
+    },
+    {
+      "start": 60,
+      "end": 68,
+      "en": "By the end of this lecture, we will know exactly which runtime to use for which situation,",
+      "zh": "學完後，你會清楚知道各種情境該使用哪一種執行環境，"
+    },
+    {
+      "start": 68,
+      "end": 74,
+      "en": "and why Ollama is the default choice for this course.",
+      "zh": "以及為什麼本課程預設選擇 Ollama。"
+    },
+    {
+      "start": 74,
+      "end": 77,
+      "en": "Let's get started.",
+      "zh": "我們開始吧。"
+    },
+    {
+      "start": 77,
+      "end": 85,
+      "en": "Let me walk through each of the four LLM runtime options in detail.",
+      "zh": "我會詳細介紹這四種 LLM 執行環境。"
+    },
+    {
+      "start": 85,
+      "end": 96,
+      "en": "The first option is Ollama. It is the default runtime for this course, and I want to explain exactly why.",
+      "zh": "第一種是 Ollama。它是本課程的預設環境，我想具體解釋原因。"
+    },
+    {
+      "start": 96,
+      "end": 104,
+      "en": "Ollama is an open-source application that runs language models completely locally on your machine.",
+      "zh": "Ollama 是開源應用程式，能讓語言模型完全在自己的電腦上執行。"
+    },
+    {
+      "start": 104,
+      "end": 111,
+      "en": "When you install Ollama and pull a model, everything runs on your CPU or GPU.",
+      "zh": "安裝 Ollama 並下載模型後，所有運算都在本機 CPU 或 GPU 上進行。"
+    },
+    {
+      "start": 111,
+      "end": 116,
+      "en": "No data leaves your computer. No API key is needed.",
+      "zh": "資料不會離開你的電腦，也不需要 API 金鑰。"
+    },
+    {
+      "start": 116,
+      "end": 122,
+      "en": "No internet connection is required after the initial model download.",
+      "zh": "初次下載模型完成後，也不需要網際網路連線。"
+    },
+    {
+      "start": 122,
+      "end": 127,
+      "en": "And there is obviously no cost per query.",
+      "zh": "當然，每次查詢也不需要付費。"
+    },
+    {
+      "start": 127,
+      "end": 133,
+      "en": "The model we use in the course is llama3.2.",
+      "zh": "課程使用的模型是 llama3.2。"
+    },
+    {
+      "start": 133,
+      "end": 136,
+      "en": "You also can use any LLM model.",
+      "zh": "你也可以使用其他大型語言模型。"
+    },
+    {
+      "start": 136,
+      "end": 140,
+      "en": "And nomic-embed-text for the embeddings.",
+      "zh": "嵌入模型則使用 nomic-embed-text。"
+    },
+    {
+      "start": 140,
+      "end": 147,
+      "en": "Both run well on modern laptops, CPUs, and GPUs.",
+      "zh": "兩者都能在現代筆電的 CPU 或 GPU 上順利執行。"
+    },
+    {
+      "start": 147,
+      "end": 150,
+      "en": "They are slower than cloud alternatives.",
+      "zh": "不過速度比雲端方案慢。"
+    },
+    {
+      "start": 150,
+      "end": 161,
+      "en": "For a 16GB RAM machine, response times are typically between 3 or 15 seconds depending on the question complexity.",
+      "zh": "以 16 GB RAM 的電腦來說，回應通常需要 3 到 15 秒，取決於問題複雜度。"
+    },
+    {
+      "start": 162,
+      "end": 168,
+      "en": "The second option is OpenAI compatible cloud API.",
+      "zh": "第二種是 OpenAI 相容的雲端 API。"
+    },
+    {
+      "start": 168,
+      "end": 179.612,
+      "en": "This includes OpenAI itself, but also providers like Together AI, Groq, Anyscale, or many others that",
+      "zh": "包括 OpenAI 本身，以及 Together AI、Groq、Anyscale 等許多"
+    },
+    {
+      "start": 179.612,
+      "end": 182.879,
+      "en": "expose the same API format.",
+      "zh": "提供相同 API 格式的服務商。"
+    },
+    {
+      "start": 183,
+      "end": 187,
+      "en": "The advantage is speed and model quality.",
+      "zh": "優點是速度與模型品質。"
+    },
+    {
+      "start": 187,
+      "end": 204,
+      "en": "GPT-4o or Llama 3.1 405B on cloud hardware will be 10 to 50 times faster than local CPU.",
+      "zh": "在雲端硬體上執行 GPT-4o 或 Llama 3.1 405B，會比本機 CPU 快 10 到 50 倍。"
+    },
+    {
+      "start": 204,
+      "end": 215,
+      "en": "The disadvantages are cost, which scales with usage, and the fact that your data is sent to a third-party server.",
+      "zh": "缺點是成本會隨用量增加，而且資料會傳送到第三方伺服器。"
+    },
+    {
+      "start": 215,
+      "end": 218,
+      "en": "The third option is Azure OpenAI.",
+      "zh": "第三種是 Azure OpenAI。"
+    },
+    {
+      "start": 218,
+      "end": 226,
+      "en": "This is essentially the same OpenAI model but hosted on the Microsoft Azure infrastructure.",
+      "zh": "本質上是相同的 OpenAI 模型，但託管於 Microsoft Azure 基礎設施。"
+    },
+    {
+      "start": 226,
+      "end": 231,
+      "en": "The key difference is data sovereignty.",
+      "zh": "主要差異是資料主權。"
+    },
+    {
+      "start": 231,
+      "end": 236,
+      "en": "Your query does not leave your Azure tenant.",
+      "zh": "查詢不會離開你的 Azure 租用戶。"
+    },
+    {
+      "start": 237,
+      "end": 246,
+      "en": "Microsoft provides data processing agreements for GDPR, HIPAA, and other compliance frameworks.",
+      "zh": "Microsoft 針對 GDPR、HIPAA 及其他法規遵循框架提供資料處理協議。"
+    },
+    {
+      "start": 246,
+      "end": 251,
+      "en": "This is the right choice for enterprise projects in regulated industries.",
+      "zh": "這適合受監管產業中的企業專案。"
+    },
+    {
+      "start": 251,
+      "end": 258,
+      "en": "We cover configuration in an optional lecture later in this section.",
+      "zh": "本章後面的選讀影片會介紹設定方式。"
+    },
+    {
+      "start": 258,
+      "end": 260,
+      "en": "The fourth option is VLLM.",
+      "zh": "第四種是 vLLM。"
+    },
+    {
+      "start": 260,
+      "end": 269.519,
+      "en": "It is a production-grade LLM-serving framework designed for high-throughput, low-latency inference,",
+      "zh": "這是正式環境等級的 LLM 服務框架，專為高吞吐量、低延遲的推論設計，"
+    },
+    {
+      "start": 269.519,
+      "end": 274.903,
+      "en": "and requires a GPU, typically NVIDIA A10 or better.",
+      "zh": "需要 GPU，通常至少是 NVIDIA A10 或更好的規格。"
+    },
+    {
+      "start": 275,
+      "end": 285,
+      "en": "It exposes an OpenAI-compatible API, so you can use it as a drop-in replacement for OpenAI.",
+      "zh": "它提供 OpenAI 相容 API，因此可以直接替代 OpenAI。"
+    },
+    {
+      "start": 285,
+      "end": 293,
+      "en": "In this course, VLLM is a theory only, but I can show how to install this.",
+      "zh": "課程對 vLLM 以原理介紹為主，但也可以示範安裝方式。"
+    },
+    {
+      "start": 293,
+      "end": 299,
+      "en": "Now let me explain how to use this option.",
+      "zh": "現在來說明如何使用這些選項。"
+    },
+    {
+      "start": 299,
+      "end": 307.4,
+      "en": "Let me explain the reasoning behind choosing Ollama as the default runtime for this course and",
+      "zh": "接著解釋本課程預設選擇 Ollama 的理由，並提供明確的判斷方式，"
+    },
+    {
+      "start": 307.4,
+      "end": 312.912,
+      "en": "give you a clear decision framework for when you should switch.",
+      "zh": "讓你知道什麼時候該切換。"
+    },
+    {
+      "start": 313,
+      "end": 317,
+      "en": "Ollama is default for six specific reasons.",
+      "zh": "Ollama 是預設選項，有六個具體理由。"
+    },
+    {
+      "start": 317,
+      "end": 319,
+      "en": "First, zero costs.",
+      "zh": "第一，零成本。"
+    },
+    {
+      "start": 319,
+      "end": 323,
+      "en": "You will run dozens of queries during this course.",
+      "zh": "課程中會執行數十次查詢。"
+    },
+    {
+      "start": 323,
+      "end": 328,
+      "en": "With cloud API, the costs add up quickly.",
+      "zh": "使用雲端 API，費用會很快累積。"
+    },
+    {
+      "start": 328,
+      "end": 331,
+      "en": "With Ollama, every single query is free.",
+      "zh": "用 Ollama，每次查詢都免費。"
+    },
+    {
+      "start": 331,
+      "end": 341,
+      "en": "As a student, you should be able to complete the entire course without spending anything on the LLM API fees.",
+      "zh": "學員應該能在不支付任何 LLM API 費用的情況下完成整門課。"
+    },
+    {
+      "start": 342,
+      "end": 344,
+      "en": "Second, fully offline.",
+      "zh": "第二，完全離線。"
+    },
+    {
+      "start": 344,
+      "end": 357,
+      "en": "Once you have pulled the model with Ollama 3.2, you can complete the entire course without internet connection.",
+      "zh": "透過 Ollama 下載 Llama 3.2 後，就能在沒有網路連線的情況下完成整門課。"
+    },
+    {
+      "start": 358,
+      "end": 365.944,
+      "en": "This is important for students who travel, work in an environment with restricted internet, or just",
+      "zh": "這對經常旅行、工作環境網路受限，或只是"
+    },
+    {
+      "start": 365.944,
+      "end": 370.919,
+      "en": "want a consistent experience regardless of network conditions.",
+      "zh": "希望不受網路狀況影響、保持一致使用體驗的學員很重要。"
+    },
+    {
+      "start": 371,
+      "end": 373,
+      "en": "Third, data privacy.",
+      "zh": "第三，資料隱私。"
+    },
+    {
+      "start": 373,
+      "end": 383.91,
+      "en": "When you use Ollama, your database query takes your schema information, and your business data never leaves your machine.",
+      "zh": "使用 Ollama 時，資料庫查詢文字、結構描述資訊與商務資料都不會離開本機。"
+    },
+    {
+      "start": 384,
+      "end": 390,
+      "en": "With cloud API, every prompt you send is processed on a third-party server.",
+      "zh": "若使用雲端 API，每個提示詞都會在第三方伺服器上處理。"
+    },
+    {
+      "start": 390,
+      "end": 400,
+      "en": "For the course dealing with enterprise business data, keeping everything local is the right default.",
+      "zh": "本課程處理企業商務資料，所以預設把所有內容留在本機較合適。"
+    },
+    {
+      "start": 400,
+      "end": 403,
+      "en": "Fourth, reproducibility.",
+      "zh": "第四，可重現性。"
+    },
+    {
+      "start": 403,
+      "end": 407,
+      "en": "Ollama uses a fixed model file on your disk.",
+      "zh": "Ollama 使用磁碟上的固定模型檔。"
+    },
+    {
+      "start": 407,
+      "end": 411,
+      "en": "The same model, the same weights, the same result every time.",
+      "zh": "相同模型、相同權重，每次得到相同結果。"
+    },
+    {
+      "start": 411,
+      "end": 421,
+      "en": "Cloud API providers can change this model up to their fine-tuning and later alter their behavior over time.",
+      "zh": "雲端 API 服務商可能更新或微調模型，讓模型行為隨時間改變。"
+    },
+    {
+      "start": 421,
+      "end": 424,
+      "en": "Ollama gives you a stable baseline.",
+      "zh": "Ollama 則提供穩定的基準。"
+    },
+    {
+      "start": 424,
+      "end": 427,
+      "en": "Fifth, easy to switch.",
+      "zh": "第五，容易切換。"
+    },
+    {
+      "start": 427,
+      "end": 431,
+      "en": "We designed an LLM gateway module with a clean abstraction.",
+      "zh": "我們設計了具有清楚抽象介面的 LLM 閘道模組。"
+    },
+    {
+      "start": 431,
+      "end": 441.156,
+      "en": "Switching from Ollama to any OpenAI compatible API requires changing two environment variables,",
+      "zh": "從 Ollama 切換到任何 OpenAI 相容 API，只需要變更兩個環境變數，"
+    },
+    {
+      "start": 441.156,
+      "end": 443.898,
+      "en": "LLM Provider and LLM Base URL.",
+      "zh": "LLM Provider 與 LLM Base URL。"
+    },
+    {
+      "start": 444,
+      "end": 452,
+      "en": "The rest of the code does not change. This is an important architectural principle, provider-agnostic design.",
+      "zh": "其餘程式碼都不需要改。這是很重要的架構原則：不綁定服務提供者的設計。"
+    },
+    {
+      "start": 452,
+      "end": 456,
+      "en": "Sixth, it is good enough.",
+      "zh": "第六，能力足夠。"
+    },
+    {
+      "start": 456,
+      "end": 469,
+      "en": "llama3.2, running on Ollama, produces correct readable SQL queries for the schema in this course.",
+      "zh": "在 Ollama 執行的 llama3.2，能針對本課程的結構描述產生正確、可讀的 SQL 查詢。"
+    },
+    {
+      "start": 469,
+      "end": 478.925,
+      "en": "It handles MongoDB query generation, RAG answer formulation, and answer synthesis with the adequate quality for the learning purpose.",
+      "zh": "它產生 MongoDB 查詢、組織 RAG 回答與整合答案的品質，都足以用於學習。"
+    },
+    {
+      "start": 480,
+      "end": 483,
+      "en": "Now, when should we switch?",
+      "zh": "那什麼時候該切換？"
+    },
+    {
+      "start": 483,
+      "end": 490,
+      "en": "If you need a faster response for the live demo or presentation, switch to cloud API.",
+      "zh": "如果現場示範或簡報需要更快回應，就切換雲端 API。"
+    },
+    {
+      "start": 490,
+      "end": 501,
+      "en": "If your machine has less than 16GB of RAM and the model runs too slowly, switch to cloud API.",
+      "zh": "如果電腦記憶體不到 16 GB，模型執行得太慢，也可以切換雲端 API。"
+    },
+    {
+      "start": 501,
+      "end": 512,
+      "en": "If you are building a production prototype where response latency matters, use cloud API or VLLM on the GPU server.",
+      "zh": "若製作重視回應延遲的正式環境原型，就用雲端 API，或在 GPU 伺服器上使用 vLLM。"
+    },
+    {
+      "start": 512,
+      "end": 523,
+      "en": "For enterprise scenarios with compliance requirements, GDPR, HIPAA, and SOC2, use Azure OpenAI.",
+      "zh": "企業情境若有 GDPR、HIPAA、SOC 2 等法遵需求，可以使用 Azure OpenAI。"
+    },
+    {
+      "start": 523,
+      "end": 528,
+      "en": "It gives you the same model quality with a data sovereignty guarantee.",
+      "zh": "它提供相同模型品質，以及資料主權保障。"
+    },
+    {
+      "start": 529,
+      "end": 537,
+      "en": "The bottom line for this course, use Ollama. For production, Choose the right runtime for your constraints.",
+      "zh": "本課程使用 Ollama；正式環境則依實際限制選擇合適的執行環境。"
+    }
+  ]
+}

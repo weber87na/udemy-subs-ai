@@ -1,0 +1,265 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947991",
+  "title": "Why AI Data Assistants Need a Router",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4e057e04eb6f09b1375477e6c3a54885417180283e90a6bcaeb3e57616f034c5",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.239,
+      "en": "In this section, we build the Question Router, the brain of the AI data assistant.",
+      "zh": "這一章要建立問題路由元件，也就是 AI 資料助理的大腦。"
+    },
+    {
+      "start": 8.239,
+      "end": 14.84,
+      "en": "Up to this point, we have built individual tools for each data source, SQL Server for CRM",
+      "zh": "到目前為止，我們已替各個資料來源建立獨立工具，包括 CRM 的 SQL Server、"
+    },
+    {
+      "start": 14.84,
+      "end": 25.639,
+      "en": "and PostgreSQL for commerce, MongoDB for support, pgvector for policy, Pandas for file, and HTTP for mock API.",
+      "zh": "商務交易的 PostgreSQL、客服的 MongoDB、政策的 pgvector、檔案的 pandas，以及模擬 API 的 HTTP。"
+    },
+    {
+      "start": 25.639,
+      "end": 34.52,
+      "en": "This tool works in isolation, but how does this system know which tool to use when users type a question?",
+      "zh": "工具各自都能運作，但使用者輸入問題時，系統怎麼知道該用哪一個？"
+    },
+    {
+      "start": 34.52,
+      "end": 37.36,
+      "en": "The answer is a question router.",
+      "zh": "答案就是問題路由元件。"
+    },
+    {
+      "start": 37.36,
+      "end": 46.24,
+      "en": "This reads the user's question, classifies it, and selects the right tool or combination of tools.",
+      "zh": "它讀取使用者的問題、進行分類，再選擇合適工具或工具組合。"
+    },
+    {
+      "start": 46.24,
+      "end": 51.919,
+      "en": "Without a router, you would have to guess which tool to call.",
+      "zh": "沒有路由元件，就只能猜測應該呼叫哪個工具。"
+    },
+    {
+      "start": 51.919,
+      "end": 56.88,
+      "en": "If you always call the SQL tool, the policy question will fail.",
+      "zh": "若一律呼叫 SQL 工具，政策問題就會失敗。"
+    },
+    {
+      "start": 56.88,
+      "end": 64.08,
+      "en": "If you always call the RAG tool, the revenue question will return nothing useful.",
+      "zh": "若一律呼叫 RAG 工具，營收問題就得不到有用結果。"
+    },
+    {
+      "start": 64.08,
+      "end": 70.8,
+      "en": "The router solves this using the language model itself as a classifier, and the LLM reads",
+      "zh": "路由元件使用語言模型本身作為分類器來解決問題；LLM 讀取"
+    },
+    {
+      "start": 70.8,
+      "end": 77.599,
+      "en": "the question, reads the description, and decides which tool fits.",
+      "zh": "問題與工具描述，再決定哪個工具合適。"
+    },
+    {
+      "start": 77.599,
+      "end": 84.639,
+      "en": "Let me show you four specific scenarios where missing a router causes problems.",
+      "zh": "我列出四種缺少路由元件時會發生的問題。"
+    },
+    {
+      "start": 84.639,
+      "end": 90.639,
+      "en": "Scenario 1, policy question is sent to SQL tool.",
+      "zh": "情境一，政策問題被送進 SQL 工具。"
+    },
+    {
+      "start": 90.639,
+      "end": 95.03999999999999,
+      "en": "The user asks, can I refund after 14 days?",
+      "zh": "使用者問：「超過 14 天還能退款嗎？」"
+    },
+    {
+      "start": 95.03999999999999,
+      "end": 97.239,
+      "en": "This is a policy question.",
+      "zh": "這是政策問題。"
+    },
+    {
+      "start": 97.239,
+      "end": 106.199,
+      "en": "Without a router, if the SQL tool runs, it tries to SELECT from the refund table.",
+      "zh": "沒有路由元件時，SQL 工具可能試著從 refund 資料表執行 SELECT。"
+    },
+    {
+      "start": 106.199,
+      "end": 111.44,
+      "en": "The table doesn't exist, and the user gets an error or an empty answer.",
+      "zh": "但這張表不存在，使用者就得到錯誤或空白答案。"
+    },
+    {
+      "start": 111.44,
+      "end": 115.279,
+      "en": "Scenario 2, a revenue question is sent to RAG tool.",
+      "zh": "情境二，營收問題被送進 RAG 工具。"
+    },
+    {
+      "start": 115.279,
+      "end": 118.559,
+      "en": "The user asks, show total revenue by month.",
+      "zh": "使用者問：「顯示每月總營收。」"
+    },
+    {
+      "start": 118.559,
+      "end": 121.16,
+      "en": "This is an analytics question.",
+      "zh": "這是分析問題。"
+    },
+    {
+      "start": 121.16,
+      "end": 129.919,
+      "en": "RAG tool embeds the query, searches pgvector for similar chunks, and finds sections of",
+      "zh": "RAG 工具將問題轉成嵌入，在 pgvector 搜尋相似區塊，卻找到"
+    },
+    {
+      "start": 129.919,
+      "end": 134.919,
+      "en": "the privacy policy that mention financial data.",
+      "zh": "隱私政策中提及財務資料的段落。"
+    },
+    {
+      "start": 134.919,
+      "end": 141.07999999999998,
+      "en": "The user gets an irrelevant policy text instead of a revenue number.",
+      "zh": "使用者得到無關政策文字，而不是營收數字。"
+    },
+    {
+      "start": 141.07999999999998,
+      "end": 148.039,
+      "en": "The Scenario 3, support question is sent to Commerce SQL tool.",
+      "zh": "情境三，客服問題被送進商務交易 SQL 工具。"
+    },
+    {
+      "start": 148.039,
+      "end": 154.44,
+      "en": "The user asks about refund complaints, that is in MongoDB, not PostgreSQL.",
+      "zh": "使用者詢問退款申訴，這些資料在 MongoDB，不在 PostgreSQL。"
+    },
+    {
+      "start": 154.44,
+      "end": 159.88,
+      "en": "The SQL tool tries to find a complaints table, fails and returns the error.",
+      "zh": "SQL 工具試圖找 complaints 資料表，最後失敗並回傳錯誤。"
+    },
+    {
+      "start": 159.88,
+      "end": 167.839,
+      "en": "The Scenario 4, a multi-source question is routed to only the one tool.",
+      "zh": "情境四，跨來源問題只被送到一個工具。"
+    },
+    {
+      "start": 167.839,
+      "end": 174.839,
+      "en": "\"Which delayed shipments affected VIP customers?\" needs both PostgreSQL and SQL Server.",
+      "zh": "「哪些延誤出貨影響了 VIP 客戶？」需要 PostgreSQL 和 SQL Server。"
+    },
+    {
+      "start": 174.839,
+      "end": 181.479,
+      "en": "If only one tool runs, the answer is incomplete.",
+      "zh": "只執行一個工具，答案就不完整。"
+    },
+    {
+      "start": 181.479,
+      "end": 188.839,
+      "en": "Without a router, a system cannot know to invoke two tools simultaneously, and all four",
+      "zh": "沒有路由元件，系統不會知道要同時呼叫兩個工具。這四種"
+    },
+    {
+      "start": 188.839,
+      "end": 196.8,
+      "en": "problems are solved by a router that correctly classifies the questions.",
+      "zh": "問題，都能透過正確分類問題的路由元件解決。"
+    },
+    {
+      "start": 196.8,
+      "end": 198.75900000000001,
+      "en": "This is what the router does.",
+      "zh": "這就是路由元件的作用。"
+    },
+    {
+      "start": 198.75900000000001,
+      "end": 200.88,
+      "en": "Every question mapped to the right tool.",
+      "zh": "將每個問題對應到正確工具。"
+    },
+    {
+      "start": 200.88,
+      "end": 206.72,
+      "en": "The CRM question about the customer and loyalty is SQL Server's CRM tool.",
+      "zh": "客戶與忠誠度等 CRM 問題，使用 SQL Server CRM 工具。"
+    },
+    {
+      "start": 206.72,
+      "end": 209.839,
+      "en": "And revenue and order is PostgreSQL.",
+      "zh": "營收與訂單使用 PostgreSQL。"
+    },
+    {
+      "start": 209.839,
+      "end": 212.8,
+      "en": "Support ticket and review is MongoDB's support tool.",
+      "zh": "客服工單與評論使用 MongoDB 客服工具。"
+    },
+    {
+      "start": 212.8,
+      "end": 217.039,
+      "en": "Policy and procedure questions are RAG knowledge tool.",
+      "zh": "政策與程序問題使用 RAG 知識工具。"
+    },
+    {
+      "start": 217.24,
+      "end": 225.24,
+      "en": "KPI file question is business file tool question with specific tracking or payment ID is external API tool.",
+      "zh": "KPI 檔案問題使用商務檔案工具；有特定追蹤編號或付款 ID 的問題，使用外部 API 工具。"
+    },
+    {
+      "start": 225.24,
+      "end": 230.6,
+      "en": "Multi-source question is multiple tools run concurrently.",
+      "zh": "跨來源問題則並行執行多個工具。"
+    },
+    {
+      "start": 230.6,
+      "end": 239.52,
+      "en": "The router makes decisions automatically for every question, and users type in plain English, and the router picks the right tool.",
+      "zh": "路由元件會替每個問題自動決策；使用者只需用一般英文提問，它就選擇適當工具。"
+    },
+    {
+      "start": 239.52,
+      "end": 248.679,
+      "en": "No hard-coded rules, the LLM understands the intent of a question and maps in a tool-matching data scope.",
+      "zh": "不使用寫死的規則，而是讓 LLM 理解問題意圖，對應到資料範圍相符的工具。"
+    },
+    {
+      "start": 248.679,
+      "end": 254.679,
+      "en": "In the next lecture, I explain how tool calling and the router work on a technical level.",
+      "zh": "下一堂課會從技術層面說明工具呼叫與路由元件如何運作。"
+    }
+  ]
+}

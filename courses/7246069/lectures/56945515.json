@@ -1,0 +1,169 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945515",
+  "title": "SQL Server CRM Database Walkthrough",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b1b16a310e5f8864d31b9f51012495982e6d29eef2c2f6879c082c823a266b02",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.159,
+      "en": "The first database we look at is SQL Server, this is an internal CRM system.",
+      "zh": "首先看 SQL Server，它是內部 CRM 系統，"
+    },
+    {
+      "start": 8.159,
+      "end": 16.959,
+      "en": "The company's record of who these customers are and what deals are in the pipeline and",
+      "zh": "記錄公司有哪些顧客、目前有哪些潛在交易，"
+    },
+    {
+      "start": 16.959,
+      "end": 20.2,
+      "en": "how valuable each customer is.",
+      "zh": "以及每位顧客的價值。"
+    },
+    {
+      "start": 20.2,
+      "end": 31.2,
+      "en": "I have already restored the prepared backup so you can see here this is our database on SQL Server with the BizDataCRM.",
+      "zh": "我已經還原準備好的備份，所以 SQL Server 裡可以看到 BizDataCRM。"
+    },
+    {
+      "start": 31.2,
+      "end": 42.52,
+      "en": "We have this schema and then also you can check the diagram on this here.",
+      "zh": "這裡有結構描述，也能查看關聯圖。"
+    },
+    {
+      "start": 42.52,
+      "end": 51.4,
+      "en": "So yeah you can see here we have a customer, CRM customer, CRM customer segment, then we",
+      "zh": "可以看到 customer、CRM customer segment，"
+    },
+    {
+      "start": 51.4,
+      "end": 58,
+      "en": "have opportunities, contact, loyalty, profile, account, and activity.",
+      "zh": "以及 opportunities、contact、loyalty profile、account 和 activity。"
+    },
+    {
+      "start": 58,
+      "end": 63.56,
+      "en": "So this is our table inside of CRM schema.",
+      "zh": "這些就是 crm 結構描述裡的資料表。"
+    },
+    {
+      "start": 63.56,
+      "end": 72.279,
+      "en": "Now we can explore the SQL Server here, you can see here we have checked the schema",
+      "zh": "接著實際探索 SQL Server，先檢查這個"
+    },
+    {
+      "start": 72.279,
+      "end": 75.959,
+      "en": "for this database.",
+      "zh": "資料庫的結構描述。"
+    },
+    {
+      "start": 75.959,
+      "end": 82.559,
+      "en": "So we have this table using a query on information schema.",
+      "zh": "可以查詢 INFORMATION_SCHEMA，取得資料表資訊。"
+    },
+    {
+      "start": 82.559,
+      "end": 89.03999999999999,
+      "en": "Then you can see the customer ordered by this level.",
+      "zh": "接著查看依等級排序的顧客。"
+    },
+    {
+      "start": 89.03999999999999,
+      "end": 96.36,
+      "en": "So we have this here, customer segment based on this level.",
+      "zh": "這裡是按等級區分的顧客分群，"
+    },
+    {
+      "start": 96.36,
+      "end": 104.699,
+      "en": "So we have this customer segment, this level is high, low, low and medium and this is medium.",
+      "zh": "例如 high、low、medium 等等。"
+    },
+    {
+      "start": 104.699,
+      "end": 107.44,
+      "en": "So we have this information.",
+      "zh": "可以看到這些資訊。"
+    },
+    {
+      "start": 107.44,
+      "end": 119.919,
+      "en": "Now we can see the customer with the segment name based on CRM customer and customer segments.",
+      "zh": "接著透過 CRM customer 與 customer segments，查看顧客及分群名稱。"
+    },
+    {
+      "start": 119.919,
+      "end": 129.24,
+      "en": "So we can check the top 10 for this user, for the customer.",
+      "zh": "例如取前 10 位顧客。"
+    },
+    {
+      "start": 129.24,
+      "end": 139.559,
+      "en": "Then we can see here some customer, so this name, customer type, and location.",
+      "zh": "這裡會顯示部分顧客的名稱、類型與所在地。"
+    },
+    {
+      "start": 139.559,
+      "end": 143.88,
+      "en": "Then you can see the loyalty profile.",
+      "zh": "接著看 loyalty profile。"
+    },
+    {
+      "start": 143.88,
+      "end": 150.75900000000001,
+      "en": "You can just select top for lifetime value by descending here.",
+      "zh": "可以按 lifetime value 遞減排序，取前幾筆。"
+    },
+    {
+      "start": 150.75900000000001,
+      "end": 165.88,
+      "en": "So we can see customer and lifetime here, we have the highest values for the lifetime",
+      "zh": "這裡就會看到顧客及其終身價值，也就是終身價值"
+    },
+    {
+      "start": 165.88,
+      "end": 167.96,
+      "en": "of the customer.",
+      "zh": "最高的顧客。"
+    },
+    {
+      "start": 167.96,
+      "end": 181.559,
+      "en": "Then you can see opportunities by proposal or negotiation, this is on this stage or based on here.",
+      "zh": "接著還能按 proposal 或 negotiation 等階段查看商機。"
+    },
+    {
+      "start": 181.559,
+      "end": 193.199,
+      "en": "So yeah, you can see we have customer CRM here based on the data, like the customer",
+      "zh": "所以透過這些資料，可以看到顧客 CRM 資訊，例如顧客"
+    },
+    {
+      "start": 193.199,
+      "end": 196.47899999999998,
+      "en": "and customer service.",
+      "zh": "與顧客服務相關內容。"
+    },
+    {
+      "start": 196.47899999999998,
+      "end": 206.199,
+      "en": "In this case, I will explore how this data on CRM database from the SQL Server.",
+      "zh": "這裡示範如何探索 SQL Server 的 CRM 資料庫。"
+    }
+  ]
+}

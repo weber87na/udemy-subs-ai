@@ -1,0 +1,175 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945505",
+  "title": "Testing the First API Endpoint on Backend App",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "982307f5cba8d1c207772ace09b18608964b8942cee3b548bd02760e9523b28d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.479,
+      "en": "The backend is already built, in this lecture we install dependencies, start the backend",
+      "zh": "後端已經寫好，這堂課會安裝相依套件、啟動後端，"
+    },
+    {
+      "start": 8.479,
+      "end": 17.84,
+      "en": "and test the health endpoint to confirm all four data sources are connected and responding.",
+      "zh": "並測試 health 端點，確認四種資料來源都能連線並回應。"
+    },
+    {
+      "start": 17.84,
+      "end": 24.879,
+      "en": "And we also have this backend application on this here.",
+      "zh": "後端應用程式在這裡。"
+    },
+    {
+      "start": 24.879,
+      "end": 33.119,
+      "en": "And this is running using virtual environment and we have these required libraries like",
+      "zh": "它會在虛擬環境中執行，需要這些程式庫，"
+    },
+    {
+      "start": 33.119,
+      "end": 48.2,
+      "en": "FastAPI, SQL Server, MongoDB, Data, FastAPI, and pgvector for RAG and we can start using",
+      "zh": "包含 FastAPI、SQL Server、MongoDB、資料處理，以及 RAG 使用的 pgvector。可以透過"
+    },
+    {
+      "start": 48.2,
+      "end": 57.2,
+      "en": "terminal using here or you can use on this terminal on Visual Studio Code.",
+      "zh": "終端機，或 Visual Studio Code 內建終端機啟動。"
+    },
+    {
+      "start": 57.2,
+      "end": 75.72,
+      "en": "Okay, I want to just create a new tab here and we can this, we have this CD apps and",
+      "zh": "我先開新分頁，切換到 apps，"
+    },
+    {
+      "start": 75.72,
+      "end": 84.919,
+      "en": "we can entry to the backend.",
+      "zh": "再進入 backend。"
+    },
+    {
+      "start": 84.919,
+      "end": 96.319,
+      "en": "Here we have this and to running environment you can use your Python like python -m venv,",
+      "zh": "接著用 python -m venv 建立環境，"
+    },
+    {
+      "start": 96.319,
+      "end": 105.68,
+      "en": "this name of our environment and this name is .venv here, this will be create our environment.",
+      "zh": "環境名稱是 .venv，這樣就會建立虛擬環境。"
+    },
+    {
+      "start": 106.63900000000001,
+      "end": 117.559,
+      "en": "Okay, then for Windows you can use the Scripts activate or for Linux or macOS we can use the bin activate.",
+      "zh": "Windows 使用 Scripts 裡的 activate；Linux 或 macOS 則使用 bin 裡的 activate。"
+    },
+    {
+      "start": 117.559,
+      "end": 131.119,
+      "en": "For Windows we can run here like Scripts activate here, but using Linux or macOS using bin activate.",
+      "zh": "這裡 Windows 執行 Scripts 的啟用檔，Linux 或 macOS 則用 bin 的啟用檔。"
+    },
+    {
+      "start": 131.119,
+      "end": 142.24,
+      "en": "Now we can install required library for this using pip install here requirement.txt that",
+      "zh": "接著用 pip install 安裝 requirements.txt 裡的必要程式庫，"
+    },
+    {
+      "start": 142.24,
+      "end": 148.919,
+      "en": "should be installed on your environment.",
+      "zh": "安裝到這個環境中。"
+    },
+    {
+      "start": 149.919,
+      "end": 161.279,
+      "en": "Okay, you can see here we have done to install all required library on this environment.",
+      "zh": "好，可以看到所有必要套件都已安裝完成。"
+    },
+    {
+      "start": 161.279,
+      "end": 174.119,
+      "en": "Now we can run our backend using Python, since this using the FastAPI, we can run like here",
+      "zh": "現在用 Python 啟動後端。因為採用 FastAPI，指令是"
+    },
+    {
+      "start": 174.119,
+      "end": 184.52,
+      "en": "python -m uvicorn app.main:app and this is the main app and run on this port, this will be port",
+      "zh": "python -m uvicorn app.main:app，指定主要應用程式與執行埠號，"
+    },
+    {
+      "start": 184.52,
+      "end": 192.24,
+      "en": "of our backend and this is the reload, reload is mean when you change some code on backend,",
+      "zh": "這就是後端使用的連接埠。reload 表示修改後端程式碼時，"
+    },
+    {
+      "start": 192.24,
+      "end": 198.6,
+      "en": "this will be reload our programs, you can run this.",
+      "zh": "會重新載入程式。執行看看。"
+    },
+    {
+      "start": 198.6,
+      "end": 207.52,
+      "en": "Then you can see here we have this connect, you can see here this will be connect to Postgre,",
+      "zh": "可以看到它開始連線，會連到 PostgreSQL、"
+    },
+    {
+      "start": 207.52,
+      "end": 218.639,
+      "en": "MongoDB and SQL Server too and backend also, this mean this will be connected.",
+      "zh": "MongoDB、SQL Server，以及後端服務，表示連線已建立。"
+    },
+    {
+      "start": 218.639,
+      "end": 234.52,
+      "en": "Then you can test using here for swagger localhost, so we have not found and then you",
+      "zh": "接著可以在 localhost 測試 Swagger。直接進根路徑顯示找不到，"
+    },
+    {
+      "start": 234.52,
+      "end": 243.199,
+      "en": "can set the docs health, here we have here our, you can see here this is our backend",
+      "zh": "改用 docs 或 health。這裡可以看到，後端"
+    },
+    {
+      "start": 243.199,
+      "end": 253.47899999999998,
+      "en": "is healthy, then you can set the swagger, so we have a swagger only this endpoint health",
+      "zh": "狀態健康。再打開 Swagger，裡面有 health，"
+    },
+    {
+      "start": 253.47899999999998,
+      "end": 261.359,
+      "en": "and then chat, API chat and API evaluates and this is for ingest document.",
+      "zh": "以及 chat、API chat、API evaluate，還有文件匯入端點。"
+    },
+    {
+      "start": 261.359,
+      "end": 270.119,
+      "en": "So yeah, this is our backend, this will be used in our course on this bootcamp to make",
+      "zh": "這就是課程會使用的後端。請先確認"
+    },
+    {
+      "start": 270.119,
+      "end": 278.2,
+      "en": "sure we already set up database and then this is our backend.",
+      "zh": "資料庫已經設定完成，後端也已就緒。"
+    }
+  ]
+}

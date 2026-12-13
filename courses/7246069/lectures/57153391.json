@@ -1,0 +1,103 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153391",
+  "title": "Final Demo: Ask Questions Across All Data Sources",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ca911ed25feea7ba7d3a53a973ff08dec39f113556b5a4157e5461c6f07ed63a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12.199,
+      "en": "This is the final demo, we will ask six questions, one for each data source and",
+      "zh": "這是最終示範，會提出六個問題，分別對應各種資料來源，"
+    },
+    {
+      "start": 12.199,
+      "end": 20,
+      "en": "one multi-source question, and watch how the router selects the right tool, and how the guardrail",
+      "zh": "以及一個跨來源問題，觀察路由元件如何選擇工具、防護機制"
+    },
+    {
+      "start": 20,
+      "end": 28.639,
+      "en": "blocks unsafe requests, and how the synthesizer combines the results from multiple sources",
+      "zh": "如何阻擋不安全請求，以及答案整合元件如何合併多來源結果。"
+    },
+    {
+      "start": 28.639,
+      "end": 42.959,
+      "en": "in this our programs and actually I also provide the test using test this and then we have",
+      "zh": "程式中也提供測試，這裡就是對應的"
+    },
+    {
+      "start": 42.959,
+      "end": 64.16,
+      "en": "a test set here okay so we can use this on terminal then you can run this with CD and",
+      "zh": "測試集。可以在終端機用 cd 進入目錄，"
+    },
+    {
+      "start": 64.16,
+      "end": 87.03999999999999,
+      "en": "then you can activate and then you can run the test using the Python this will be run to Python",
+      "zh": "啟用環境，再用 Python 執行測試。"
+    },
+    {
+      "start": 87.03999999999999,
+      "end": 110.239,
+      "en": "sorry it's wrong I forget to begin around on one here so this our package run on this port",
+      "zh": "不好意思，剛才出錯，忘了先啟動服務。套件在這個連接埠執行，"
+    },
+    {
+      "start": 117.03999999999999,
+      "end": 125.12,
+      "en": "with we modify the backend so we can see the test to check health check here then we can check",
+      "zh": "配合後端設定。測試會先做健康檢查，接著"
+    },
+    {
+      "start": 125.12,
+      "end": 137.679,
+      "en": "the question based on this session and you can run this okay then we check the health check",
+      "zh": "根據工作階段送出問題。來執行，先確認健康狀態，"
+    },
+    {
+      "start": 138.679,
+      "end": 151.07999999999998,
+      "en": "and then this run our chat so we can see when we request the so total revenue payment we can",
+      "zh": "再呼叫聊天端點。例如要求顯示每月總營收，就能"
+    },
+    {
+      "start": 151.07999999999998,
+      "end": 158.639,
+      "en": "see the response from the server and then some more MongoDB and guardrail so we can refuse",
+      "zh": "看到伺服器回應；另外還有 MongoDB 和防護情境，不安全的問題會被"
+    },
+    {
+      "start": 158.75900000000001,
+      "end": 167,
+      "en": "the response from this question it is our demo and then you can also test using the",
+      "zh": "拒絕。這就是示範，也可以透過"
+    },
+    {
+      "start": 167,
+      "end": 179.039,
+      "en": "our UI so for instance we can showing here total revenue payment",
+      "zh": "UI 測試，例如在這裡詢問每月總營收。"
+    },
+    {
+      "start": 179.039,
+      "end": 196.839,
+      "en": "okay you can see here we can run this our LLM and then you can test we have the result from",
+      "zh": "可以看到，會呼叫 LLM，並取得"
+    },
+    {
+      "start": 196.839,
+      "end": 206.119,
+      "en": "the LLM this so you can run on UI or we can test all using the Python",
+      "zh": "模型結果。因此可以在 UI 操作，也可以用 Python 執行全部測試。"
+    }
+  ]
+}

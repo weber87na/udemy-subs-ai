@@ -1,0 +1,91 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947979",
+  "title": "Querying Staged File Data with SQL",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5edf4d8b3b78f33d53ecfd1160b552930efd58dee682bc6a61d7ecf6b6320842",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.199,
+      "en": "When file data is loaded into staging table, we query it with the SQL, exactly like the",
+      "zh": "檔案資料載入暫存資料表後，就能用 SQL 查詢，與"
+    },
+    {
+      "start": 9.199,
+      "end": 11.14,
+      "en": "commerce schema.",
+      "zh": "commerce 結構描述完全相同。"
+    },
+    {
+      "start": 11.14,
+      "end": 21.719,
+      "en": "The commerce PostgreSQL tool can query staging table because the schema introspection including staging and commerce.",
+      "zh": "Commerce PostgreSQL 工具也能查暫存表，因為結構內省會同時包含 staging 與 commerce。"
+    },
+    {
+      "start": 21.719,
+      "end": 34.759,
+      "en": "You can check in our module this app's introspection, so we have this staging and commerce.",
+      "zh": "可以查看應用程式的內省模組，這裡有 staging 和 commerce，"
+    },
+    {
+      "start": 34.759,
+      "end": 41.4,
+      "en": "This includes these two, both these schemas.",
+      "zh": "兩個結構描述都包含在內。"
+    },
+    {
+      "start": 41.4,
+      "end": 45.08,
+      "en": "We can run the demo.",
+      "zh": "現在執行示範。"
+    },
+    {
+      "start": 45.08,
+      "end": 59.84,
+      "en": "I already prepared this, and we can query this.",
+      "zh": "我已經準備好，可以查詢這些資料。"
+    },
+    {
+      "start": 59.84,
+      "end": 79.03999999999999,
+      "en": "Select to staging.",
+      "zh": "對 staging 做 SELECT。"
+    },
+    {
+      "start": 79.03999999999999,
+      "end": 87.959,
+      "en": "We can start, check the branch below, monthly revenue target, and then we can run this.",
+      "zh": "先查低於每月營收目標的分店，然後執行。"
+    },
+    {
+      "start": 87.959,
+      "end": 95.44,
+      "en": "We have this output, and we can compare marketing spend and budget by channel.",
+      "zh": "這裡有輸出，也能依通路比較行銷支出與預算。"
+    },
+    {
+      "start": 95.44,
+      "end": 105.559,
+      "en": "We can run this on staging tables, and then we can see also shipment event by type.",
+      "zh": "查詢在暫存資料表上執行，還能查看依類型分類的出貨事件。"
+    },
+    {
+      "start": 105.559,
+      "end": 117.63900000000001,
+      "en": "So we can see here, we can query like commerce, and we also can perform join staging, and",
+      "zh": "所以像 commerce 一樣，這裡也能查詢，還能聯結 staging 資料。"
+    },
+    {
+      "start": 117.63900000000001,
+      "end": 127.239,
+      "en": "then you can see here, like shipment event by type, and we can query marketing spend versus budget by channel.",
+      "zh": "例如按類型查出貨事件，或依通路比較行銷支出與預算。"
+    }
+  ]
+}

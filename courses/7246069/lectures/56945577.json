@@ -1,0 +1,241 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945577",
+  "title": "Connecting Python to PostgreSQL",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4a099f2737bb29c7b1784be4f4d27b08ecf4da285ef4b2e9dd71e379170e0b58",
+  "cues": [
+    {
+      "start": 0,
+      "end": 15,
+      "en": "PostgreSQL uses asyncpg, a high-performance asynchronous driver, unlike pymssql for SQL Server.",
+      "zh": "PostgreSQL 使用高效能非同步驅動程式 asyncpg，與 SQL Server 使用的 pymssql 不同。"
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "en": "asyncpg supports a real connection pool.",
+      "zh": "asyncpg 支援真正的連線池。"
+    },
+    {
+      "start": 20,
+      "end": 26,
+      "en": "Multiple concurrent queries share the pool without blocking each other.",
+      "zh": "多個並行查詢可以共用連線池，不會互相阻塞。"
+    },
+    {
+      "start": 26,
+      "end": 36,
+      "en": "In this section, we try to connect to the PostgreSQL using Python.",
+      "zh": "這一節會嘗試透過 Python 連接 PostgreSQL。"
+    },
+    {
+      "start": 36,
+      "end": 40,
+      "en": "We are using the application on this.",
+      "zh": "使用的是這個應用程式。"
+    },
+    {
+      "start": 40,
+      "end": 46,
+      "en": "We have a db and we have a PostgreSQL connection.",
+      "zh": "在 db 中可以找到 PostgreSQL 連線模組。"
+    },
+    {
+      "start": 46,
+      "end": 49,
+      "en": "Then you can see here we have a function.",
+      "zh": "這裡有一個函式，"
+    },
+    {
+      "start": 49,
+      "end": 54,
+      "en": "It connects to the function.",
+      "zh": "用來建立連線，"
+    },
+    {
+      "start": 54,
+      "end": 58,
+      "en": "This is called asyncpg.",
+      "zh": "呼叫 asyncpg，"
+    },
+    {
+      "start": 58,
+      "end": 65,
+      "en": "It creates the host, port, database, user, password, and here any parameters.",
+      "zh": "提供 host、port、database、user、password 等參數。"
+    },
+    {
+      "start": 65,
+      "end": 73,
+      "en": "Then we return to this pool here.",
+      "zh": "接著回傳這個連線池。"
+    },
+    {
+      "start": 73,
+      "end": 77,
+      "en": "Then we have the pool option based on this class.",
+      "zh": "類別也提供連線池相關操作。"
+    },
+    {
+      "start": 77,
+      "end": 88,
+      "en": "Then we can see for the fetch function to get data from the PostgreSQL.",
+      "zh": "fetch 函式負責從 PostgreSQL 取得資料。"
+    },
+    {
+      "start": 88,
+      "end": 93,
+      "en": "We have this query as a connection.",
+      "zh": "先透過連線接收查詢，"
+    },
+    {
+      "start": 93,
+      "end": 103,
+      "en": "Then we call the fetch, pass the query, and return the dictionary on this function.",
+      "zh": "呼叫 fetch、傳入 query，再將字典形式的資料回傳。"
+    },
+    {
+      "start": 103,
+      "end": 112,
+      "en": "Then for the demo, we can use the test section six.",
+      "zh": "示範可使用第六章的測試。"
+    },
+    {
+      "start": 112,
+      "end": 115,
+      "en": "We have a PostgreSQL connection here.",
+      "zh": "這裡有 PostgreSQL 連線測試，"
+    },
+    {
+      "start": 115,
+      "end": 121,
+      "en": "Then we connect the environment on the backend, like get settings.",
+      "zh": "先從 backend 環境取得設定，例如 get_settings。"
+    },
+    {
+      "start": 121,
+      "end": 128,
+      "en": "We have a connection like database, host, port, db, and user.",
+      "zh": "連線參數包含資料庫、主機、連接埠、資料庫名稱與使用者。"
+    },
+    {
+      "start": 128,
+      "end": 133,
+      "en": "We have a PostgreSQL pool and then connect. Perform a ping.",
+      "zh": "建立 PostgreSQL 連線池並連線，再執行 ping。"
+    },
+    {
+      "start": 133,
+      "end": 140,
+      "en": "Then we select like a select version and check schema on PostgreSQL.",
+      "zh": "接著查詢版本，並檢查 PostgreSQL 的結構描述。"
+    },
+    {
+      "start": 140,
+      "end": 148,
+      "en": "Then we also check a pgvector on this pg extension.",
+      "zh": "也會從 pg_extension 檢查 pgvector。"
+    },
+    {
+      "start": 148,
+      "end": 158,
+      "en": "Then we can see here go to row number, row count based on these tables.",
+      "zh": "然後取得這些資料表的資料列數。"
+    },
+    {
+      "start": 158,
+      "end": 160,
+      "en": "This will be tested.",
+      "zh": "這些都是測試內容。"
+    },
+    {
+      "start": 160,
+      "end": 169,
+      "en": "Then for testing, make sure we have on backend folder, we have a list of folders,",
+      "zh": "測試時要確定位於 backend 資料夾，這裡有各個目錄，"
+    },
+    {
+      "start": 169,
+      "end": 177,
+      "en": "and then we have also the Python environment that we already created on previous section.",
+      "zh": "以及上一章已建立的 Python 環境。"
+    },
+    {
+      "start": 177,
+      "end": 184,
+      "en": "So make sure we activate this Python visualization.",
+      "zh": "所以先啟用這個 Python 虛擬環境。"
+    },
+    {
+      "start": 184,
+      "end": 194,
+      "en": "Then we activate this, and then we can see here this is our virtual environment.",
+      "zh": "啟用後，這裡就能看到虛擬環境標示。"
+    },
+    {
+      "start": 194,
+      "end": 204,
+      "en": "Then we can call the testing using Python test on the section six, and then we have a test postgres connection.",
+      "zh": "接著用 Python 執行第六章的 PostgreSQL 連線測試。"
+    },
+    {
+      "start": 204,
+      "end": 216,
+      "en": "Then we call this, and we can see here we connect on database, user, ping is okay, and then this is a version from PostgreSQL.",
+      "zh": "執行後，可以看到連線的資料庫、使用者、ping 成功，以及 PostgreSQL 版本。"
+    },
+    {
+      "start": 216,
+      "end": 223,
+      "en": "Then this is our schema on this database, and pgvector extension installs,",
+      "zh": "這裡列出資料庫的結構描述，也確認 pgvector 擴充套件已安裝，"
+    },
+    {
+      "start": 223,
+      "end": 231,
+      "en": "numbers, data on tables like this, orders, products, payment, and shipment.",
+      "zh": "以及 orders、products、payments、shipments 等資料表的筆數。"
+    },
+    {
+      "start": 231,
+      "end": 234,
+      "en": "Then the testing is successfully.",
+      "zh": "因此測試成功。"
+    },
+    {
+      "start": 234,
+      "end": 243,
+      "en": "Then you can see here, this will be see how this Python connect to the PostgreSQL.",
+      "zh": "以上示範 Python 如何連接 PostgreSQL。"
+    },
+    {
+      "start": 243,
+      "end": 247,
+      "en": "Just different on the driver.",
+      "zh": "主要差別就是驅動程式。"
+    },
+    {
+      "start": 247,
+      "end": 254,
+      "en": "On previous, we're using SQL Server with pymssql,",
+      "zh": "先前 SQL Server 使用 pymssql，"
+    },
+    {
+      "start": 254,
+      "end": 261,
+      "en": "but on PostgreSQL, we are using asyncpg.",
+      "zh": "PostgreSQL 則使用 asyncpg。"
+    },
+    {
+      "start": 261,
+      "end": 267,
+      "en": "This is the driver for PostgreSQL for the Python.",
+      "zh": "這就是 Python 連接 PostgreSQL 的驅動程式。"
+    }
+  ]
+}

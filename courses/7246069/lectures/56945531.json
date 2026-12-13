@@ -1,0 +1,181 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945531",
+  "title": "Connecting Python to SQL Server",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4017d62f88af63326205aec3e136cf20b3f5d25359898d00bdbc5e55bae37706",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.88,
+      "en": "We already have a SQL Server connection module written in the backend, so in this lecture",
+      "zh": "後端已經寫好 SQL Server 連線模組，所以這堂課"
+    },
+    {
+      "start": 9.88,
+      "end": 19.639,
+      "en": "I explain how it works and we run test to confirm it connect to the running docker container correctly.",
+      "zh": "會說明它如何運作，並執行測試，確認能正確連上正在執行的 Docker 容器。"
+    },
+    {
+      "start": 19.639,
+      "end": 29.6,
+      "en": "So make sure our docker still running, either you can run on this terminal or run on background.",
+      "zh": "先確定 Docker 仍在執行，可以在這個終端機或背景執行。"
+    },
+    {
+      "start": 29.6,
+      "end": 38.74,
+      "en": "So yeah, you can see here this is our application for backend and we focus on backend environment.",
+      "zh": "這裡是後端應用程式，我們先專注在後端環境。"
+    },
+    {
+      "start": 38.74,
+      "end": 47.36,
+      "en": "So we have this configuration and this is our virtual environment from python.",
+      "zh": "這裡有設定檔，以及 Python 虛擬環境。"
+    },
+    {
+      "start": 47.36,
+      "end": 59.02,
+      "en": "Before we run the program, I use another terminal, make sure we have set in backend folder.",
+      "zh": "執行程式前，我另開一個終端機，確定目前位於 backend 資料夾。"
+    },
+    {
+      "start": 59.02,
+      "end": 69.059,
+      "en": "So we have this virtual environment, we can activate for windows, you can run this and",
+      "zh": "這裡有虛擬環境，在 Windows 可以執行這個指令，"
+    },
+    {
+      "start": 69.059,
+      "end": 72.739,
+      "en": "then activate this, so we have activate here.",
+      "zh": "接著啟用，所以這裡已顯示啟用狀態。"
+    },
+    {
+      "start": 72.739,
+      "end": 80.26,
+      "en": "Okay, next we explore how the application connect to a SQL Server.",
+      "zh": "接下來看看應用程式如何連接 SQL Server。"
+    },
+    {
+      "start": 80.26,
+      "end": 88.3,
+      "en": "We have the module like apps and under db and we have a SQL Server connection.",
+      "zh": "在 apps 下方的 db 模組中，有 SQL Server 連線程式。"
+    },
+    {
+      "start": 88.3,
+      "end": 98.819,
+      "en": "This our class is SQL Server connection and we have this function, get conn, fetch,",
+      "zh": "這個類別是 SQL Server connection，提供 get_conn、fetch、"
+    },
+    {
+      "start": 98.819,
+      "end": 104.58,
+      "en": "fetch sync, and ping sync.",
+      "zh": "fetch_sync 和 ping_sync 函式。"
+    },
+    {
+      "start": 104.58,
+      "end": 111.9,
+      "en": "We have four function to implement the SQL Server connection.",
+      "zh": "透過這四個函式實作 SQL Server 連線。"
+    },
+    {
+      "start": 111.9,
+      "end": 121.86,
+      "en": "Okay, this our here, now we can test the demo we prepared here for test and then we",
+      "zh": "現在可以測試準備好的示範。這裡有測試，"
+    },
+    {
+      "start": 121.86,
+      "end": 130.779,
+      "en": "have this test for the SQL Server test, SQL Server connection.",
+      "zh": "以及 SQL Server 連線測試程式。"
+    },
+    {
+      "start": 130.779,
+      "end": 138.779,
+      "en": "Yeah, we have a test, then we check, read, get from setting.",
+      "zh": "先從設定讀取所需資訊。"
+    },
+    {
+      "start": 138.779,
+      "end": 147.57999999999998,
+      "en": "So we can see here, we have a setting, the config, read the config, load the environment,",
+      "zh": "這裡會讀取 config、載入環境，"
+    },
+    {
+      "start": 147.57999999999998,
+      "end": 155.82,
+      "en": "get setting, then we have a config here.",
+      "zh": "呼叫 get_settings，取得設定。"
+    },
+    {
+      "start": 155.82,
+      "end": 167.86,
+      "en": "Okay, we can set here, import the config to get setting and then we can load the SQL Server",
+      "zh": "先匯入設定模組取得設定，再載入 SQL Server"
+    },
+    {
+      "start": 167.94,
+      "end": 178.41899999999998,
+      "en": "connection and we call the ping, then we can check select using select version as version",
+      "zh": "連線、呼叫 ping，然後以查詢取得版本，"
+    },
+    {
+      "start": 178.41899999999998,
+      "end": 190.419,
+      "en": "and we also perform queries like select schema, then we also check the number of customer.",
+      "zh": "也會查詢結構描述，並確認客戶數量。"
+    },
+    {
+      "start": 190.419,
+      "end": 193.22,
+      "en": "Okay, how to run this?",
+      "zh": "要怎麼執行？"
+    },
+    {
+      "start": 193.22,
+      "end": 202.46,
+      "en": "We can see we have a backend, then we can run for the test section five.",
+      "zh": "在 backend 中，執行第五章的測試。"
+    },
+    {
+      "start": 202.46,
+      "end": 209.02,
+      "en": "So we have Python test section five and then we have a test SQL Server connection, make",
+      "zh": "使用 Python 執行 section 5 裡的 SQL Server 連線測試，"
+    },
+    {
+      "start": 209.02,
+      "end": 214.699,
+      "en": "sure we already running on Python environment from the backend.",
+      "zh": "確定使用的是 backend 的 Python 環境。"
+    },
+    {
+      "start": 214.699,
+      "end": 226.25900000000001,
+      "en": "You can see here, we already connect on this local, it's our container for the BizDataCRM",
+      "zh": "這裡可以看到已連上本機容器中的 BizDataCRM。"
+    },
+    {
+      "start": 226.25900000000001,
+      "end": 236.46,
+      "en": "and also we ping result and then we can see this version, the total table and number of customer.",
+      "zh": "還有 ping 結果、版本、資料表總數與客戶數量。"
+    },
+    {
+      "start": 236.46,
+      "end": 243.5,
+      "en": "This is how the connection to the SQL Server from our application.",
+      "zh": "這就是從應用程式連接 SQL Server 的方式。"
+    }
+  ]
+}

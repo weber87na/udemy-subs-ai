@@ -1,0 +1,331 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945441",
+  "title": "Running Local Embeddings with Ollama",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "85833bddf59fde0714574730ad69590c8c8d7fc6ff0e6ffcd17cb3c3ae766ad0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.3,
+      "en": "We have a chat model working, now we need the embedding model.",
+      "zh": "聊天模型已經能運作，接著需要嵌入模型。"
+    },
+    {
+      "start": 6.3,
+      "end": 13.02,
+      "en": "Embeddings are what power the RAG system, the pgvector knowledge base.",
+      "zh": "嵌入向量是 RAG 系統與 pgvector 知識庫的基礎。"
+    },
+    {
+      "start": 13.02,
+      "end": 19.62,
+      "en": "When user ask a policy question, we embed the question as vector, search pgvector for",
+      "zh": "當使用者詢問政策問題，我們先把問題轉成向量，在 pgvector 中搜尋"
+    },
+    {
+      "start": 19.62,
+      "end": 26.94,
+      "en": "similar document chunks, and use those chunks to generate a grounded answer.",
+      "zh": "相似的文件區塊，再利用這些區塊產生有來源依據的答案。"
+    },
+    {
+      "start": 26.94,
+      "end": 36.139,
+      "en": "So for demo in our bootcamp, we using this model, embedding, nomic-embed-text model.",
+      "zh": "這次實作示範使用的嵌入模型是 nomic-embed-text。"
+    },
+    {
+      "start": 36.139,
+      "end": 44.819,
+      "en": "So make sure we already pull this model, we already pull actually, and then you can check",
+      "zh": "請確認已經下載過這個模型，我們剛才其實已經下載，"
+    },
+    {
+      "start": 44.819,
+      "end": 50.9,
+      "en": "this our pull nomic-embed-text.",
+      "zh": "指令是 ollama pull nomic-embed-text。"
+    },
+    {
+      "start": 50.9,
+      "end": 52.299,
+      "en": "So we have this.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 52.299,
+      "end": 60.58,
+      "en": "Now we can test using postman, I already prepared this postman.",
+      "zh": "接著使用 Postman 測試，我已經準備好。"
+    },
+    {
+      "start": 60.58,
+      "end": 69.139,
+      "en": "So here we have, make sure you can request to API chat, put the header content type and",
+      "zh": "這裡先設定請求與 Content-Type 標頭，"
+    },
+    {
+      "start": 69.139,
+      "end": 76.819,
+      "en": "then body like this, the JSON, we have this model, nomic-embed-text, and then which input,",
+      "zh": "主體使用 JSON，model 是 nomic-embed-text，input 則是"
+    },
+    {
+      "start": 76.819,
+      "end": 88.98,
+      "en": "is the refund policy, this will be generated to embedding model, you can send here, sorry,",
+      "zh": "退款政策的問題。送出後會交給嵌入模型處理。抱歉，"
+    },
+    {
+      "start": 88.98,
+      "end": 97.779,
+      "en": "this is not API chat, because we not chat here, embed, embed, and then you can run this,",
+      "zh": "這裡不是 /api/chat，因為不是聊天，而是 /api/embed。"
+    },
+    {
+      "start": 98.779,
+      "end": 102.94,
+      "en": "to the model, nomic-embed-text.",
+      "zh": "使用的模型是 nomic-embed-text。"
+    },
+    {
+      "start": 102.94,
+      "end": 112.09899999999999,
+      "en": "So this will be called nomic model, we waiting this.",
+      "zh": "這樣會呼叫 nomic 模型，我們稍等一下。"
+    },
+    {
+      "start": 112.09899999999999,
+      "end": 120.5,
+      "en": "So this output from the server, we have embedding, and this array of floating number, actually",
+      "zh": "這是伺服器的輸出，有 embeddings，也就是浮點數陣列，"
+    },
+    {
+      "start": 120.819,
+      "end": 128.86,
+      "en": "this generate a vector from this question.",
+      "zh": "它是根據問題產生的向量。"
+    },
+    {
+      "start": 128.86,
+      "end": 134.02,
+      "en": "So you can see here, this vector from this input.",
+      "zh": "所以這裡就是輸入文字對應的向量。"
+    },
+    {
+      "start": 134.02,
+      "end": 142.619,
+      "en": "Now we can using the Python, I prepared the Python program, like test embedding.",
+      "zh": "也能透過 Python 測試，我準備了 test_embedding 程式。"
+    },
+    {
+      "start": 142.619,
+      "end": 152.86,
+      "en": "So we test command to the API embed, then the input is take from this function, okay?",
+      "zh": "向 /api/embed 發出請求，輸入來自這個函式。"
+    },
+    {
+      "start": 152.86,
+      "end": 161.74,
+      "en": "Then we can test this, like get embedding from this instance, can customer request refund",
+      "zh": "例如呼叫取得嵌入向量的函式，輸入「顧客在 14 天後還能申請退款嗎？」"
+    },
+    {
+      "start": 161.74,
+      "end": 169.899,
+      "en": "after 14 days, and then we have a vector, and then we can check the length vector, and",
+      "zh": "取得向量後，檢查它的長度，"
+    },
+    {
+      "start": 169.899,
+      "end": 177.339,
+      "en": "show the five value from the vector, and then the data type from this data.",
+      "zh": "並顯示前五個值與資料型別。"
+    },
+    {
+      "start": 177.339,
+      "end": 186.3,
+      "en": "Okay, we can run this using embedding, here, and then you can run this, and this will be",
+      "zh": "好，來執行這個嵌入測試，它會"
+    },
+    {
+      "start": 186.3,
+      "end": 193.66,
+      "en": "called to embedding, you can see here, we have a vector, 768, and then",
+      "zh": "呼叫嵌入模型。這裡的向量長度是 768，"
+    },
+    {
+      "start": 193.66,
+      "end": 205.339,
+      "en": "this five, the first five value from the embedding, and then this data type from our vector, this floating data type.",
+      "zh": "這是前五個值，型別則是浮點數。"
+    },
+    {
+      "start": 205.339,
+      "end": 214.139,
+      "en": "Yeah, this simple for to convert from text to vector value.",
+      "zh": "這就是簡單的文字轉向量流程。"
+    },
+    {
+      "start": 214.139,
+      "end": 221.059,
+      "en": "Now I have a good demo for test to similarity, yeah.",
+      "zh": "接著有一個很好的相似度測試範例。"
+    },
+    {
+      "start": 221.059,
+      "end": 228.46,
+      "en": "We want to check the two questions, like this, can customer get refund, what is return",
+      "zh": "我們想比較幾個問題，例如「顧客能申請退款嗎？」、「退貨"
+    },
+    {
+      "start": 228.46,
+      "end": 234.899,
+      "en": "policy for the processes, so total revenue by month, this is embedding, and then one,",
+      "zh": "政策是什麼？」，以及「每月總營收」。先取得它們的嵌入，"
+    },
+    {
+      "start": 234.899,
+      "end": 244.94,
+      "en": "we want to check the similarity, you know, we have many method to address similarity problem.",
+      "zh": "再比較相似度。你也知道，計算相似度有很多方式。"
+    },
+    {
+      "start": 244.94,
+      "end": 253.74,
+      "en": "In this demo, I use the cosine similarity, we have this, I have a list of vector, and",
+      "zh": "這個示範使用餘弦相似度，這裡有向量串列，"
+    },
+    {
+      "start": 253.74,
+      "end": 259.579,
+      "en": "then we have this formula to calculate the cosine similarity.",
+      "zh": "並使用這個公式計算。"
+    },
+    {
+      "start": 259.579,
+      "end": 268.779,
+      "en": "So from this, first, we embed the input of a one, two, and three, and then we calculate",
+      "zh": "首先把第一、第二、第三段輸入轉成嵌入，再計算"
+    },
+    {
+      "start": 268.779,
+      "end": 276.619,
+      "en": "the similarity from the vector one and vector two, and then vector one and vector three.",
+      "zh": "向量一與向量二，以及向量一與向量三的相似度。"
+    },
+    {
+      "start": 276.619,
+      "end": 287.54,
+      "en": "So we have this value, then we can calculate the similarity value from this problem.",
+      "zh": "取得這些值後，就能比較問題的相似程度。"
+    },
+    {
+      "start": 287.54,
+      "end": 299.38,
+      "en": "Then, okay, we can test this, and then we can run test similarity, okay, then run again,",
+      "zh": "接著執行 test_similarity，再跑一次，"
+    },
+    {
+      "start": 299.38,
+      "end": 305.859,
+      "en": "so this will be called embedding this, and check the cosine similarity.",
+      "zh": "就會呼叫嵌入模型，計算餘弦相似度。"
+    },
+    {
+      "start": 305.859,
+      "end": 319.299,
+      "en": "You can see here, this value, the question one and question two have similar with the",
+      "zh": "這裡可以看到，問題一與問題二的相似度，原字幕說是"
+    },
+    {
+      "start": 319.299,
+      "end": 329.459,
+      "en": "value 1.6, but for question one and question three is 1.4, this mean the question one and",
+      "zh": "1.6；問題一與問題三則是 1.4。這表示問題一和"
+    },
+    {
+      "start": 329.459,
+      "end": 343.459,
+      "en": "question two is more or less similar, you can see here, the value 1.6, this is very good,",
+      "zh": "問題二比較相似。這裡原字幕的值是 1.6，講師認為結果很好，"
+    },
+    {
+      "start": 343.459,
+      "end": 349.779,
+      "en": "and then we can use this for our AI application.",
+      "zh": "之後就能把這個方法用於 AI 應用程式。"
+    },
+    {
+      "start": 349.779,
+      "end": 355.94,
+      "en": "Now, we can also can perform the embedding for batch demo.",
+      "zh": "此外，也可以批次產生嵌入。"
+    },
+    {
+      "start": 355.94,
+      "end": 363.22,
+      "en": "So for instance, I have three instances to be converted to the embedding values.",
+      "zh": "例如有三段文字要轉成嵌入向量。"
+    },
+    {
+      "start": 363.22,
+      "end": 373.7,
+      "en": "So we have this text one, two, and three, and then we can just send one here, batch data,",
+      "zh": "這裡有文字一、二、三，可以一次送出批次資料。"
+    },
+    {
+      "start": 374.42,
+      "end": 380.899,
+      "en": "and here we have a text, input text, but remember this array value.",
+      "zh": "input 仍是文字，但這次是陣列。"
+    },
+    {
+      "start": 381.619,
+      "end": 390.899,
+      "en": "Then, we have a response batch size, and then check the length for each embedding, just here,",
+      "zh": "收到回應後，檢查批次大小，以及每個嵌入的長度。"
+    },
+    {
+      "start": 391.459,
+      "end": 395.7,
+      "en": "the vector one, array one, I think, yeah.",
+      "zh": "例如這裡的第一個向量。"
+    },
+    {
+      "start": 395.7,
+      "end": 406.42,
+      "en": "Okay, we can run this, then yeah, we can check batch embedding, and run this, so we have this",
+      "zh": "好，執行批次嵌入測試，這裡就收到"
+    },
+    {
+      "start": 406.98,
+      "end": 416.019,
+      "en": "response server, so we can see here, response give a batch size three, this mean the three",
+      "zh": "伺服器回應，batch size 是 3，表示有三個"
+    },
+    {
+      "start": 416.019,
+      "end": 424.82,
+      "en": "vector, then we have the length for each vector is 768 dimensions.",
+      "zh": "向量，每個向量的長度都是 768 維。"
+    },
+    {
+      "start": 425.54,
+      "end": 434.339,
+      "en": "So you can see here, this batch is working, and yeah, this end of the demo for how to work the",
+      "zh": "所以批次處理也能運作。這次如何使用"
+    },
+    {
+      "start": 434.339,
+      "end": 448.179,
+      "en": "embedding using Ollama model and nomic-embed-text.",
+      "zh": "Ollama 與 nomic-embed-text 產生嵌入的示範就到這裡。"
+    }
+  ]
+}

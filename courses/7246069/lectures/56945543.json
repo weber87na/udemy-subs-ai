@@ -1,0 +1,145 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945543",
+  "title": "Executing SQL Server Queries Safely",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b6fd9197e306d043da9bf12856b34c975284370b16a9a48b5ea71cf19094c1ca",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.56,
+      "en": "After validation, we execute the query, the connection is synchronous, but we run in a",
+      "zh": "驗證後才執行查詢。連線本身是同步的，但我們會放在"
+    },
+    {
+      "start": 9.56,
+      "end": 16.399,
+      "en": "thread executor, so it does not block a FastAPI asynchronous event loop.",
+      "zh": "執行緒執行器中執行，避免阻塞 FastAPI 的非同步事件迴圈。"
+    },
+    {
+      "start": 16.399,
+      "end": 28.239,
+      "en": "Let me show you execute the flow, and you can see our program tool here, then we can",
+      "zh": "我示範執行流程，可以在程式的 tools 中"
+    },
+    {
+      "start": 28.239,
+      "end": 44.439,
+      "en": "check on CRM SQL Server tool, so from this we can see our flow, when we get the prompts",
+      "zh": "找到 CRM SQL Server 工具。流程從取得提示詞開始，"
+    },
+    {
+      "start": 44.439,
+      "end": 56.439,
+      "en": "here, firstly we get the SQL Server schema, then we get the prompt template, then we generate",
+      "zh": "先取得 SQL Server 結構描述，再載入提示詞範本，交給"
+    },
+    {
+      "start": 56.439,
+      "end": 68.839,
+      "en": "the LLM, here is our validation, we run this validation sql, make sure we are using tsql",
+      "zh": "模型產生 SQL，接著進行 validate_sql 驗證。確定使用 T-SQL"
+    },
+    {
+      "start": 68.839,
+      "end": 77.08,
+      "en": "dialect mode, and then if it is not valid, we block this query, then we also enforce",
+      "zh": "方言模式，如果無效就阻擋查詢，並且強制套用"
+    },
+    {
+      "start": 77.08,
+      "end": 87.519,
+      "en": "row limit, based on this parameter, we set 200, and then after that we query, the last",
+      "zh": "資料列數量限制。這裡設成 200，之後才實際查詢，最後"
+    },
+    {
+      "start": 87.519,
+      "end": 104.75999999999999,
+      "en": "we make PII for privacy, and then this here, here you can check the mask PII, this is based",
+      "zh": "為了隱私而遮罩 PII。這裡可以看到 mask PII，依據"
+    },
+    {
+      "start": 104.75999999999999,
+      "end": 118.75999999999999,
+      "en": "on the PII guard, then you can find this on pii_guard here, here we use the pattern, regex",
+      "zh": "PII guard 的規則處理，可以在 pii_guard 模組找到實作。這裡使用正規表示式"
+    },
+    {
+      "start": 118.75999999999999,
+      "end": 134.16,
+      "en": "pattern to ensure like email, and etc, to make this start here, so we making the PII",
+      "zh": "比對電子郵件等內容，以星號遮罩。因此可以處理"
+    },
+    {
+      "start": 134.16,
+      "end": 146.199,
+      "en": "in rows, or PII in text, on this our demo, we make PII in rows, and then make sure this",
+      "zh": "資料列中的 PII，也可以處理文字中的 PII。這個示範遮罩資料列，"
+    },
+    {
+      "start": 146.199,
+      "end": 157.44,
+      "en": "we remove personal data from the queries, so you can only see star on the data rows,",
+      "zh": "確保查詢結果中的個人資料被隱藏，所以資料列裡只會顯示星號。"
+    },
+    {
+      "start": 157.44,
+      "end": 170.91899999999998,
+      "en": "okay, now we can test for this, using the CRM tool end-to-end, and we use this question",
+      "zh": "接著用 CRM 工具端對端測試，使用這個問題。"
+    },
+    {
+      "start": 170.91899999999998,
+      "end": 180.24,
+      "en": "here, then we can run, firstly we get the user, connection, LLM gateway, and we call",
+      "zh": "執行時，先取得使用者、連線、LLM 閘道，再呼叫"
+    },
+    {
+      "start": 180.24,
+      "end": 194.639,
+      "en": "the sql server tool, and this run all question, based on this question, then we can print",
+      "zh": "SQL Server 工具，依照這個問題執行，然後"
+    },
+    {
+      "start": 194.639,
+      "end": 202.8,
+      "en": "the result on this, okay, we can demo this, and then we can run this program on the section",
+      "zh": "印出結果。我們來示範，執行第五章的"
+    },
+    {
+      "start": 202.8,
+      "end": 211.72,
+      "en": "5, we run this, and then we, first we run the question, is which CRM customer are classified",
+      "zh": "程式，第一個問題是「哪些 CRM 客戶被歸類為"
+    },
+    {
+      "start": 211.72,
+      "end": 219.75900000000001,
+      "en": "as churn-risk, then yeah, you can see here, this is slow, because this is the first time",
+      "zh": "有流失風險？」第一次比較慢，因為需要首次"
+    },
+    {
+      "start": 219.75900000000001,
+      "end": 229.559,
+      "en": "to load the Ollama LLM, but the second question is fast, because it's already loaded on memory,",
+      "zh": "載入 Ollama 模型；第二個問題就比較快，因為模型已在記憶體中。"
+    },
+    {
+      "start": 229.559,
+      "end": 236.559,
+      "en": "and then you can see here, this safety is allowed, this is allowed, and then this is allowed, okay,",
+      "zh": "這裡可以看到安全檢查的結果，這些都被允許。"
+    },
+    {
+      "start": 236.559,
+      "end": 247.32,
+      "en": "then yeah, we can see the output here, then we can see the, our response from this demo.",
+      "zh": "接著就能看到輸出，以及這個示範的回應。"
+    }
+  ]
+}

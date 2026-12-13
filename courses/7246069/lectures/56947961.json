@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947961",
+  "title": "Loading CSV Files with pandas",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "279c8ef33765e73596deeb68836447542708823bb5a709fe07861d8aa3a2edfe",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7,
+      "en": "CSV file are most common format for business analytic data",
+      "zh": "CSV 是商務分析資料最常見的格式。"
+    },
+    {
+      "start": 7,
+      "end": 15,
+      "en": "let me show you CSV loader what it does and run it against our dataset",
+      "zh": "我示範 CSV 載入器的功能，並用我們的資料集執行。"
+    },
+    {
+      "start": 15,
+      "end": 27,
+      "en": "on our application we already have our application here we have a file then we have this module like CSV loader",
+      "zh": "應用程式裡已有檔案處理模組，例如這裡的 CSV 載入器。"
+    },
+    {
+      "start": 27,
+      "end": 39,
+      "en": "and this using the pandas module so make sure you already running on our requirement file here",
+      "zh": "它使用 pandas，所以請先安裝 requirements 檔案列出的套件。"
+    },
+    {
+      "start": 39,
+      "end": 51,
+      "en": "so make sure you already run on python virtual environment and then this load and then we read the file CSV as pandas",
+      "zh": "也要先啟用 Python 虛擬環境；載入時會用 pandas 讀取 CSV，"
+    },
+    {
+      "start": 51,
+      "end": 61,
+      "en": "then we have a data frame and return to this function and then for demo we have the file",
+      "zh": "取得 DataFrame，再由函式回傳。示範檔案"
+    },
+    {
+      "start": 61,
+      "end": 64,
+      "en": "I provide the file on data",
+      "zh": "放在我提供的 data 目錄。"
+    },
+    {
+      "start": 64,
+      "end": 75,
+      "en": "and data file we have here the file on branch_kpi",
+      "zh": "data 檔案裡有這個 branch_kpi，"
+    },
+    {
+      "start": 75,
+      "end": 87,
+      "en": "and then marketing budget this is our CSV file on demo and then for test we have run on the section 9",
+      "zh": "以及 marketing budget，都是示範用的 CSV。測試則在第九章，"
+    },
+    {
+      "start": 87,
+      "end": 98,
+      "en": "and we have this file loading and then we have this branch_kpi this load on using our module",
+      "zh": "這裡有檔案載入測試，透過我們的模組載入 branch_kpi，"
+    },
+    {
+      "start": 98,
+      "end": 109,
+      "en": "and load the data frame and then populate on this terminal and then second CSV file we load this the marketing budget CSV",
+      "zh": "取得 DataFrame 並顯示在終端機；第二個則載入行銷預算 CSV。"
+    },
+    {
+      "start": 109,
+      "end": 117,
+      "en": "and then this excel we using the module to read the excel file",
+      "zh": "Excel 檔案也有對應的讀取模組。"
+    },
+    {
+      "start": 117,
+      "end": 127,
+      "en": "so make sure we have load the excel file here to load data but we discuss on the next",
+      "zh": "確認有載入 Excel 資料，不過這部分留待下一堂課說明。"
+    },
+    {
+      "start": 127,
+      "end": 135,
+      "en": "ok back here and then we have the app api backend and then we can check this here",
+      "zh": "回到這裡的 API 後端，就能檢查這段程式。"
+    },
+    {
+      "start": 135,
+      "end": 146,
+      "en": "we already create the python virtual environment and then we activate this before we run so from this we have run this",
+      "zh": "我們已建立 Python 虛擬環境，執行前要先啟用，所以先執行這個指令。"
+    },
+    {
+      "start": 146,
+      "end": 157,
+      "en": "and this is our python virtual environment now we can run the demo and using this the python test file loading",
+      "zh": "現在已進入虛擬環境，就能執行示範，也就是這個檔案載入測試。"
+    },
+    {
+      "start": 157,
+      "end": 168,
+      "en": "and then this will be read the branch_kpi and then we see here the output and then this marketing budget CSV",
+      "zh": "它會讀取 branch_kpi，顯示輸出，接著是 marketing budget CSV，"
+    },
+    {
+      "start": 168,
+      "end": 178,
+      "en": "and then this excel file and then json we will next discuss but you can see here we already load the CSV file on our module",
+      "zh": "然後還有 Excel 與 JSON，之後會介紹。這裡已經成功用模組載入 CSV。"
+    }
+  ]
+}

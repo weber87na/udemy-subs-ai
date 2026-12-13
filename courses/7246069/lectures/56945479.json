@@ -1,0 +1,67 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945479",
+  "title": "Setting Up the Project Structure",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "df861ca4b4a2e01d4c4bf4ebe3328e92d471b810408427ae2578ff51ae56e74e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.5,
+      "en": "In this bootcamp, I already prepared the project, and then you can see here, this",
+      "zh": "這次實作我已經準備好專案，這裡可以看到"
+    },
+    {
+      "start": 7.5,
+      "end": 15.8,
+      "en": "our project structure. We have an infra folder, this is our infrastructure for",
+      "zh": "專案結構。infra 資料夾存放基礎設施，"
+    },
+    {
+      "start": 15.8,
+      "end": 24.739,
+      "en": "database, environment, and configuration of our system here, it will mainly be for the",
+      "zh": "包含資料庫、環境與系統設定，主要用於"
+    },
+    {
+      "start": 25.459,
+      "end": 34.56,
+      "en": "database. Then we have our application, we have a backend, this backend based on",
+      "zh": "資料庫。接著是應用程式，其中 backend"
+    },
+    {
+      "start": 34.56,
+      "end": 45.639,
+      "en": "FastAPI using Python. This our frontend using Streamlit, you can see here, then we",
+      "zh": "使用 Python 的 FastAPI，frontend 則使用 Streamlit。"
+    },
+    {
+      "start": 45.639,
+      "end": 55.599,
+      "en": "also make a mock API, and this our mock API, this will be used like an external",
+      "zh": "另外也建立 mock API，"
+    },
+    {
+      "start": 55.599,
+      "end": 63.68,
+      "en": "API for simulation. And the last, we have scripts, this a utility script to test",
+      "zh": "用來模擬外部 API。最後是 scripts，包含測試"
+    },
+    {
+      "start": 63.68,
+      "end": 70.76,
+      "en": "our environment and our program too, and yeah, this our structure that will be",
+      "zh": "環境與程式的工具腳本。這就是"
+    },
+    {
+      "start": 70.76,
+      "end": 78.12,
+      "en": "used in demo in this, in our course here.",
+      "zh": "本課程示範會使用的結構。"
+    }
+  ]
+}

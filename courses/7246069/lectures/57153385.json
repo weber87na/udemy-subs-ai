@@ -1,0 +1,121 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57153385",
+  "title": "Adding Conversation History",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e21cccb5bab931657b3710ce7af337fcf6bf1e2f778c90f1d2c3f7358e4f2c41",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.96,
+      "en": "Without conversation history, every question is answered in isolation.",
+      "zh": "沒有對話歷程，每個問題都會被獨立回答。"
+    },
+    {
+      "start": 7.96,
+      "end": 18.799,
+      "en": "The user asks 'Show revenue by month', fine, and then asks 'Now filter by Jakarta branch', but the LLM has no context.",
+      "zh": "使用者先問「顯示每月營收」，再問「現在只看雅加達分店」，但 LLM 沒有前文背景。"
+    },
+    {
+      "start": 18.799,
+      "end": 30.639,
+      "en": "Conversation history fixes this, and the last N messages are sent with each request so the LLM can understand follow-up questions.",
+      "zh": "對話歷程可以解決這件事；每次請求附上最近 N 則訊息，LLM 才能理解追問。"
+    },
+    {
+      "start": 30.639,
+      "end": 39.439,
+      "en": "So it's very important, so in our program, we provide the service, like here we have",
+      "zh": "因此很重要。程式中已提供對應服務，"
+    },
+    {
+      "start": 39.439,
+      "end": 51.599,
+      "en": "a service, the conversation history, so this information are stored based on session, and",
+      "zh": "這裡是 conversation history，資訊依工作階段儲存。"
+    },
+    {
+      "start": 51.599,
+      "end": 61.278999999999996,
+      "en": "we can test using test conversation, so we have this session, the name session, it should",
+      "zh": "可以使用對話測試，先建立 session 名稱，必須是"
+    },
+    {
+      "start": 61.278999999999996,
+      "end": 73.599,
+      "en": "be unique key, and user, and then we can store this, and we set the history, the total history,",
+      "zh": "唯一的鍵，再加入使用者等資訊，保存訊息並設定歷程數量，"
+    },
+    {
+      "start": 73.599,
+      "end": 76.559,
+      "en": "and then we can test isolation.",
+      "zh": "接著測試工作階段隔離。"
+    },
+    {
+      "start": 76.559,
+      "end": 86.4,
+      "en": "So the second session is, we set this, session second, and we make history trimming, and",
+      "zh": "第二個工作階段用另一個 session，然後測試歷程截斷，"
+    },
+    {
+      "start": 86.4,
+      "end": 99.68,
+      "en": "we can call this, and the last we can clear, and then we can conversation history again.",
+      "zh": "也能清除，再次查看對話歷程。"
+    },
+    {
+      "start": 99.75999999999999,
+      "end": 119.919,
+      "en": "Okay, for this, we can run on here, we can open the new folder, and then we activate",
+      "zh": "好，這裡可以執行，開啟新的目錄並再次"
+    },
+    {
+      "start": 120.48,
+      "end": 136.639,
+      "en": "again, so to activate this, we can call here, okay, now we can test on our test conversation,",
+      "zh": "啟用環境。呼叫這個指令，再執行對話測試。"
+    },
+    {
+      "start": 137.679,
+      "end": 146.72,
+      "en": "this is, and you can see the test one is we provide the messaging, message on the chat,",
+      "zh": "第一個測試向聊天歷程提供訊息，"
+    },
+    {
+      "start": 146.72,
+      "end": 153.91899999999998,
+      "en": "we have four messages, and then this second session, we open this, but you can see here,",
+      "zh": "這裡有四則。再打開第二個工作階段，卻能看到"
+    },
+    {
+      "start": 153.91899999999998,
+      "end": 162,
+      "en": "it is zero, because we isolate the session one and session two, and then this makes history",
+      "zh": "訊息數是 0，因為第一與第二個工作階段互相隔離。接著測試歷程"
+    },
+    {
+      "start": 162,
+      "end": 167.52,
+      "en": "trimming, and then you can see here, marks five, and then ten is ten messages, and then",
+      "zh": "截斷，這裡上限為五則，另外也測試十則訊息。"
+    },
+    {
+      "start": 167.52,
+      "end": 175.679,
+      "en": "you can see here, then you can clear, after you can clear, you can showing this information",
+      "zh": "然後可以清除，清除後再顯示相關資訊，"
+    },
+    {
+      "start": 175.679,
+      "end": 188.16,
+      "en": "for the last message on LLM context, so this is very useful for here address historical on our chat.",
+      "zh": "查看送進 LLM 上下文的最近訊息。這對處理聊天歷程很有幫助。"
+    }
+  ]
+}

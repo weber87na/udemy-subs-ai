@@ -1,0 +1,133 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56947919",
+  "title": "Enabling pgvector in PostgreSQL",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "144d96aa3f789b2ecf1c8e481b0b3158d3f861cb7dfa441749463b3e6951ed5e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.039,
+      "en": "pgvector already installed in our docker image like pgvector/pgvector:pg16 but the extension",
+      "zh": "Docker 映像檔 pgvector/pgvector:pg16 已經安裝 pgvector，但擴充套件"
+    },
+    {
+      "start": 11.039,
+      "end": 19.2,
+      "en": "must be enabled for database our restore package already did it so extension is active but",
+      "zh": "仍須在資料庫中啟用。還原套件已經處理，因此目前已啟用，"
+    },
+    {
+      "start": 19.2,
+      "end": 28.319,
+      "en": "we can verify this and if you open the our database is postgre database data you have",
+      "zh": "不過仍可以確認。開啟 PostgreSQL 資料庫，"
+    },
+    {
+      "start": 28.319,
+      "end": 42.599,
+      "en": "a rag schema here and then you can check the query here then you can check the schema for rag",
+      "zh": "這裡有 rag 結構描述，可以執行查詢檢查。"
+    },
+    {
+      "start": 42.599,
+      "end": 54.279,
+      "en": "here and then you can select the query then like a select extension then you will have",
+      "zh": "例如查詢已安裝的擴充套件，"
+    },
+    {
+      "start": 54.279,
+      "end": 71.239,
+      "en": "output like a vector is 0.8.0 this a version of vector extensions then we also have a register",
+      "zh": "會看到 vector 版本 0.8.0，以及相關登錄"
+    },
+    {
+      "start": 73.599,
+      "end": 76.639,
+      "en": "here we have a register",
+      "zh": "資訊。"
+    },
+    {
+      "start": 81.959,
+      "end": 95.59899999999999,
+      "en": "and we have a program python and then we have this rag vector then actually on database you",
+      "zh": "另外也準備了 Python 程式。資料庫中"
+    },
+    {
+      "start": 95.59899999999999,
+      "end": 105.199,
+      "en": "can see this is our table we have document chunks document ingestion job and this is our table then",
+      "zh": "可以看到 document_chunks、document_ingestion_jobs 等資料表。"
+    },
+    {
+      "start": 105.199,
+      "end": 118.239,
+      "en": "we also test here then to verify this you can run on backend I think and then you can open the",
+      "zh": "也可以在 backend 執行測試，"
+    },
+    {
+      "start": 118.239,
+      "end": 137.399,
+      "en": "better we can run this okay before you run make sure we already activate the python virtual",
+      "zh": "不過先確認 Python 虛擬"
+    },
+    {
+      "start": 137.399,
+      "end": 144.52,
+      "en": "environment like the here we already activate on the previous section so we active on this",
+      "zh": "環境已啟用，前面已經建立過，現在啟用。"
+    },
+    {
+      "start": 144.6,
+      "end": 155.399,
+      "en": "here then we can run test the test pg vector setup we have this test and then we have on section 8",
+      "zh": "接著執行第八章的 pgvector setup 測試。"
+    },
+    {
+      "start": 156.199,
+      "end": 165.639,
+      "en": "and we have a program like a test pg vector setup this is our getting information from the",
+      "zh": "這個測試先從 backend"
+    },
+    {
+      "start": 165.639,
+      "end": 177,
+      "en": "environment on backend connect to Postgre and then select this a vector and we perform pg schema",
+      "zh": "環境取得資訊、連接 PostgreSQL，查詢 vector 與"
+    },
+    {
+      "start": 177,
+      "end": 187.639,
+      "en": "on Postgre and then we can select the index pg index like this okay now we can run again on",
+      "zh": "結構描述，再查詢 pg_indexes 等索引資訊。現在可以"
+    },
+    {
+      "start": 187.96,
+      "end": 199.72,
+      "en": "this using python test section 8 then you can call test pg vector setup now you can see here",
+      "zh": "使用 Python 執行第八章的 pgvector setup 測試。"
+    },
+    {
+      "start": 199.72,
+      "end": 207.16,
+      "en": "this RAG table is ready and then we have three tables this still zero because it's still we",
+      "zh": "可以看到 RAG 資料表已準備好，共三張表，目前筆數仍是 0，因為"
+    },
+    {
+      "start": 207.16,
+      "end": 215.8,
+      "en": "don't use yet and this is already active IVFFlat index and then we can have this",
+      "zh": "尚未使用；IVFFlat 索引也已啟用。"
+    },
+    {
+      "start": 216.44,
+      "end": 227.32,
+      "en": "and the pg vectors is ready for verify this is important because this is our initialization for the next section",
+      "zh": "pgvector 已準備好。確認這些很重要，因為這是後續章節的初始化步驟。"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057913",
+  "title": "Generating MongoDB Filters from User Questions",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0023731c4a581c7ec7d665c0e14fd9316b0e75f5a0a0ce72c0a9990e92ccd2ec",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.52,
+      "en": "MongoDB filter is a dictionary that specifies which document to return, the LLM translates",
+      "zh": "MongoDB 篩選條件是字典，指定要回傳哪些文件。模型會將"
+    },
+    {
+      "start": 8.52,
+      "end": 14.279,
+      "en": "the natural language question into the filter dictionary.",
+      "zh": "自然語言問題轉成篩選字典。"
+    },
+    {
+      "start": 14.279,
+      "end": 23.959,
+      "en": "Let me show you how to generation works and test it, so you can see like an operation",
+      "zh": "來示範產生與測試的方式，像這裡的 operation。"
+    },
+    {
+      "start": 23.959,
+      "end": 37.72,
+      "en": "For demo, I provide the test MongoDB change here, so we have this question, so open refund",
+      "zh": "我準備了 MongoDB query generation 測試。問題包括「列出上個月尚未結案的"
+    },
+    {
+      "start": 37.72,
+      "end": 44.24,
+      "en": "complaint from last month, which product have most negative review, so from this we have",
+      "zh": "退款客訴」與「哪些商品的負面評論最多？」先建立"
+    },
+    {
+      "start": 44.24,
+      "end": 56.599,
+      "en": "a connection to MongoDB and read the file MongoDB query from template, then we can see the MongoDB",
+      "zh": "MongoDB 連線，讀取 MongoDB 查詢提示詞範本，取得"
+    },
+    {
+      "start": 56.599,
+      "end": 66.44,
+      "en": "schema that we have a schema text, then we can loop the question, then generate the LLM",
+      "zh": "結構描述文字，再逐一處理問題，請模型產生"
+    },
+    {
+      "start": 66.44,
+      "end": 78.03999999999999,
+      "en": "and return the output, then we set this parse for the, remove like the ObjectId not valid JSON",
+      "zh": "輸出，接著解析；其中會處理 ObjectId 造成的無效 JSON。"
+    },
+    {
+      "start": 78.03999999999999,
+      "end": 90.239,
+      "en": ", this for the issue not valid JSON, ok we can test this on terminal, we",
+      "zh": "這是為了解決 JSON 格式問題。接著在終端機測試，"
+    },
+    {
+      "start": 90.239,
+      "end": 99.68,
+      "en": "have python test section 7 test MongoDB query gen, so we have this show like a show open",
+      "zh": "用 Python 執行第七章的 MongoDB query generation 測試。這裡顯示"
+    },
+    {
+      "start": 99.68,
+      "end": 108.08,
+      "en": "refund complaint from the last month, and this row LLM output, so we have this information",
+      "zh": "「列出上個月尚未結案的退款客訴」，以及原始模型輸出。"
+    },
+    {
+      "start": 108.08,
+      "end": 115.36,
+      "en": "and then this parse query, and then second question, which product have the most negative",
+      "zh": "這裡是解析後查詢。第二個問題是「哪些商品的負面"
+    },
+    {
+      "start": 115.36,
+      "end": 124.4,
+      "en": "review, and this the query for the JSON, return the LLM output, and then this parse query, this",
+      "zh": "評論最多？」模型回傳這個 JSON 查詢，再解析成"
+    },
+    {
+      "start": 124.4,
+      "end": 139.639,
+      "en": "our data, ok this is a demo how we generate a MongoDB filter from user question,",
+      "zh": "這裡的資料。以上就是從使用者問題產生 MongoDB 篩選條件的示範。"
+    }
+  ]
+}

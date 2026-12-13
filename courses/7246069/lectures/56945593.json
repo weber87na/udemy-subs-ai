@@ -1,0 +1,103 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945593",
+  "title": "Querying Products, Orders, Branches, and Sales Data",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "2ad4d3e4d14064292e7ac449edc3a78ba5c6339267ad2e9bb193b7990d69d16d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.5,
+      "en": "Now let us run the real business queries against the commerce database.",
+      "zh": "現在對 commerce 資料庫執行真正的商務查詢。"
+    },
+    {
+      "start": 7.5,
+      "end": 13.46,
+      "en": "These are the same query the AI assistant generate from the user question.",
+      "zh": "這些也是 AI 助理會依使用者問題產生的查詢。"
+    },
+    {
+      "start": 13.46,
+      "end": 18.659,
+      "en": "I will run them manually first so you can understand the data.",
+      "zh": "我先手動執行，讓你理解資料，"
+    },
+    {
+      "start": 18.659,
+      "end": 23.54,
+      "en": "Then we will see the AI assistant generate automatically.",
+      "zh": "之後再看 AI 助理如何自動產生。"
+    },
+    {
+      "start": 23.54,
+      "end": 31.5,
+      "en": "And we provide this demo with test commerce queries.",
+      "zh": "這裡提供 commerce queries 測試作為示範。"
+    },
+    {
+      "start": 31.5,
+      "end": 42.74,
+      "en": "So here we have some query like revenue by month and these are queries and then top five",
+      "zh": "有「每月營收」等查詢，還有依銷售額排名的"
+    },
+    {
+      "start": 42.74,
+      "end": 50.099,
+      "en": "by sales here and then this is branch versus sales target.",
+      "zh": "前五項，以及分店表現與業績目標的比較。"
+    },
+    {
+      "start": 50.099,
+      "end": 58.9,
+      "en": "And we have another query like delay shipment with paid orders and low inventory product.",
+      "zh": "另外還有已付款但出貨延誤的訂單，以及低庫存商品。"
+    },
+    {
+      "start": 58.9,
+      "end": 70.26,
+      "en": "This is a query, this is a title and query and then we send query to Postgre and get the return.",
+      "zh": "這裡列出標題與查詢，將查詢送到 PostgreSQL，再取得結果。"
+    },
+    {
+      "start": 70.26,
+      "end": 78.819,
+      "en": "This is just to testing our query based on our database.",
+      "zh": "這是依據資料庫測試查詢是否正確。"
+    },
+    {
+      "start": 78.819,
+      "end": 88.459,
+      "en": "Okay now we can run this query like a python test section 6 commerce queries.",
+      "zh": "可以使用 Python 執行第六章的 commerce queries 測試。"
+    },
+    {
+      "start": 88.459,
+      "end": 98.459,
+      "en": "Then we can run this and you can see here the return from this first query is here.",
+      "zh": "執行後，這裡顯示第一個查詢的回傳結果。"
+    },
+    {
+      "start": 98.459,
+      "end": 107.37899999999999,
+      "en": "Then this is from the second query that query and we can see here which return as JSON formats.",
+      "zh": "這是第二個查詢，以及其他查詢，結果以 JSON 格式回傳。"
+    },
+    {
+      "start": 107.37899999999999,
+      "end": 117.059,
+      "en": "So this is very important to ensure our query is works and yeah you can check the query",
+      "zh": "確認查詢能運作非常重要，你可以在這裡檢查商品、"
+    },
+    {
+      "start": 117.059,
+      "end": 120.98,
+      "en": "for the products, orders, branches and sales data.",
+      "zh": "訂單、分店與銷售資料的查詢。"
+    }
+  ]
+}

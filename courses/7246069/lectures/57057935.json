@@ -1,0 +1,157 @@
+{
+  "courseId": "7246069",
+  "lectureId": "57057935",
+  "title": "Handling Ambiguous Support Questions",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "131dc6ccfa46c659b24584a7dc0c9a30aaa79e7de527e3036c79a6e20d51fac1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6,
+      "en": "Not every question produces a perfect MongoDB query.",
+      "zh": "不是每個問題都能產生完美的 MongoDB 查詢。"
+    },
+    {
+      "start": 6,
+      "end": 14,
+      "en": "Let me show how the system handles vague questions, write operations, and edge cases.",
+      "zh": "來看看系統如何處理模糊問題、寫入操作與邊界情況。"
+    },
+    {
+      "start": 14,
+      "end": 23,
+      "en": "So, yeah, you can see our tool on MongoDB, like support MongoDB,",
+      "zh": "可以在 Support MongoDB 工具中，"
+    },
+    {
+      "start": 23,
+      "end": 34,
+      "en": "and we have a look parse here, so we check this parse from the output LLM,",
+      "zh": "找到解析邏輯，檢查模型輸出。"
+    },
+    {
+      "start": 34,
+      "end": 44,
+      "en": "we check the output, if not validated, we just check this loaded, it's an error, just return the error.",
+      "zh": "如果無法通過解析與驗證，就回傳錯誤。"
+    },
+    {
+      "start": 44,
+      "end": 50,
+      "en": "And then the second here, we check if a common error from the LLM,",
+      "zh": "第二，檢查模型常見的錯誤，"
+    },
+    {
+      "start": 50,
+      "end": 59,
+      "en": "maybe missing or writing wrong dialect or syntax, we can also repair this,",
+      "zh": "例如缺漏內容、錯誤方言或語法，也可以嘗試修復，"
+    },
+    {
+      "start": 59,
+      "end": 65,
+      "en": "but make sure this repair is a success, if not, it's a written exception.",
+      "zh": "但必須確認修復成功，否則回報例外。"
+    },
+    {
+      "start": 66,
+      "end": 75,
+      "en": "The third, we extract the first JSON from object from surrounding text,",
+      "zh": "第三，從周圍文字中擷取第一個 JSON 物件。"
+    },
+    {
+      "start": 75,
+      "end": 86,
+      "en": "so we have this, it's a match, so this is written correct, if not, it's a written error, so it's very important.",
+      "zh": "這裡比對成功就回傳結果，否則回傳錯誤，所以非常重要。"
+    },
+    {
+      "start": 86,
+      "end": 98,
+      "en": "If the LLM returns mixed text of the JSON and regex extends JSON object, the parsing will completely fail now, and then return an error.",
+      "zh": "如果模型回傳 JSON 混雜文字，而正規表示式也無法正確取出 JSON，解析就會失敗並回傳錯誤。"
+    },
+    {
+      "start": 98,
+      "end": 106,
+      "en": "The error is written as tool result, and with status error or not,",
+      "zh": "錯誤以工具結果回傳，status 設為 error，"
+    },
+    {
+      "start": 106,
+      "end": 113,
+      "en": "then orchestrator handles this gracefully, and can synthesize the partial answer.",
+      "zh": "協調元件就能妥善處理，也可以整合出部分答案。"
+    },
+    {
+      "start": 114,
+      "end": 121,
+      "en": "Now we test for this, we have a test MongoDB, it's a case,",
+      "zh": "現在測試，這裡有 MongoDB 的測試案例，"
+    },
+    {
+      "start": 121,
+      "end": 133,
+      "en": "so we have this demo, like the summarized complaint, and some case here, you can see here when we can start the open connection, run the LLM gateway,",
+      "zh": "例如摘要客訴等情境。先建立連線、啟動 LLM 閘道，"
+    },
+    {
+      "start": 133,
+      "end": 139,
+      "en": "and open the MongoDB tool, and then we can look based on the case,",
+      "zh": "再建立 MongoDB 工具，逐一處理案例，"
+    },
+    {
+      "start": 139,
+      "end": 149,
+      "en": "and it's run the tool, and then the expected, and then if pass is showing in the terminal.",
+      "zh": "執行工具，檢查預期結果，並在終端機顯示是否通過。"
+    },
+    {
+      "start": 149,
+      "end": 155,
+      "en": "Now we can test our programs, we have this Python test section 7,",
+      "zh": "現在透過 Python 執行第七章的"
+    },
+    {
+      "start": 155,
+      "end": 166,
+      "en": "and then test MongoDB edge case, so we can check this input, like a summarized customer complaint,",
+      "zh": "MongoDB edge case 測試，可以看到輸入，例如摘要客戶客訴，"
+    },
+    {
+      "start": 166,
+      "end": 171,
+      "en": "and then this input when review mentioned damaged products.",
+      "zh": "以及評論提到商品損壞的問題。"
+    },
+    {
+      "start": 171,
+      "end": 179,
+      "en": "So you can see here, we pass JSON status, expected success, and then expected success to here.",
+      "zh": "這裡 JSON 解析成功、狀態符合預期 success，其他案例也符合預期。"
+    },
+    {
+      "start": 179,
+      "end": 189,
+      "en": "So we can see here, this is our demo for handling ambiguous support question.",
+      "zh": "以上就是處理模糊客服問題的示範。"
+    },
+    {
+      "start": 189,
+      "end": 194,
+      "en": "This is a demo, and then you can see here how to handle these queries.",
+      "zh": "可以看到這些查詢的處理方式。"
+    },
+    {
+      "start": 196,
+      "end": 197,
+      "en": "Thank you.",
+      "zh": "謝謝。"
+    }
+  ]
+}

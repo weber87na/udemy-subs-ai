@@ -1,0 +1,163 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945583",
+  "title": "Generating PostgreSQL Queries from User Questions",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6af541e814bc6c12cd529c29f74173088f60f728bffbd6fdbb95eb53ae2e9fbc",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12.119,
+      "en": "The PostgreSQL prompt template is similar to the SQL Server one, but with a critical difference.",
+      "zh": "PostgreSQL 的提示詞範本與 SQL Server 類似，但有重要差異。"
+    },
+    {
+      "start": 12.119,
+      "end": 20.799,
+      "en": "Let me walk through each addition and explain why it matters, especially for the PostgreSQL.",
+      "zh": "我逐一說明新增內容，以及它們為何對 PostgreSQL 特別重要。"
+    },
+    {
+      "start": 21.76,
+      "end": 29.44,
+      "en": "We have this template from our application, we have this, then this PostgreSQL to",
+      "zh": "在應用程式中，可以找到這個範本，"
+    },
+    {
+      "start": 31.76,
+      "end": 37.84,
+      "en": "PostgreSQL text to SQL prompt. So, here is our prompt,",
+      "zh": "也就是 PostgreSQL Text-to-SQL 提示詞。"
+    },
+    {
+      "start": 38.639,
+      "end": 46.88,
+      "en": "You are a SQL expert for a PostgreSQL database, and then we have some notice on these prompts,",
+      "zh": "先指定「你是 PostgreSQL 資料庫的 SQL 專家」，並在提示詞中提供注意事項，"
+    },
+    {
+      "start": 47.599,
+      "end": 56.72,
+      "en": "like data handling, key join pattern, and then this is an example, and this is some example here,",
+      "zh": "例如資料處理方式、重要聯結模式，以及這裡的範例。"
+    },
+    {
+      "start": 58.639,
+      "end": 64.879,
+      "en": "so yeah, you can see here, and then we have a database schema, and then business question",
+      "zh": "接著放入資料庫結構描述，還有商務問題，"
+    },
+    {
+      "start": 64.879,
+      "end": 78.16,
+      "en": "put on this, and then here is a sample for the query, and for testing, we can use the demo,",
+      "zh": "這裡也有查詢範例。測試時可以使用示範程式，"
+    },
+    {
+      "start": 79.03999999999999,
+      "end": 89.279,
+      "en": "using the, okay, before we run the demo, I want to show this for the tools,",
+      "zh": "不過執行前，先介紹 tools 裡的"
+    },
+    {
+      "start": 89.36,
+      "end": 99.59899999999999,
+      "en": "this Commerce PostgreSQL tool, this actually to map our PostgreSQL prompts to this query,",
+      "zh": "Commerce PostgreSQL 工具，它負責把提示詞對應到查詢流程。"
+    },
+    {
+      "start": 99.59899999999999,
+      "end": 109.919,
+      "en": "so we have this Commerce PostgreSQL tool, and then we have run this, then we can call",
+      "zh": "這裡的工具提供 run，接著呼叫"
+    },
+    {
+      "start": 109.919,
+      "end": 120.959,
+      "en": "the PostgreSQL schema here, this PostgreSQL schema from schema inspection, then we get the",
+      "zh": "schema introspection 取得 PostgreSQL 結構描述，再取得"
+    },
+    {
+      "start": 120.959,
+      "end": 131.6,
+      "en": "template from the previous file, then we generate the LLM generate here, and then call validation.",
+      "zh": "先前檔案中的範本、呼叫模型產生 SQL，然後進行驗證。"
+    },
+    {
+      "start": 132.559,
+      "end": 139.44,
+      "en": "The data query is full, like a SQL Server tool, get schema, and here you can see here,",
+      "zh": "整個資料查詢流程與 SQL Server 工具類似：先取結構描述，"
+    },
+    {
+      "start": 139.44,
+      "end": 148.399,
+      "en": "and then we can call generate SQL, then for testing, we can use the test postgres gen,",
+      "zh": "再產生 SQL。測試可以使用 test_postgres_gen。"
+    },
+    {
+      "start": 150.88,
+      "end": 159.36,
+      "en": "we see the test PostgreSQL generation here, generate, and we have this, then",
+      "zh": "這裡是 PostgreSQL 產生查詢的測試程式。"
+    },
+    {
+      "start": 160,
+      "end": 167.91899999999998,
+      "en": "then actually we just get the setting, PostgreSQL pool, then connect and set the LLM gateway,",
+      "zh": "先取得設定、建立 PostgreSQL 連線池並連線，再設定 LLM 閘道，"
+    },
+    {
+      "start": 167.91899999999998,
+      "end": 177.119,
+      "en": "get schema, and then we read the prompts template, then we set this, and generate the",
+      "zh": "取得結構描述、讀取提示詞範本，再填入參數，"
+    },
+    {
+      "start": 178,
+      "end": 185.199,
+      "en": "query, generate query from LLM, and then we show it in console, but we don't execute on the",
+      "zh": "請模型產生查詢並顯示在主控台，但此時還不會真的對"
+    },
+    {
+      "start": 186,
+      "end": 196.32,
+      "en": "PostgreSQL, yet. Okay, for testing, we can generate this, from this, we can run Python",
+      "zh": "PostgreSQL 執行。測試時，可以透過 Python"
+    },
+    {
+      "start": 196.32,
+      "end": 206.96,
+      "en": "test section 6, test postgres gen, then yeah, we writing this, yeah, so actually",
+      "zh": "執行第六章的 test_postgres_gen。"
+    },
+    {
+      "start": 207.279,
+      "end": 218.16,
+      "en": "uh, we have a question, like which, which branches had revenue below their monthly sales target in",
+      "zh": "問題是：「2026 年哪些分店的營收"
+    },
+    {
+      "start": 218.72,
+      "end": 231.91899999999998,
+      "en": "2026, then we have the response from the generated SQL, we have this, so here how we generate",
+      "zh": "低於每月業績目標？」接著取得產生的 SQL 回應。"
+    },
+    {
+      "start": 232.07999999999998,
+      "end": 242.08,
+      "en": "uh, prompts to SQL, uh, on the PostgreSQL, then we have already have a prompt template.",
+      "zh": "這就是透過已準備好的提示詞範本，將提示詞轉成 PostgreSQL SQL 的方式。"
+    },
+    {
+      "start": 242.72,
+      "end": 252.88,
+      "en": "Okay, this is a demo, how to generate a query from form template that we have provided.",
+      "zh": "以上示範如何使用既有範本產生查詢。"
+    }
+  ]
+}

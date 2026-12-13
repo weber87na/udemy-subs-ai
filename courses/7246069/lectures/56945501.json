@@ -1,0 +1,133 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945501",
+  "title": "Preparing Environment Variables",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "adaa13973cb9dbe6c3f1f925ed539b8736c74c257df8f6ba9a41a00ae69ba12d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9,
+      "en": "after you restore all data on SQL server, postgre and MongoDB",
+      "zh": "SQL Server、PostgreSQL 與 MongoDB 的資料都還原後，"
+    },
+    {
+      "start": 9,
+      "end": 15,
+      "en": "now we can restore or run our backend application",
+      "zh": "接著就能準備啟動後端應用程式。"
+    },
+    {
+      "start": 15,
+      "end": 23,
+      "en": "before this, we should prepare for our backend",
+      "zh": "在此之前，要先設定後端環境。"
+    },
+    {
+      "start": 25,
+      "end": 31,
+      "en": "okay this is our infra already running and then we can back to our backend here",
+      "zh": "基礎設施已經執行，現在回到 backend。"
+    },
+    {
+      "start": 31,
+      "end": 43,
+      "en": "so prepare this, we have a database for environment can use this example",
+      "zh": "可以利用這份環境設定範例，設定資料庫。"
+    },
+    {
+      "start": 43,
+      "end": 52,
+      "en": "and this environment, the important thing for this make sure we already set here",
+      "zh": "重點是確認這裡的環境變數都已設定，"
+    },
+    {
+      "start": 53,
+      "end": 57,
+      "en": "okay this is important",
+      "zh": "這很重要。"
+    },
+    {
+      "start": 62,
+      "end": 72,
+      "en": "yeah this actually I already set here but if you want from clean you can set this",
+      "zh": "我已經設定好，但如果要從乾淨環境開始，可以依這裡操作。"
+    },
+    {
+      "start": 72,
+      "end": 83,
+      "en": "as just show here make sure this already based on our infra here, we have this environment",
+      "zh": "確認內容與目前基礎設施相符，使用這份環境檔。"
+    },
+    {
+      "start": 83,
+      "end": 95,
+      "en": "and set this actually just copy this to the backend here so we have this configuration for SQL server",
+      "zh": "將它複製到 backend，就會有 SQL Server 設定，"
+    },
+    {
+      "start": 95,
+      "end": 103,
+      "en": "then this configuration for the postgre and then this for the MongoDB",
+      "zh": "以及 PostgreSQL、MongoDB 設定。"
+    },
+    {
+      "start": 103,
+      "end": 112,
+      "en": "and this mock API, LLM, etc here we can set this",
+      "zh": "這裡也能設定 mock API、LLM 等項目。"
+    },
+    {
+      "start": 112,
+      "end": 123,
+      "en": "and then you can set this Ollama LLM provider set default Ollama and then this embedding and this optional",
+      "zh": "LLM provider 預設設為 Ollama，也有 embedding 設定與選用的"
+    },
+    {
+      "start": 123,
+      "end": 133,
+      "en": "open API is optional then embedding is optional I think and then this is your optional tool for local VLLM",
+      "zh": "OpenAI 設定，還有本機 vLLM 的選用設定。"
+    },
+    {
+      "start": 133,
+      "end": 144,
+      "en": "then this is the base data and here for backend data here",
+      "zh": "再來是基礎資料與後端的資料路徑。"
+    },
+    {
+      "start": 145,
+      "end": 154,
+      "en": "yeah we can see here we have a data for file okay we can",
+      "zh": "這裡可以看到檔案資料。"
+    },
+    {
+      "start": 154,
+      "end": 165,
+      "en": "summary the important thing make sure for your environment make sure you setting here database, postgre, MongoDB",
+      "zh": "整理一下，環境檔最重要的是設定資料庫，包括 PostgreSQL、MongoDB，"
+    },
+    {
+      "start": 165,
+      "end": 177,
+      "en": "and this default from this and embedding this optional optional and this optional tool and make sure we have this",
+      "zh": "以及預設 LLM、embedding 與這些選用工具，並確認"
+    },
+    {
+      "start": 177,
+      "end": 187,
+      "en": "and make sure is mapping to this data here we have data file for our backend",
+      "zh": "它們對應到這裡的資料，也就是後端使用的資料檔。"
+    },
+    {
+      "start": 187,
+      "end": 194,
+      "en": "that's it to prepare our environment on our backend",
+      "zh": "這就是後端環境的準備方式。"
+    }
+  ]
+}

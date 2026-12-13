@@ -1,0 +1,277 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945399",
+  "title": "What Is an AI Data Assistant?",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8eb450b90d4bd142aca401c9609b5c59e7bad4c14ff54e88d7cf1bed97a5784f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.72,
+      "en": "Let us define exactly what we mean by AI data assistant because this term is used in many different ways.",
+      "zh": "先明確定義什麼是 AI 資料助理，因為這個詞有許多不同用法。"
+    },
+    {
+      "start": 10.72,
+      "end": 17.299,
+      "en": "A basic chatbot is like the kind of you might have seen in the customer service portal.",
+      "zh": "基本聊天機器人，就像你可能在客服網站看到的那一類。"
+    },
+    {
+      "start": 17.299,
+      "end": 23.84,
+      "en": "It is powered by a language model that was trained on the fixed datasets.",
+      "zh": "它由使用固定資料集訓練的語言模型驅動。"
+    },
+    {
+      "start": 23.84,
+      "end": 27.92,
+      "en": "When you ask an easy question, it answers from the memory.",
+      "zh": "問一個簡單問題時，它就依靠記憶回答。"
+    },
+    {
+      "start": 27.92,
+      "end": 36.919,
+      "en": "It has no idea what is happening in your database right now, does not know your current",
+      "zh": "它完全不知道你的資料庫現在發生什麼事，也不知道目前的"
+    },
+    {
+      "start": 36.919,
+      "end": 45.56,
+      "en": "revenue number, your open support ticket, or whether that shipment was delivered yesterday.",
+      "zh": "營收數字、尚未結案的客服工單，或那批貨昨天是否已經送達。"
+    },
+    {
+      "start": 45.56,
+      "end": 49.919,
+      "en": "An AI data assistant is fundamentally different.",
+      "zh": "AI 資料助理則有根本上的不同。"
+    },
+    {
+      "start": 49.919,
+      "end": 53,
+      "en": "It is connected to the live data system.",
+      "zh": "它會連接即時資料系統。"
+    },
+    {
+      "start": 53,
+      "end": 56.36,
+      "en": "When you ask a question, it does not guess.",
+      "zh": "你提問時，它不靠猜測。"
+    },
+    {
+      "start": 56.36,
+      "end": 67.879,
+      "en": "It actually queries the relevant database, retrieves refreshed data, and uses the language model to formulate a clear answer from the real data.",
+      "zh": "它實際查詢相關資料庫，取得最新資料，再用語言模型根據真實資料組成清楚答案。"
+    },
+    {
+      "start": 67.879,
+      "end": 72.599,
+      "en": "But there is more to it than just connecting to the database.",
+      "zh": "不過，挑戰不只是連上資料庫而已。"
+    },
+    {
+      "start": 72.599,
+      "end": 78.879,
+      "en": "The key challenge is that different data sources need different retrieval methods.",
+      "zh": "關鍵在於，不同資料來源需要不同的檢索方法。"
+    },
+    {
+      "start": 79.199,
+      "end": 87.76,
+      "en": "Relational databases need SQL, document stores need vector search, external APIs need HTTP",
+      "zh": "關聯式資料庫需要 SQL，文件儲存庫需要向量搜尋，外部 API 則需要 HTTP"
+    },
+    {
+      "start": 87.76,
+      "end": 98.08,
+      "en": "calls, a well-designed AI data assistant knows which method to use for which source.",
+      "zh": "呼叫。設計良好的 AI 資料助理，知道各個來源應該使用哪一種方法。"
+    },
+    {
+      "start": 98.08,
+      "end": 103.59899999999999,
+      "en": "It doesn't make the decision automatically based on the question.",
+      "zh": "這裡原字幕說，它不會根據問題自動做決定，與後文敘述不一致。"
+    },
+    {
+      "start": 103.59899999999999,
+      "end": 105.4,
+      "en": "That is intelligence.",
+      "zh": "這就是智慧所在。"
+    },
+    {
+      "start": 105.4,
+      "end": 111.959,
+      "en": "The ability to route a question to the right data source using the right method is what",
+      "zh": "能把問題透過適當方法送到正確資料來源，正是"
+    },
+    {
+      "start": 111.959,
+      "end": 117.87899999999999,
+      "en": "separates a toy demo from a production-grade system.",
+      "zh": "玩具示範與正式系統之間的差別。"
+    },
+    {
+      "start": 117.87899999999999,
+      "end": 122.319,
+      "en": "And this is exactly what we are building in this course.",
+      "zh": "這也正是本課要建立的系統。"
+    },
+    {
+      "start": 122.319,
+      "end": 128.96,
+      "en": "On the left side of this slide, you can see what the basic chatbot can and cannot do.",
+      "zh": "投影片左側列出基本聊天機器人能做與不能做的事。"
+    },
+    {
+      "start": 128.96,
+      "end": 134.36,
+      "en": "On the right side, you see what our AI data assistant provides.",
+      "zh": "右側則是我們的 AI 資料助理所提供的能力。"
+    },
+    {
+      "start": 134.36,
+      "end": 145.72,
+      "en": "The difference is significant, and every item on the right side is something you will build yourself in the upcoming section.",
+      "zh": "差別相當大，而右側每一項功能，都是接下來會親手建立的。"
+    },
+    {
+      "start": 145.72,
+      "end": 151.8,
+      "en": "Let us trace the journey of a single question through the system.",
+      "zh": "來追蹤一個問題在系統中的完整流程。"
+    },
+    {
+      "start": 151.8,
+      "end": 158.399,
+      "en": "This will give you a clear picture of how the pieces connect. Step 1.",
+      "zh": "這樣能清楚了解各部分如何串接。第一步，"
+    },
+    {
+      "start": 158.399,
+      "end": 164.32,
+      "en": "The user types natural language questions in the stream-led chat interface.",
+      "zh": "使用者在 Streamlit 聊天介面輸入自然語言問題。"
+    },
+    {
+      "start": 164.32,
+      "end": 171.679,
+      "en": "Something like, show total revenue by month, or which customers are at churn risk.",
+      "zh": "例如「顯示每月總營收」，或「哪些客戶有流失風險？」"
+    },
+    {
+      "start": 171.679,
+      "end": 182.839,
+      "en": "The user does not write any SQL, they do not know which database to query, they just ask in plain English. Step 2.",
+      "zh": "使用者不用寫 SQL，也不用知道該查哪個資料庫，只要用一般英文提問。第二步，"
+    },
+    {
+      "start": 182.839,
+      "end": 187.52,
+      "en": "The question router receives the question and classifies it.",
+      "zh": "問題路由元件接收問題並進行分類。"
+    },
+    {
+      "start": 187.52,
+      "end": 192.119,
+      "en": "It is powered by the language model itself.",
+      "zh": "這個元件本身也是由語言模型驅動。"
+    },
+    {
+      "start": 192.119,
+      "end": 199.559,
+      "en": "The router reads the question, decides which data source it belongs to, and selects the appropriate tool.",
+      "zh": "它讀取問題，判斷屬於哪個資料來源，再選擇適當工具。"
+    },
+    {
+      "start": 199.559,
+      "end": 209,
+      "en": "Is this a CRM question, a commerce question, or a support ticket question, or a policy question.",
+      "zh": "這是 CRM、商務交易、客服工單，還是政策相關問題？"
+    },
+    {
+      "start": 209,
+      "end": 213.399,
+      "en": "The router figures this out. Step 3.",
+      "zh": "路由元件會做出判斷。第三步，"
+    },
+    {
+      "start": 213.399,
+      "end": 215.91899999999998,
+      "en": "The selected tool takes over.",
+      "zh": "由選定的工具接手。"
+    },
+    {
+      "start": 215.91899999999998,
+      "end": 223.07999999999998,
+      "en": "For SQL questions, it fetches database schema, builds the prompt with the schema context, sends",
+      "zh": "對 SQL 問題，工具先取得資料庫結構描述，把結構資訊放入提示詞，交給"
+    },
+    {
+      "start": 223.07999999999998,
+      "end": 230.6,
+      "en": "it to the language model to generate a SQL query, and then passes the query through the",
+      "zh": "語言模型產生 SQL 查詢，再把查詢送入"
+    },
+    {
+      "start": 230.6,
+      "end": 240.479,
+      "en": "guardrails, which check that the query is a safe SELECT statement with no modification.",
+      "zh": "防護機制，確認是安全、沒有資料修改操作的 SELECT 敘述。"
+    },
+    {
+      "start": 240.479,
+      "end": 246.039,
+      "en": "If it is passed, the query runs against the database. Step 4.",
+      "zh": "通過後，才對資料庫執行查詢。第四步，"
+    },
+    {
+      "start": 246.039,
+      "end": 248.279,
+      "en": "The data source returns the result.",
+      "zh": "資料來源回傳結果。"
+    },
+    {
+      "start": 248.279,
+      "end": 258.119,
+      "en": "This could be SQL rows, MongoDB documents, vector chunks, or any API response. Step 5.",
+      "zh": "可能是 SQL 資料列、MongoDB 文件、向量文字區塊，或 API 回應。第五步，"
+    },
+    {
+      "start": 258.119,
+      "end": 266.88,
+      "en": "The answer synthesizer takes the raw result and asks the language model to produce clear, professional business answers.",
+      "zh": "答案整合元件將原始結果交給語言模型，產生清楚、專業的商務答案。"
+    },
+    {
+      "start": 266.88,
+      "end": 274.839,
+      "en": "With these multiple tools we will use, it combines all results into one coherent response.",
+      "zh": "如果使用多個工具，就將各工具結果整合為一致的回答。"
+    },
+    {
+      "start": 274.839,
+      "end": 286.72,
+      "en": "The user sees the final answer, optionally, they can see the generated SQL, the tool execution trace, and the RAG source citations.",
+      "zh": "使用者會看到最終答案，也能選擇查看產生的 SQL、工具執行追蹤與 RAG 引用來源。"
+    },
+    {
+      "start": 286.72,
+      "end": 291.279,
+      "en": "But they never have to deal with the raw data themselves.",
+      "zh": "但不需要親自處理原始資料。"
+    },
+    {
+      "start": 291.279,
+      "end": 300.399,
+      "en": "This is a complete flow, and each of these 5 steps is a separate module that we build in the coding section.",
+      "zh": "這就是完整流程，五個步驟各自對應一個模組，會在實作章節中建立。"
+    }
+  ]
+}

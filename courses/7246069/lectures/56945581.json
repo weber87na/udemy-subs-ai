@@ -1,0 +1,127 @@
+{
+  "courseId": "7246069",
+  "lectureId": "56945581",
+  "title": "Inspecting PostgreSQL Tables and Columns",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0105863b46bffdce62c4ebfa95a2dfe5c3e80f59d2fd02a3a5394d77309214b2",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.64,
+      "en": "Before the LLM generates a SQL, it should read the schema for PostgreSQL, it fetches table",
+      "zh": "模型產生 SQL 前，應先讀取 PostgreSQL 的結構描述。從"
+    },
+    {
+      "start": 9.64,
+      "end": 19.84,
+      "en": "and column metadata from information schema.columns, filter to the commerce and staging schema",
+      "zh": "information_schema.columns 取得資料表與欄位中繼資料，僅保留 commerce 與 staging 結構描述，"
+    },
+    {
+      "start": 19.84,
+      "end": 28.159,
+      "en": "and let me show you what is fetched and how it is formatted for the prompts.",
+      "zh": "接著示範取得了什麼，以及如何整理成提示詞。"
+    },
+    {
+      "start": 28.159,
+      "end": 37.479,
+      "en": "You can see our program here and then we have a DB and then we have a schema inspection",
+      "zh": "程式的 db 模組中，有 schema introspection。"
+    },
+    {
+      "start": 37.479,
+      "end": 48.36,
+      "en": "is a look and get PostgreSQL, here the PostgreSQL is a SQL server and then it's a PostgreSQL",
+      "zh": "這裡可以找到取得 PostgreSQL 結構描述的函式，旁邊也有 SQL Server 的版本。"
+    },
+    {
+      "start": 48.36,
+      "end": 55.319,
+      "en": "and then we have this query is a select table, table name, column, data type is nullable",
+      "zh": "這個查詢會選取資料表結構描述、資料表名稱、欄位、資料型別與是否允許空值，"
+    },
+    {
+      "start": 55.319,
+      "end": 66.8,
+      "en": "from this table, it is a part of the PostgreSQL and we order by here, then we populate on",
+      "zh": "資料來自 PostgreSQL 的這個系統檢視，並按這裡的條件排序。"
+    },
+    {
+      "start": 66.8,
+      "end": 75.44,
+      "en": "this dictionary and populate on data and this is a line and then we return on line here",
+      "zh": "接著整理成字典與各行文字，最後回傳組合後的內容。"
+    },
+    {
+      "start": 75.44,
+      "end": 89.879,
+      "en": "okay, then we also can test using the test schema intro section here, we read the information",
+      "zh": "也能使用 schema introspection 測試，先讀取"
+    },
+    {
+      "start": 89.879,
+      "end": 98.559,
+      "en": "a lot from the backend environment and get stating to get the information to the PostgreSQL,",
+      "zh": "backend 環境與設定，取得 PostgreSQL 連線資訊，"
+    },
+    {
+      "start": 98.559,
+      "end": 104.199,
+      "en": "generate a PostgreSQL pool and connect to the PostgreSQL and then we can get the PostgreSQL",
+      "zh": "建立連線池並連線，再取得 PostgreSQL"
+    },
+    {
+      "start": 104.199,
+      "end": 111.75999999999999,
+      "en": "schema and showing on the terminal, this is a demo how to inspect the schema",
+      "zh": "結構描述，顯示在終端機。這就是檢查結構描述的示範。"
+    },
+    {
+      "start": 111.75999999999999,
+      "end": 121.12,
+      "en": "okay, now we can open the terminal, then we can make sure the Python environment here",
+      "zh": "開啟終端機，先確認 Python 環境"
+    },
+    {
+      "start": 121.12,
+      "end": 131.24,
+      "en": "already active, then we can call our test using Python test section 6 and test schema",
+      "zh": "已經啟用，再使用 Python 執行第六章的 schema"
+    },
+    {
+      "start": 131.279,
+      "end": 140.36,
+      "en": "intro section, then we can run this, you can see here we have some tables from our PostgreSQL,",
+      "zh": "introspection 測試。執行後能看到 PostgreSQL 中的資料表，"
+    },
+    {
+      "start": 140.36,
+      "end": 150.96,
+      "en": "we have app user, branches, categories, inventory, other items, this is a table from the PostgreSQL",
+      "zh": "包括 app_users、branches、categories、inventory、order_items 等。"
+    },
+    {
+      "start": 150.96,
+      "end": 160.119,
+      "en": "then we also check another schema like staging and here we have a check only the staging",
+      "zh": "也會檢查另一個結構描述 staging；這裡只檢查"
+    },
+    {
+      "start": 160.119,
+      "end": 171.52,
+      "en": "and schema, sorry staging and commerce, then we have a table is 14 and schema is commerce",
+      "zh": "staging 與 commerce，總共有 14 張資料表。"
+    },
+    {
+      "start": 171.52,
+      "end": 182.839,
+      "en": "and staging, this is a demo how we are inspecting our database schema and using Python on PostgreSQL",
+      "zh": "以上就是使用 Python 檢查 PostgreSQL 資料庫結構描述的方式。"
+    }
+  ]
+}
